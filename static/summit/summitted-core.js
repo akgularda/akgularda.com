@@ -7,9 +7,9 @@
 (function (global) {
   'use strict';
 
-  const STORAGE_KEY = 'summitted_2026_state_v6';
-  const BADGE_KEY = 'summitted_2026_badge_v6';
-  const CHANNEL_NAME = 'summitted_2026_channel_v6';
+  const STORAGE_KEY = 'summitted_2026_state_v7';
+  const BADGE_KEY = 'summitted_2026_badge_v7';
+  const CHANNEL_NAME = 'summitted_2026_channel_v7';
 
   const GATES = [
     {
@@ -141,8 +141,8 @@
         { id: 'kariyer-onculeri', code: 'T-01', name: 'TEDÜ Kariyer Öncüleri', sector: 'Ev Sahibi Topluluk', capacity: 28, baseCount: 24, focus: 'CV Kliniği & Zirve Koordinasyon' },
         { id: 'radiotedu', code: 'T-02', name: 'RadioTEDU Yayın Kabini', sector: 'Kampüs Medya', capacity: 22, baseCount: 19, focus: 'Canlı Zirve Röportajları & Podcast' },
         { id: 'ieee-tedu', code: 'T-03', name: 'IEEE TEDÜ Öğrenci Kolu', sector: 'Mühendislik & AI', capacity: 26, baseCount: 21, focus: 'Robotik, Gömülü & AI Projeleri' },
-        { id: 'tedu-eru', code: 'T-04', name: 'TEDU Economics Research Union (ERU)', sector: 'Ekonomi & Politika', capacity: 24, baseCount: 19, focus: 'Makroekonomi & 1 Saatlik Özel Oturum' },
-        { id: 'tedu-efs', code: 'T-05', name: 'Ekonomi ve Finans Topluluğu (EFS)', sector: 'Finans & Piyasalar', capacity: 24, baseCount: 20, focus: 'Sermaye Piyasaları & 1 Saatlik Oturum' },
+        { id: 'tedu-eru', code: 'T-04', name: 'TEDU Economics Research Union (ERU)', sector: 'Ekonomi & Politika', capacity: 24, baseCount: 19, focus: '11:00–12:00 ERU × EFS Ortak Oturum' },
+        { id: 'tedu-efs', code: 'T-05', name: 'Ekonomi ve Finans Topluluğu (EFS)', sector: 'Finans & Piyasalar', capacity: 24, baseCount: 20, focus: '11:00–12:00 ERU × EFS Ortak Oturum' },
         { id: 'girisimcilik', code: 'T-06', name: 'Girişimcilik Topluluğu', sector: 'Startup & Ideathon', capacity: 24, baseCount: 19, focus: 'Kurucu Ortak Buluşmaları' },
         { id: 'veri-bilimi', code: 'T-07', name: 'Veri Bilimi & AI Topluluğu', sector: 'Veri & Analitik', capacity: 24, baseCount: 18, focus: 'Canlı Veri Sprinti & Uygulama Atölyesi' }
       ]
@@ -223,7 +223,7 @@
     {
       id: 'teacher-plus',
       code: 'Z-TEACH',
-      name: 'Teacher+ & Eğitim İnovasyonu',
+      name: 'Teacher+ & ERU × EFS Forumu',
       shortName: 'Teacher+ · A/B Blok',
       campus: 'incesu',
       building: 'A / B Blok Revaklı Akademik Kanat & Amfiler',
@@ -233,7 +233,7 @@
       capacity: 180,
       baseCount: 126,
       qrCode: 'SUMMITTED://ZONE/teacher-plus',
-      summary: 'Prof. Dr. Kürşat Çağıltay, TED Ankara Koleji İK ve akademisyenlerle eğitim teknolojileri ve gelecek yetkinlikleri oturumları.',
+      summary: 'ERU × EFS 1 saatlik ortak oturumu, Prof. Dr. Kürşat Çağıltay, TED Ankara Koleji İK ve akademisyenlerle eğitim ve ekonomi/finans oturumları.',
       map2d: { x: 472, y: 348, w: 265, h: 78 },
       stands: []
     },
@@ -282,28 +282,16 @@
       tag: 'KIRMIZI ZON PANELİ'
     },
     {
-      id: 'ses-eru',
+      id: 'ses-eru-efs',
       start: '11:00',
       end: '12:00',
       startMin: 660,
       endMin: 720,
       zoneId: 'teacher-plus',
-      stageLabel: 'A / B Blok Amfi · ERU Özel Oturumu',
-      title: 'ERU 1 Saatlik Özel Oturum: Küresel Makroekonomi ve Büyüme Politikaları',
-      speaker: 'TEDU Economics Research Union (ERU) & Konuk Ekonomistler',
-      tag: 'ERU · 1 SAAT'
-    },
-    {
-      id: 'ses-efs',
-      start: '12:00',
-      end: '13:00',
-      startMin: 720,
-      endMin: 780,
-      zoneId: 'teacher-plus',
-      stageLabel: 'A / B Blok Amfi · EFS Özel Oturumu',
-      title: 'EFS 1 Saatlik Özel Oturum: Sermaye Piyasaları, FinTech ve Analitik Kariyer',
-      speaker: 'TEDÜ Ekonomi ve Finans Topluluğu (EFS) & Sektör Liderleri',
-      tag: 'EFS · 1 SAAT'
+      stageLabel: 'A / B Blok Amfi · ERU × EFS Ortak Oturumu',
+      title: 'ERU × EFS 1 Saatlik Ortak Oturum: Küresel Makroekonomi, Sermaye Piyasaları ve FinTech',
+      speaker: 'TEDU Economics Research Union (ERU) × Ekonomi ve Finans Topluluğu (EFS)',
+      tag: 'ERU × EFS · 1 SAAT'
     },
     {
       id: 'ses-03',
@@ -684,7 +672,7 @@
     registered: false,
     checkedInGate: 'gate-1',
     activeZoneId: 'blue',
-    savedSessions: ['ses-eru', 'ses-efs', 'ses-04']
+    savedSessions: ['ses-eru-efs', 'ses-04']
   };
 
   function seedInitialMeetings() {

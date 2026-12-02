@@ -910,14 +910,14 @@
         : `Mavi Zon herkese açık; Kırmızı Zon kurumsal görüşmeleri için 4 eğitim modülünü ve somut yetkinlik beyanını tamamlayın (${doneCount}/${mods.length}).`;
     }
 
-    // Featured Sessions (ERU 1h, EFS 1h + live/next)
+    // Featured Sessions (ERU × EFS 1h joint + live/next)
     const sesHost = document.getElementById('home-sessions-list');
     if (sesHost) {
       const savedSet = new Set(snap.badge?.savedSessions || []);
-      const featuredIds = ['ses-eru', 'ses-efs', 'ses-01', 'ses-03', 'ses-06'];
+      const featuredIds = ['ses-eru-efs', 'ses-01', 'ses-03', 'ses-06'];
       const picked = featuredIds.map((id) => snap.sessions.find((s) => s.id === id)).filter(Boolean);
       sesHost.innerHTML = picked.map((s) => {
-        const isClub = s.id === 'ses-eru' || s.id === 'ses-efs';
+        const isClub = s.id === 'ses-eru-efs';
         const isSaved = savedSet.has(s.id);
         return `
           <div class="session-mini-card ${isClub ? 'is-highlight' : ''}">
