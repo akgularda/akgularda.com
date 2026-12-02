@@ -7,9 +7,9 @@
 (function (global) {
   'use strict';
 
-  const STORAGE_KEY = 'summitted_2026_state_v5';
-  const BADGE_KEY = 'summitted_2026_badge_v5';
-  const CHANNEL_NAME = 'summitted_2026_channel_v5';
+  const STORAGE_KEY = 'summitted_2026_state_v6';
+  const BADGE_KEY = 'summitted_2026_badge_v6';
+  const CHANNEL_NAME = 'summitted_2026_channel_v6';
 
   const GATES = [
     {
@@ -51,17 +51,19 @@
     {
       id: 'red',
       code: 'Z-RED',
-      name: 'Red Zone · Kurumsal Fuaye',
-      shortName: 'Red Zone',
+      accessTier: 'red',
+      accessLabel: 'KIRMIZI ZON · ÖN ELEMELİ',
+      name: 'Kırmızı Zon · Genç Liderler & Kurumsal Fuaye',
+      shortName: 'Kırmızı Zon',
       campus: 'incesu',
       building: 'K Blok · Fatma-Semih Akbil Fuaye Alanı',
       category: 'company',
-      categoryLabel: 'Şirket Stantları',
+      categoryLabel: 'Kırmızı Zon · Kurumsal',
       accent: '#E41513',
       capacity: 240,
       baseCount: 184,
       qrCode: 'SUMMITTED://ZONE/red',
-      summary: 'Finans, holding, denetim ve hızlı tüketim liderlerinin kurumsal kariyer stantları ve hızlı ön görüşme masaları.',
+      summary: 'Ön eleme eğitimlerini ve yetkinlik sertifikasını tamamlayan Genç Liderler ile finans, holding ve denetim devlerinin seçkin kariyer buluşma alanı.',
       map2d: { x: 760, y: 215, w: 155, h: 118 },
       stands: [
         { id: 'akfen', code: 'R-01', name: 'Akfen Holding', sector: 'Holding & Enerji', capacity: 28, baseCount: 22, focus: 'Yatırım, Enerji & Altyapı MT' },
@@ -75,17 +77,19 @@
     {
       id: 'blue',
       code: 'Z-BLUE',
-      name: 'Blue Zone · Savunma & Mühendislik',
-      shortName: 'Blue Zone',
+      accessTier: 'blue',
+      accessLabel: 'MAVİ ZON · GENEL ERİŞİM',
+      name: 'Mavi Zon · Savunma, Mühendislik & Teknoloji',
+      shortName: 'Mavi Zon',
       campus: 'aksu',
       building: 'E Blok · Spor Merkezi Ana Salon',
       category: 'company',
-      categoryLabel: 'Şirket Stantları',
+      categoryLabel: 'Mavi Zon · Genel Erişim',
       accent: '#292E6F',
       capacity: 280,
       baseCount: 226,
       qrCode: 'SUMMITTED://ZONE/blue',
-      summary: 'Savunma sanayii, havacılık, yazılım ve enerji teknolojisi öncülerinin büyük ölçekli stant ve mühendislik deneyim alanı.',
+      summary: 'Zirve kayıtlı tüm katılımcılara açık Mavi Zon ana salonu: savunma sanayii, havacılık, yazılım stantları ve mühendislik deneyim alanı.',
       map2d: { x: 250, y: 330, w: 150, h: 98 },
       stands: [
         { id: 'aselsan', code: 'B-01', name: 'ASELSAN', sector: 'Savunma Elektroniği', capacity: 38, baseCount: 34, focus: 'Radar, Aviyonik & Gömülü Yazılım' },
@@ -137,9 +141,10 @@
         { id: 'kariyer-onculeri', code: 'T-01', name: 'TEDÜ Kariyer Öncüleri', sector: 'Ev Sahibi Topluluk', capacity: 28, baseCount: 24, focus: 'CV Kliniği & Zirve Koordinasyon' },
         { id: 'radiotedu', code: 'T-02', name: 'RadioTEDU Yayın Kabini', sector: 'Kampüs Medya', capacity: 22, baseCount: 19, focus: 'Canlı Zirve Röportajları & Podcast' },
         { id: 'ieee-tedu', code: 'T-03', name: 'IEEE TEDÜ Öğrenci Kolu', sector: 'Mühendislik & AI', capacity: 26, baseCount: 21, focus: 'Robotik, Gömülü & AI Projeleri' },
-        { id: 'tedu-eru', code: 'T-04', name: 'TEDU Economics Research Union', sector: 'Ekonomi & Politika', capacity: 22, baseCount: 17, focus: 'Makroekonomi & Ticaret Analizi' },
-        { id: 'girisimcilik', code: 'T-05', name: 'Girişimcilik Topluluğu', sector: 'Startup & Ideathon', capacity: 24, baseCount: 19, focus: 'Kurucu Ortak Buluşmaları' },
-        { id: 'veri-bilimi', code: 'T-06', name: 'Veri Bilimi & AI Topluluğu', sector: 'Veri & Analitik', capacity: 24, baseCount: 18, focus: 'Canlı Veri Sprinti & Uygulama Atölyesi' }
+        { id: 'tedu-eru', code: 'T-04', name: 'TEDU Economics Research Union (ERU)', sector: 'Ekonomi & Politika', capacity: 24, baseCount: 19, focus: 'Makroekonomi & 1 Saatlik Özel Oturum' },
+        { id: 'tedu-efs', code: 'T-05', name: 'Ekonomi ve Finans Topluluğu (EFS)', sector: 'Finans & Piyasalar', capacity: 24, baseCount: 20, focus: 'Sermaye Piyasaları & 1 Saatlik Oturum' },
+        { id: 'girisimcilik', code: 'T-06', name: 'Girişimcilik Topluluğu', sector: 'Startup & Ideathon', capacity: 24, baseCount: 19, focus: 'Kurucu Ortak Buluşmaları' },
+        { id: 'veri-bilimi', code: 'T-07', name: 'Veri Bilimi & AI Topluluğu', sector: 'Veri & Analitik', capacity: 24, baseCount: 18, focus: 'Canlı Veri Sprinti & Uygulama Atölyesi' }
       ]
     },
     {
@@ -274,7 +279,31 @@
       stageLabel: 'Ana Sahne · Ahmet Ersan Salonu',
       title: 'Belirsizlik Çağında Kurumsal Dönüşüm ve Yatırım',
       speaker: 'Akfen Holding & DenizBank Üst Düzey Liderlik Paneli',
-      tag: 'LİDERLİK PANELİ'
+      tag: 'KIRMIZI ZON PANELİ'
+    },
+    {
+      id: 'ses-eru',
+      start: '11:00',
+      end: '12:00',
+      startMin: 660,
+      endMin: 720,
+      zoneId: 'teacher-plus',
+      stageLabel: 'A / B Blok Amfi · ERU Özel Oturumu',
+      title: 'ERU 1 Saatlik Özel Oturum: Küresel Makroekonomi ve Büyüme Politikaları',
+      speaker: 'TEDU Economics Research Union (ERU) & Konuk Ekonomistler',
+      tag: 'ERU · 1 SAAT'
+    },
+    {
+      id: 'ses-efs',
+      start: '12:00',
+      end: '13:00',
+      startMin: 720,
+      endMin: 780,
+      zoneId: 'teacher-plus',
+      stageLabel: 'A / B Blok Amfi · EFS Özel Oturumu',
+      title: 'EFS 1 Saatlik Özel Oturum: Sermaye Piyasaları, FinTech ve Analitik Kariyer',
+      speaker: 'TEDÜ Ekonomi ve Finans Topluluğu (EFS) & Sektör Liderleri',
+      tag: 'EFS · 1 SAAT'
     },
     {
       id: 'ses-03',
@@ -286,7 +315,7 @@
       stageLabel: 'Tech & Innovation · D Blok Amfi',
       title: 'ASELSAN Söyleşisi: Kritik Teknolojiler ve Sistem Mühendisliği',
       speaker: 'ASELSAN Mühendislik ve İK Direktörlüğü',
-      tag: 'SAVUNMA & AR-GE'
+      tag: 'MAVİ ZON · AR-GE'
     },
     {
       id: 'ses-04',
@@ -578,6 +607,69 @@
     }
   ];
 
+  const ACADEMY_MODULES = [
+    {
+      id: 'mod-01',
+      code: 'MODÜL 01',
+      duration: '12 Dk · Hazırlık Modülü',
+      title: 'Kendini Tanıma, Somut Çıktı ve Yetkinlik Vitrini',
+      videoNote: 'Video dersi eklenecek — Zirve öncesi hazırlık materyali ve vaka çerçevesi hazır.',
+      summary: 'Kırmızı Zon görüşmelerinde genel ifadeler yerine ölçülebilir proje çıktıları, staj/topluluk sorumlulukları ve problem çözme örnekleriyle öne çıkma yöntemi.',
+      question: 'Kırmızı Zon kurumsal görüşmelerinde adayı öne çıkaran en güçlü yaklaşım hangisidir?',
+      options: [
+        'Her pozisyon için aynı genel özeti tekrarlamak',
+        'Somut proje/etkinlik çıktılarını ve çözüm katkısını net verilerle aktarmak',
+        'Yalnızca ders notu ortalamasını paylaşmak'
+      ],
+      correctIndex: 1
+    },
+    {
+      id: 'mod-02',
+      code: 'MODÜL 02',
+      duration: '10 Dk · Görüşme Pratiği',
+      title: '5 Dakikalık Bire Bir Meeting Point Stratejisi',
+      videoNote: 'Video dersi eklenecek — Örnek 5 dakikalık görüşme akışı aşağıda yapılandırılmıştır.',
+      summary: 'İlk 60 saniyede net kendini tanıtma, takip eden 3 dakikada kurum-rol uyumu kurma ve son 60 saniyede somut sonraki adım belirleme protokolü.',
+      question: '5 dakikalık Meeting Point görüşmesinde ilk 60 saniyenin temel amacı nedir?',
+      options: [
+        'İlgi alanını, somut birikimini ve hedef rolünü net biçimde konumlandırmak',
+        'Şirketin tarihçesini anlatmak',
+        'Süre bitene kadar soru beklemek'
+      ],
+      correctIndex: 0
+    },
+    {
+      id: 'mod-03',
+      code: 'MODÜL 03',
+      duration: '15 Dk · Sektör & Analitik',
+      title: 'Finans, Teknoloji ve Endüstride Değer Üretimi',
+      videoNote: 'Video dersi eklenecek — ERU & EFS oturumlarıyla uyumlu ön hazırlık modülü.',
+      summary: 'Kurumların iş modellerini, finansal sürdürülebilirlik dinamiklerini ve yapay zeka/veri okuryazarlığının karar süreçlerindeki rolünü okuma becerisi.',
+      question: 'Aktif iş arama ve staj sürecindeki bir adayın şirket standı/görüşmesi öncesi en kritik hazırlığı nedir?',
+      options: [
+        'Şirketin son projelerini, iş modelini ve hedef ekibin ihtiyaçlarını incelemek',
+        'Rastgele tüm masalara aynı soruyu sormak',
+        'Zirve günü program seçmeden dolaşmak'
+      ],
+      correctIndex: 0
+    },
+    {
+      id: 'mod-04',
+      code: 'MODÜL 04',
+      duration: '10 Dk · Liderlik & Etik',
+      title: 'Genç Liderler Programı & Kırmızı Zon Protokolü',
+      videoNote: 'Video dersi eklenecek — Akreditasyon ve saha kuralları bilgilendirmesi.',
+      summary: 'Mavi Zon\'dan Kırmızı Zon\'a geçiş kuralları, 15 dakikalık ileri seviye mülakat masalarına erişim standartları ve profesyonel iletişim etiği.',
+      question: 'Kırmızı Zon akreditasyonu hangi katılımcılara tanımlanır?',
+      options: [
+        'Sadece kapıdan giriş yapan tüm ziyaretçilere',
+        'Eğitim modüllerini başarıyla tamamlayıp somut birikim portfolyosunu onaylatan Genç Liderlere',
+        'Yalnızca 1. sınıf öğrencilerine'
+      ],
+      correctIndex: 1
+    }
+  ];
+
   const DEFAULT_BADGE = {
     id: 'tedu-badge-2026-01',
     name: 'Zirve Katılımcısı',
@@ -587,11 +679,12 @@
     org: 'TED Üniversitesi · İktisadi ve İdari Bilimler / Mühendislik',
     department: '3. Sınıf',
     tags: ['Yapay Zeka', 'FinTech', 'Strateji', 'Staj'],
-    bio: 'SummitTED 2026 kapsamında 5 dakikalık hızlı eşleşmeler ve kurumsal stant görüşmeleri için aktifim.',
+    bio: 'SummitTED 2026 kapsamında Mavi Zon stantları ve Fuaye Meeting Point görüşmeleri için aktifim.',
+    zoneTier: 'blue', // 'blue' (Genel Erişim) | 'red' (Genç Liderler · Kırmızı Zon Onaylı)
     registered: false,
     checkedInGate: 'gate-1',
-    activeZoneId: 'red',
-    savedSessions: ['ses-04', 'ses-06']
+    activeZoneId: 'blue',
+    savedSessions: ['ses-eru', 'ses-efs', 'ses-04']
   };
 
   function seedInitialMeetings() {
@@ -647,18 +740,26 @@
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw);
-        if (parsed && parsed.version === 5) return parsed;
+        if (parsed && parsed.version === 6) return parsed;
       }
     } catch (_) {}
     const initial = {
-      version: 5,
+      version: 6,
       gateCheckins: { 'gate-1': 0, 'gate-2': 0, 'gate-3': 0 },
       zoneDeltas: {},
       standDeltas: {},
       meetings: seedInitialMeetings(),
+      academy: {
+        completedModules: [],
+        portfolioProject: '',
+        portfolioRole: '',
+        careerStatus: 'active_internship',
+        certificateId: null,
+        issuedAt: null
+      },
       scanHistory: [
         { ts: Date.now() - 960000, type: 'GATE', code: 'GATE-1', label: 'Gate 1 · Ziya Gökalp Ana Giriş Akreditasyonu' },
-        { ts: Date.now() - 540000, type: 'ZONE', code: 'Z-RED', label: 'Red Zone · K Blok Fuaye Girişi' }
+        { ts: Date.now() - 540000, type: 'ZONE', code: 'Z-BLUE', label: 'Mavi Zon · E Blok Ana Salon Girişi' }
       ],
       activeTimer: null,
       updatedAt: Date.now()
@@ -853,6 +954,10 @@
 
     const totalAccredited = gates.reduce((acc, g) => acc + g.count, 0);
     const totalInsideZones = zones.reduce((acc, z) => acc + z.count, 0);
+    const academy = Object.assign(
+      { completedModules: [], portfolioProject: '', portfolioRole: '', careerStatus: 'active_internship', certificateId: null, issuedAt: null },
+      state.academy || {}
+    );
 
     return {
       clock,
@@ -871,11 +976,63 @@
       totalTablesCount: MEETING_POINTS.length,
       peers: PEERS,
       slots5Min: SLOTS_5MIN,
+      academyModules: ACADEMY_MODULES,
+      academy,
       scanHistory: state.scanHistory || [],
       activeTimer: state.activeTimer,
       totalAccredited,
       totalInsideZones
     };
+  }
+
+  // Young Leaders Academy & Red Zone Certification Actions
+  function completeAcademyModule(moduleId) {
+    const mod = ACADEMY_MODULES.find((m) => m.id === moduleId);
+    if (!mod) return null;
+    const state = loadState();
+    state.academy = state.academy || { completedModules: [] };
+    if (!state.academy.completedModules.includes(moduleId)) {
+      state.academy.completedModules.push(moduleId);
+      state.scanHistory.unshift({
+        ts: Date.now(),
+        type: 'ACADEMY',
+        code: mod.code,
+        label: `${mod.code} · Genç Liderler Ön Eleme Modülü Tamamlandı`
+      });
+    }
+    saveState(state, true);
+    return state.academy;
+  }
+
+  function issueRedZoneCertificate({ portfolioProject, portfolioRole, careerStatus }) {
+    const state = loadState();
+    state.academy = state.academy || { completedModules: [] };
+    const allDone = ACADEMY_MODULES.every((m) => state.academy.completedModules.includes(m.id));
+    if (!allDone) {
+      return { ok: false, message: 'Sertifika ve Kırmızı Zon onayı için 4 eğitim modülünü de tamamlamalısınız.' };
+    }
+    const proj = String(portfolioProject || '').trim();
+    const role = String(portfolioRole || '').trim();
+    if (proj.length < 6) {
+      return { ok: false, message: 'Lütfen yaptığınız somut bir proje, staj veya teknik çalışmayı kısaca belirtin.' };
+    }
+    const badge = loadBadge();
+    const certId = state.academy.certificateId || ('SMTED-KZ-' + String(hashCode((badge.email || badge.name) + '|2026')).slice(0, 6).padStart(6, '0'));
+    state.academy.portfolioProject = proj;
+    state.academy.portfolioRole = role || 'Aktif Katılımcı / Genç Lider Adayı';
+    state.academy.careerStatus = careerStatus || 'active_internship';
+    state.academy.certificateId = certId;
+    state.academy.issuedAt = state.academy.issuedAt || Date.now();
+    state.zoneDeltas.red = (state.zoneDeltas.red || 0) + 1;
+    state.scanHistory.unshift({
+      ts: Date.now(),
+      type: 'CERT',
+      code: 'KIRMIZI-ZON',
+      label: `Genç Liderler Sertifikası (${certId}) · Kırmızı Zon Yetkisi Onaylandı`
+    });
+    saveState(state, false);
+    saveBadge({ zoneTier: 'red', activeZoneId: 'red' });
+    return { ok: true, certificateId: certId, academy: state.academy };
   }
 
   // Matchmaking Actions
@@ -1080,11 +1237,14 @@
 
   function buildBadgeShareUrl(originBase) {
     const b = loadBadge();
+    const state = loadState();
     const payload = {
       id: b.id,
       name: b.name,
       org: b.org,
       roleLabel: b.roleLabel,
+      zoneTier: b.zoneTier || 'blue',
+      certId: state.academy?.certificateId || null,
       slot: SLOTS_5MIN[3]
     };
     const encoded = btoa(unescape(encodeURIComponent(JSON.stringify(payload))));
@@ -1115,9 +1275,12 @@
     SLOTS_5MIN,
     MEETING_POINTS,
     PEERS,
+    ACADEMY_MODULES,
     getSnapshot,
     loadBadge,
     saveBadge,
+    completeAcademyModule,
+    issueRedZoneCertificate,
     sendMatchRequest,
     respondToMeeting,
     startMeetingTimer,

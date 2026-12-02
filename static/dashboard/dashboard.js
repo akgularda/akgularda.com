@@ -94,7 +94,7 @@
 
     const schedHost = document.getElementById('tv-schedule-stack');
     if (schedHost) {
-      schedHost.innerHTML = snap.sessions.slice(0, 8).map((s) => {
+      schedHost.innerHTML = snap.sessions.slice(0, 12).map((s) => {
         let badgeClass = '';
         let badgeLabel = s.tag;
         if (s.stateTag === 'live') {

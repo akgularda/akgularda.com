@@ -92,18 +92,18 @@
     b.addEventListener('click', () => switchTab(b.dataset.appTab));
   });
 
-  document.querySelectorAll('[data-goto-tab]').forEach((b) => {
-    b.addEventListener('click', () => {
-      if (b.dataset.presetRole) {
-        roleFilter = b.dataset.presetRole;
-        document.querySelectorAll('[data-role-filter]').forEach((chip) => {
-          chip.classList.toggle('is-active', chip.dataset.roleFilter === roleFilter);
-        });
-        deckIndex = 0;
-        renderSynergy(Core.getSnapshot());
-      }
-      switchTab(b.dataset.gotoTab);
-    });
+  document.addEventListener('click', (ev) => {
+    const b = ev.target.closest('[data-goto-tab]');
+    if (!b) return;
+    if (b.dataset.presetRole) {
+      roleFilter = b.dataset.presetRole;
+      document.querySelectorAll('[data-role-filter]').forEach((chip) => {
+        chip.classList.toggle('is-active', chip.dataset.roleFilter === roleFilter);
+      });
+      deckIndex = 0;
+      renderSynergy(Core.getSnapshot());
+    }
+    switchTab(b.dataset.gotoTab);
   });
 
   document.getElementById('btn-bell-inbox')?.addEventListener('click', () => switchTab('meetings'));
@@ -545,6 +545,18 @@
     document.getElementById('pass-role-ribbon').textContent = ROLE_LABELS[b.roleType] || b.roleLabel;
     document.getElementById('pass-gate').textContent = `AKREDİTE: ${(b.checkedInGate || 'gate-1').toUpperCase()}`;
 
+    const isRed = b.zoneTier === 'red' || Boolean(snap.academy?.certificateId);
+    const zoneBadge = document.getElementById('pass-zone-badge');
+    const zoneBand = document.getElementById('pass-zone-band');
+    const upgradeBtn = document.getElementById('btn-pass-upgrade-academy');
+    if (zoneBadge) zoneBadge.textContent = isRed ? 'KIRMIZI ZON · GENÇ LİDER' : 'MAVİ ZON ERİŞİMİ';
+    if (zoneBand) zoneBand.style.background = isRed ? 'var(--ted-red)' : 'var(--tedu-navy)';
+    if (upgradeBtn) {
+      upgradeBtn.textContent = isRed
+        ? `Kırmızı Zon Sertifikası: ${snap.academy?.certificateId || 'ONAYLI'} →`
+        : 'Kırmızı Zon Ön Eleme & Sertifika Al →';
+    }
+
     document.getElementById('pass-tags').innerHTML = (b.tags || []).map((t) => `
       <span style="background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); padding:3px 8px; font-size:10.5px; font-weight:700;">${t}</span>
     `).join('');
@@ -867,7 +879,200 @@
     });
   });
 
+  // Young Leaders Academy, Competency Check & Red Zone Certificate Renderer
+  let openQuizId = null;
+
+  function renderAcademyAndSessions(snap) {
+    const mods = snap.academyModules || [];
+    const ac = snap.academy || { completedModules: [] };
+    const doneSet = new Set(ac.completedModules || []);
+    const doneCount = mods.filter((m) => doneSet.has(m.id)).length;
+    const isRed = Boolean(ac.certificateId) || snap.badge?.zoneTier === 'red';
+    const pct = mods.length ? Math.round((doneCount / mods.length) * 100) : 0;
+
+    // Update top pill & home card
+    const topBtn = document.getElementById('btn-top-academy');
+    const topLbl = document.getElementById('top-academy-label');
+    if (topLbl) topLbl.textContent = isRed ? 'KIRMIZI ZON' : `SERTİFİKA ${doneCount}/${mods.length}`;
+    if (topBtn) topBtn.classList.toggle('is-certified', isRed);
+
+    const homeTier = document.getElementById('home-zone-tier-pill');
+    const homeBar = document.getElementById('home-academy-bar');
+    const homeDesc = document.getElementById('home-academy-desc');
+    if (homeTier) {
+      homeTier.textContent = isRed ? 'KIRMIZI ZON ONAYLI' : 'MAVİ ZON';
+      homeTier.classList.toggle('is-red', isRed);
+    }
+    if (homeBar) homeBar.style.width = `${isRed ? 100 : pct}%`;
+    if (homeDesc) {
+      homeDesc.textContent = isRed
+        ? `Genç Liderler Sertifikanız (${ac.certificateId}) onaylandı. Kırmızı Zon fuayesi ve 1:1 görüşmeler erişime açık.`
+        : `Mavi Zon herkese açık; Kırmızı Zon kurumsal görüşmeleri için 4 eğitim modülünü ve somut yetkinlik beyanını tamamlayın (${doneCount}/${mods.length}).`;
+    }
+
+    // Featured Sessions (ERU 1h, EFS 1h + live/next)
+    const sesHost = document.getElementById('home-sessions-list');
+    if (sesHost) {
+      const savedSet = new Set(snap.badge?.savedSessions || []);
+      const featuredIds = ['ses-eru', 'ses-efs', 'ses-01', 'ses-03', 'ses-06'];
+      const picked = featuredIds.map((id) => snap.sessions.find((s) => s.id === id)).filter(Boolean);
+      sesHost.innerHTML = picked.map((s) => {
+        const isClub = s.id === 'ses-eru' || s.id === 'ses-efs';
+        const isSaved = savedSet.has(s.id);
+        return `
+          <div class="session-mini-card ${isClub ? 'is-highlight' : ''}">
+            <div style="min-width:0;">
+              <div style="font-family:var(--font-condensed); font-size:11px; font-weight:700; color:${isClub ? 'var(--ted-red)' : 'var(--tedu-navy)'};">
+                ${s.start}–${s.end} &middot; ${s.tag}
+              </div>
+              <strong style="display:block; font-size:12.5px; color:var(--ink-navy); line-height:1.25;">${s.title}</strong>
+              <span style="display:block; font-size:11px; color:var(--ink-muted);">${s.stageLabel}</span>
+            </div>
+            <button type="button" class="${isSaved ? 'btn-sq-navy' : 'btn-sq-red'}" data-save-ses="${s.id}" style="height:30px; padding:0 9px; font-size:10px; flex-shrink:0;">
+              ${isSaved ? 'AJANDADA' : '+ EKLE'}
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      sesHost.querySelectorAll('[data-save-ses]').forEach((btn) => {
+        btn.onclick = () => {
+          Core.toggleSavedSession(btn.dataset.saveSes);
+          showToast('Oturum ajanda tercihiniz güncellendi.');
+        };
+      });
+    }
+
+    // Academy Screen
+    const acTier = document.getElementById('academy-tier-pill');
+    const acProg = document.getElementById('academy-progress-text');
+    if (acTier) {
+      acTier.textContent = isRed ? 'KIRMIZI ZON ONAYLI' : 'MAVİ ZON';
+      acTier.classList.toggle('is-red', isRed);
+    }
+    if (acProg) acProg.textContent = `${doneCount} / ${mods.length} Modül Tamamlandı`;
+
+    const modHost = document.getElementById('academy-modules-list');
+    if (modHost) {
+      modHost.innerHTML = mods.map((m) => {
+        const done = doneSet.has(m.id);
+        const isOpen = openQuizId === m.id;
+        return `
+          <article class="academy-mod-card ${done ? 'is-done' : ''}">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span class="sec-kicker" style="color:${done ? '#0F8A5F' : 'var(--tedu-navy)'};">${m.code} &middot; ${m.duration}</span>
+              <span class="zone-occ-badge ${done ? 'is-open' : ''}">${done ? 'TAMAMLANDI' : 'BEKLİYOR'}</span>
+            </div>
+            <h3 style="margin:3px 0 4px; font-family:var(--font-display); font-size:14.5px; color:var(--ink-navy);">${m.title}</h3>
+            <p style="margin:0; font-size:12px; color:var(--ink-muted); line-height:1.4;">${m.summary}</p>
+            <div class="academy-video-slot">
+              <div style="min-width:0;">
+                <strong style="display:block; font-size:11.5px; color:#FFFFFF;">Video Dersi Alanı (Yakında)</strong>
+                <span style="font-size:10.5px; color:#9FB0D4;">${m.videoNote}</span>
+              </div>
+              <button type="button" class="btn-sq-red" data-open-mod-quiz="${m.id}" style="height:30px; padding:0 10px; font-size:10.5px; flex-shrink:0;">
+                ${done ? 'TEKRARLA' : 'SINAVI AÇ'}
+              </button>
+            </div>
+            ${isOpen ? `
+              <div style="margin-top:8px; padding-top:8px; border-top:1px solid var(--line-light);">
+                <strong style="display:block; font-size:12px; color:var(--ink-navy); margin-bottom:4px;">${m.question}</strong>
+                ${m.options.map((opt, oi) => `
+                  <button type="button" class="academy-quiz-opt" data-quiz-mod="${m.id}" data-quiz-idx="${oi}">${opt}</button>
+                `).join('')}
+              </div>
+            ` : ''}
+          </article>
+        `;
+      }).join('');
+
+      modHost.querySelectorAll('[data-open-mod-quiz]').forEach((btn) => {
+        btn.onclick = () => {
+          openQuizId = openQuizId === btn.dataset.openModQuiz ? null : btn.dataset.openModQuiz;
+          renderAcademyAndSessions(Core.getSnapshot());
+        };
+      });
+
+      modHost.querySelectorAll('[data-quiz-mod]').forEach((btn) => {
+        btn.onclick = () => {
+          const mod = mods.find((x) => x.id === btn.dataset.quizMod);
+          const idx = parseInt(btn.dataset.quizIdx, 10);
+          if (!mod) return;
+          if (idx === mod.correctIndex) {
+            openQuizId = null;
+            Core.completeAcademyModule(mod.id);
+            showToast(`${mod.code} başarıyla tamamlandı!`);
+          } else {
+            showToast('Doğru yaklaşım değil; modül özetini inceleyip tekrar deneyin.');
+          }
+        };
+      });
+    }
+
+    // Hydrate portfolio form if empty
+    const acProj = document.getElementById('ac-project');
+    const acRole = document.getElementById('ac-role');
+    if (acProj && document.activeElement !== acProj && ac.portfolioProject) acProj.value = ac.portfolioProject;
+    if (acRole && document.activeElement !== acRole && ac.portfolioRole) acRole.value = ac.portfolioRole;
+
+    // Certificate Card
+    const certHost = document.getElementById('academy-certificate-card');
+    if (certHost) {
+      if (isRed && ac.certificateId) {
+        certHost.hidden = false;
+        certHost.innerHTML = `
+          <div class="academy-cert-box">
+            <span class="sec-kicker" style="color:#FF8A88;">ONAYLI DİJİTAL SERTİFİKA</span>
+            <h3 style="margin:4px 0 2px; font-family:var(--font-display); font-size:18px;">Genç Liderler &middot; Kırmızı Zon Akreditasyonu</h3>
+            <div style="font-size:13px; color:#FFFFFF; font-weight:700; margin-top:6px;">${snap.badge.name}</div>
+            <div style="font-size:11.5px; color:#9FB0D4; margin-bottom:10px;">${snap.badge.org}</div>
+            <div id="cert-qr-preview" style="background:#FFFFFF; width:112px; height:112px; padding:7px; margin:0 auto 10px;"></div>
+            <code style="display:inline-block; background:var(--ted-red); color:#FFFFFF; padding:3px 10px; font-family:var(--font-condensed); font-size:13px; font-weight:700; letter-spacing:1px;">${ac.certificateId}</code>
+            <p style="margin:8px 0 12px; font-size:11px; color:#CBD6EE;">"Kartım" sekmesindeki yaka kartınız Kırmızı Zon yetkisine yükseltildi.</p>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+              <button type="button" class="btn-sq-navy" data-goto-tab="pass" style="height:36px;">YAKA KARTIMA GİT</button>
+              <button type="button" class="btn-sq-red" id="btn-download-cert" style="height:36px;">SERTİFİKAYI İNDİR</button>
+            </div>
+          </div>
+        `;
+        const qBox = document.getElementById('cert-qr-preview');
+        if (qBox && typeof window.qrcode === 'function') {
+          const qr = window.qrcode(0, 'M');
+          qr.addData(Core.buildBadgeShareUrl());
+          qr.make();
+          qBox.innerHTML = qr.createSvgTag({ cellSize: 3, margin: 1, scalable: true });
+        }
+        document.getElementById('btn-download-cert')?.addEventListener('click', () => {
+          const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560"><rect width="900" height="560" fill="#080F26"/><rect width="900" height="16" fill="#E41513"/><rect x="28" y="36" width="844" height="496" fill="none" stroke="#292E6F" stroke-width="3"/><text x="64" y="105" fill="#FF8A88" font-family="Arial" font-size="18" font-weight="bold">SUMMITTED KARİYER VE İNOVASYON ZİRVESİ 2026 · TED ÜNİVERSİTESİ</text><text x="64" y="165" fill="#FFFFFF" font-family="Arial" font-size="38" font-weight="bold">GENÇ LİDERLER AKREDİTASYON SERTİFİKASI</text><text x="64" y="210" fill="#CBD6EE" font-family="Arial" font-size="20">KIRMIZI ZON ÖN ELEME VE YETKİNLİK PROGRAMI ONAYI</text><text x="64" y="305" fill="#FFFFFF" font-family="Arial" font-size="34" font-weight="bold">${snap.badge.name}</text><text x="64" y="345" fill="#9FB0D4" font-family="Arial" font-size="18">${snap.badge.org}</text><rect x="64" y="420" width="260" height="52" fill="#E41513"/><text x="194" y="453" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="22" font-weight="bold">${ac.certificateId}</text></svg>`;
+          const blob = new Blob([svg], { type: 'image/svg+xml' });
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = `${ac.certificateId}.svg`;
+          a.click();
+          showToast('Doğrulanabilir dijital sertifikanız indirildi.');
+        });
+      } else {
+        certHost.hidden = true;
+      }
+    }
+  }
+
+  document.getElementById('academy-cert-form')?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const res = Core.issueRedZoneCertificate({
+      portfolioProject: document.getElementById('ac-project')?.value,
+      portfolioRole: document.getElementById('ac-role')?.value,
+      careerStatus: document.getElementById('ac-status')?.value
+    });
+    if (res.ok) {
+      showToast(`Tebrikler! ${res.certificateId} numaralı Kırmızı Zon sertifikanız tanımlandı.`);
+    } else {
+      showToast(res.message);
+    }
+  });
+
   function renderAll(snap) {
+    renderAcademyAndSessions(snap);
     renderZoneOccupancy(snap);
     renderSynergy(snap);
     renderMeetings(snap);

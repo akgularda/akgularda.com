@@ -326,7 +326,7 @@ html, body {
 }
 
 .fids-ses-row {
-  padding: 9px 14px;
+  padding: 6.5px 14px;
   border-bottom: 1px solid rgba(27, 43, 89, 0.7);
   display: grid;
   grid-template-columns: 82px 1fr auto;

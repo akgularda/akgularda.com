@@ -1212,6 +1212,146 @@ button, input, select, textarea { font-family: inherit; }
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
 }
 
+/* Young Leaders Academy & Red Zone Certification Styles */
+.academy-top-pill {
+  height: 36px;
+  padding: 0 9px;
+  border-radius: var(--r-sharp);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: var(--navy-mid);
+  color: #FFFFFF;
+  font-family: var(--font-condensed);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.academy-top-pill.is-certified {
+  background: var(--ted-red);
+  border-color: #FF7B79;
+}
+
+.academy-home-banner {
+  background: linear-gradient(135deg, #080F26 0%, #16214D 100%);
+  color: #FFFFFF;
+  border: 1px solid #243670;
+  border-left: 4px solid var(--ted-red);
+  border-radius: var(--r-sharp);
+  padding: 13px 14px;
+  margin-bottom: 14px;
+}
+
+.zone-tier-pill {
+  font-family: var(--font-condensed);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  padding: 2px 7px;
+  border-radius: 2px;
+  background: var(--tedu-navy);
+  color: #FFFFFF;
+  white-space: nowrap;
+}
+
+.zone-tier-pill.is-red {
+  background: var(--ted-red);
+}
+
+.academy-status-hero {
+  background: var(--navy-deep);
+  color: #FFFFFF;
+  border-top: 3px solid var(--ted-red);
+  border-radius: var(--r-sharp);
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.academy-mod-card {
+  background: var(--white);
+  border: 1px solid var(--line-light);
+  border-left: 4px solid var(--tedu-navy);
+  border-radius: var(--r-sharp);
+  padding: 13px;
+  margin-bottom: 10px;
+}
+
+.academy-mod-card.is-done {
+  border-left-color: #0F8A5F;
+}
+
+.academy-video-slot {
+  background: #0B1330;
+  color: #DCE5F8;
+  border: 1px dashed rgba(255, 255, 255, 0.25);
+  border-radius: 2px;
+  padding: 12px;
+  margin: 9px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.academy-quiz-opt {
+  width: 100%;
+  text-align: left;
+  background: var(--paper);
+  border: 1px solid var(--line-light);
+  border-radius: 2px;
+  padding: 8px 10px;
+  margin-top: 5px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ink-navy);
+  cursor: pointer;
+}
+
+.academy-quiz-opt:hover {
+  border-color: var(--tedu-navy);
+  background: #E9EEF8;
+}
+
+.academy-portfolio-card {
+  background: var(--white);
+  border: 1px solid var(--line-light);
+  border-top: 3px solid var(--tedu-navy);
+  border-radius: var(--r-sharp);
+  padding: 14px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.academy-cert-box {
+  background: var(--navy-deep);
+  color: #FFFFFF;
+  border: 2px solid var(--ted-red);
+  border-radius: var(--r-sharp);
+  padding: 16px;
+  margin-top: 12px;
+  text-align: center;
+}
+
+.session-mini-card {
+  background: var(--white);
+  border: 1px solid var(--line-light);
+  border-left: 4px solid var(--tedu-navy);
+  border-radius: var(--r-sharp);
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.session-mini-card.is-highlight {
+  border-left-color: var(--ted-red);
+}
+
 /* Hide PC side watermark on narrower desktop screens; full native bleed on phones */
 @media (max-width: 960px) {
   .pc-side-rail { display: none; }
