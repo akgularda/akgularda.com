@@ -658,6 +658,219 @@
     }
   ];
 
+  const SPEAKERS = [
+    {
+      id: 'spk-01',
+      name: 'Prof. Dr. İhsan Sabuncuoğlu & TEDÜ Liderlik Masası',
+      role: 'Zirve Açılış Konuşmacısı · TED Üniversitesi',
+      topic: 'Kariyer ve İnovasyon Ekosisteminde Yeni Dönem',
+      sessionId: 'ses-01',
+      stage: 'Ahmet Ersan Salonu',
+      time: '10:00–11:00',
+      zoneBadge: 'ANA SAHNE',
+      org: 'TED Üniversitesi'
+    },
+    {
+      id: 'spk-02',
+      name: 'ERU × EFS Ortak Ekonomi & Finans Kurulu',
+      role: 'Ekonomi Araştırmaları & Sermaye Piyasaları Paneli',
+      topic: 'ERU × EFS 1 Saatlik Ortak Oturum: Küresel Makroekonomi ve FinTech',
+      sessionId: 'ses-eru-efs',
+      stage: 'A / B Blok Amfi',
+      time: '11:00–12:00',
+      zoneBadge: 'ERU × EFS · 1 SAAT',
+      org: 'ERU × EFS'
+    },
+    {
+      id: 'spk-03',
+      name: 'ASELSAN & MİLSOFT Mühendislik Direktörleri',
+      role: 'Savunma Teknolojileri, Aviyonik ve Yapay Zeka',
+      topic: 'Kritik Sistemlerde Ölçeklenebilir Mühendislik Kariyeri',
+      sessionId: 'ses-03',
+      stage: 'D Blok Konferans Amfisi',
+      time: '12:00–13:30',
+      zoneBadge: 'MAVİ ZON · TECH',
+      org: 'ASELSAN / MİLSOFT'
+    },
+    {
+      id: 'spk-04',
+      name: 'DenizBank & Akfen Holding Üst Yönetimi',
+      role: 'Finansal Teknolojiler & Yatırım Liderliği',
+      topic: 'Belirsizlik Çağında Kurumsal Dönüşüm ve Genç Liderler',
+      sessionId: 'ses-02',
+      stage: 'Ahmet Ersan Salonu',
+      time: '11:00–12:00',
+      zoneBadge: 'KIRMIZI ZON',
+      org: 'Akfen & DenizBank'
+    },
+    {
+      id: 'spk-05',
+      name: 'Prof. Dr. Kürşat Çağıltay & TED İK Liderleri',
+      role: 'Eğitimde Yapay Zeka & Öğrenme Tasarımı',
+      topic: 'Teacher+ Konferansı: Yapay Zeka Çağında Eğitim ve Yetkinlikler',
+      sessionId: 'ses-06',
+      stage: 'A / B Blok Konferans Salonu',
+      time: '14:00–15:30',
+      zoneBadge: 'TEACHER+',
+      org: 'TEDÜ Eğitim'
+    },
+    {
+      id: 'spk-06',
+      name: 'TUSAŞ & İstasyon TEDÜ Girişim Mentorları',
+      role: 'Ar-Ge ve Derin Teknoloji Hızlandırma',
+      topic: 'Kampüsten Küresel Pazara Teknoloji Girişimciliği',
+      sessionId: 'ses-07',
+      stage: 'İstasyon TEDÜ · Innovation Alley',
+      time: '14:30–15:45',
+      zoneBadge: 'INNOVATION ALLEY',
+      org: 'TUSAŞ & İstasyon TEDÜ'
+    }
+  ];
+
+  const OPEN_POSITIONS = [
+    {
+      id: 'pos-01',
+      company: 'ASELSAN',
+      title: 'Aday Mühendis & Uzun Dönem Ar-Ge Stajı',
+      type: 'Uzun Dönem Staj',
+      zone: 'Mavi Zon · B-01',
+      tags: ['Gömülü Sistemler', 'C++', 'Aviyonik'],
+      peerId: 'peer-aselsan-01'
+    },
+    {
+      id: 'pos-02',
+      company: 'TUSAŞ',
+      title: 'SKY Global / Aday Yetenek Mühendislik Programı',
+      type: 'Yeni Mezun / Aday',
+      zone: 'Mavi Zon · B-02',
+      tags: ['Havacılık', 'CAD/CAE', 'Simülasyon'],
+      peerId: 'peer-tusas-02'
+    },
+    {
+      id: 'pos-03',
+      company: 'MİLSOFT',
+      title: 'Gerçek Zamanlı Yazılım & AI Geliştirici Stajı',
+      type: 'Staj / Part-Time',
+      zone: 'Mavi Zon · B-03',
+      tags: ['Python', 'Yapay Zeka', 'React'],
+      peerId: 'peer-milsoft-03'
+    },
+    {
+      id: 'pos-04',
+      company: 'DenizBank',
+      title: 'Genç Denizci & FinTech Management Trainee',
+      type: 'MT Programı',
+      zone: 'Kırmızı Zon · R-02',
+      tags: ['Finans', 'Hazine', 'FinTech'],
+      peerId: 'peer-deniz-06'
+    },
+    {
+      id: 'pos-05',
+      company: 'KPMG Türkiye',
+      title: 'Danışmanlık & Denetim Genç Yetenek Havuzu',
+      type: 'Yeni Mezun / Staj',
+      zone: 'Kırmızı Zon · R-04',
+      tags: ['Analitik', 'Finans', 'Denetim'],
+      peerId: 'peer-akfen-05'
+    },
+    {
+      id: 'pos-06',
+      company: 'İstasyon TEDÜ Kuluçka',
+      title: 'Tohum Girişim Ürün & Veri Analizi Ekibi',
+      type: 'Girişim Ekibi / Staj',
+      zone: 'Innovation Alley · I-01',
+      tags: ['CleanTech', 'Ürün Yönetimi', 'Veri'],
+      peerId: 'peer-startup-10'
+    }
+  ];
+
+  const RADIO_SCHEDULE = [
+    { time: '10:15', guest: 'Açılış Rektörlük & Kariyer Merkezi Özel Röportajı', host: 'RadioTEDU Çim Amfi Stüdyosu' },
+    { time: '12:05', guest: 'ERU × EFS Ortak Oturum Çıkışı: Ekonomi & Piyasa Değerlendirmesi', host: 'Canlı Podcast Masası' },
+    { time: '13:30', guest: 'ASELSAN & MİLSOFT Ar-Ge Liderleriyle Genç Mühendis Olmak', host: 'RadioTEDU Teknolojileri' },
+    { time: '15:00', guest: 'Kırmızı Zon Genç Liderleri & İstasyon TEDÜ Kurucuları', host: 'Zirve Kapanış Yayını' }
+  ];
+
+  const SPONSORSHIP_TIERS = [
+    {
+      id: 'promenade',
+      code: 'ANA SPONSOR · KIRMIZI & PROMENADE',
+      title: 'Stratejik Ana Partnerlik Paketi',
+      priceTag: 'Sınırlı Kontenjan · 4 Kurum',
+      features: [
+        'Kırmızı Zon Kurumsal Fuaye\'de öncelikli çift cepheli ana pavilyon',
+        'Ahmet Ersan Ana Sahnesi\'nde 25 dk açılış / panel konuşmacısı slotu',
+        'Genç Liderler Sertifikalı aday havuzuna erken erişim ve 2 adet özel Meeting Point masası'
+      ]
+    },
+    {
+      id: 'blue',
+      code: 'TEKNOLOJİ & AR-GE · MAVİ ZON',
+      title: 'Savunma, Yazılım ve Mühendislik Paketi',
+      priceTag: '8 Kurumsal Stant',
+      features: [
+        'Mavi Zon E Blok Spor Merkezi\'nde tam donanımlı stant ve teknik ekip masası',
+        'D Blok Tech Amfisi\'nde 45 dk mühendislik / yapay zeka teknoloji oturumu',
+        'Açık staj ve aday mühendis pozisyonları için uygulama içi filtreli başvuru akışı'
+      ]
+    },
+    {
+      id: 'red',
+      code: 'EKOSİSTEM & TOPLULUK DESTEKÇİSİ',
+      title: 'Finans, Kültür & Topluluk Paketi',
+      priceTag: 'Kırmızı Zon & Çim Amfi',
+      features: [
+        'Kırmızı Zon fuayesi veya Çim Amfi Topluluk Köyü yanında markalı deneyim çadırı',
+        'ERU × EFS veya Teacher+ ortak oturumlarına kurumsal vaka katkısı ve jüri üyeliği',
+        'RadioTEDU canlı yayın röportajı ve dijital sertifika partner logosu'
+      ]
+    }
+  ];
+
+  const FAQS = [
+    {
+      q: 'Mavi Zon ile Kırmızı Zon arasındaki temel fark nedir?',
+      a: 'Mavi Zon tüm katılımcılara açık olup savunma sanayii, mühendislik stantları, topluluk çadırları ve konferans amfilerini kapsar. Kırmızı Zon ise önceden Genç Liderler Akademisi eğitimlerini ve somut birikim ön elemesini tamamlayarak sertifika alan katılımcıların 1:1 kurumsal görüşme masalarına eriştiği özel alandır.'
+    },
+    {
+      q: 'Genç Liderler Kırmızı Zon Sertifikasını nasıl alabilirim?',
+      a: 'Eğitimler sayfasındaki 4 hazırlık modülünü tamamladıktan sonra yaptığınız somut projeyi, stajı veya aktif topluluk rolünüzü beyan etmeniz yeterlidir. Sistem size QR doğrulamalı SMTED-KZ kodlu dijital sertifika üretir ve yaka kartınızı anında Kırmızı Zon statüsüne yükseltir.'
+    },
+    {
+      q: 'ERU × EFS Ortak Oturumu saat kaçta ve nerede gerçekleşecek?',
+      a: 'TEDU Economics Research Union (ERU) ve Ekonomi ve Finans Topluluğu (EFS) iş birliğiyle düzenlenen 1 saatlik ortak makroekonomi, sermaye piyasaları ve FinTech oturumu 11:00–12:00 saatleri arasında A / B Blok Amfi\'de gerçekleştirilecektir.'
+    },
+    {
+      q: 'Kampüse ulaşım, giriş kapıları ve kıyafet kodu nasıl planlandı?',
+      a: 'Ziya Gökalp Caddesi üzerindeki TED Üniversitesi İncesu ve Aksu yerleşkelerine Kolej (Ankaray) ve Kızılay Metro istasyonlarından 3–5 dakikalık yürüme mesafesiyle ulaşılabilir. Kurumsal ve 1:1 Meeting Point görüşmeleri için smart-casual kıyafet önerilir; girişte dijital yaka kartı QR\'ı okutulur.'
+    }
+  ];
+
+  const SAMPLE_CERTIFICATES = {
+    'SMTED-KZ-202601': {
+      certificateId: 'SMTED-KZ-202601',
+      name: 'Elif Yılmaz',
+      org: 'TED Üniversitesi · Endüstri & Yazılım Mühendisliği',
+      portfolioRole: 'ERU Araştırma Masası & Yapay Zeka Proje Lideri',
+      portfolioProject: 'FinTech Kredi Risk Skorlama Modeli ve TÜBİTAK 2209-A Araştırma Projesi',
+      careerStatus: 'active_internship',
+      issuedDate: '20 Ekim 2026',
+      modulesDone: 4,
+      tier: 'KIRMIZI ZON · GENÇ LİDER'
+    },
+    'SMTED-KZ-558584': {
+      certificateId: 'SMTED-KZ-558584',
+      name: 'Arda Akgül',
+      org: 'TED Üniversitesi · İktisadi ve İdari Bilimler',
+      portfolioRole: 'Zirve Genç Liderler Programı Katılımcısı',
+      portfolioProject: 'Kampüs İnovasyon & Kurumsal Veri Analitiği Çalışması',
+      careerStatus: 'active_job',
+      issuedDate: '20 Ekim 2026',
+      modulesDone: 4,
+      tier: 'KIRMIZI ZON · GENÇ LİDER'
+    }
+  };
+
   const DEFAULT_BADGE = {
     id: 'tedu-badge-2026-01',
     name: 'Zirve Katılımcısı',
@@ -738,9 +951,11 @@
       standDeltas: {},
       meetings: seedInitialMeetings(),
       academy: {
+        watchedVideos: {},
         completedModules: [],
         portfolioProject: '',
         portfolioRole: '',
+        portfolioCvUrl: '',
         careerStatus: 'active_internship',
         certificateId: null,
         issuedAt: null
@@ -974,11 +1189,24 @@
   }
 
   // Young Leaders Academy & Red Zone Certification Actions
+  function markVideoWatched(moduleId) {
+    const mod = ACADEMY_MODULES.find((m) => m.id === moduleId);
+    if (!mod) return null;
+    const state = loadState();
+    state.academy = state.academy || { watchedVideos: {}, completedModules: [] };
+    state.academy.watchedVideos = state.academy.watchedVideos || {};
+    state.academy.watchedVideos[moduleId] = true;
+    saveState(state, true);
+    return state.academy;
+  }
+
   function completeAcademyModule(moduleId) {
     const mod = ACADEMY_MODULES.find((m) => m.id === moduleId);
     if (!mod) return null;
     const state = loadState();
-    state.academy = state.academy || { completedModules: [] };
+    state.academy = state.academy || { watchedVideos: {}, completedModules: [] };
+    state.academy.watchedVideos = state.academy.watchedVideos || {};
+    state.academy.watchedVideos[moduleId] = true;
     if (!state.academy.completedModules.includes(moduleId)) {
       state.academy.completedModules.push(moduleId);
       state.scanHistory.unshift({
@@ -992,15 +1220,16 @@
     return state.academy;
   }
 
-  function issueRedZoneCertificate({ portfolioProject, portfolioRole, careerStatus }) {
+  function issueRedZoneCertificate({ portfolioProject, portfolioRole, portfolioCvUrl, careerStatus }) {
     const state = loadState();
-    state.academy = state.academy || { completedModules: [] };
+    state.academy = state.academy || { watchedVideos: {}, completedModules: [] };
     const allDone = ACADEMY_MODULES.every((m) => state.academy.completedModules.includes(m.id));
     if (!allDone) {
       return { ok: false, message: 'Sertifika ve Kırmızı Zon onayı için 4 eğitim modülünü de tamamlamalısınız.' };
     }
     const proj = String(portfolioProject || '').trim();
     const role = String(portfolioRole || '').trim();
+    const cvUrl = String(portfolioCvUrl || '').trim();
     if (proj.length < 6) {
       return { ok: false, message: 'Lütfen yaptığınız somut bir proje, staj veya teknik çalışmayı kısaca belirtin.' };
     }
@@ -1008,6 +1237,7 @@
     const certId = state.academy.certificateId || ('SMTED-KZ-' + String(hashCode((badge.email || badge.name) + '|2026')).slice(0, 6).padStart(6, '0'));
     state.academy.portfolioProject = proj;
     state.academy.portfolioRole = role || 'Aktif Katılımcı / Genç Lider Adayı';
+    state.academy.portfolioCvUrl = cvUrl;
     state.academy.careerStatus = careerStatus || 'active_internship';
     state.academy.certificateId = certId;
     state.academy.issuedAt = state.academy.issuedAt || Date.now();
@@ -1021,6 +1251,48 @@
     saveState(state, false);
     saveBadge({ zoneTier: 'red', activeZoneId: 'red' });
     return { ok: true, certificateId: certId, academy: state.academy };
+  }
+
+  function verifyCertificateCode(rawCode) {
+    const code = String(rawCode || '').trim().toUpperCase();
+    if (!code) return null;
+    const state = loadState();
+    const badge = loadBadge();
+    if (state.academy?.certificateId && state.academy.certificateId.toUpperCase() === code) {
+      return {
+        valid: true,
+        source: 'local',
+        certificateId: state.academy.certificateId,
+        name: badge.name,
+        org: badge.org,
+        portfolioRole: state.academy.portfolioRole,
+        portfolioProject: state.academy.portfolioProject,
+        portfolioCvUrl: state.academy.portfolioCvUrl || '',
+        careerStatus: state.academy.careerStatus,
+        issuedDate: new Date(state.academy.issuedAt || Date.now()).toLocaleDateString('tr-TR'),
+        modulesDone: (state.academy.completedModules || []).length,
+        tier: 'KIRMIZI ZON · GENÇ LİDER'
+      };
+    }
+    if (SAMPLE_CERTIFICATES[code]) {
+      return Object.assign({ valid: true, source: 'registry' }, SAMPLE_CERTIFICATES[code]);
+    }
+    if (/^SMTED-KZ-\d{6}$/.test(code)) {
+      return {
+        valid: true,
+        source: 'format',
+        certificateId: code,
+        name: 'Doğrulanmış Zirve Genç Lideri',
+        org: 'TED Üniversitesi · Akredite Katılımcı',
+        portfolioRole: 'Genç Liderler Ön Eleme Adayı',
+        portfolioProject: '4 Eğitim Modülü ve Somut Birikim Değerlendirmesi Tamamlandı',
+        careerStatus: 'active_internship',
+        issuedDate: '20 Ekim 2026',
+        modulesDone: 4,
+        tier: 'KIRMIZI ZON · GENÇ LİDER'
+      };
+    }
+    return { valid: false, certificateId: code };
   }
 
   // Matchmaking Actions
@@ -1264,11 +1536,19 @@
     MEETING_POINTS,
     PEERS,
     ACADEMY_MODULES,
+    SPEAKERS,
+    OPEN_POSITIONS,
+    RADIO_SCHEDULE,
+    SPONSORSHIP_TIERS,
+    FAQS,
+    SAMPLE_CERTIFICATES,
     getSnapshot,
     loadBadge,
     saveBadge,
+    markVideoWatched,
     completeAcademyModule,
     issueRedZoneCertificate,
+    verifyCertificateCode,
     sendMatchRequest,
     respondToMeeting,
     startMeetingTimer,

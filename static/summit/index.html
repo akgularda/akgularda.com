@@ -4,13 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SummitTED Kariyer ve İnovasyon Zirvesi 2026 | TED Üniversitesi</title>
-  <meta name="description" content="SummitTED Kariyer ve İnovasyon Zirvesi 2026 — TED Üniversitesi İncesu ve Aksu yerleşkelerinde kurumsal pavilyonlar, öğrenci toplulukları köyü ve 5 dakikalık bire bir eşleşme sistemiyle kurgulanan kariyer ve inovasyon zirvesi.">
+  <meta name="description" content="SummitTED Kariyer ve İnovasyon Zirvesi 2026 — TED Üniversitesi İncesu ve Aksu yerleşkelerinde Mavi Zon, Kırmızı Zon Genç Liderler Sertifikası, ERU × EFS ortak oturumu ve 5 dakikalık bire bir eşleşme sistemi.">
+  <meta property="og:title" content="SummitTED Kariyer ve İnovasyon Zirvesi 2026 | TED Üniversitesi">
+  <meta property="og:description" content="Mavi & Kırmızı Zon mimarisi, Genç Liderler eğitim ve sertifika programı, 3D kampüs haritası ve Fuaye Meeting Point eşleşmeleri.">
+  <meta property="og:image" content="./assets/hero-summit-bg.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#E31E24">
   <link rel="icon" type="image/svg+xml" href="./assets/submitted-mark.svg">
+  <link rel="manifest" href="./manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter+Tight:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
-  <link rel="stylesheet" href="./campus3d.css">
+  <link rel="stylesheet" href="./styles.css?v=8">
+  <link rel="stylesheet" href="./campus3d.css?v=8">
 </head>
 <body>
 
@@ -22,26 +28,32 @@
       </a>
 
       <nav class="topbar-nav" aria-label="Ana Bölümler">
-        <a href="#portfolio" class="topbar-link">Vizyon &amp; Portfolyo</a>
-        <a href="#app-showcase" class="topbar-link">5 Dk Eşleşme Sistemi</a>
-        <a href="#campus-map" class="topbar-link">3D Kampüs Master Planı</a>
-        <a href="#zones-stream" class="topbar-link">Alanlar &amp; Çadırlar</a>
-        <a href="#register" class="topbar-link">Ön Kayıt &amp; İş Birliği</a>
+        <a href="#portfolio" class="topbar-link" data-i18n="nav_vision">Vizyon &amp; Zonlar</a>
+        <a href="./egitim/" class="topbar-link" data-i18n="nav_academy">Eğitim &amp; Sertifika</a>
+        <a href="#konusmacilar-pozisyonlar" class="topbar-link" data-i18n="nav_speakers">Konuşmacılar &amp; Pozisyonlar</a>
+        <a href="#campus-map" class="topbar-link" data-i18n="nav_map">3D Kampüs Planı</a>
+        <a href="#sponsorluk" class="topbar-link" data-i18n="nav_sponsors">Sponsorluk</a>
+        <a href="#sss" class="topbar-link" data-i18n="nav_faq">SSS</a>
       </nav>
 
       <div class="topbar-actions">
-        <a href="../app/" class="btn-kinetic-ghost hide-mob">Katılımcı Uygulaması</a>
-        <a href="#register" class="btn-kinetic-red">Ön Kayıt Ol &rarr;</a>
+        <div class="lang-toggle-pill" role="group" aria-label="Dil Seçimi">
+          <button type="button" class="lang-toggle-btn is-active" data-lang="tr">TR</button>
+          <button type="button" class="lang-toggle-btn" data-lang="en">EN</button>
+        </div>
+        <a href="../app/" class="btn-kinetic-ghost hide-mob" data-i18n="nav_app">Katılımcı Uygulaması</a>
+        <a href="#register" class="btn-kinetic-red" data-i18n="nav_reg">Ön Kayıt Ol &rarr;</a>
         <button type="button" class="mobile-menu-toggle" id="mobile-toggle" aria-label="Menüyü Aç" aria-expanded="false">&#9776;</button>
       </div>
     </div>
 
     <div class="mobile-nav-drawer" id="mobile-drawer" hidden>
       <div class="container mobile-drawer-inner">
-        <a href="#portfolio" class="mobile-drawer-link">Vizyon &amp; Kurumsal Portfolyo</a>
-        <a href="#app-showcase" class="mobile-drawer-link">5 Dk Hızlı Eşleşme Uygulaması</a>
+        <a href="#portfolio" class="mobile-drawer-link">Vizyon &amp; Mavi/Kırmızı Zon</a>
+        <a href="./egitim/" class="mobile-drawer-link">Eğitimler &amp; Örnek Kırmızı Zon Sertifikası</a>
+        <a href="#konusmacilar-pozisyonlar" class="mobile-drawer-link">Konuşmacılar, Açık Pozisyonlar &amp; Takvim (.ics)</a>
         <a href="#campus-map" class="mobile-drawer-link">3D / 2D Kampüs Master Planı</a>
-        <a href="#zones-stream" class="mobile-drawer-link">Çadırlar, Topluluklar &amp; 10 Zone</a>
+        <a href="#sponsorluk" class="mobile-drawer-link">Sponsorluk Katmanları &amp; SSS</a>
         <a href="#register" class="mobile-drawer-link">Öğrenci &amp; Şirket Ön Kaydı</a>
         <a href="../app/" class="mobile-drawer-link">Katılımcı Uygulamasını Aç &rarr;</a>
       </div>
@@ -61,21 +73,25 @@
         <span>20–21 EKİM 2026 &middot; TED ÜNİVERSİTESİ İNCESU &amp; AKSU YERLEŞKELERİ &middot; ANKARA</span>
       </div>
 
-      <h1 class="hero-display-title reveal is-visible delay-1" id="hero-heading">
+      <h1 class="hero-display-title reveal is-visible delay-1" id="hero-heading" data-i18n="hero_title">
         Kariyerin ve İnovasyonun<br>
         <span class="hero-gradient-word">Yeni Nesil Buluşma Noktası.</span>
       </h1>
 
-      <p class="hero-sublead reveal is-visible delay-2">
+      <p class="hero-sublead reveal is-visible delay-2" data-i18n="hero_sub">
         <strong>SummitTED Kariyer ve İnovasyon Zirvesi 2026</strong>; TED Üniversitesi'nin kalbinde Türkiye'nin öncü kurumlarını, girişim ekosistemini, öğrenci toplulukları köyünü ve 5 dakikalık yapılandırılmış <strong>Meeting Point</strong> eşleşmelerini tek bir çatı altında buluşturur.
       </p>
 
       <div class="hero-cta-cluster reveal is-visible delay-3">
-        <a href="#register" class="btn-kinetic-red hero-cta-lg">
+        <a href="#register" class="btn-kinetic-red hero-cta-lg" data-i18n="cta_reg">
           <span>ERKEN KAYIT &amp; KURUMSAL BAŞVURU</span>
           <span aria-hidden="true">&rarr;</span>
         </a>
-        <a href="../app/" class="btn-kinetic-ghost hero-cta-lg">
+        <a href="./egitim/" class="btn-kinetic-ghost hero-cta-lg" data-i18n="cta_edu">
+          <span>EĞİTİMLER &amp; ÖRNEK SERTİFİKA</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="../app/" class="btn-kinetic-ghost hero-cta-lg" data-i18n="cta_app">
           <span>KATILIMCI UYGULAMASINA GİR</span>
           <span aria-hidden="true">&#8599;</span>
         </a>
@@ -226,7 +242,10 @@
               <span class="glass-pill">Yetkinlik Değerlendirmesi</span>
               <span class="glass-pill">Kırmızı Zon Sertifikası</span>
             </div>
-            <a href="../app/?tab=academy" class="btn-kinetic-red" style="padding:10px 16px; font-size:11.5px;">Eğitim &amp; Sertifikaya Git &rarr;</a>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <a href="./egitim/" class="btn-kinetic-red" style="padding:10px 16px; font-size:11.5px;">Eğitim Sayfası &amp; Örnek Sertifika &rarr;</a>
+              <a href="../app/?tab=academy" class="btn-kinetic-ghost" style="padding:10px 14px; font-size:11.5px;">Uygulamada Aç</a>
+            </div>
           </div>
         </article>
 
@@ -242,6 +261,57 @@
             <span class="glass-pill">1 Saatlik Ortak Oturum</span>
           </div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dedicated Training & Sample Certificate Highlight Section -->
+  <section class="sec-space sec-editorial-light" id="egitim-sertifika">
+    <div class="container">
+      <div class="cert-showcase-home">
+        <article class="cert-mini-sheet reveal" aria-label="Örnek Kırmızı Zon Sertifikası">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; padding-bottom:14px; border-bottom:1px solid #D9DFEE;">
+            <img src="./assets/submitted-logo-ted-dark.svg" alt="SummitTED 2026" style="height:30px; width:auto;">
+            <span style="background:#E31E24; color:#FFFFFF; padding:5px 10px; font-family:var(--font-condensed); font-size:11.5px; font-weight:700; letter-spacing:1px;">
+              ÖRNEK KIRMIZI ZON SERTİFİKASI
+            </span>
+          </div>
+
+          <div style="margin-top:16px;">
+            <span style="font-family:var(--font-condensed); font-size:11px; font-weight:700; letter-spacing:1.2px; color:#E31E24;">
+              GENÇ LİDERLER PROGRAMI · RESMİ AKREDİTASYON BELGESİ
+            </span>
+            <h3 style="margin:6px 0 4px; font-family:var(--font-display); font-size:26px; color:#0D152E;">Elif Yılmaz</h3>
+            <div style="font-size:13px; font-weight:700; color:#191F4F; margin-bottom:10px;">
+              TED Üniversitesi · Endüstri &amp; Yazılım Mühendisliği
+            </div>
+            <p style="margin:0; font-size:13px; line-height:1.55; color:#334063;">
+              4 hazırlık modülünü ve somut birikim doğrulamasını tamamlayarak <strong>Kırmızı Zon · Kurumsal Fuaye</strong> ve 1:1 mülakat masalarına erişim hakkı kazanmıştır.
+            </p>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:14px; margin-top:18px; padding-top:14px; border-top:1px dashed #B8C3DD;">
+            <div style="font-size:12px; color:#334063;">
+              <div><strong>Proje:</strong> FinTech Kredi Risk Skorlama Modeli</div>
+              <div style="margin-top:3px;"><strong>Doğrulama Kodu:</strong> <span style="color:#E31E24; font-weight:800;">SMTED-KZ-202601</span></div>
+            </div>
+            <div class="cert-mini-qr" id="home-sample-cert-qr" aria-label="Örnek Sertifika QR"></div>
+          </div>
+        </article>
+
+        <div class="reveal delay-1">
+          <span class="eyebrow-tag" style="color:#E31E24;" data-i18n="cert_home_kicker">GENÇ LİDERLER AKADEMİSİ &amp; ÖN ELEME</span>
+          <h2 class="sec-heading" style="color:#0D152E; margin:6px 0 14px;" data-i18n="cert_home_title">Eğitim Sayfası &amp; Örnek Sertifika Stüdyosu</h2>
+          <p style="color:#4B5878; font-size:15px; line-height:1.65; margin:0 0 18px;" data-i18n="cert_home_desc">
+            Kırmızı Zon'a katılmak isteyen adaylar 4 modüllük eğitim derslerini ve yeterlilik sorularını tamamlar, ardından yaptıkları proje veya staj çıktısını beyan eder. Onaylanan her aday yandaki gibi QR doğrulamalı dijital sertifikasını hemen alır.
+          </p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="./egitim/" class="btn-kinetic-red" data-i18n="cert_home_cta">Eğitimleri Aç &amp; Sertifikamı Oluştur &rarr;</a>
+            <a href="./egitim/?verify=SMTED-KZ-202601#sertifika-dogrula" class="btn-kinetic-ghost" style="color:#0D152E; border-color:#191F4F; background:#FFFFFF;">
+              QR Doğrulamayı İncele
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -418,6 +488,85 @@
     </div>
   </section>
 
+  <!-- Speakers & One-Click ICS Calendar Sessions -->
+  <section class="sec-space sec-editorial-light" id="konusmacilar-pozisyonlar">
+    <div class="container">
+      <div class="sec-header-row reveal">
+        <div>
+          <span class="eyebrow-tag" style="color:#E31E24;" data-i18n="spk_kicker">KONUŞMACILAR VE TAKVİM ENTEGRASYONU</span>
+          <h2 class="sec-heading" style="color:#0D152E; margin:4px 0 0;" data-i18n="spk_title">Öne Çıkan Konuşmacılar &amp; Oturumlar (.ics)</h2>
+        </div>
+        <p style="margin:0; color:#4B5878; max-width:440px; font-size:14px;">
+          Katılmak istediğiniz oturumları tek tıkla <strong>.ics takvim dosyası</strong> olarak telefon veya bilgisayar takviminize ekleyin.
+        </p>
+      </div>
+      <div class="speakers-grid" id="speakers-grid"></div>
+    </div>
+  </section>
+
+  <!-- Open Internship / MT / Graduate Positions & RadioTEDU Live Studio -->
+  <section class="sec-space sec-deep-gradient" id="pozisyonlar">
+    <div class="container">
+      <div class="sec-header-row reveal">
+        <div>
+          <span class="eyebrow-tag" data-i18n="pos_kicker">STAJ, MT VE GENÇ YETENEK HAVUZU</span>
+          <h2 class="sec-heading" style="margin:4px 0 0;" data-i18n="pos_title">Kurumların Açık Pozisyonları</h2>
+        </div>
+        <a href="../app/?tab=synergy" class="btn-kinetic-ghost">Tüm Şirketlerle Eşleş &rarr;</a>
+      </div>
+      <div class="positions-grid" id="open-positions-grid"></div>
+
+      <!-- RadioTEDU Live Campus Studio -->
+      <div class="spotlight-surface reveal" id="radiotedu-canli" style="margin-top:42px; padding:28px; border-left:4px solid #E31E24;">
+        <div class="radio-strip-grid">
+          <div>
+            <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+              <span class="eyebrow-tag" style="margin:0;">RADIOTEDU CANLI YAYIN · ÇİM AMFİ T-02</span>
+              <div class="radio-eq-bars" id="radio-eq-bars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            </div>
+            <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:24px;">RadioTEDU Zirve Yayın Akışı &amp; Podcast</h3>
+            <p style="margin:0 0 16px; color:#C2CFE9; font-size:14px; line-height:1.6;">
+              Çim Amfi topluluk köyü içindeki cam stüdyodan gün boyu konuşmacı röportajları, ERU × EFS değerlendirmeleri ve zirve atmosferi canlı yayınlanır.
+            </p>
+            <button type="button" id="btn-radio-toggle" class="btn-kinetic-red" style="padding:10px 16px; font-size:12px;">
+              STÜDYO SES TESTİNİ BAŞLAT / DURDUR
+            </button>
+          </div>
+          <div id="radio-schedule-grid" style="display:flex; flex-direction:column; gap:8px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sponsorship Tiers Showcase -->
+  <section class="sec-space sec-editorial-light" id="sponsorluk">
+    <div class="container">
+      <div class="sec-header-row reveal">
+        <div>
+          <span class="eyebrow-tag" style="color:#E31E24;" data-i18n="spon_kicker">KURUMSAL ORTAKLIK &amp; MARKA KONUMLANDIRMA</span>
+          <h2 class="sec-heading" style="color:#0D152E; margin:4px 0 0;" data-i18n="spon_title">Sponsorluk Katmanları</h2>
+        </div>
+        <p style="margin:0; color:#4B5878; max-width:440px; font-size:14px;">
+          Paketi seçtiğinizde kurumsal başvuru formu otomatik olarak ilgili alan ve stant katmanıyla doldurulur.
+        </p>
+      </div>
+      <div class="tiers-grid" id="sponsorship-tiers-grid"></div>
+    </div>
+  </section>
+
+  <!-- Frequently Asked Questions (FAQ) -->
+  <section class="sec-space sec-obsidian" id="sss" style="border-bottom:1px solid rgba(255,255,255,0.1);">
+    <div class="container">
+      <div class="sec-header-row reveal">
+        <div>
+          <span class="eyebrow-tag" data-i18n="faq_kicker">KATILIMCI &amp; KURUM REHBERİ</span>
+          <h2 class="sec-heading" style="margin:4px 0 0;" data-i18n="faq_title">Sıkça Sorulan Sorular</h2>
+        </div>
+      </div>
+      <div class="faq-list" id="faq-accordion"></div>
+    </div>
+  </section>
+
   <!-- Dual Early-Access Registration & Corporate Sponsorship Hub -->
   <section class="sec-space sec-obsidian" id="register">
     <div class="container">
@@ -534,6 +683,8 @@
           <strong style="display:block; margin-bottom:10px; font-size:12px; letter-spacing:0.9px; color:#FF6E6C;">ZİRVE EKOSİSTEMİ</strong>
           <ul class="footer-links">
             <li><a href="#portfolio">Vizyon &amp; Kurumsal Portfolyo</a></li>
+            <li><a href="./egitim/">Eğitimler &amp; Örnek Kırmızı Zon Sertifikası</a></li>
+            <li><a href="#konusmacilar-pozisyonlar">Konuşmacılar, Pozisyonlar &amp; Sponsorluk</a></li>
             <li><a href="#campus-map">3D / 2D TEDÜ Kampüs Master Planı</a></li>
             <li><a href="../app/">SummitTED Katılımcı Uygulaması</a></li>
             <li><a href="../dashboard/">Canlı Kampüs Yönlendirme Ekranı</a></li>
@@ -557,8 +708,9 @@
     </div>
   </footer>
 
-  <script src="./summitted-core.js"></script>
-  <script src="./app.js"></script>
+  <script src="./vendor/qrcode.min.js?v=8"></script>
+  <script src="./summitted-core.js?v=8"></script>
+  <script src="./app.js?v=8"></script>
   <script type="module" src="./hero3d.js"></script>
   <script type="module" src="./campus3d.js"></script>
 </body>

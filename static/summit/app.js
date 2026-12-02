@@ -431,5 +431,259 @@
     });
   }
 
+  // 7. Sample Certificate QR on Home Page (using qrcode-generator global)
+  const homeQrEl = document.getElementById('home-sample-cert-qr');
+  if (homeQrEl && typeof window.qrcode === 'function') {
+    const qr = window.qrcode(0, 'M');
+    qr.addData(`${window.location.origin}/summit/egitim/?verify=SMTED-KZ-202601`);
+    qr.make();
+    homeQrEl.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 1, scalable: true });
+  }
+
+  // 8. One-Click .ics Calendar Event Download
+  function downloadSessionICS(spk) {
+    const times = String(spk.time || '11:00–12:00').replace(/\s+/g, '').split(/[–-]/);
+    const startHHMM = (times[0] || '11:00').replace(':', '');
+    const endHHMM = (times[1] || '12:00').replace(':', '');
+    const ics = [
+      'BEGIN:VCALENDAR',
+      'VERSION:2.0',
+      'PRODID:-//TED Universitesi//SummitTED 2026//TR',
+      'BEGIN:VEVENT',
+      `UID:${spk.id || spk.sessionId}@summitted.tedu.edu.tr`,
+      `DTSTAMP:20261020T070000Z`,
+      `DTSTART;TZID=Europe/Istanbul:20261020T${startHHMM}00`,
+      `DTEND;TZID=Europe/Istanbul:20261020T${endHHMM}00`,
+      `SUMMARY:${spk.topic}`,
+      `DESCRIPTION:${spk.name} (${spk.role}) — SummitTED 2026`,
+      `LOCATION:TED Universitesi · ${spk.stage}, Ankara`,
+      'END:VEVENT',
+      'END:VCALENDAR'
+    ].join('\r\n');
+    const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `SummitTED-${spk.sessionId || spk.id}.ics`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+  }
+
+  // 9. Speakers & Sessions Grid
+  const spkGrid = document.getElementById('speakers-grid');
+  if (spkGrid && Array.isArray(Core.SPEAKERS)) {
+    spkGrid.innerHTML = Core.SPEAKERS.map((spk) => {
+      const isJoint = spk.sessionId === 'ses-eru-efs';
+      return `
+        <article class="speaker-card ${isJoint ? 'is-joint' : ''}">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+              <span style="font-family:var(--font-condensed); font-size:11.5px; font-weight:700; letter-spacing:1px; color:${isJoint ? '#E31E24' : '#191F4F'};">
+                ${spk.time} &middot; ${spk.zoneBadge}
+              </span>
+              <span style="font-size:11px; font-weight:700; color:#5C6886;">${spk.stage}</span>
+            </div>
+            <h3 style="margin:0 0 6px; font-family:var(--font-display); font-size:17.5px; line-height:1.25;">${spk.topic}</h3>
+            <div style="font-size:13px; font-weight:700; color:#191F4F;">${spk.name}</div>
+            <div style="font-size:12px; color:#5C6886; margin-top:2px;">${spk.role}</div>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding-top:10px; border-top:1px solid #E5EAF5;">
+            <span style="font-size:11.5px; font-weight:700; color:#334063;">${spk.org}</span>
+            <button type="button" class="btn-ics-sm" data-ics-id="${spk.id}">Takvime Ekle (.ics) &darr;</button>
+          </div>
+        </article>
+      `;
+    }).join('');
+
+    spkGrid.querySelectorAll('[data-ics-id]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const spk = Core.SPEAKERS.find((x) => x.id === btn.dataset.icsId);
+        if (spk) {
+          downloadSessionICS(spk);
+          btn.textContent = 'Takvim İndirildi ✓';
+        }
+      });
+    });
+  }
+
+  // 10. Open Positions Pool
+  const posGrid = document.getElementById('open-positions-grid');
+  if (posGrid && Array.isArray(Core.OPEN_POSITIONS)) {
+    posGrid.innerHTML = Core.OPEN_POSITIONS.map((p) => `
+      <article class="position-card">
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
+            <span style="font-family:var(--font-condensed); font-size:12px; font-weight:700; color:#FF6E6C; letter-spacing:0.9px;">${p.company}</span>
+            <span style="font-size:10.5px; font-weight:700; padding:3px 7px; background:rgba(255,255,255,0.08); color:#DCE6FA;">${p.type}</span>
+          </div>
+          <h3 style="margin:0 0 6px; font-family:var(--font-display); font-size:17px; color:#FFFFFF;">${p.title}</h3>
+          <div style="font-size:12px; color:#A9B8D9; margin-bottom:10px;">${p.zone}</div>
+          <div style="display:flex; flex-wrap:wrap; gap:5px;">
+            ${p.tags.map((t) => `<span class="glass-pill" style="font-size:10.5px; padding:3px 8px;">${t}</span>`).join('')}
+          </div>
+        </div>
+        <a href="../app/?tab=synergy" class="btn-kinetic-ghost" style="margin-top:10px; padding:8px 12px; font-size:11px; justify-content:center;">
+          Fuaye MP'de 5 Dk Görüşme İste &rarr;
+        </a>
+      </article>
+    `).join('');
+  }
+
+  // 11. RadioTEDU Live Studio Schedule & Interactive Ambient Audio Check
+  const radioGrid = document.getElementById('radio-schedule-grid');
+  if (radioGrid && Array.isArray(Core.RADIO_SCHEDULE)) {
+    radioGrid.innerHTML = Core.RADIO_SCHEDULE.map((r) => `
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 14px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.12);">
+        <div>
+          <strong style="display:block; font-size:13.5px; color:#FFFFFF;">${r.guest}</strong>
+          <span style="font-size:11.5px; color:#9FB0D4;">${r.host}</span>
+        </div>
+        <span style="font-family:var(--font-condensed); font-size:14px; font-weight:700; color:#FF6E6C; flex-shrink:0;">${r.time}</span>
+      </div>
+    `).join('');
+  }
+
+  let radioPlaying = false;
+  let radioStopTimer = null;
+  const radioBtn = document.getElementById('btn-radio-toggle');
+  const radioBars = document.getElementById('radio-eq-bars');
+  if (radioBtn) {
+    radioBtn.addEventListener('click', () => {
+      radioPlaying = !radioPlaying;
+      if (radioBars) radioBars.classList.toggle('is-live', radioPlaying);
+      if (radioPlaying) {
+        radioBtn.textContent = 'CANLI STÜDYO AKIŞI AKTİF (DURDUR)';
+        if (radioStopTimer) clearTimeout(radioStopTimer);
+        radioStopTimer = setTimeout(() => {
+          radioPlaying = false;
+          if (radioBars) radioBars.classList.remove('is-live');
+          radioBtn.textContent = 'STÜDYO SES TESTİNİ BAŞLAT / DURDUR';
+        }, 6000);
+      } else {
+        radioBtn.textContent = 'STÜDYO SES TESTİNİ BAŞLAT / DURDUR';
+      }
+    });
+  }
+
+  // 12. Sponsorship Tiers & Direct Registration Pre-Selection
+  const tiersGrid = document.getElementById('sponsorship-tiers-grid');
+  if (tiersGrid && Array.isArray(Core.SPONSORSHIP_TIERS)) {
+    tiersGrid.innerHTML = Core.SPONSORSHIP_TIERS.map((t, i) => `
+      <article class="tier-card ${i === 0 ? 'is-featured' : ''}">
+        <div>
+          <span style="font-family:var(--font-condensed); font-size:11.5px; font-weight:700; letter-spacing:1px; color:${i === 0 ? '#E31E24' : '#191F4F'};">${t.code}</span>
+          <h3 style="margin:6px 0 4px; font-family:var(--font-display); font-size:20px;">${t.title}</h3>
+          <div style="font-size:12px; font-weight:700; color:#5C6886; margin-bottom:14px;">${t.priceTag}</div>
+          <ul style="margin:0; padding-left:18px; display:flex; flex-direction:column; gap:8px; font-size:13.5px; color:#334063; line-height:1.5;">
+            ${t.features.map((f) => `<li>${f}</li>`).join('')}
+          </ul>
+        </div>
+        <button type="button" class="btn-kinetic-red" data-pick-tier="${t.id}" style="width:100%; justify-content:center; padding:11px 14px; font-size:11.5px;">
+          Bu Paketi Seç &amp; Başvur &rarr;
+        </button>
+      </article>
+    `).join('');
+
+    tiersGrid.querySelectorAll('[data-pick-tier]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const corpTab = document.querySelector('[data-reg-mode="corporate"]');
+        if (corpTab) corpTab.click();
+        const sel = document.getElementById('cr-tier');
+        if (sel) sel.value = btn.dataset.pickTier;
+        const regEl = document.getElementById('register');
+        if (regEl) regEl.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  }
+
+  // 13. FAQ Accordion
+  const faqHost = document.getElementById('faq-accordion');
+  if (faqHost && Array.isArray(Core.FAQS)) {
+    faqHost.innerHTML = Core.FAQS.map((item, idx) => `
+      <details class="faq-item" ${idx === 0 ? 'open' : ''}>
+        <summary>${item.q}</summary>
+        <p>${item.a}</p>
+      </details>
+    `).join('');
+  }
+
+  // 14. TR / EN Language Switcher
+  const SITE_I18N = {
+    tr: {
+      nav_vision: 'Vizyon & Zonlar',
+      nav_academy: 'Eğitim & Sertifika',
+      nav_speakers: 'Konuşmacılar & Pozisyonlar',
+      nav_map: '3D Kampüs Planı',
+      nav_sponsors: 'Sponsorluk',
+      nav_faq: 'SSS',
+      nav_app: 'Katılımcı Uygulaması',
+      nav_reg: 'Ön Kayıt Ol →',
+      hero_title: 'Kariyerin ve İnovasyonun<br><span class="hero-gradient-word">Yeni Nesil Buluşma Noktası.</span>',
+      hero_sub: '<strong>SummitTED Kariyer ve İnovasyon Zirvesi 2026</strong>; TED Üniversitesi\'nin kalbinde Türkiye\'nin öncü kurumlarını, girişim ekosistemini, öğrenci toplulukları köyünü ve 5 dakikalık yapılandırılmış <strong>Meeting Point</strong> eşleşmelerini tek bir çatı altında buluşturur.',
+      cta_reg: '<span>ERKEN KAYIT & KURUMSAL BAŞVURU</span><span aria-hidden="true">→</span>',
+      cta_edu: '<span>EĞİTİMLER & ÖRNEK SERTİFİKA</span><span aria-hidden="true">→</span>',
+      cta_app: '<span>KATILIMCI UYGULAMASINA GİR</span><span aria-hidden="true">↗</span>',
+      cert_home_kicker: 'GENÇ LİDERLER AKADEMİSİ & ÖN ELEME',
+      cert_home_title: 'Eğitim Sayfası & Örnek Sertifika Stüdyosu',
+      cert_home_desc: 'Kırmızı Zon\'a katılmak isteyen adaylar 4 modüllük eğitim derslerini ve yeterlilik sorularını tamamlar, ardından yaptıkları proje veya staj çıktısını beyan eder. Onaylanan her aday yandaki gibi QR doğrulamalı dijital sertifikasını hemen alır.',
+      cert_home_cta: 'Eğitimleri Aç & Sertifikamı Oluştur →',
+      spk_kicker: 'KONUŞMACILAR VE TAKVİM ENTEGRASYONU',
+      spk_title: 'Öne Çıkan Konuşmacılar & Oturumlar (.ics)',
+      pos_kicker: 'STAJ, MT VE GENÇ YETENEK HAVUZU',
+      pos_title: 'Kurumların Açık Pozisyonları',
+      spon_kicker: 'KURUMSAL ORTAKLIK & MARKA KONUMLANDIRMA',
+      spon_title: 'Sponsorluk Katmanları',
+      faq_kicker: 'KATILIMCI & KURUM REHBERİ',
+      faq_title: 'Sıkça Sorulan Sorular'
+    },
+    en: {
+      nav_vision: 'Vision & Zones',
+      nav_academy: 'Training & Certificate',
+      nav_speakers: 'Speakers & Roles',
+      nav_map: '3D Campus Plan',
+      nav_sponsors: 'Sponsorship',
+      nav_faq: 'FAQ',
+      nav_app: 'Participant App',
+      nav_reg: 'Pre-Register →',
+      hero_title: 'The Next-Generation Hub<br><span class="hero-gradient-word">of Careers & Innovation.</span>',
+      hero_sub: '<strong>SummitTED Career & Innovation Summit 2026</strong> brings leading employers, the startup ecosystem, TEDU student communities, and 5-minute <strong>Meeting Point</strong> 1:1 sessions together in the heart of Ankara.',
+      cta_reg: '<span>EARLY REGISTRATION & PARTNERSHIPS</span><span aria-hidden="true">→</span>',
+      cta_edu: '<span>TRAINING & SAMPLE CERTIFICATE</span><span aria-hidden="true">→</span>',
+      cta_app: '<span>OPEN PARTICIPANT APP</span><span aria-hidden="true">↗</span>',
+      cert_home_kicker: 'YOUNG LEADERS ACADEMY · PRE-SCREENING',
+      cert_home_title: 'Training Portal & Sample Certificate Studio',
+      cert_home_desc: 'Candidates aiming for the Red Zone complete 4 preparatory modules and declare concrete project or internship impact. Verified Young Leaders instantly unlock the QR-authenticated Red Zone certificate.',
+      cert_home_cta: 'Open Training & Generate Certificate →',
+      spk_kicker: 'KEYNOTE SPEAKERS & CALENDAR SYNC',
+      spk_title: 'Featured Speakers & Sessions (.ics)',
+      pos_kicker: 'INTERNSHIPS, MT & GRADUATE TALENT',
+      pos_title: 'Open Roles from Participating Partners',
+      spon_kicker: 'CORPORATE PARTNERSHIPS & PAVILIONS',
+      spon_title: 'Sponsorship Packages',
+      faq_kicker: 'PARTICIPANT & PARTNER GUIDE',
+      faq_title: 'Frequently Asked Questions'
+    }
+  };
+
+  document.querySelectorAll('[data-lang]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const lang = btn.dataset.lang;
+      document.querySelectorAll('[data-lang]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      const dict = SITE_I18N[lang] || SITE_I18N.tr;
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+    });
+  });
+
+  // 15. Register Offline-Capable Service Worker
+  if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
+
   updateInspector();
 })();

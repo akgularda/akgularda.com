@@ -1,0 +1,19 @@
+{
+  "name": "SummitTED Kariyer ve İnovasyon Zirvesi 2026",
+  "short_name": "SummitTED 2026",
+  "description": "TED Üniversitesi Kariyer ve İnovasyon Zirvesi — Mavi & Kırmızı Zon, Genç Liderler Eğitim Programı, 3D Kampüs Haritası ve Fuaye Meeting Point.",
+  "start_url": "./",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#050918",
+  "theme_color": "#E31E24",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./assets/submitted-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eğitimler &amp; Kırmızı Zon Sertifikası | SummitTED 2026 · TED Üniversitesi</title>
+  <meta name="description" content="SummitTED 2026 Genç Liderler Programı ön eleme eğitimleri, yeterlilik kontrolleri, örnek Kırmızı Zon akreditasyon sertifikası ve QR doğrulama merkezi.">
+  <meta property="og:title" content="SummitTED 2026 — Genç Liderler Eğitim &amp; Kırmızı Zon Sertifikası">
+  <meta property="og:description" content="4 hazırlık modülünü tamamlayın, somut birikim portfolyonuzu doğrulayın ve Kırmızı Zon akreditasyon sertifikanızı alın.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="../assets/submitted-mark.svg">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter+Tight:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=8">
+  <style>
+    html, body {
+      overflow-x: clip;
+      max-width: 100%;
+    }
+    .cert-showcase-grid > *, .modules-grid > * {
+      min-width: 0;
+    }
+    .wa-two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    #verify-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    #verify-form input {
+      min-width: 0;
+      flex: 1 1 160px;
+    }
+    .academy-hero {
+      padding: 64px 0 46px;
+      background:
+        radial-gradient(circle at 86% 20%, rgba(227, 30, 36, 0.2), transparent 44%),
+        radial-gradient(circle at 12% 76%, rgba(41, 46, 111, 0.34), transparent 52%),
+        linear-gradient(155deg, #050918 0%, #091230 60%, #14193E 100%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .academy-kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .academy-kpi-box {
+      padding: 16px 18px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-top: 3px solid #E31E24;
+    }
+    .academy-kpi-box strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 24px;
+      color: #FFFFFF;
+    }
+    .academy-kpi-box span {
+      font-size: 12px;
+      color: #B4C3E3;
+    }
+    .cert-showcase-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .cert-sheet {
+      background: #FFFFFF;
+      color: #0D152E;
+      border: 2px solid #191F4F;
+      box-shadow: 0 28px 60px rgba(5, 9, 24, 0.45);
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cert-sheet::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 8px;
+      background: linear-gradient(90deg, #E31E24 0%, #E31E24 58%, #191F4F 58%, #191F4F 100%);
+    }
+    .cert-watermark {
+      position: absolute;
+      right: 26px;
+      top: 50%;
+      transform: translateY(-50%) rotate(-12deg);
+      font-family: var(--font-condensed);
+      font-size: 56px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      color: rgba(25, 31, 79, 0.045);
+      pointer-events: none;
+      user-select: none;
+    }
+    .cert-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #D9DFEE;
+    }
+    .cert-seal-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #E31E24;
+      color: #FFFFFF;
+      padding: 6px 12px;
+      font-family: var(--font-condensed);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.1px;
+    }
+    .cert-holder-name {
+      margin: 10px 0 6px;
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3vw, 34px);
+      line-height: 1.1;
+      color: #0D152E;
+    }
+    .cert-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid #D9DFEE;
+    }
+    .cert-meta-cell small {
+      display: block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      color: #5C6886;
+      text-transform: uppercase;
+    }
+    .cert-meta-cell strong {
+      display: block;
+      margin-top: 3px;
+      font-size: 13px;
+      color: #0D152E;
+    }
+    .cert-bottom-strip {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px dashed #B8C3DD;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 18px;
+    }
+    .cert-qr-box {
+      width: 96px;
+      height: 96px;
+      padding: 5px;
+      background: #FFFFFF;
+      border: 1px solid #191F4F;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .cert-qr-box svg, .cert-qr-box canvas, .cert-qr-box img {
+      width: 100% !important;
+      height: 100% !important;
+      display: block;
+    }
+    .modules-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .mod-card-web {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .mod-card-web.is-done {
+      border-color: rgba(16, 185, 129, 0.55);
+      background: rgba(16, 185, 129, 0.06);
+    }
+    .video-slot-frame {
+      background: linear-gradient(135deg, #080E25, #141C44);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .video-progress-bar {
+      height: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+    }
+    .video-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #E31E24, #FF6E6C);
+      transition: width 0.35s ease;
+    }
+    .quiz-option-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #E2E9FA;
+      font-size: 13.5px;
+      cursor: pointer;
+    }
+    .quiz-option-row:hover {
+      border-color: rgba(227, 30, 36, 0.6);
+    }
+    .light-card-panel {
+      background: #FFFFFF;
+      border: 1px solid #D9DFEE;
+      border-top: 3px solid #E31E24;
+      padding: 26px;
+      color: #0D152E;
+    }
+    .light-input {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid #C6D0E8;
+      background: #F8FAFF;
+      color: #0D152E;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+    .light-input:focus {
+      outline: none;
+      border-color: #E31E24;
+      background: #FFFFFF;
+    }
+    .lang-toggle-pill {
+      display: inline-flex;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.06);
+    }
+    .lang-toggle-btn {
+      border: none;
+      background: transparent;
+      color: #B4C3E3;
+      padding: 7px 10px;
+      font-size: 11px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .lang-toggle-btn.is-active {
+      background: #E31E24;
+      color: #FFFFFF;
+    }
+    @media (max-width: 960px) {
+      .academy-kpi-row, .cert-showcase-grid, .modules-grid, .cert-meta-grid, .wa-two-col {
+        grid-template-columns: 1fr;
+      }
+      .cert-sheet { padding: 20px 16px; }
+      .light-card-panel { padding: 18px 16px; }
+      .cert-bottom-strip { flex-direction: column; align-items: flex-start; }
+    }
+    @media print {
+      .site-topbar, .academy-hero, #egitim-modulleri, #sertifika-basvuru, #sertifika-dogrula, .no-print, .site-footer {
+        display: none !important;
+      }
+      body { background: #FFFFFF !important; }
+      #ornek-sertifika { padding: 0 !important; background: #FFFFFF !important; }
+      .cert-showcase-grid { grid-template-columns: 1fr !important; }
+      .cert-controls-col { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-topbar" id="top">
+    <div class="container topbar-inner">
+      <a href="../" class="brand-lockup" aria-label="SummitTED Ana Sayfa">
+        <img src="../assets/submitted-logo-ted-white.svg?v=4" alt="SummitTED 2026" class="topbar-logo-img">
+      </a>
+
+      <nav class="topbar-nav" aria-label="Eğitim Bölümleri">
+        <a href="../" class="topbar-link" data-i18n="nav_home">&larr; Ana Sayfa</a>
+        <a href="#ornek-sertifika" class="topbar-link" data-i18n="nav_cert">Örnek Sertifika</a>
+        <a href="#egitim-modulleri" class="topbar-link" data-i18n="nav_modules">4 Eğitim Modülü</a>
+        <a href="#sertifika-basvuru" class="topbar-link" data-i18n="nav_apply">Kırmızı Zon Başvuru</a>
+        <a href="#sertifika-dogrula" class="topbar-link" data-i18n="nav_verify">QR Doğrulama</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="lang-toggle-pill" role="group" aria-label="Dil Seçimi">
+          <button type="button" class="lang-toggle-btn is-active" data-lang="tr">TR</button>
+          <button type="button" class="lang-toggle-btn" data-lang="en">EN</button>
+        </div>
+        <a href="../../app/?tab=academy" class="btn-kinetic-red" data-i18n="nav_app">Mobil Uygulama &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="academy-hero">
+    <div class="container">
+      <span class="eyebrow-tag" data-i18n="hero_kicker">GENÇ LİDERLER PROGRAMI &middot; KIRMIZI ZON ÖN ELEMESİ</span>
+      <h1 class="sec-heading" style="margin:8px 0 14px; max-width:840px;" data-i18n="hero_title">
+        Eğitimleri Tamamla, Somut Birikimini Kanıtla ve Kırmızı Zon Sertifikanı Al.
+      </h1>
+      <p class="sec-lead" style="max-width:760px;" data-i18n="hero_desc">
+        <strong>Mavi Zon</strong> savunma, teknoloji fuayesi ve amfiler için tüm katılımcılara açıktır. <strong>Kırmızı Zon</strong> ise yalnızca hazırlık modüllerini tamamlayan, ne yaptığını bilen, staj/proje çıktısını somut biçimde ortaya koyabilen <strong>Genç Liderler</strong> için ayrılmış kurumsal buluşma alanıdır.
+      </p>
+
+      <div class="hero-cta-cluster" style="margin-top:22px;">
+        <a href="#ornek-sertifika" class="btn-kinetic-red" data-i18n="cta_sample">Örnek Kırmızı Zon Sertifikasını İncele &darr;</a>
+        <a href="#egitim-modulleri" class="btn-kinetic-ghost" data-i18n="cta_start">Eğitim Modüllerine Başla &rarr;</a>
+      </div>
+
+      <div class="academy-kpi-row">
+        <div class="academy-kpi-box">
+          <strong id="kpi-modules">0 / 4</strong>
+          <span data-i18n="kpi_mod">Tamamlanan Eğitim Modülü</span>
+        </div>
+        <div class="academy-kpi-box">
+          <strong id="kpi-videos">0 / 4</strong>
+          <span data-i18n="kpi_vid">İzlenen Video Dersi</span>
+        </div>
+        <div class="academy-kpi-box">
+          <strong id="kpi-tier">MAVİ ZON</strong>
+          <span data-i18n="kpi_tier">Güncel Akreditasyon Seviyeniz</span>
+        </div>
+        <div class="academy-kpi-box">
+          <strong id="kpi-cert-code">SMTED-KZ-202601</strong>
+          <span data-i18n="kpi_cert">Doğrulanabilir Sertifika Kodu</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sample Certificate Visual Showcase & Customizer -->
+  <section class="sec-space sec-editorial-light" id="ornek-sertifika">
+    <div class="container">
+      <span class="eyebrow-tag" style="color:#E31E24;" data-i18n="cert_kicker">RESMİ AKREDİTASYON BELGESİ · ÖRNEK SERTİFİKA</span>
+      <h2 class="sec-heading" style="color:#0D152E; margin:6px 0 12px;" data-i18n="cert_title">Kırmızı Zon Genç Liderler Sertifika Örneği</h2>
+      <p style="color:#4B5878; max-width:740px; margin:0 0 28px; font-size:15.5px; line-height:1.6;" data-i18n="cert_sub">
+        Eğitim modüllerini ve yetkinlik beyanını başarıyla tamamlayan her aday, aşağıda örneği görülen benzersiz QR doğrulamalı sertifikaya sahip olur. Belge, kapı girişi ve kurumsal Fuaye masalarında doğrudan Kırmızı Zon yetkisi tanımlar.
+      </p>
+
+      <div class="cert-showcase-grid">
+        <!-- Rendered Live / Sample Certificate Card -->
+        <article class="cert-sheet" id="certificate-sheet" aria-label="Örnek Kırmızı Zon Sertifikası">
+          <div class="cert-watermark">KIRMIZI ZON</div>
+
+          <div class="cert-top-bar">
+            <div>
+              <img src="../assets/submitted-logo-ted-dark.svg" alt="SummitTED 2026" style="height:36px; width:auto; display:block;">
+              <span style="display:block; margin-top:4px; font-size:11px; font-weight:700; color:#4B5878; letter-spacing:0.6px;">
+                TED ÜNİVERSİTESİ KARİYER VE İNOVASYON ZİRVESİ · 20–21 EKİM 2026
+              </span>
+            </div>
+            <span class="cert-seal-pill" id="cert-badge-pill">KIRMIZI ZON ONAYLI</span>
+          </div>
+
+          <div style="margin-top:22px;">
+            <span style="font-family:var(--font-condensed); font-size:12px; font-weight:700; letter-spacing:1.4px; color:#E31E24;" data-i18n="cert_label">
+              GENÇ LİDERLER PROGRAMI AKREDİTASYON SERTİFİKASI (ÖRNEK)
+            </span>
+            <h3 class="cert-holder-name" id="cert-view-name">Elif Yılmaz</h3>
+            <p style="margin:0 0 12px; font-size:14px; font-weight:600; color:#191F4F;" id="cert-view-org">
+              TED Üniversitesi · Endüstri &amp; Yazılım Mühendisliği
+            </p>
+            <p style="margin:0; font-size:13.5px; line-height:1.6; color:#334063;" id="cert-view-body">
+              Bu sertifika sahibinin 4 modüllük SummitTED Genç Liderler hazırlık programını başarıyla tamamladığını, somut proje ve kariyer birikimi doğrulamasını geçerek <strong>Kırmızı Zon · Kurumsal Fuaye</strong> ve ileri seviye 1:1 görüşme masalarına erişim hakkı kazandığını belgeler.
+            </p>
+          </div>
+
+          <div class="cert-meta-grid">
+            <div class="cert-meta-cell">
+              <small>SOMUT PROJE / ÇALIŞMA</small>
+              <strong id="cert-view-project">FinTech Kredi Risk Skorlama Modeli</strong>
+            </div>
+            <div class="cert-meta-cell">
+              <small>YETKİNLİK &amp; ROL</small>
+              <strong id="cert-view-role">ERU Araştırma &amp; AI Proje Lideri</strong>
+            </div>
+            <div class="cert-meta-cell">
+              <small>SERTİFİKA NO &amp; DURUM</small>
+              <strong id="cert-view-id" style="color:#E31E24;">SMTED-KZ-202601</strong>
+            </div>
+          </div>
+
+          <div class="cert-bottom-strip">
+            <div style="display:flex; gap:24px; flex-wrap:wrap; font-size:11.5px; color:#4B5878;">
+              <div>
+                <div style="width:120px; border-bottom:1px solid #191F4F; margin-bottom:4px; height:18px;"></div>
+                <strong style="color:#0D152E; display:block;">TEDÜ Kariyer Merkezi</strong>
+                <span>Akreditasyon Kurulu</span>
+              </div>
+              <div>
+                <div style="width:120px; border-bottom:1px solid #191F4F; margin-bottom:4px; height:18px;"></div>
+                <strong style="color:#0D152E; display:block;">Genç Liderler Programı</strong>
+                <span>Kırmızı Zon Komitesi</span>
+              </div>
+            </div>
+            <div style="display:flex; align-items:center; gap:10px;">
+              <div style="text-align:right; font-size:11px; color:#4B5878;">
+                <strong style="display:block; color:#0D152E;">QR DOĞRULAMA</strong>
+                <span id="cert-qr-caption">SMTED-KZ-202601</span>
+              </div>
+              <div class="cert-qr-box" id="cert-sample-qr"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Certificate Actions & Live Name Sample Box -->
+        <aside class="light-card-panel cert-controls-col">
+          <span class="eyebrow-tag" style="color:#E31E24;">SERTİFİKA İŞLEMLERİ &amp; ÖRNEK GÖRÜNÜM</span>
+          <h3 style="margin:6px 0 8px; font-family:var(--font-display); font-size:20px;">Kendi Adınızla Örneği Görün veya İndirin</h3>
+          <p style="margin:0 0 14px; font-size:13.5px; color:#4B5878;">
+            Eğitimleri tamamladığınızda gerçek sertifikanız otomatik olarak burada görüntülenir. İsterseniz eğitim öncesi sertifika formatını kendi adınızla inceleyebilirsiniz.
+          </p>
+
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <div>
+              <label for="sample-name-input" style="display:block; font-size:11px; font-weight:800; color:#334063; margin-bottom:4px;">ÖRNEK AD SOYAD</label>
+              <input type="text" id="sample-name-input" class="light-input" placeholder="Örn: Elif Yılmaz">
+            </div>
+            <div>
+              <label for="sample-proj-input" style="display:block; font-size:11px; font-weight:800; color:#334063; margin-bottom:4px;">ÖRNEK PROJE / BİRİKİM</label>
+              <input type="text" id="sample-proj-input" class="light-input" placeholder="Örn: Otonom İHA Telemetri Sistemi">
+            </div>
+
+            <button type="button" id="btn-download-cert-svg" class="btn-kinetic-red" style="width:100%; justify-content:center; margin-top:4px;">
+              SERTİFİKAYI SVG OLARAK İNDİR &darr;
+            </button>
+            <button type="button" id="btn-print-cert" class="btn-kinetic-ghost" style="width:100%; justify-content:center; color:#0D152E; border-color:#191F4F; background:#F1F5FF;">
+              YAZDIR / PDF OLARAK KAYDET
+            </button>
+            <button type="button" id="btn-reset-sample" style="border:none; background:none; color:#5C6886; font-size:12px; font-weight:700; cursor:pointer; padding:4px; text-align:left;">
+              Varsayılan Örnek Sertifikaya Dön (SMTED-KZ-202601)
+            </button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Training Modules + Video Player Slots + Quizzes -->
+  <section class="sec-space sec-obsidian" id="egitim-modulleri">
+    <div class="container">
+      <div class="sec-header-row">
+        <div>
+          <span class="eyebrow-tag" data-i18n="mods_kicker">ADIM 1 · HAZIRLIK VİDEOLARI VE YETERLİLİK KONTROLÜ</span>
+          <h2 class="sec-heading" data-i18n="mods_title">Genç Liderler Eğitim Müfredatı (4 Modül)</h2>
+        </div>
+        <p class="sec-lead" style="margin:0;" data-i18n="mods_sub">
+          Video ders yuvaları hazır yapılandırılmıştır. Modülleri izleyip kontrol sorularını yanıtlayarak ön eleme puanınızı yükseltin.
+        </p>
+      </div>
+
+      <div class="modules-grid" id="academy-modules-grid"></div>
+    </div>
+  </section>
+
+  <!-- Portfolio Submission + Committee Verification Lookup -->
+  <section class="sec-space sec-editorial-light" id="sertifika-basvuru">
+    <div class="container">
+      <div class="cert-showcase-grid">
+        <div class="light-card-panel">
+          <span class="eyebrow-tag" style="color:#E31E24;">ADIM 2 · HEDEF KATILIMCI ÖN ELEME FORMU</span>
+          <h2 style="margin:6px 0 10px; font-family:var(--font-display); font-size:26px;">Somut Birikim, CV/Portfolyo ve Kırmızı Zon Onayı</h2>
+          <p style="margin:0 0 18px; color:#4B5878; font-size:14.5px; line-height:1.6;">
+            Rastgele ziyaretçi yoğunluğu yerine gerçekten aktif staj/iş arayışında olan ve somut çıktı üreten adayları Kırmızı Zon masalarında ağırlıyoruz.
+          </p>
+
+          <form id="web-academy-form" style="display:flex; flex-direction:column; gap:12px;">
+            <div>
+              <label for="wa-project" style="display:block; font-size:11px; font-weight:800; color:#334063; margin-bottom:4px;">SOMUT PROJE, STAJ VEYA TEKNİK ÇALIŞMANIZ *</label>
+              <textarea id="wa-project" rows="3" class="light-input" required placeholder="Örn: TÜBİTAK 2209-A Görüntü İşleme Projesi veya DenizBank 6 Haftalık FinTech Stajı"></textarea>
+            </div>
+            <div class="wa-two-col">
+              <div>
+                <label for="wa-role" style="display:block; font-size:11px; font-weight:800; color:#334063; margin-bottom:4px;">TOPLULUK / PROJE ROLÜNÜZ *</label>
+                <input type="text" id="wa-role" class="light-input" required placeholder="Örn: ERU Araştırma Lideri / Yazılım Geliştirici">
+              </div>
+              <div>
+                <label for="wa-status" style="display:block; font-size:11px; font-weight:800; color:#334063; margin-bottom:4px;">KARİYER HEDEFİ *</label>
+                <select id="wa-status" class="light-input">
+                  <option value="active_internship">Aktif Uzun Dönem / Yaz Stajı Arayışında</option>
+                  <option value="active_job">Aktif Yeni Mezun / MT İş Arayışında</option>
+                  <option value="startup_builder">Girişim Kurucusu / Ar-Ge Ekip Üyesi</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="wa-cv" style="display:block; font-size:11px; font-weight:800; color:#334063; margin-bottom:4px;">CV / LINKEDIN / GITHUB PORTFOLYO LİNKİ (OPSİYONEL)</label>
+              <input type="url" id="wa-cv" class="light-input" placeholder="https://github.com/kullanici veya https://linkedin.com/in/...">
+            </div>
+            <button type="submit" class="btn-kinetic-red" style="justify-content:center; padding:14px 20px;">
+              KIRMIZI ZON SERTİFİKAMI ONAYLA &amp; BELGEMİ ÜRET &rarr;
+            </button>
+            <div id="wa-feedback" hidden style="padding:12px 14px; background:#ECFDF5; border-left:3px solid #10B981; color:#065F46; font-size:13.5px; font-weight:600;"></div>
+          </form>
+        </div>
+
+        <!-- QR / Code Verification Lookup Panel -->
+        <aside class="light-card-panel" id="sertifika-dogrula" style="border-top-color:#191F4F;">
+          <span class="eyebrow-tag" style="color:#191F4F;">KAPI &amp; KOMİTE DOĞRULAMA MERKEZİ</span>
+          <h3 style="margin:6px 0 8px; font-family:var(--font-display); font-size:22px;">Sertifika Kodu Doğrula</h3>
+          <p style="margin:0 0 14px; font-size:13.5px; color:#4B5878;">
+            Sertifika üzerindeki QR kodu taratıldığında veya `SMTED-KZ-...` kodu girildiğinde katılımcının Kırmızı Zon yetkisi kontrol edilir.
+          </p>
+
+          <form id="verify-form">
+            <input type="text" id="verify-input" class="light-input" placeholder="SMTED-KZ-202601">
+            <button type="submit" class="btn-kinetic-red" style="white-space:nowrap;">DOĞRULA</button>
+          </form>
+
+          <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:14px;">
+            <button type="button" class="pill-quick-verify" data-vcode="SMTED-KZ-202601" style="border:1px solid #CBD5E1; background:#F8FAFC; color:#0D152E; padding:5px 10px; font-size:11.5px; font-weight:700; cursor:pointer;">Örnek: SMTED-KZ-202601</button>
+            <button type="button" class="pill-quick-verify" data-vcode="SMTED-KZ-558584" style="border:1px solid #CBD5E1; background:#F8FAFC; color:#0D152E; padding:5px 10px; font-size:11.5px; font-weight:700; cursor:pointer;">Örnek: SMTED-KZ-558584</button>
+          </div>
+
+          <div id="verify-result" style="padding:14px; background:#F4F7FC; border:1px solid #D9DFEE; font-size:13px; color:#334063;">
+            Doğrulamak için kod girin veya yukarıdaki örnek sertifika kodlarından birini seçin.
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; 2026 TED Üniversitesi &middot; SummitTED Genç Liderler Programı</span>
+        <span style="display:inline-flex; gap:16px;">
+          <a href="../" style="color:#E2E9FA; text-decoration:none;">Ana Tanıtım Sitesi</a>
+          <a href="../../app/?tab=academy" style="color:#FF6E6C; text-decoration:none; font-weight:700;">Katılımcı Uygulaması &rarr;</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../vendor/qrcode.min.js?v=8"></script>
+  <script src="../summitted-core.js?v=8"></script>
+  <script src="./egitim.js?v=8"></script>
+</body>
+</html>
