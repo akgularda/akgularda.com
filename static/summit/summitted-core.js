@@ -854,7 +854,7 @@
       portfolioRole: 'ERU Araştırma Masası & Yapay Zeka Proje Lideri',
       portfolioProject: 'FinTech Kredi Risk Skorlama Modeli ve TÜBİTAK 2209-A Araştırma Projesi',
       careerStatus: 'active_internship',
-      issuedDate: '20 Ekim 2026',
+      issuedDate: 'SummitTED 2026',
       modulesDone: 4,
       tier: 'KIRMIZI ZON · GENÇ LİDER'
     },
@@ -865,7 +865,7 @@
       portfolioRole: 'Zirve Genç Liderler Programı Katılımcısı',
       portfolioProject: 'Kampüs İnovasyon & Kurumsal Veri Analitiği Çalışması',
       careerStatus: 'active_job',
-      issuedDate: '20 Ekim 2026',
+      issuedDate: 'SummitTED 2026',
       modulesDone: 4,
       tier: 'KIRMIZI ZON · GENÇ LİDER'
     }
@@ -1287,7 +1287,7 @@
         portfolioRole: 'Genç Liderler Ön Eleme Adayı',
         portfolioProject: '4 Eğitim Modülü ve Somut Birikim Değerlendirmesi Tamamlandı',
         careerStatus: 'active_internship',
-        issuedDate: '20 Ekim 2026',
+        issuedDate: 'SummitTED 2026',
         modulesDone: 4,
         tier: 'KIRMIZI ZON · GENÇ LİDER'
       };

@@ -291,7 +291,7 @@
   <text x="72" y="552" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0D152E">${esc(d.portfolioProject)}</text>
   <text x="72" y="616" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#5C6886">SERTİFİKA DOĞRULAMA NO</text>
   <text x="72" y="648" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#E31E24">${esc(d.certificateId)}</text>
-  <text x="860" y="648" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#191F4F">20 EKİM 2026 · ANKARA</text>
+  <text x="860" y="648" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#191F4F">TED ÜNİVERSİTESİ · ANKARA</text>
 </svg>`;
       const blob = new Blob([svg], { type: 'image/svg+xml;charset=utf-8' });
       const url = URL.createObjectURL(blob);
