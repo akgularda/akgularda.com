@@ -7,9 +7,9 @@
 (function (global) {
   'use strict';
 
-  const STORAGE_KEY = 'summitted_2026_state_v7';
-  const BADGE_KEY = 'summitted_2026_badge_v7';
-  const CHANNEL_NAME = 'summitted_2026_channel_v7';
+  const STORAGE_KEY = 'summitted_2026_state_v8';
+  const BADGE_KEY = 'summitted_2026_badge_v8';
+  const CHANNEL_NAME = 'summitted_2026_channel_v8';
 
   const GATES = [
     {
@@ -599,9 +599,9 @@
     {
       id: 'mod-01',
       code: 'MODÜL 01',
-      duration: '12 Dk · Hazırlık Modülü',
+      duration: '12 Dk · Yetkinlik & Somut Çıktı',
       title: 'Kendini Tanıma, Somut Çıktı ve Yetkinlik Vitrini',
-      videoNote: 'Video dersi eklenecek — Zirve öncesi hazırlık materyali ve vaka çerçevesi hazır.',
+      videoNote: 'Zorunlu ön hazırlık dersi — Vaka testinin açılması için videonun %100 tamamlanması gerekir.',
       summary: 'Kırmızı Zon görüşmelerinde genel ifadeler yerine ölçülebilir proje çıktıları, staj/topluluk sorumlulukları ve problem çözme örnekleriyle öne çıkma yöntemi.',
       question: 'Kırmızı Zon kurumsal görüşmelerinde adayı öne çıkaran en güçlü yaklaşım hangisidir?',
       options: [
@@ -609,14 +609,46 @@
         'Somut proje/etkinlik çıktılarını ve çözüm katkısını net verilerle aktarmak',
         'Yalnızca ders notu ortalamasını paylaşmak'
       ],
-      correctIndex: 1
+      correctIndex: 1,
+      cases: [
+        {
+          id: 'm1-c1',
+          prompt: 'Bir İK yöneticisi "Son projende nasıl bir katkı sağladın?" diye sorduğunda Kırmızı Zon standardına en uygun yanıt hangisidir?',
+          options: [
+            'Takım arkadaşımla beraber çok çalıştık ve elimizden geleni yaptık.',
+            'Stok tahmin modelindeki MAE hatasını özellik mühendisliğiyle %18 düşürüp haftalık planlama süresini 4 saatten 45 dakikaya indirdim.',
+            'Python ve SQL bildiğim için veri bilimi alanında kendimi geliştirmek istiyorum.'
+          ],
+          correctIndex: 1
+        },
+        {
+          id: 'm1-c2',
+          prompt: 'CV veya portfolyo bağlantısı eklerken ön eleme komitesinin "somut kanıt" olarak kabul etmeyeceği paylaşım hangisidir?',
+          options: [
+            'README, mimari diyagram ve test sonuçları içeren herkese açık proje reposu',
+            'İçeriği boş, son güncellemesi olmayan taslak bir link veya genel "her işi yaparım" beyanı',
+            'TÜBİTAK/Teknofest sonuç raporu özeti ile teknik rol tanımı'
+          ],
+          correctIndex: 1
+        },
+        {
+          id: 'm1-c3',
+          prompt: 'Aktif staj veya yeni mezun iş arama sürecinde adayın görüşme öncesi hazırlığı nasıl olmalıdır?',
+          options: [
+            'Hedef ekibin ürününü/teknoloji yığınını inceleyip kendi birikimiyle 2 somut eşleşme noktası çıkarmak',
+            'Fuayedeki tüm şirket masalarına aynı matbu soruyu sormak',
+            'Görüşmeye hazırlıksız girip pozisyon tanımını masada sormak'
+          ],
+          correctIndex: 0
+        }
+      ]
     },
     {
       id: 'mod-02',
       code: 'MODÜL 02',
-      duration: '10 Dk · Görüşme Pratiği',
+      duration: '10 Dk · 5 Dk Meeting Point',
       title: '5 Dakikalık Bire Bir Meeting Point Stratejisi',
-      videoNote: 'Video dersi eklenecek — Örnek 5 dakikalık görüşme akışı aşağıda yapılandırılmıştır.',
+      videoNote: 'Zorunlu ön hazırlık dersi — 300 saniyelik görüşme disiplini video dersi.',
       summary: 'İlk 60 saniyede net kendini tanıtma, takip eden 3 dakikada kurum-rol uyumu kurma ve son 60 saniyede somut sonraki adım belirleme protokolü.',
       question: '5 dakikalık Meeting Point görüşmesinde ilk 60 saniyenin temel amacı nedir?',
       options: [
@@ -624,14 +656,46 @@
         'Şirketin tarihçesini anlatmak',
         'Süre bitene kadar soru beklemek'
       ],
-      correctIndex: 0
+      correctIndex: 0,
+      cases: [
+        {
+          id: 'm2-c1',
+          prompt: 'Meeting Point kronometresinde son 45 saniyeye girildiğinde görüşmeyi somut bir sonuca bağlamak için ne yapılmalıdır?',
+          options: [
+            'Mühendislik/İK liderine teknik vaka veya değerlendirme aşaması için sonraki iletişim kanalını netleştirmek',
+            'Teşekkür edip ek soru sormadan masadan kalkmak',
+            'Şirketin yan haklarını uzun uzadıya sormaya başlamak'
+          ],
+          correctIndex: 0
+        },
+        {
+          id: 'm2-c2',
+          prompt: 'Karşı taraf bir teknoloji veya finans alanında teknik bir kısıttan bahsettiğinde en etkili dinleme refleksi hangisidir?',
+          options: [
+            'Kendi okul derslerinden bağımsız bir konu açmak',
+            'Belirtilen kısıta yönelik daha önce çözdüğün benzer bir darboğazı kısaca örneklemek',
+            'Tüm kısıtların kolayca çözüleceğini söylemek'
+          ],
+          correctIndex: 1
+        },
+        {
+          id: 'm2-c3',
+          prompt: 'Onaylanmış bir Meeting Point randevusuna geç kalınması durumunda doğru protokol hangisidir?',
+          options: [
+            'Uygulama üzerinden saati önceden yeniden planlamak veya yerini müsait adaya bırakmak',
+            'Haber vermeden 10 dakika geç gidip bir sonraki adayın süresini kullanmak',
+            'QR okutmadan başka bir masaya oturmak'
+          ],
+          correctIndex: 0
+        }
+      ]
     },
     {
       id: 'mod-03',
       code: 'MODÜL 03',
-      duration: '15 Dk · Sektör & Analitik',
+      duration: '15 Dk · Sektör, Ekonomi & Tech',
       title: 'Finans, Teknoloji ve Endüstride Değer Üretimi',
-      videoNote: 'Video dersi eklenecek — ERU & EFS oturumlarıyla uyumlu ön hazırlık modülü.',
+      videoNote: 'Zorunlu ön hazırlık dersi — ERU × EFS ortak oturumu ve Mavi/Kırmızı Zon teknik çerçevesi.',
       summary: 'Kurumların iş modellerini, finansal sürdürülebilirlik dinamiklerini ve yapay zeka/veri okuryazarlığının karar süreçlerindeki rolünü okuma becerisi.',
       question: 'Aktif iş arama ve staj sürecindeki bir adayın şirket standı/görüşmesi öncesi en kritik hazırlığı nedir?',
       options: [
@@ -639,20 +703,207 @@
         'Rastgele tüm masalara aynı soruyu sormak',
         'Zirve günü program seçmeden dolaşmak'
       ],
-      correctIndex: 0
+      correctIndex: 0,
+      cases: [
+        {
+          id: 'm3-c1',
+          prompt: 'Bir SaaS / FinTech şirketinde müşteri edinme maliyeti (CAC) 1.200 TL, aylık net katkı payı 200 TL ve aylık müşteri kayıp oranı (churn) %10 ise yaklaşık LTV/CAC dengesi nasıl yorumlanır?',
+          options: [
+            'Ortalama müşteri ömrü 10 ay (LTV = 2.000 TL), LTV/CAC = 1.67x olup sağlıklı büyüme eşiği (>= 3x) için tutundurma iyileştirilmelidir.',
+            'LTV sınırsızdır ve CAC dikkate alınmaz.',
+            'Müşteri edinme hızını artırmak zarar riskini otomatik ortadan kaldırır.'
+          ],
+          correctIndex: 0
+        },
+        {
+          id: 'm3-c2',
+          prompt: 'Savunma ve havacılık projelerinde (ASELSAN/TUSAŞ ölçeğinde) sistem mühendisliği açısından V-Model doğrulamasının temel amacı nedir?',
+          options: [
+            'Kod yazıldıktan sonra dokümantasyonu tamamen atlamak',
+            'Her sistem/alt-sistem gereksinimini tasarım ve entegrasyon seviyesinde izlenebilir test kriterleriyle doğrulamak',
+            'Yalnızca kullanıcı arayüzü renklerini onaylamak'
+          ],
+          correctIndex: 1
+        },
+        {
+          id: 'm3-c3',
+          prompt: 'Merkez bankası politika faizi reel enflasyon beklentilerinin üzerine çekildiğinde kurumsal yatırım kararları nasıl etkilenir?',
+          options: [
+            'Sermaye maliyeti yükseldiği için düşük getirili/uzun geri dönüşlü projeler elenir, serbest nakit akışı ve verimlilik önceliklenir.',
+            'Tüm şirketler borçlanmayı sıfır maliyetle artırır.',
+            'Döviz ve likidite yönetimi önemini yitirir.'
+          ],
+          correctIndex: 0
+        }
+      ]
     },
     {
       id: 'mod-04',
       code: 'MODÜL 04',
       duration: '10 Dk · Liderlik & Etik',
       title: 'Genç Liderler Programı & Kırmızı Zon Protokolü',
-      videoNote: 'Video dersi eklenecek — Akreditasyon ve saha kuralları bilgilendirmesi.',
+      videoNote: 'Zorunlu ön hazırlık dersi — Ön eleme, şeffaf birikim beyanı ve saha kuralları.',
       summary: 'Mavi Zon\'dan Kırmızı Zon\'a geçiş kuralları, 15 dakikalık ileri seviye mülakat masalarına erişim standartları ve profesyonel iletişim etiği.',
       question: 'Kırmızı Zon akreditasyonu hangi katılımcılara tanımlanır?',
       options: [
         'Sadece kapıdan giriş yapan tüm ziyaretçilere',
         'Eğitim modüllerini başarıyla tamamlayıp somut birikim portfolyosunu onaylatan Genç Liderlere',
         'Yalnızca 1. sınıf öğrencilerine'
+      ],
+      correctIndex: 1,
+      cases: [
+        {
+          id: 'm4-c1',
+          prompt: 'Ön eleme formunda abartılı veya gerçekte yapılmamış bir proje/deneyim yazılmasının sonucu nedir?',
+          options: [
+            'Kurum masasında teknik doğrulamada adayın güvenilirliği sıfırlanır ve Kırmızı Zon akreditasyonu iptal edilir.',
+            'Sistem fark etmediği için sorun oluşturmaz.',
+            'Sadece sertifika numarası değişir.'
+          ],
+          correctIndex: 0
+        },
+        {
+          id: 'm4-c2',
+          prompt: 'Bir öğrenci henüz gerçek ticari staj yapmamış ancak aktif iş/staj arıyorsa Kırmızı Zon için nasıl bir somut birikim sunmalıdır?',
+          options: [
+            'Boş bırakıp sadece "öğrenmeye açığım" yazmalıdır.',
+            'Tamamladığı teknik/analitik ders projesi, açık kaynak katkısı, laboratuvar/topluluk çıktısı ve ölçülebilir sonucunu belgelemelidir.',
+            'Başkasının proje linkini paylaşmalıdır.'
+          ],
+          correctIndex: 1
+        },
+        {
+          id: 'm4-c3',
+          prompt: 'Kurumsal veri içeren bir yapay zeka/analitik vakasında KVKK ve veri gizliliği açısından temel ilke nedir?',
+          options: [
+            'Kişisel ve hassas kurumsal verileri harici genel araçlara anonimleştirmeden yüklememek ve yetki sınırlarına uymak',
+            'Tüm müşteri verilerini halka açık GitHub reposunda paylaşmak',
+            'Test kolaylığı için gerçek TC kimlik/hesap numaralarını kullanmak'
+          ],
+          correctIndex: 0
+        }
+      ]
+    }
+  ];
+
+  const RED_ZONE_EXAM_BANK = [
+    {
+      id: 'ex-01',
+      domain: 'FİNANS & BİRİM EKONOMİ',
+      prompt: 'Bir dijital bankacılık ürününün brüt marjı %60, aylık net müşteri kaybı %5 ve ortalama aylık geliri (ARPU) 500 TL ise brüt kâr bazlı tahmini Müşteri Yaşam Boyu Değeri (LTV) kaç TL’dir?',
+      options: [
+        '6.000 TL',
+        '10.000 TL',
+        '3.000 TL',
+        '1.500 TL'
+      ],
+      correctIndex: 0
+    },
+    {
+      id: 'ex-02',
+      domain: 'MAKROEKONOMİ (ERU × EFS)',
+      prompt: 'Yüksek enflasyonist beklentilerin kırılması için sıkı para politikası uygulanırken şirketler bilançoda hangi riski öncelikle hedge eder?',
+      options: [
+        'Kısa vadeli değişken faizli borç yenileme (refinansman) ve kur uyumsuzluğu riski',
+        'Maddi duran varlıkların amortisman süresinin uzaması',
+        'Sosyal medya etkileşim oranındaki mevsimsel dalgalanma',
+        'Sabit kuponlu uzun vadeli alacakların vade sonu değeri'
+      ],
+      correctIndex: 0
+    },
+    {
+      id: 'ex-03',
+      domain: 'YAPAY ZEKA & VERİ MÜHENDİSLİĞİ',
+      prompt: 'Bankacılıkta kredi dolandırıcılığı (fraud) tespitinde veri setinin yalnızca %0.4’ü pozitif sınıf (fraud) ise hangi metrik çifti modeli değerlendirmek için daha güvenilirdir?',
+      options: [
+        'Genel Doğruluk (Accuracy)',
+        'Precision-Recall Eğrisi Altındaki Alan (PR-AUC) ve F1 / Maliyet Ağırlıklı Recall',
+        'Eğitim seti kayıp değeri (Training Loss)',
+        'R-Kare (R²)'
+      ],
+      correctIndex: 1
+    },
+    {
+      id: 'ex-04',
+      domain: 'SAVUNMA & SİSTEM MÜHENDİSLİĞİ',
+      prompt: 'Kritik gerçek zamanlı bir gömülü yazılımda (ör. aviyonik) deterministik tepki süresi garanti etmek için kaçınılması gereken temel bellek/zamanlama pratiği hangisidir?',
+      options: [
+        'Statik bellek tahsisi kullanmak',
+        'Çalışma zamanında sınırsız dinamik heap tahsisi (malloc/GC) ve kontrolsüz kilit beklemeleri',
+        'Modüller arası arayüz tanımlama (ICD)',
+        'Birim ve donanım-döngü (HIL) testleri'
+      ],
+      correctIndex: 1
+    },
+    {
+      id: 'ex-05',
+      domain: 'ÜRÜN & GİRİŞİMCİLİK',
+      prompt: 'B2B kurumsal yazılım girişiminde "Product-Market Fit" aşamasına yaklaşmanın en somut erken sinyali hangisidir?',
+      options: [
+        'Sosyal medyada yüksek takipçi sayısı',
+        'Ödeme yapan pilot müşterilerin ürünü iş akışına entegre edip organik yenileme/ek lisans talep etmesi',
+        'Sunum dosyasının yatırımcı yarışmasında ödül alması',
+        'Sadece ücretsiz deneme hesabı açan kullanıcı sayısının artması'
+      ],
+      correctIndex: 1
+    },
+    {
+      id: 'ex-06',
+      domain: 'VERİTABANI & MİMARİ',
+      prompt: 'Aynı anda 24 Meeting Point masasında iki katılımcının aynı saate çift rezervasyon yapmasını önlemek için en doğru veri tutarlılığı stratejisi hangisidir?',
+      options: [
+        'İstemci tarafında localStorage kontrolüyle yetinmek',
+        'Sunucu tarafında (tableId, slot) üzerinde benzersiz (UNIQUE) kısıt + atomik transaction kullanmak',
+        'Her kullanıcıya farklı rastgele gecikme eklemek',
+        'Masaları yalnızca isim sırasına göre dağıtmak'
+      ],
+      correctIndex: 1
+    },
+    {
+      id: 'ex-07',
+      domain: 'KIRMIZI ZON İŞ DİSİPLİNİ',
+      prompt: '5 dakikalık bire bir Fuaye görüşmesinde şirket mühendisinin teknik yaklaşımında bir çelişki gördüğünüzde en profesyonel tavır hangisidir?',
+      options: [
+        'Sert biçimde yanlış bildiklerini söylemek',
+        'Kendi varsayımınızı somut veri veya alternatif senaryo sorusu olarak yapıcı biçimde sormak',
+        'Konuyu tamamen değiştirip havadan sudan bahsetmek',
+        'Görüşmeyi erken sonlandırmak'
+      ],
+      correctIndex: 1
+    },
+    {
+      id: 'ex-08',
+      domain: 'YÖNETİŞİM & ETİK',
+      prompt: 'Staj yaptığınız ekibin kullandığı açık kaynak bir kütüphanede kritik bir güvenlik açığı (CVE) tespit ettiğinizde ilk adım ne olmalıdır?',
+      options: [
+        'Açığı hemen kişisel sosyal medya hesabından paylaşmak',
+        'Teknik ekip liderine tekrarlanabilir bulgu notuyla bildirip yama/mitigasyon sürecini başlatmak',
+        'Üretim ortamında fark edilene kadar beklemek',
+        'Log kayıtlarını temizleyip gizlemek'
+      ],
+      correctIndex: 1
+    },
+    {
+      id: 'ex-09',
+      domain: 'ANALİTİK DÜŞÜNME',
+      prompt: 'Bir perakende/FMCG şirketinin stok devir hızı düşerken net işletme sermayesi ihtiyacı yükseliyorsa bu durum öncelikle neye işaret eder?',
+      options: [
+        'Ürünlerin depoda daha uzun süre bekleyip nakdin stokta bağlandığına',
+        'Şirketin kârlılığının otomatik iki katına çıktığına',
+        'Tahsilat süresinin sıfıra indiğine',
+        'Sabit sermaye yatırımlarının bittiğine'
+      ],
+      correctIndex: 0
+    },
+    {
+      id: 'ex-10',
+      domain: 'KARİYER & HEDEF NETLİĞİ',
+      prompt: 'Kırmızı Zon ön elemesinde değerlendirme kurulunun bir adayda aradığı temel bütünlük nedir?',
+      options: [
+        'Tüm alanlara aynı anda başvurup seçici olmamak',
+        'Eğitim temeli, somut proje/staj kanıtı ve hedeflediği kurum/rol arasında tutarlı, doğrulanabilir bağ kurmak',
+        'Sadece etkinlik katılım sertifikası biriktirmek',
+        'Uzun ve genel ifadelerle tüm sektörleri listelemek'
       ],
       correctIndex: 1
     }
@@ -953,11 +1204,20 @@
       academy: {
         watchedVideos: {},
         completedModules: [],
+        moduleCooldowns: {},
+        examScore: null,
+        examAttempts: 0,
+        examCooldownUntil: 0,
         portfolioProject: '',
         portfolioRole: '',
         portfolioCvUrl: '',
+        motivationAnswer: '',
+        gpaBand: '',
+        evidenceType: '',
+        rubricScore: 0,
         careerStatus: 'active_internship',
         certificateId: null,
+        certSignature: null,
         issuedAt: null
       },
       scanHistory: [
@@ -1188,6 +1448,13 @@
     };
   }
 
+  // Hardened Integrity Signature (deterministic salted checksum)
+  function computeCertSignature(coreId, email, proj, rubric) {
+    const raw = `TEDU-KZ-2026|${coreId}|${String(email || '').toLowerCase()}|${String(proj || '').slice(0, 48)}|${rubric || 0}`;
+    const h = hashCode(raw).toString(36).toUpperCase().padStart(4, '0').slice(0, 4);
+    return h;
+  }
+
   // Young Leaders Academy & Red Zone Certification Actions
   function markVideoWatched(moduleId) {
     const mod = ACADEMY_MODULES.find((m) => m.id === moduleId);
@@ -1220,6 +1487,255 @@
     return state.academy;
   }
 
+  function evaluateModuleCases(moduleId, pickedTextsByCaseId) {
+    const mod = ACADEMY_MODULES.find((m) => m.id === moduleId);
+    if (!mod) return { ok: false, message: 'Modül bulunamadı.' };
+    const state = loadState();
+    state.academy = state.academy || { watchedVideos: {}, completedModules: [], moduleCooldowns: {} };
+    state.academy.watchedVideos = state.academy.watchedVideos || {};
+    state.academy.moduleCooldowns = state.academy.moduleCooldowns || {};
+
+    if (!state.academy.watchedVideos[moduleId]) {
+      return { ok: false, message: 'Önce modül video dersini %100 izlemelisiniz.' };
+    }
+    const now = Date.now();
+    const lockUntil = state.academy.moduleCooldowns[moduleId] || 0;
+    if (lockUntil > now) {
+      const rem = Math.ceil((lockUntil - now) / 1000);
+      return { ok: false, lockedSec: rem, message: `Yanlış yanıt nedeniyle modül ${rem} sn kilitli. Özeti inceleyip bekleyin.` };
+    }
+
+    const cases = mod.cases || [];
+    let correct = 0;
+    for (const c of cases) {
+      const picked = String((pickedTextsByCaseId || {})[c.id] || '').trim();
+      if (!picked) {
+        return { ok: false, message: `Bu modüldeki tüm vaka sorularını (${cases.length}/${cases.length}) yanıtlamalısınız.` };
+      }
+      if (picked === c.options[c.correctIndex]) {
+        correct += 1;
+      }
+    }
+
+    if (correct < cases.length) {
+      state.academy.moduleCooldowns[moduleId] = now + 20000;
+      saveState(state, true);
+      return {
+        ok: false,
+        correct,
+        total: cases.length,
+        lockedSec: 20,
+        message: `${cases.length} vaka sorusundan ${correct} doğru. Geçmek için 3/3 gerekir — modül 20 saniye kilitlendi.`
+      };
+    }
+
+    delete state.academy.moduleCooldowns[moduleId];
+    saveState(state, false);
+    completeAcademyModule(moduleId);
+    return { ok: true, correct, total: cases.length, message: `${mod.code} vaka değerlendirmesi (%100 · 3/3) başarıyla geçildi.` };
+  }
+
+  function submitFinalRedZoneExam(pickedTextsByQId, timedOut) {
+    const state = loadState();
+    state.academy = state.academy || { completedModules: [] };
+    const allMods = ACADEMY_MODULES.every((m) => (state.academy.completedModules || []).includes(m.id));
+    if (!allMods) {
+      return { ok: false, message: 'Final Vaka Sınavına girmek için önce 4 modülün tamamını (12/12 vaka) geçmelisiniz.' };
+    }
+    const now = Date.now();
+    if ((state.academy.examCooldownUntil || 0) > now) {
+      const rem = Math.ceil((state.academy.examCooldownUntil - now) / 1000);
+      return { ok: false, lockedSec: rem, message: `Sınav tekrar deneme kilidi aktif (${rem} sn kaldı).` };
+    }
+
+    let correct = 0;
+    let answered = 0;
+    for (const q of RED_ZONE_EXAM_BANK) {
+      const picked = String((pickedTextsByQId || {})[q.id] || '').trim();
+      if (picked) {
+        answered += 1;
+        if (picked === q.options[q.correctIndex]) correct += 1;
+      }
+    }
+    if (!timedOut && answered < RED_ZONE_EXAM_BANK.length) {
+      return { ok: false, message: `Tüm 10 vaka sorusunu yanıtlayın (şu an ${answered}/10 yanıtlandı).` };
+    }
+
+    const total = RED_ZONE_EXAM_BANK.length;
+    const pct = Math.round((correct / total) * 100);
+    state.academy.examAttempts = (state.academy.examAttempts || 0) + 1;
+
+    if (pct < 80) {
+      state.academy.examCooldownUntil = now + 45000;
+      state.academy.examScore = { correct, total, pct, passed: false, evaluatedAt: now };
+      saveState(state, true);
+      return {
+        ok: false,
+        correct,
+        total,
+        pct,
+        lockedSec: 45,
+        message: `Sınav puanınız: %${pct} (${correct}/${total}). Kırmızı Zon barajı en az %80 (8/10) olduğu için 45 sn bekleme kilidi uygulandı.`
+      };
+    }
+
+    state.academy.examCooldownUntil = 0;
+    state.academy.examScore = { correct, total, pct, passed: true, evaluatedAt: now };
+    state.scanHistory.unshift({
+      ts: now,
+      type: 'ACADEMY',
+      code: 'SINAV-%' + pct,
+      label: `Final Vaka Sınavı Geçildi (${correct}/${total} · %${pct})`
+    });
+    saveState(state, true);
+    return { ok: true, correct, total, pct, message: `Tebrikler! Final Vaka Sınavı %${pct} (${correct}/${total}) ile başarıyla geçildi.` };
+  }
+
+  function hasGibberishOrRepetition(text) {
+    const clean = String(text || '').trim().toLowerCase();
+    if (/(.)\1{4,}/.test(clean)) return true;
+    if (/\b(asdf|qwer|zxcv|lorem|ipsum|deneme|test|falan|filan|bilmiyorum|rastgele)\b/i.test(clean)) return true;
+    const words = clean.split(/[\s,.;:!?()]+/).filter((w) => w.length >= 2);
+    const uniq = new Set(words);
+    if (words.length >= 8 && uniq.size / words.length < 0.45) return true;
+    return false;
+  }
+
+  function evaluatePortfolioDossier(dossier) {
+    const d = dossier || {};
+    const errors = [];
+    const name = String(d.fullName || '').trim();
+    const email = String(d.email || '').trim();
+    const dept = String(d.department || '').trim();
+    const gpa = String(d.gpaBand || '');
+    const evidenceType = String(d.evidenceType || '');
+    const proj = String(d.portfolioProject || '').trim();
+    const role = String(d.portfolioRole || '').trim();
+    const cvUrl = String(d.portfolioCvUrl || '').trim();
+    const motiv = String(d.motivationAnswer || '').trim();
+
+    if (name.split(/\s+/).filter(Boolean).length < 2 || name.length < 5) {
+      errors.push('Ad ve soyad en az iki kelimeden oluşmalıdır.');
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      errors.push('Geçerli bir üniversite veya iletişim e-postası girin.');
+    }
+    if (dept.length < 4) {
+      errors.push('Fakülte/bölüm ve sınıf bilgisini eksiksiz yazın.');
+    }
+    if (gpa === 'below_200' || !gpa) {
+      errors.push('Kırmızı Zon akreditasyonu için AGNO >= 2.00 veya eşdeğer yeterlilik gereklidir.');
+    }
+
+    const projWords = proj.split(/\s+/).filter((w) => w.length >= 2);
+    const uniqProjWords = new Set(projWords.map((w) => w.toLowerCase()));
+    if (proj.length < 120 || uniqProjWords.size < 14 || hasGibberishOrRepetition(proj)) {
+      errors.push('Somut proje özeti en az 120 karakter ve 14 özgün sözcük içermelidir (tekrar/taslak metin kabul edilmez).');
+    } else if (!/\d/.test(proj)) {
+      errors.push('Proje özetinde en az bir ölçülebilir sayısal çıktı/metrik belirtin (ör. süre, doğruluk oranı, kullanıcı sayısı, hafta).');
+    }
+
+    if (role.length < 5) {
+      errors.push('Üstlendiğiniz somut rol/sorumluluğu belirtin.');
+    }
+
+    let urlValid = false;
+    try {
+      const u = new URL(cvUrl);
+      urlValid = u.protocol === 'https:' && !/example\.com|localhost|127\.0\.0\.1|test\./i.test(u.hostname) && u.hostname.includes('.');
+    } catch (_) {}
+    if (!urlValid) {
+      errors.push('Doğrulanabilir HTTPS portfolyo bağlantısı (GitHub, LinkedIn, Drive PDF vb.) zorunludur.');
+    }
+
+    const motivWords = motiv.split(/\s+/).filter((w) => w.length >= 2);
+    if (motiv.length < 90 || new Set(motivWords.map((w) => w.toLowerCase())).size < 12 || hasGibberishOrRepetition(motiv)) {
+      errors.push('Hedef kurum ve Kırmızı Zon vaka yanıtı en az 90 karakter ve 12 özgün sözcük olmalıdır.');
+    }
+
+    const state = loadState();
+    const ac = state.academy || {};
+    const allMods = ACADEMY_MODULES.every((m) => (ac.completedModules || []).includes(m.id));
+    const examPct = ac.examScore?.passed ? ac.examScore.pct : 0;
+
+    let score = 0;
+    if (allMods) score += 25;
+    if (examPct >= 80) score += Math.round((examPct / 100) * 35);
+    if (!errors.length) {
+      score += (gpa === '350_400' ? 10 : gpa === '300_349' ? 8 : gpa === '250_299' ? 6 : 4);
+      score += evidenceType ? 10 : 0;
+      score += proj.length >= 160 && /\d/.test(proj) ? 10 : 7;
+      score += urlValid && motiv.length >= 90 ? 10 : 5;
+    }
+
+    return {
+      ok: errors.length === 0 && allMods && examPct >= 80 && score >= 78,
+      errors,
+      score,
+      threshold: 78,
+      breakdown: {
+        modules: allMods ? 25 : 0,
+        exam: examPct >= 80 ? Math.round((examPct / 100) * 35) : 0,
+        academicEvidence: !errors.length ? (gpa === '350_400' ? 20 : gpa === '300_349' ? 18 : 16) : 0,
+        projectAndLink: !errors.length ? (proj.length >= 160 ? 20 : 17) : 0
+      }
+    };
+  }
+
+  function issueHardenedCertificate(dossier) {
+    const state = loadState();
+    state.academy = state.academy || {};
+    const check = evaluatePortfolioDossier(dossier);
+    if (!check.ok) {
+      return {
+        ok: false,
+        score: check.score,
+        errors: check.errors,
+        message: check.errors[0] || `Ön eleme koşulları veya baraj puanı (${check.score}/78) sağlanamadı.`
+      };
+    }
+
+    const cleanName = String(dossier.fullName).trim();
+    const cleanEmail = String(dossier.email).trim();
+    const cleanDept = String(dossier.department).trim();
+    const proj = String(dossier.portfolioProject).trim();
+    const role = String(dossier.portfolioRole).trim();
+    const cvUrl = String(dossier.portfolioCvUrl).trim();
+    const motiv = String(dossier.motivationAnswer).trim();
+
+    const coreDigits = String(hashCode(cleanEmail.toLowerCase() + '|' + cleanName + '|2026')).slice(0, 6).padStart(6, '0');
+    const sig = computeCertSignature(coreDigits, cleanEmail, proj, check.score);
+    const certId = `SMTED-KZ-${coreDigits}-${sig}`;
+
+    state.academy.portfolioProject = proj;
+    state.academy.portfolioRole = role;
+    state.academy.portfolioCvUrl = cvUrl;
+    state.academy.motivationAnswer = motiv;
+    state.academy.gpaBand = dossier.gpaBand;
+    state.academy.evidenceType = dossier.evidenceType;
+    state.academy.rubricScore = check.score;
+    state.academy.careerStatus = dossier.careerStatus || 'active_internship';
+    state.academy.certificateId = certId;
+    state.academy.certSignature = sig;
+    state.academy.issuedAt = Date.now();
+    state.zoneDeltas.red = (state.zoneDeltas.red || 0) + 1;
+    state.scanHistory.unshift({
+      ts: Date.now(),
+      type: 'CERT',
+      code: 'KIRMIZI-ZON',
+      label: `Kırmızı Zon Akreditasyonu (${certId} · ${check.score}/100) Onaylandı`
+    });
+    saveState(state, false);
+    saveBadge({
+      name: cleanName,
+      email: cleanEmail,
+      org: `TED Üniversitesi · ${cleanDept}`,
+      zoneTier: 'red',
+      activeZoneId: 'red'
+    });
+    return { ok: true, certificateId: certId, score: check.score, academy: state.academy };
+  }
+
   function issueRedZoneCertificate({ portfolioProject, portfolioRole, portfolioCvUrl, careerStatus }) {
     const state = loadState();
     state.academy = state.academy || { watchedVideos: {}, completedModules: [] };
@@ -1234,12 +1750,15 @@
       return { ok: false, message: 'Lütfen yaptığınız somut bir proje, staj veya teknik çalışmayı kısaca belirtin.' };
     }
     const badge = loadBadge();
-    const certId = state.academy.certificateId || ('SMTED-KZ-' + String(hashCode((badge.email || badge.name) + '|2026')).slice(0, 6).padStart(6, '0'));
+    const coreDigits = String(hashCode((badge.email || badge.name) + '|2026')).slice(0, 6).padStart(6, '0');
+    const sig = computeCertSignature(coreDigits, badge.email, proj, 80);
+    const certId = state.academy.certificateId || `SMTED-KZ-${coreDigits}-${sig}`;
     state.academy.portfolioProject = proj;
     state.academy.portfolioRole = role || 'Aktif Katılımcı / Genç Lider Adayı';
     state.academy.portfolioCvUrl = cvUrl;
     state.academy.careerStatus = careerStatus || 'active_internship';
     state.academy.certificateId = certId;
+    state.academy.certSignature = sig;
     state.academy.issuedAt = state.academy.issuedAt || Date.now();
     state.zoneDeltas.red = (state.zoneDeltas.red || 0) + 1;
     state.scanHistory.unshift({
@@ -1258,41 +1777,50 @@
     if (!code) return null;
     const state = loadState();
     const badge = loadBadge();
+
+    if (code === 'SMTED-KZ-202601') {
+      return {
+        valid: false,
+        isSampleTemplate: true,
+        certificateId: code,
+        tier: 'ÖRNEK FORMAT ŞABLONU (GEÇERSİZ)',
+        message: 'Bu numara yalnızca sayfa üzerindeki görsel şablon içindir; Kırmızı Zon veya kapı geçiş yetkisi vermez.'
+      };
+    }
+
     if (state.academy?.certificateId && state.academy.certificateId.toUpperCase() === code) {
+      const m = code.match(/^SMTED-KZ-(\d{6})-([A-Z0-9]{4})$/);
+      const sigOk = m
+        ? computeCertSignature(m[1], badge.email, state.academy.portfolioProject, state.academy.rubricScore || 80) === m[2]
+        : Boolean(state.academy.certificateId);
+      if (!sigOk) {
+        return { valid: false, certificateId: code, message: 'Sertifika bütünlük imzası doğrulanamadı.' };
+      }
       return {
         valid: true,
-        source: 'local',
+        source: 'signed-local',
         certificateId: state.academy.certificateId,
         name: badge.name,
         org: badge.org,
         portfolioRole: state.academy.portfolioRole,
         portfolioProject: state.academy.portfolioProject,
         portfolioCvUrl: state.academy.portfolioCvUrl || '',
-        careerStatus: state.academy.careerStatus,
+        rubricScore: state.academy.rubricScore || 80,
+        examPct: state.academy.examScore?.pct || 80,
         issuedDate: new Date(state.academy.issuedAt || Date.now()).toLocaleDateString('tr-TR'),
         modulesDone: (state.academy.completedModules || []).length,
-        tier: 'KIRMIZI ZON · GENÇ LİDER'
+        tier: 'KIRMIZI ZON · İMZA DOĞRULANDI'
       };
     }
+
     if (SAMPLE_CERTIFICATES[code]) {
       return Object.assign({ valid: true, source: 'registry' }, SAMPLE_CERTIFICATES[code]);
     }
-    if (/^SMTED-KZ-\d{6}$/.test(code)) {
-      return {
-        valid: true,
-        source: 'format',
-        certificateId: code,
-        name: 'Doğrulanmış Zirve Genç Lideri',
-        org: 'TED Üniversitesi · Akredite Katılımcı',
-        portfolioRole: 'Genç Liderler Ön Eleme Adayı',
-        portfolioProject: '4 Eğitim Modülü ve Somut Birikim Değerlendirmesi Tamamlandı',
-        careerStatus: 'active_internship',
-        issuedDate: 'SummitTED 2026',
-        modulesDone: 4,
-        tier: 'KIRMIZI ZON · GENÇ LİDER'
-      };
-    }
-    return { valid: false, certificateId: code };
+    return {
+      valid: false,
+      certificateId: code,
+      message: 'Kayıtlı veya imzası geçerli bir Kırmızı Zon sertifikası bulunamadı. Rastgele kodlar kabul edilmez.'
+    };
   }
 
   // Matchmaking Actions
@@ -1536,6 +2064,7 @@
     MEETING_POINTS,
     PEERS,
     ACADEMY_MODULES,
+    RED_ZONE_EXAM_BANK,
     SPEAKERS,
     OPEN_POSITIONS,
     RADIO_SCHEDULE,
@@ -1547,6 +2076,10 @@
     saveBadge,
     markVideoWatched,
     completeAcademyModule,
+    evaluateModuleCases,
+    submitFinalRedZoneExam,
+    evaluatePortfolioDossier,
+    issueHardenedCertificate,
     issueRedZoneCertificate,
     verifyCertificateCode,
     sendMatchRequest,
