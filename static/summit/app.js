@@ -585,6 +585,7 @@
           briefEl.innerHTML = '<strong>Eğitim Temelli Erişim Ayrımı:</strong> <strong>Mavi Zon</strong> ücretsiz kayıtla herkese açıktır. <strong>Kırmızı Zon</strong> (K Blok Fuaye, Yuvarlak Masalar ve 1:1 Mülakat Odaları) yalnızca hazırlık eğitimini ve %80 değerlendirmeyi geçen adaylara açılır.';
         }
       }
+      document.dispatchEvent(new CustomEvent('summitted-tier-changed', { detail: { tier: currentTierView } }));
       updateInspector();
       render2DBlueprint();
     });
@@ -609,6 +610,7 @@
   document.addEventListener('summitted-map-picked', (ev) => {
     if (ev.detail?.key) {
       selectedKey = ev.detail.key;
+      document.dispatchEvent(new CustomEvent('summitted-tier-changed', { detail: { tier: currentTierView } }));
       updateInspector();
       render2DBlueprint();
     }

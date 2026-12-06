@@ -11,6 +11,133 @@
   const Core = window.SummitTEDCore;
   if (!Core) return;
 
+  // Mandatory Learner Auth Gate (Sign-Up & Log-In before entering training/certificate studio)
+  const LEARNER_USERS_KEY = 'summitted_2027_learners_v1';
+  const LEARNER_SESSION_KEY = 'summitted_2027_learner_session_v1';
+
+  function loadLearners() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(LEARNER_USERS_KEY) || '[]');
+      if (Array.isArray(parsed) && parsed.length) return parsed;
+    } catch (_) {}
+    return [
+      { name: 'Elif Yılmaz', email: 'elif.yilmaz@tedu.edu.tr', dept: 'TED Üniversitesi · Endüstri & Yazılım Müh.', pass: 'summit2027' },
+      { name: 'Davut Can Aslan', email: 'dcan.aslan@tedu.edu.tr', dept: 'TED Üniversitesi · Kariyer Merkezi', pass: 'careerted' }
+    ];
+  }
+
+  function saveLearners(list) {
+    try { localStorage.setItem(LEARNER_USERS_KEY, JSON.stringify(list)); } catch (_) {}
+  }
+
+  function getLearnerSession() {
+    try {
+      return JSON.parse(localStorage.getItem(LEARNER_SESSION_KEY) || 'null');
+    } catch (_) { return null; }
+  }
+
+  function setLearnerSession(user) {
+    try {
+      if (user) localStorage.setItem(LEARNER_SESSION_KEY, JSON.stringify(user));
+      else localStorage.removeItem(LEARNER_SESSION_KEY);
+    } catch (_) {}
+  }
+
+  function syncAuthGate() {
+    const sess = getLearnerSession();
+    const gate = document.getElementById('edu-auth-gate');
+    const portal = document.getElementById('edu-portal-content');
+    const pill = document.getElementById('edu-user-pill');
+    const logoutBtn = document.getElementById('btn-edu-logout');
+    const topNav = document.getElementById('edu-topbar-nav');
+    const topReg = document.getElementById('edu-topbar-reg');
+
+    if (gate) gate.hidden = Boolean(sess);
+    if (portal) portal.hidden = !sess;
+    if (pill) {
+      pill.hidden = !sess;
+      if (sess) pill.textContent = sess.name;
+    }
+    if (logoutBtn) logoutBtn.hidden = !sess;
+    if (topNav) topNav.style.opacity = sess ? '1' : '0.45';
+    if (topReg) topReg.hidden = Boolean(sess);
+
+    if (sess) {
+      const fn = document.getElementById('wa-fullname');
+      const em = document.getElementById('wa-email');
+      const dp = document.getElementById('wa-dept');
+      const sc = document.getElementById('share-card-name');
+      if (fn && !fn.value) fn.value = sess.name || '';
+      if (em && !em.value) em.value = sess.email || '';
+      if (dp && !dp.value) dp.value = sess.dept || '';
+      if (sc && !sc.value) sc.value = sess.name || '';
+    }
+  }
+
+  document.querySelectorAll('[data-auth-mode]').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const mode = tab.dataset.authMode;
+      document.querySelectorAll('[data-auth-mode]').forEach((b) => b.classList.toggle('is-active', b === tab));
+      const lf = document.getElementById('edu-login-form');
+      const sf = document.getElementById('edu-signup-form');
+      const err = document.getElementById('edu-auth-err');
+      if (lf) lf.hidden = mode !== 'login';
+      if (sf) sf.hidden = mode !== 'signup';
+      if (err) err.hidden = true;
+    });
+  });
+
+  document.getElementById('edu-login-form')?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const email = (document.getElementById('edu-login-email')?.value || '').trim().toLowerCase();
+    const pass = (document.getElementById('edu-login-pass')?.value || '').trim();
+    const err = document.getElementById('edu-auth-err');
+    const users = loadLearners();
+    const match = users.find((u) => u.email.toLowerCase() === email && u.pass === pass);
+    if (!match) {
+      if (err) {
+        err.hidden = false;
+        err.textContent = 'E-posta veya şifre hatalı. Hesabınız yoksa "Yeni Kayıt" sekmesinden 10 saniyede oluşturabilirsiniz.';
+      }
+      return;
+    }
+    if (err) err.hidden = true;
+    setLearnerSession({ name: match.name, email: match.email, dept: match.dept });
+    syncAuthGate();
+    window.scrollTo(0, 0);
+  });
+
+  document.getElementById('edu-signup-form')?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const name = (document.getElementById('edu-su-name')?.value || '').trim();
+    const email = (document.getElementById('edu-su-email')?.value || '').trim().toLowerCase();
+    const dept = (document.getElementById('edu-su-dept')?.value || '').trim();
+    const pass = (document.getElementById('edu-su-pass')?.value || '').trim();
+    const err = document.getElementById('edu-auth-err');
+    if (!name || !email.includes('@') || pass.length < 6) {
+      if (err) {
+        err.hidden = false;
+        err.textContent = 'Lütfen ad soyad, geçerli bir e-posta ve en az 6 karakterlik şifre girin.';
+      }
+      return;
+    }
+    const users = loadLearners().filter((u) => u.email.toLowerCase() !== email);
+    users.push({ name, email, dept, pass });
+    saveLearners(users);
+    if (err) err.hidden = true;
+    setLearnerSession({ name, email, dept });
+    syncAuthGate();
+    window.scrollTo(0, 0);
+  });
+
+  document.getElementById('btn-edu-logout')?.addEventListener('click', () => {
+    setLearnerSession(null);
+    syncAuthGate();
+    window.scrollTo(0, 0);
+  });
+
+  syncAuthGate();
+
   const videoTimers = {};
   const shuffleCache = {};
   let examTimerInterval = null;

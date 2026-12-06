@@ -256,6 +256,51 @@
     #verify-form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
     #verify-form input { min-width: 0; flex: 1 1 160px; }
 
+    /* Mandatory Learner Sign-Up / Log-In Gate */
+    .edu-auth-wrap {
+      min-height: calc(100vh - 140px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 124px 20px 64px;
+      background:
+        radial-gradient(circle at 80% 18%, rgba(228, 21, 19, 0.24), transparent 44%),
+        radial-gradient(circle at 15% 85%, rgba(41, 46, 111, 0.34), transparent 50%),
+        #050917;
+    }
+    .edu-auth-card {
+      width: 100%;
+      max-width: 500px;
+      background: #0B1433;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-top: 4px solid #E41513;
+      padding: 32px 30px;
+      box-shadow: 0 28px 64px rgba(2, 6, 20, 0.55);
+    }
+    .edu-auth-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 18px 0 20px;
+    }
+    .edu-auth-tab {
+      padding: 11px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.04);
+      color: #C2CFE9;
+      font-family: var(--font-condensed);
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .edu-auth-tab.is-active {
+      background: #E41513;
+      border-color: #E41513;
+      color: #FFFFFF;
+    }
+
     @media (max-width: 960px) {
       .gate-pipeline, .cert-showcase-grid, .modules-grid, .cert-meta-grid, .exam-q-grid, .wa-two-col, .rubric-bar {
         grid-template-columns: 1fr;
@@ -280,7 +325,7 @@
         <img src="../assets/submitted-logo-ted-white.svg?v=5" alt="SummitTED 2027" class="topbar-logo-img">
       </a>
 
-      <nav class="topbar-nav" aria-label="Eğitim Aşamaları">
+      <nav class="topbar-nav" aria-label="Eğitim Aşamaları" id="edu-topbar-nav">
         <a href="../" class="topbar-link">&larr; Ana Sayfa</a>
         <a href="#egitim-modulleri" class="topbar-link">1. Kısa Dersler</a>
         <a href="#final-sinav" class="topbar-link">2. Değerlendirme (%80)</a>
@@ -293,11 +338,76 @@
           <button type="button" class="lang-toggle-btn is-active" data-edu-lang="tr">TR</button>
           <button type="button" class="lang-toggle-btn" data-edu-lang="en">EN</button>
         </div>
-        <a href="../kayit/" class="btn-kinetic-red">Ücretsiz Kayıt Ol &rarr;</a>
+        <span id="edu-user-pill" hidden style="font-size:12px; font-weight:700; color:#D1FAE5; padding:6px 10px; background:rgba(16,185,129,0.16); border:1px solid #10B981;"></span>
+        <button type="button" id="btn-edu-logout" class="btn-kinetic-ghost" hidden style="padding:8px 12px; font-size:11.5px;">Çıkış</button>
+        <a href="../kayit/" class="btn-kinetic-red" id="edu-topbar-reg">Ücretsiz Kayıt Ol &rarr;</a>
       </div>
     </div>
   </header>
 
+  <!-- Mandatory Sign-Up / Log-In Screen Before Entering Training & Certificate Portal -->
+  <section class="edu-auth-wrap" id="edu-auth-gate">
+    <div class="edu-auth-card">
+      <span class="eyebrow-tag" style="margin-bottom:4px;">SUMMITTED 2027 · KIRMIZI ZON HAZIRLIK PROGRAMI</span>
+      <h1 style="margin:0 0 8px; font-family:var(--font-display); font-size:26px;">Eğitim &amp; Sertifika Portalı Girişi</h1>
+      <p style="margin:0; font-size:13.5px; color:#B8C7E8; line-height:1.55;">
+        Kırmızı Zon hazırlık eğitimlerine katılmak, %80 değerlendirmeyi geçmek ve adınıza özel dijital sertifika oluşturmak için hesabınızla giriş yapın veya ücretsiz kayıt olun.
+      </p>
+
+      <div class="edu-auth-tabs" role="tablist" aria-label="Giriş veya Yeni Kayıt">
+        <button type="button" class="edu-auth-tab is-active" data-auth-mode="login">Giriş Yap</button>
+        <button type="button" class="edu-auth-tab" data-auth-mode="signup">Yeni Kayıt (Herkese Açık)</button>
+      </div>
+
+      <!-- Existing Account Login -->
+      <form id="edu-login-form" class="dark-form-grid" style="grid-template-columns:1fr;">
+        <div class="dark-field">
+          <label for="edu-login-email">E-Posta Adresi</label>
+          <input type="email" id="edu-login-email" required placeholder="ad.soyad@tedu.edu.tr veya kişisel e-posta" autocomplete="username">
+        </div>
+        <div class="dark-field">
+          <label for="edu-login-pass">Şifre</label>
+          <input type="password" id="edu-login-pass" required placeholder="••••••••" autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn-kinetic-red hero-cta-lg" style="width:100%; justify-content:center;">
+          Giriş Yap ve Eğitimlere Geç &rarr;
+        </button>
+      </form>
+
+      <!-- Open Public Sign-Up -->
+      <form id="edu-signup-form" class="dark-form-grid" style="grid-template-columns:1fr;" hidden>
+        <div class="dark-field">
+          <label for="edu-su-name">Ad Soyad</label>
+          <input type="text" id="edu-su-name" required placeholder="Adınız Soyadınız">
+        </div>
+        <div class="dark-field">
+          <label for="edu-su-email">E-Posta Adresi (Tüm Üniversiteler &amp; Mezunlar)</label>
+          <input type="email" id="edu-su-email" required placeholder="ad.soyad@universite.edu.tr">
+        </div>
+        <div class="dark-field">
+          <label for="edu-su-dept">Üniversite &amp; Bölüm</label>
+          <input type="text" id="edu-su-dept" required placeholder="Örn: TED Üniversitesi · Bilgisayar Müh.">
+        </div>
+        <div class="dark-field">
+          <label for="edu-su-pass">Şifre Belirleyin (En Az 6 Karakter)</label>
+          <input type="password" id="edu-su-pass" required minlength="6" placeholder="En az 6 karakter">
+        </div>
+        <button type="submit" class="btn-kinetic-red hero-cta-lg" style="width:100%; justify-content:center;">
+          Hesap Oluştur ve Eğitime Başla &rarr;
+        </button>
+      </form>
+
+      <div id="edu-auth-err" hidden style="margin-top:14px; padding:11px 13px; background:rgba(228,21,19,0.18); border-left:3px solid #E41513; font-size:13px; color:#FECACA;"></div>
+
+      <div style="margin-top:18px; padding-top:14px; border-top:1px solid rgba(255,255,255,0.12); font-size:12px; color:#9FB0D4; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+        <span>Kayıt tüm üniversite öğrencilerine ve mezunlara ücretsizdir.</span>
+        <a href="../" style="color:#FF807E; text-decoration:none; font-weight:700;">&larr; Zirve Ana Sayfası</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gated Training & Certificate Portal Content (Unlocked After Login / Sign-Up) -->
+  <div id="edu-portal-content" hidden>
   <section class="academy-hero">
     <div class="container">
       <span class="eyebrow-tag" id="edu-hero-kicker">TED ÜNİVERSİTESİ GENÇ LİDERLER HAZIRLIK PROGRAMI (TR / EN)</span>
@@ -610,6 +720,7 @@
       </div>
     </div>
   </section>
+  </div><!-- /#edu-portal-content -->
 
   <footer class="site-footer">
     <div class="container">
@@ -623,8 +734,8 @@
     </div>
   </footer>
 
-  <script src="../vendor/qrcode.min.js?v=16"></script>
-  <script src="../summitted-core.js?v=16"></script>
-  <script src="./egitim.js?v=16"></script>
+  <script src="../vendor/qrcode.min.js?v=19"></script>
+  <script src="../summitted-core.js?v=19"></script>
+  <script src="./egitim.js?v=19"></script>
 </body>
 </html>

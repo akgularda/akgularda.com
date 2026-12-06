@@ -200,7 +200,7 @@
       code: 'MEKÂN 01 · ANA FUAR',
       scenarioTag: 'Fuar & Fuaye · Kapalı Alan',
       title: 'E Blok Spor Salonu · Ana Kariyer Fuarı ve Stantlar',
-      location: 'TED Üniversitesi E Blok Spor Salonu (Gerçek Kampüs Fotoğrafı)',
+      location: 'TED Üniversitesi E Blok Spor Salonu',
       summary: 'TEDÜ E Blok Spor Salonu\'nun mevcut kapalı alanında kurulan 50–60 kurumsal stant; Mart hava koşullarından etkilenmeyen, ısıtmalı ve geniş koridorlu ana fuar düzeni.',
       specs: ['Mevcut TEDÜ Spor Salonu', '50–60 Kurumsal Stant', '%100 Kapalı Mart Düzeni']
     },
@@ -210,7 +210,7 @@
       code: 'MEKÂN 02 · FUAYE ALANI',
       scenarioTag: 'Fuar & Fuaye · Kapalı Alan',
       title: 'K Blok Fuaye Alanı · Stantlar, Görüşme Masaları ve Yayın Köşesi',
-      location: 'TED Üniversitesi K Blok Fuaye Galerisi (Gerçek Kampüs Fotoğrafı)',
+      location: 'TED Üniversitesi K Blok Fuaye Galerisi',
       summary: 'Dışarıda çalışma odası veya açık çadır yerine TEDÜ\'nün gün ışığı alan mevcut Fuaye Alanı\'nda kurumsal stantlar, bire bir görüşme masaları, oturma/çalışma alanları ve RadioTEDU yayın köşesi.',
       specs: ['Mevcut K Blok Fuaye', 'Bire Bir Görüşme & Çalışma', 'RadioTEDU Yayın Köşesi']
     },
@@ -220,7 +220,7 @@
       code: 'MEKÂN 03 · YUVARLAK MASALAR',
       scenarioTag: 'Salonlar & Mülakat · Kapalı Alan',
       title: 'Çok Amaçlı Salon · 2 Günlük Yuvarlak Masa Buluşmaları',
-      location: 'TED Üniversitesi Çok Amaçlı Salon (Gerçek Kampüs Fotoğrafı)',
+      location: 'TED Üniversitesi Çok Amaçlı Salon',
       summary: '24–25 Mart boyunca şirket yöneticileri, mezunlar ve öğrenciler aynı yuvarlak masalarda buluşur; her masada dört kenardan hızlı QR giriş yapılır.',
       specs: ['Mevcut Çok Amaçlı Salon', '2 Gün Kesintisiz Tahsis', 'Masa Başı Hızlı QR Giriş']
     },
@@ -230,7 +230,7 @@
       code: 'MEKÂN 04 · ANA SAHNE',
       scenarioTag: 'Salonlar & Mülakat · Kapalı Alan',
       title: 'Ahmet Ersan Konferans Salonu · Paneller ve Söyleşiler',
-      location: 'TED Üniversitesi Ahmet Ersan Konferans Salonu (Gerçek Kampüs Fotoğrafı)',
+      location: 'TED Üniversitesi Ahmet Ersan Konferans Salonu',
       summary: 'Açılış konuşmaları, üst düzey liderlik panelleri ve sektör söyleşileri TEDÜ\'nün mevcut ana konferans salonunda canlı soru-cevap desteğiyle gerçekleşir.',
       specs: ['Ahmet Ersan Konferans Salonu', 'Liderlik Panelleri', 'Canlı Soru-Cevap Akışı']
     },
@@ -240,7 +240,7 @@
       code: 'MEKÂN 05 · BİRE BİR MÜLAKAT',
       scenarioTag: 'Salonlar & Mülakat · Kapalı Alan',
       title: 'Kapalı Mülakat ve CV Kliniği Odaları',
-      location: 'TED Üniversitesi K & A/B Blok Kapalı Odaları (Gerçek Kampüs Fotoğrafı)',
+      location: 'TED Üniversitesi K & A/B Blok Kapalı Odaları',
       summary: 'Mart ayında dışarıda çalışma/görüşme odası kurmak yerine kampüsün mevcut sessiz kapalı odalarında 15 dakikalık bire bir İK mülakatları ve CV kliniği yapılır.',
       specs: ['Mevcut Kapalı Odalar', '15 Dk Bire Bir Mülakat', '10 Dk CV & Portfolyo Kliniği']
     },
@@ -250,7 +250,7 @@
       code: 'MEKÂN 06 · SEKTÖR MASALARI',
       scenarioTag: 'Salonlar & Mülakat · Kapalı Alan',
       title: 'Çok Amaçlı Salon · Geniş Katılımlı Sektör Oturumları',
-      location: 'TED Üniversitesi Çok Amaçlı Salon (Gerçek Kampüs Fotoğrafı)',
+      location: 'TED Üniversitesi Çok Amaçlı Salon',
       summary: 'Öğleden sonra oturumlarında sektör bazlı masa eşleşmeleri, şirket sunumları ve ERU × EFS ortak oturum bağlantıları mevcut salon altyapısında yürütülür.',
       specs: ['Sektörel Masa Eşleşmesi', 'ERU × EFS Ortak Akışı', 'Mevcut Kampüs Altyapısı']
     }

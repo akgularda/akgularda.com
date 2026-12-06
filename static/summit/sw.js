@@ -1,4 +1,4 @@
-const CACHE_NAME = 'summitted-2027-v18';
+const CACHE_NAME = 'summitted-2027-v19';
 const CORE_ASSETS = [
   './',
   './index.html',

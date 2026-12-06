@@ -246,7 +246,6 @@ function initCampus3D(renderer) {
     crispSign(codeLabel, 0, 4.65, 0.45, 6.2, 0.74, g, '#0B1330', '#E41513');
     const back = crispSign(codeLabel, 0, 4.65, -0.45, 6.2, 0.74, g, '#0B1330', '#E41513');
     back.rotation.y = Math.PI;
-    cleanTent(0, -3.1, 3.2, m.tedRed, zoneKey, 0);
     g.position.set(x, 0, z);
     g.rotation.y = rotY;
     groups[zoneKey].add(g);
@@ -312,47 +311,15 @@ function initCampus3D(renderer) {
   }
   cyl(4.0, 4.0, 0.18, 6.2, 1.1, 2, m.oak, groups.plaza, 28);
 
-  // Senaryo A Dynamic Group: İncesu Çim Alan Şeffaf Fuar Çadırı & Ziya Gökalp Sosyalleşme Kioskları
-  const scenarioAGroup = new THREE.Group();
-  scenarioAGroup.userData.zone = 'promenade';
-  scene.add(scenarioAGroup);
-  // Transparent glass + aluminum frame exhibition tent over İncesu green lawn (50–60 stant ölçeği)
-  box(22.4, 0.18, 15.2, 1, 1.12, 2, m.pavingLight, scenarioAGroup);
-  box(22.6, 0.22, 15.4, 1, 4.45, 2, m.archWhite, scenarioAGroup);
-  box(22.7, 0.16, 0.28, 1, 4.62, -5.65, m.tedRed, scenarioAGroup);
-  box(22.7, 0.16, 0.28, 1, 4.62, 9.65, m.tedNavy, scenarioAGroup);
-  box(22.2, 3.2, 0.08, 1, 2.75, -5.5, m.glassSkylight, scenarioAGroup);
-  box(22.2, 3.2, 0.08, 1, 2.75, 9.5, m.glassSkylight, scenarioAGroup);
-  box(0.08, 3.2, 15.0, -10.1, 2.75, 2, m.glassSkylight, scenarioAGroup);
-  box(0.08, 3.2, 15.0, 12.1, 2.75, 2, m.glassSkylight, scenarioAGroup);
-  // 6 Color-Coded Sectoral Interior Booth Rows inside İncesu Tent
-  const sectoralHex = ['#0284C7', '#1E3A8A', '#EA580C', '#0D9488', '#7C3AED', '#E41513'];
-  sectoralHex.forEach((hex, idx) => {
-    const col = idx % 3;
-    const row = Math.floor(idx / 3);
-    const sx = -5.8 + col * 6.8;
-    const sz = row === 0 ? -1.4 : 5.4;
-    box(5.0, 1.7, 2.6, sx, 2.0, sz, mat(hex, 0.12, 0.48), scenarioAGroup);
-  });
-  // Ziya Gökalp Girişi Yeme-İçme & Sosyalleşme Kioskları (Senaryo A)
-  for (const kz of [-16, -9, -2]) {
-    box(2.4, 2.2, 3.4, -35.8, 1.35, kz, m.tedNavy, scenarioAGroup);
-    box(2.5, 0.18, 3.5, -35.8, 2.52, kz, m.oak, scenarioAGroup);
-  }
+  // Subtle indoor-zone roof accent trim (E Blok Mavi Zon, K Blok Kırmızı Zon, D Blok Çok Amaçlı)
+  const indoorHighlightGroup = new THREE.Group();
+  scene.add(indoorHighlightGroup);
+  box(8.8, 0.3, 24.4, -51, 8.65, -6.5, m.tedBlue, indoorHighlightGroup);
+  box(9.0, 0.3, 36.4, 30, 8.85, 0, m.tedRed, indoorHighlightGroup);
+  box(7.4, 0.3, 34.4, -91, 10.25, 1, m.tedRed, indoorHighlightGroup);
 
-  // Senaryo B Dynamic Group: Hava Muhalefeti Kapalı Alan Vurgu Çerçeveleri (Spor Salonu + DB Koridor)
-  const scenarioBGroup = new THREE.Group();
-  scenarioBGroup.visible = false;
-  scene.add(scenarioBGroup);
-  box(10.2, 0.34, 25.8, -51, 8.72, -6.5, m.tedRed, scenarioBGroup);
-  box(8.8, 0.34, 35.8, -91, 10.32, 1, m.skyAccent, scenarioBGroup);
-  box(51.4, 0.3, 8.4, 1, 11.32, 21.5, m.tedRed, scenarioBGroup);
-
-  // Alt Geçit Dijital Deneyim Tüneli LED Portal & Canlı Yayın / YouTube Cebi (Her iki senaryoda aktif)
-  box(11.4, 0.24, 1.8, -39, 0.42, 8, m.ledBlue, groups.matchmaking);
-  box(5.4, 2.8, 3.4, -67, 1.65, -10.5, m.darkFrame, groups.communities);
-  box(5.5, 0.2, 3.5, -67, 3.12, -10.5, m.tedRed, groups.communities);
-  box(2.4, 2.4, 2.4, -62.5, 1.45, -10.5, m.oak, groups.communities);
+  // Subtle pedestrian underpass direction line connecting İncesu & Aksu
+  box(11.4, 0.12, 1.4, -39, 0.32, 8, m.ledBlue, groups.plaza);
 
   // Yeni Kısım Square Travertine Tree Planters with Cantilevered Oak Benches
   benchPlanter(-64, -4.5);
@@ -360,52 +327,7 @@ function initCampus3D(renderer) {
   benchPlanter(-69, 3.8);
 
   // =========================================================================
-  // 2. TEDU360 HERO LANDMARK 1: FUAYE · MEETING POINT (MP-01..24)
-  // Open-skylight glass atrium right at Gate 1 & Orta Bahçe north edge
-  // =========================================================================
-  const fX = -11.5;
-  const fZ = -17.5;
-  const fW = 24;
-  const fD = 10.6;
-  // Dark marble border + honey-oak central inlay aisle
-  box(fW, 0.2, fD, fX, 0.32, fZ, m.darkMarble, groups.matchmaking);
-  box(fW - 5.2, 0.24, 4.0, fX, 0.34, fZ, m.oak, groups.matchmaking);
-  // 4 Glossy black architectural pillars with crisp TEDÜ blue vertical LED strips
-  for (const px of [fX - 7.4, fX - 2.4, fX + 2.4, fX + 7.4]) {
-    for (const pz of [fZ - 3.5, fZ + 3.5]) {
-      box(0.7, 4.5, 0.7, px, 2.65, pz, m.darkFrame, groups.matchmaking);
-      box(0.11, 4.3, 0.11, px, 2.65, pz + (pz < fZ ? 0.36 : -0.36), m.ledBlue, groups.matchmaking);
-    }
-  }
-  // Open perimeter skylight beam + razor-thin TED Red edge trim (zero solid roof!)
-  const bT = 1.1;
-  box(fW + 0.3, 0.36, bT, fX, 5.0, fZ - fD / 2 + bT / 2, m.darkFrame, groups.matchmaking);
-  box(fW + 0.3, 0.36, bT, fX, 5.0, fZ + fD / 2 - bT / 2, m.darkFrame, groups.matchmaking);
-  box(bT, 0.36, fD, fX - fW / 2 + bT / 2, 5.0, fZ, m.darkFrame, groups.matchmaking);
-  box(bT, 0.36, fD, fX + fW / 2 - bT / 2, 5.0, fZ, m.darkFrame, groups.matchmaking);
-  box(fW + 0.4, 0.14, 0.28, fX, 5.24, fZ - fD / 2 + 0.08, m.tedRed, groups.matchmaking);
-  box(fW + 0.4, 0.14, 0.28, fX, 5.24, fZ + fD / 2 - 0.08, m.tedRed, groups.matchmaking);
-  box(0.28, 0.14, fD + 0.4, fX - fW / 2 + 0.08, 5.24, fZ, m.tedRed, groups.matchmaking);
-  box(0.28, 0.14, fD + 0.4, fX + fW / 2 - 0.08, 5.24, fZ, m.tedRed, groups.matchmaking);
-  // Transparent glass walls & overhead skylight
-  box(fW, 4.4, 0.08, fX, 2.65, fZ + fD / 2, m.glassSkylight, groups.glassLayer);
-  box(fW, 4.4, 0.08, fX, 2.65, fZ - fD / 2, m.glassSkylight, groups.glassLayer);
-  box(fW - bT * 2, 0.06, fD - bT * 2, fX, 5.02, fZ, m.glassSkylight, groups.glassLayer);
-  // Chrome gimbal ring centerpiece
-  mesh(new THREE.TorusGeometry(1.1, 0.075, 10, 28), m.silver, fX, 3.1, fZ, groups.matchmaking);
-  // 16 Crisp Meeting Point Tables visible through the skylight
-  for (let r = 0; r < 2; r++) {
-    for (let c = 0; c < 8; c++) {
-      const mx = fX - 9.2 + c * 2.62;
-      const mz = fZ + (r === 0 ? -2.25 : 2.25);
-      box(0.92, 0.08, 0.92, mx, 1.08, mz, m.tedNavy, groups.matchmaking);
-      box(0.1, 0.72, 0.1, mx, 0.68, mz, m.silver, groups.matchmaking);
-      box(0.32, 0.24, 0.06, mx, 1.25, mz, c >= 6 ? m.tedBlue : m.tedRed, groups.matchmaking);
-    }
-  }
-
-  // =========================================================================
-  // 3. TEDU360 HERO LANDMARK 2: STEPPED ÇİM AMFİ (7 TRAVERTINE & GRASS TIERS)
+  // 2. STEPPED ÇİM AMFİ (REAL TEDÜ CAMPUS ARCHITECTURE — NO OUTDOOR TENTS)
   // =========================================================================
   const amfiX = -70;
   const amfiZ = 10.5;
@@ -479,41 +401,11 @@ function initCampus3D(renderer) {
   box(0.08, 2.1, 8.2, -78.65, 1.6, -8.5, m.glassRibbon, groups.plaza);
 
   // =========================================================================
-  // 5. DISCIPLINED ZIRVE PAVILIONS, GATES & COMMUNITY TENTS
+  // 5. MINIMALIST CAMPUS ENTRANCE ARCHWAYS (NO OUTDOOR TENTS OR BOOTHS IN MARCH)
   // =========================================================================
-  cleanGate(-32.2, 8, 'GATE 1 · ANA GİRİŞ', 'gate-1', Math.PI / 2);
-  cleanGate(-45.8, 8, 'GATE 2 · YENİ KISIM', 'gate-2', -Math.PI / 2);
-  cleanGate(20, -22, 'GATE 3 · VIP', 'gate-3', 0);
-
-  // İncesu Bulvarı Corporate Pavilions (4 neat clean units)
-  cleanPavilion(5.5, -17.5, 4.2, 3.0, m.tedNavy, 'promenade');
-  cleanPavilion(11.2, -17.5, 4.2, 3.0, m.tedBlue, 'promenade');
-  cleanPavilion(16.9, -17.5, 4.2, 3.0, m.tedNavy, 'promenade');
-  cleanPavilion(22.6, -17.5, 4.2, 3.0, m.tedRed, 'promenade');
-
-  // Red Zone Stands along K Blok Foyer
-  cleanPavilion(21.5, -6.5, 3.2, 4.6, m.tedRed, 'red');
-  cleanPavilion(21.5, 0, 3.2, 4.6, m.tedRed, 'red');
-  cleanPavilion(21.5, 6.5, 3.2, 4.6, m.tedRed, 'red');
-
-  // Ahmet Ersan Main Stage outdoor canopy (SE K Blok)
-  box(6.0, 0.55, 10.5, 20.5, 0.55, 14.0, m.tedNavy, groups.plenary);
-  box(6.2, 0.24, 10.8, 20.5, 5.6, 14.0, m.tedNavy, groups.plenary);
-  box(6.3, 0.12, 10.9, 20.5, 5.78, 14.0, m.tedRed, groups.plenary);
-
-  // Blue Zone Stands & İstasyon TEDÜ Innovation Pavilions (E Blok terrace)
-  cleanPavilion(-60.5, -12.8, 4.6, 3.2, m.tedBlue, 'blue');
-  cleanPavilion(-66.5, -12.8, 4.6, 3.2, m.tedBlue, 'blue');
-  cleanTent(-58.0, 2.2, 3.4, m.skyAccent, 'innovation');
-  cleanTent(-58.0, 6.8, 3.4, m.tedNavy, 'innovation');
-
-  // Student Communities Village (6 clean uniform pagoda tents framing Çim Amfi)
-  for (const [tx, tz, isRed] of [
-    [-82.5, 11.0, false], [-82.5, 15.6, true], [-82.5, 20.2, false],
-    [-57.5, 12.2, false], [-57.5, 16.8, false], [-57.5, 21.4, false]
-  ]) {
-    cleanTent(tx, tz, 3.1, isRed ? m.tedRed : m.tedBlue, 'communities');
-  }
+  cleanGate(-32.2, 8, '1. KAPI · ZİYA GÖKALP', 'gate-1', Math.PI / 2);
+  cleanGate(-45.8, 8, '2. KAPI · KOLEJ METROSU', 'gate-2', -Math.PI / 2);
+  cleanGate(20, -22, 'PROTOKOL GİRİŞİ · K BLOK', 'gate-3', 0);
 
   // Perimeter minimalist architectural trees (calm framing, zero visual clutter)
   for (const [tx, tz] of [
@@ -558,25 +450,26 @@ function initCampus3D(renderer) {
   // 6. SMART COLLISION-FREE LOD HOTSPOTS (PRIMARY AT OVERVIEW, ALL ON ZOOM)
   // =========================================================================
   const locations = {
-    matchmaking: { target: [-11.5, 2, -17.5], pin: [-11.5, 7.6, -17.5], color: '#E41513', label: 'Fuaye · Meeting Point', badge: 'MP-01..24', category: 'matchmaking', camera: 'matchmaking', primary: true },
-    red: { target: [23, 2, 0], pin: [26, 10.6, 0], color: '#E41513', label: 'Red Zone · K Blok', badge: '6 Şirket', category: 'company', camera: 'incesu', primary: true },
-    blue: { target: [-54, 2, -7], pin: [-53, 10.6, -7], color: '#292E6F', label: 'Blue Zone · E Blok', badge: '6 Şirket', category: 'company', camera: 'aksu', primary: true },
-    communities: { target: [-70, 3, 14], pin: [-70, 8.2, 14], color: '#D92D20', label: 'Çim Amfi · Topluluklar', badge: '8 Çadır', category: 'community', camera: 'aksu', primary: true },
-    'gate-1': { target: [-32.2, 2, 8], pin: [-32.2, 7.2, 8], color: '#E41513', label: 'Gate 1 · Ana Giriş', badge: 'Akreditasyon', category: 'gates', camera: 'gates', primary: true },
-    tech: { target: [-90, 2, 1], pin: [-90, 12.0, 1], color: '#1D4ED8', label: 'D Blok · Tech Amfi', badge: 'Sahne', category: 'stage', camera: 'aksu', primary: true },
+    matchmaking: { target: [30, 3, -9], pin: [30, 10.4, -9], color: '#E41513', label: 'K Blok Fuaye · Görüşme & Yayın', badge: 'Kırmızı Zon', category: 'matchmaking', tier: 'red', camera: 'incesu', primary: true },
+    red: { target: [30, 3, 7], pin: [30, 10.6, 7], color: '#E41513', label: 'Kırmızı Zon · Kurumsal Fuaye', badge: 'Eğitimli Adaylar', category: 'company', tier: 'red', camera: 'incesu', primary: true },
+    blue: { target: [-51, 3, -6.5], pin: [-51, 10.6, -6.5], color: '#292E6F', label: 'Mavi Zon · E Blok Spor Salonu', badge: 'Ana Fuar', category: 'company', tier: 'blue', camera: 'aksu', primary: true },
+    tech: { target: [-91, 3, 1], pin: [-91, 12.0, 1], color: '#E41513', label: 'Çok Amaçlı Salon & D Blok', badge: 'Yuvarlak Masalar', category: 'stage', tier: 'red', camera: 'aksu', primary: true },
+    'gate-1': { target: [-32.2, 2, 8], pin: [-32.2, 7.2, 8], color: '#1E3A8A', label: '1. Kapı · Ziya Gökalp', badge: 'Ana Giriş', category: 'gates', tier: 'blue', camera: 'gates', primary: true },
+    plenary: { target: [20, 3, 19], pin: [20, 12.2, 19], color: '#1E293B', label: 'Ahmet Ersan Salonu', badge: 'Ana Sahne', category: 'stage', tier: 'blue', camera: 'incesu', primary: true },
 
-    'gate-2': { target: [-45.8, 2, 8], pin: [-45.8, 7.2, 8], color: '#292E6F', label: 'Gate 2 · Yeni Kısım', badge: 'Metro', category: 'gates', camera: 'gates', primary: false },
-    'gate-3': { target: [20, 2, -22], pin: [20, 7.0, -22], color: '#0B1330', label: 'Gate 3 · VIP', badge: 'Protokol', category: 'gates', camera: 'incesu', primary: false },
-    promenade: { target: [14, 2, -17.5], pin: [14, 5.6, -17.5], color: '#B91C1C', label: 'Kurumsal Çadırlar', badge: '4 Pavilyon', category: 'company', camera: 'incesu', primary: false },
-    innovation: { target: [-58, 2, 4.5], pin: [-58, 5.8, 4.5], color: '#0284C7', label: 'İstasyon TEDÜ', badge: '5 Dk Pitch', category: 'innovation', camera: 'aksu', primary: false },
-    plenary: { target: [20.5, 2, 14], pin: [20.5, 8.0, 14], color: '#0B1330', label: 'Ahmet Ersan Salonu', badge: 'Ana Sahne', category: 'stage', camera: 'incesu', primary: false },
-    'teacher-plus': { target: [0, 2, 21.5], pin: [0, 12.6, 21.5], color: '#292E6F', label: 'Teacher+ · A/B Blok', badge: 'Forum', category: 'stage', camera: 'incesu', primary: false },
-    plaza: { target: [1, 1.5, 2], pin: [1, 4.4, 2], color: '#475569', label: 'Orta Bahçe', badge: 'Sosyal Avlu', category: 'lounge', camera: 'incesu', primary: false }
+    'gate-2': { target: [-45.8, 2, 8], pin: [-45.8, 7.2, 8], color: '#292E6F', label: '2. Kapı · Kolej Metrosu', badge: 'Hızlı Giriş', category: 'gates', tier: 'blue', camera: 'gates', primary: false },
+    'gate-3': { target: [20, 2, -22], pin: [20, 7.0, -22], color: '#7F1D1D', label: 'Protokol Girişi', badge: 'K Blok Doğu', category: 'gates', tier: 'red', camera: 'incesu', primary: false },
+    promenade: { target: [30, 3, 0], pin: [30, 10.2, 0], color: '#B91C1C', label: 'Kapalı Mülakat Odaları', badge: 'Kırmızı Zon', category: 'company', tier: 'red', camera: 'incesu', primary: false },
+    communities: { target: [-70, 3, 12], pin: [-70, 8.2, 12], color: '#0D9488', label: 'DB Koridor · Topluluklar', badge: 'Mavi Zon', category: 'community', tier: 'blue', camera: 'aksu', primary: false },
+    innovation: { target: [-85, 3, -10], pin: [-85, 10.4, -10], color: '#0284C7', label: 'İstasyon TEDÜ · D Blok', badge: 'Mavi Zon', category: 'innovation', tier: 'blue', camera: 'aksu', primary: false },
+    'teacher-plus': { target: [0, 3, 21.5], pin: [0, 12.6, 21.5], color: '#292E6F', label: 'A/B Blok · ERU × EFS', badge: 'Mavi Zon', category: 'stage', tier: 'blue', camera: 'incesu', primary: false },
+    plaza: { target: [-39, 1.5, 8], pin: [-39, 4.4, 8], color: '#475569', label: 'Alt Geçit & Orta Bahçe', badge: 'Kapalı Geçiş', category: 'lounge', tier: 'blue', camera: 'gates', primary: false }
   };
 
   const pinsHost = document.getElementById('world-hotspots');
-  let activeKey = 'matchmaking';
+  let activeKey = 'blue';
   let activeFilter = 'all';
+  let activeTier = 'all';
   let activeCameraName = 'campus';
 
   for (const [key, loc] of Object.entries(locations)) {
@@ -600,12 +493,12 @@ function initCampus3D(renderer) {
     new THREE.MeshBasicMaterial({ color: '#E41513', side: THREE.DoubleSide })
   );
   ring.rotation.x = -Math.PI / 2;
-  ring.position.set(-11.5, 0.45, -17.5);
+  ring.position.set(-51, 0.45, -6.5);
   scene.add(ring);
 
   const views = {
     campus: { position: [-84, 88, -104], target: [-32, 0, 0] },
-    matchmaking: { position: [-18, 26, -44], target: [-11.5, 1.6, -17.5] },
+    matchmaking: { position: [8, 34, -46], target: [28, 2, -6] },
     incesu: { position: [-18, 54, -68], target: [6, 0, 0] },
     aksu: { position: [-108, 56, -54], target: [-68, 0, 2] },
     gates: { position: [-39, 36, -34], target: [-39, 1, 8] },
@@ -661,15 +554,14 @@ function initCampus3D(renderer) {
     }
   });
 
-  document.addEventListener('summitted-scenario-changed', (ev) => {
-    const sc = ev.detail?.scenario || 'scenarioA';
-    const isB = sc === 'scenarioB';
-    scenarioAGroup.visible = !isB;
-    scenarioBGroup.visible = isB;
-    if (isB) {
+  document.addEventListener('summitted-tier-changed', (ev) => {
+    activeTier = ev.detail?.tier || 'all';
+    if (activeTier === 'red') {
+      selectItem('matchmaking', true);
+    } else if (activeTier === 'blue') {
       selectItem('blue', true);
     } else {
-      selectItem('promenade', true);
+      setView('campus');
     }
   });
 
@@ -757,15 +649,16 @@ function initCampus3D(renderer) {
     for (const [key, loc] of entries) {
       if (!loc.element) continue;
       const matchesFilter = activeFilter === 'all' || loc.category === activeFilter;
-      const matchesLOD = key === activeKey || activeFilter !== 'all' || !isOverview || loc.primary;
-      const matchesCompact = !compact || key === activeKey || activeFilter !== 'all' || loc.primary;
+      const matchesTier = activeTier === 'all' || loc.tier === activeTier;
+      const matchesLOD = key === activeKey || activeFilter !== 'all' || activeTier !== 'all' || !isOverview || loc.primary;
+      const matchesCompact = !compact || key === activeKey || activeFilter !== 'all' || activeTier !== 'all' || loc.primary;
 
       projected.copy(loc.vector).project(camera);
       const x = (projected.x * 0.5 + 0.5) * host.clientWidth;
       const y = (-projected.y * 0.5 + 0.5) * host.clientHeight;
       const inBounds = projected.z < 1 && x > 24 && x < host.clientWidth - 24 && y > 54 && y < host.clientHeight - 54;
 
-      if (!(matchesFilter && matchesLOD && matchesCompact && inBounds)) {
+      if (!(matchesFilter && matchesTier && matchesLOD && matchesCompact && inBounds)) {
         loc.element.hidden = true;
         continue;
       }
