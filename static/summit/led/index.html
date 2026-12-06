@@ -127,7 +127,7 @@
       <img src="../assets/submitted-logo-ted-white.svg?v=5" alt="SummitTED 2027" style="height:44px; width:auto;">
       <div>
         <div style="font-family:'Barlow Condensed',sans-serif; font-size:13px; letter-spacing:1.6px; color:#FF807E; font-weight:700;">ALT GEÇİT DİJİTAL DENEYİM TÜNELİ · CANLI BİLGİ EKRANI</div>
-        <strong style="font-family:'Outfit',sans-serif; font-size:20px;" id="led-scenario-badge">İNCESU ÇİM ALAN ÇADIRI VE AKSU YERLEŞKESİ AÇIK</strong>
+        <strong style="font-family:'Outfit',sans-serif; font-size:20px;" id="led-scenario-badge">E BLOK SPOR SALONU &amp; K BLOK FUAYE AÇIK</strong>
       </div>
     </div>
     <div style="display:flex; align-items:center; gap:8px;">
@@ -171,8 +171,8 @@
             <span style="font-size:13px; color:#DCE5F8;">Masa 01–04 · Oturduğunuz masadaki QR ile beklemeden giriş yapabilirsiniz</span>
           </div>
           <div style="padding:14px; background:rgba(255,255,255,0.05); border-left:4px solid #0284C7;">
-            <strong style="display:block; font-size:17px;">RadioTEDU &amp; YouTube Cebi Canlı Yayında</strong>
-            <span style="font-size:13px; color:#DCE5F8;">Alt Geçit Cebi &amp; Çim Alan Önü · Soru Göndermek İçin Uygulamayı Aç</span>
+            <strong style="display:block; font-size:17px;">RadioTEDU &amp; YouTube Söyleşi Köşesi Canlı Yayında</strong>
+            <span style="font-size:13px; color:#DCE5F8;">K Blok Fuaye Alanı İçi · Soru Göndermek İçin Uygulamayı Aç</span>
           </div>
         </div>
       </div>
@@ -191,7 +191,7 @@
     <span>SUMMITTED 2027 · TED ÜNİVERSİTESİ</span>
   </footer>
 
-  <script src="../summitted-core.js?v=16"></script>
+  <script src="../summitted-core.js?v=17"></script>
   <script>
     (function () {
       const Core = window.SummitTEDCore;
@@ -203,8 +203,8 @@
           const ops = Core.loadOpsState();
           const sc = document.getElementById('led-scenario-badge');
           if (sc) sc.textContent = ops.scenario === 'scenarioB'
-            ? 'FUAR VE STANT ALANI · E BLOK SPOR SALONU & DB KORİDOR'
-            : 'İNCESU ÇİM ALAN ÇADIRI VE AKSU YERLEŞKESİ AÇIK';
+            ? 'KAPALI SALONLAR + ORTA BAHÇE KARŞILAMA AKSI AÇIK'
+            : 'E BLOK SPOR SALONU & K BLOK FUAYE AÇIK (MART DÜZENİ)';
           const an = document.getElementById('led-announce-txt');
           if (an && ops.announcement) an.textContent = ops.announcement;
         }

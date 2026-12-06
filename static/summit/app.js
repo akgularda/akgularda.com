@@ -147,9 +147,9 @@
     if (!host || !Array.isArray(Core.CONCEPT_RENDERS)) return;
     const items = Core.CONCEPT_RENDERS.map((item, idx) => Object.assign({ _idx: idx }, item)).filter((item) => {
       if (currentConceptFilter === 'all') return true;
-      if (currentConceptFilter === 'scenarioA') return item.scenarioTag.includes('Senaryo A') && !item.scenarioTag.includes('& B');
-      if (currentConceptFilter === 'scenarioB') return item.scenarioTag.includes('Senaryo B');
-      return item.scenarioTag.includes('& B');
+      if (currentConceptFilter === 'foyer_fair') return item.scenarioTag.includes('Fuar & Fuaye');
+      if (currentConceptFilter === 'halls') return item.scenarioTag.includes('Salonlar & Mülakat');
+      return true;
     });
     host.innerHTML = items.map((c) => `
       <article class="concept-card">
@@ -208,8 +208,8 @@
         </div>
         <div>
           <div class="sectoral-loc-strip">
-            <div><strong>Açık Alan:</strong> ${z.locationA}</div>
-            <div><strong>Kapalı Alan (Yağışlı Hava):</strong> ${z.locationB}</div>
+            <div><strong>Mart Ana Düzeni:</strong> ${z.locationA}</div>
+            <div><strong>Ilık Hava Ek Alanı:</strong> ${z.locationB}</div>
           </div>
           <div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:10px;">
             ${z.highlights.map((h) => `<span style="font-size:11px; font-weight:700; padding:3px 8px; background:#EFF3FB; color:#191F4F;">${h}</span>`).join('')}
@@ -1317,9 +1317,9 @@
       cd_secs: 'SANİYE',
       video_title: 'WanTED Kariyer Günleri Filmini İzle',
       video_sub: 'TEDÜ Yuvarlak Masa, mülakatlar & kariyer fuarı atmosferi',
-      concepts_kicker: 'KAMPÜS DENEYİM GÖRSELLERİ',
-      concepts_title: 'Zirve Alanları ve Kampüs Tasarımları',
-      concepts_lead: 'İncesu Çim Alan Fuar Çadırı, Alt Geçit Dijital Deneyim Tüneli, Canlı Yayın & YouTube Stüdyosu, Ziya Gökalp Sosyalleşme Alanı, E Blok Spor Salonu ve Çok Amaçlı Salon Yuvarlak Masaları.',
+      concepts_kicker: 'GERÇEK TED ÜNİVERSİTESİ MEKÂNLARI',
+      concepts_title: 'Zirve Mekânları: Mevcut Kapalı Kampüs Alanlarımız',
+      concepts_lead: '24–25 Mart Ankara iklimine uygun olarak yeni yapılar eklemeden TED Üniversitesi\'nin mevcut kapalı alanlarını kullanıyoruz: E Blok Spor Salonu, K Blok Fuaye Alanı, Çok Amaçlı Salon, Ahmet Ersan Konferans Salonu ve kapalı mülakat odaları.',
       zones_kicker: 'RENK KODLU TEMATİK ALANLAR',
       zones_title: '6 Sektörel Deneyim Alanı',
       cert_home_kicker: 'GENÇ LİDERLER HAZIRLIK PROGRAMI',
@@ -1358,9 +1358,9 @@
       cd_secs: 'SECS',
       video_title: 'Watch WanTED Career Days Film',
       video_sub: 'TEDU Roundtables, 1:1 interviews & career fair highlights',
-      concepts_kicker: 'CAMPUS EXPERIENCE PREVIEWS',
-      concepts_title: 'Summit Venues & Campus Designs',
-      concepts_lead: 'İncesu Lawn Exhibition Tent, Digital Underpass Tunnel, Live Broadcast & YouTube Studio, Ziya Gökalp Social Promenade, E-Block Sports Hall, and 2-Day Roundtable Hall.',
+      concepts_kicker: 'REAL TED UNIVERSITY CAMPUS VENUES',
+      concepts_title: 'Summit Venues: Existing Indoor Campus Spaces',
+      concepts_lead: 'Designed realistically for late-March Ankara weather using TED University\'s existing indoor spaces: E-Block Sports Hall, K-Block Foyer, Multipurpose Hall, Ahmet Ersan Auditorium, and quiet indoor interview rooms.',
       zones_kicker: 'COLOR-CODED EXPERIENCE ZONES',
       zones_title: '6 Sectoral Experience Zones',
       cert_home_kicker: 'YOUNG LEADERS PREPARATION PROGRAM',

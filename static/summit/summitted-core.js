@@ -26,45 +26,44 @@
   const LAYOUT_SCENARIOS = {
     scenarioA: {
       id: 'scenarioA',
-      code: 'SENARYO A',
-      title: 'Açık Alan Ağırlıklı Kurgu (İncesu Çim Alan & Aksu)',
-      shortLabel: 'Senaryo A · Açık Alan',
-      weatherNote: 'Bahar / Açık Hava Ana Planı',
-      summary: 'İncesu Çim Alanın tamamını kapsayan şeffaf cepheli fuar çadır sistemi merkezdedir. Aksu açık alanları, Ziya Gökalp yeme-içme/sosyalleşme bulvarı ve Çim Amfi topluluk köyü ile 50–60 stantlık kesintisiz kampüs sirkülasyonu kurgulanır.',
+      code: 'MART ANA DÜZENİ',
+      title: 'Kapalı Alan Ana Kurgusu (E Blok Spor Salonu, Fuaye & Çok Amaçlı Salon)',
+      shortLabel: 'Kapalı Alan Ana Düzeni',
+      weatherNote: '24–25 Mart Ankara İklimine Uygun',
+      summary: 'Mart ayının Ankara hava koşullarına uygun olarak tüm stantlar, bire bir görüşme masaları, canlı yayın köşesi, CV kliniği ve çalışma alanları TEDÜ\'nün mevcut kapalı mekânlarında (E Blok Spor Salonu, K Blok Fuaye, DB Koridor, Çok Amaçlı Salon ve Ahmet Ersan Salonu) kurgulanır.',
       primaryHubs: [
-        'İncesu Çim Alan Fuar Çadırı (6 Sektörel Deneyim Alanı)',
-        'Ziya Gökalp Girişi Yeme-İçme & Sosyalleşme Festival Alanı',
-        'Alt Geçit Dijital Deneyim Tüneli (LED Duvar + Ayna Folyo)',
-        'Canlı Yayın Sahnesi & YouTube Çekim Cebi (Alt Geçit Cebi / Çim Alan Önü)',
-        'Çok Amaçlı Salon · 2 Gün Boyunca Yuvarlak Masa Buluşmaları'
+        'E Blok Spor Salonu · Ana Fuar ve Kurumsal Stant Alanı',
+        'K Blok Fuaye Alanı · Bire Bir Görüşme Masaları, Canlı Yayın Köşesi & İkram',
+        'Çok Amaçlı Salon · 2 Gün Boyunca Yuvarlak Masa Buluşmaları',
+        'Ahmet Ersan Konferans Salonu & D Blok Amfisi · Ana Sahneler',
+        'K & A/B Blok Kapalı Odaları · 15 Dk Bire Bir Mülakat & CV Kliniği'
       ],
-      capacityBadge: '50–60 Stant · 6 m² + 10–12 m² Özel Pavilyon',
-      activeHighlight: 'İncesu Çim Alan Çadırı & Ziya Gökalp Açık Aksı Aktif'
+      capacityBadge: '50–60 Stant · %100 Mevcut Kapalı Kampüs Mekânları',
+      activeHighlight: 'E Blok Spor Salonu, K Blok Fuaye & Çok Amaçlı Salon Aktif'
     },
     scenarioB: {
       id: 'scenarioB',
-      code: 'SENARYO B',
-      title: 'Hava Muhalefeti / Kapalı Alan Kurgusu (Spor Salonu & DB Koridor)',
-      shortLabel: 'Senaryo B · Kapalı Alan',
-      weatherNote: 'Yağış / Rüzgâr Tam Yedekli Plan',
-      summary: 'Olumsuz hava koşullarında açık alan stantları kesintisiz biçimde E Blok Spor Salonu ana sergi alanına, DB Koridor hattına ve K Blok Fuaye kapalı hacimlerine aktarılır; Çok Amaçlı Salon 2 gün boyunca Yuvarlak Masa buluşmalarına tahsisli kalır.',
+      code: 'GÜNEŞLİ HAVA EK AKIŞI',
+      title: 'Ilık Bahar Havası Ek Bahçe Karşılama ve Yürüyüş Aksı',
+      shortLabel: 'Ilık Hava · Ek Bahçe Akışı',
+      weatherNote: 'Güneşli Hava Opsiyonel Ek Alan',
+      summary: 'Ana fuar, görüşme masaları, çalışma alanları ve canlı yayın yine kapalı salonlarda kalır; hava ılık ve güneşliyse mevcut Orta Bahçe ve Ziya Gökalp yürüyüş aksında yalnızca açık hava karşılama ve yönlendirme noktaları destekleyici olarak açılır.',
       primaryHubs: [
-        'E Blok Spor Salonu Deneyim ve Sergi Alanı (Ana Kapalı Fuar Omurgası)',
-        'DB Koridor & A/B Blok Revaklı Kapalı Stant Hattı',
-        'Alt Geçit Dijital Deneyim Tüneli (İki Yerleşke Arası Kapalı Geçiş)',
-        'K Blok Fuaye Kırmızı Zon & Meeting Point (MP-01..24)',
-        'Çok Amaçlı Salon · 2 Gün Boyunca Yuvarlak Masa Buluşmaları'
+        'E Blok Spor Salonu & K Blok Fuaye · Ana Fuar ve Görüşme Masaları (Sabit)',
+        'Çok Amaçlı Salon · 2 Gün Boyunca Yuvarlak Masa Buluşmaları (Sabit)',
+        'Ziya Gökalp & Orta Bahçe · Açık Hava Karşılama ve Yönlendirme Noktaları',
+        'İncesu ↔ Aksu Alt Geçidi · Canlı Bilgi Ekranları ile İki Yerleşke Geçişi'
       ],
-      capacityBadge: '50–60 Stant · %100 Kapalı Alan Yedekli',
-      activeHighlight: 'E Blok Spor Salonu & DB Koridor Kapalı Fuar Planı Aktif'
+      capacityBadge: '50–60 Stant · Kapalı Ana Kurgu + Bahçe Karşılama',
+      activeHighlight: 'Kapalı Salonlar + Orta Bahçe Karşılama Aksı Aktif'
     },
     standSpecs: [
-      { label: 'Toplam Stant Kapasite Hedefi', value: '50–60 Adet Stant', detail: 'İncesu Çim Alan Çadırı (Senaryo A) veya Spor Salonu + DB Koridor (Senaryo B) ölçeğinde dengeli yerleşim.' },
-      { label: 'Standart Kurumsal Stant', value: '6 m² (3m × 2m)', detail: '46–56 adet modüler alüminyum karkas, sektörel renk kodlu alınlık, banko ve dijital QR lead terminali.' },
-      { label: 'Özel Tasarım Ana Pavilyon', value: '10–12 m² (3–4 Adet)', detail: 'Ana giriş akslarında çift cepheli, LED ekran entegreli üst düzey kurumsal marka deneyim alanları.' },
-      { label: 'Sirkülasyon & Yangın Güvenliği', value: 'Min. 3.0 m Ana Koridor', detail: 'Çift yönlü engelsiz erişim rampaları, kesintisiz acil çıkış aksları ve kapı yoğunluk dengelemesi.' },
-      { label: 'Elektrik, AV & Aydınlatma', value: '1 kW / Stant + Yayın Hattı', detail: 'Her stantta korumalı priz grubu, Alt Geçit LED duvar senkronizasyonu ve Canlı Yayın / YouTube akustik enerji hattı.' },
-      { label: 'Çok Amaçlı Salon Tahsisi', value: '2 Gün · Yuvarlak Masa', detail: '24–25 Mart boyunca her iki senaryoda da C-level ve Genç Liderler yuvarlak masa oturumlarına özel sabit tahsis.' }
+      { label: 'Toplam Stant Kapasitesi', value: '50–60 Adet Stant', detail: 'E Blok Spor Salonu ana sergi alanı, K Blok Fuaye ve DB Koridor kapalı hattında mevcut mimariye uygun yerleşim.' },
+      { label: 'Standart Kurumsal Stant', value: '6 m² (3m × 2m)', detail: '46–56 adet modüler stant, sektörel yönlendirme panosu, masa-sandalye ve dijital QR aday kayıt ekranı.' },
+      { label: 'Özel Tasarım Ana Pavilyon', value: '10–12 m² (3–4 Adet)', detail: 'E Blok Spor Salonu ve K Blok Fuaye girişlerinde geniş cepheli kurumsal deneyim alanları.' },
+      { label: 'Bire Bir Görüşme & Çalışma Alanları', value: 'Fuaye & Kapalı Odalar', detail: 'Mart hava koşullarına uygun şekilde K Blok Fuaye galerisinde görüşme masaları, A/B ve K Blok odalarında sessiz mülakat/çalışma alanları.' },
+      { label: 'Canlı Yayın & RadioTEDU Köşesi', value: 'K Blok Fuaye İçi', detail: 'Dışarıda değil, doğrudan Fuaye alanı içinde akustik arka planlı canlı röportaj ve YouTube söyleşi noktası.' },
+      { label: 'Çok Amaçlı Salon Tahsisi', value: '2 Gün · Yuvarlak Masa', detail: '24–25 Mart boyunca şirket yöneticileri ve genç liderler için yuvarlak masa buluşmalarına tam tahsis.' }
     ]
   };
 
@@ -74,9 +73,9 @@
       code: '01 · TECH',
       name: 'Tech & Innovation Hub',
       color: '#0284C7',
-      locationA: 'İncesu Çadır Kuzey + D Blok',
-      locationB: 'E Blok Spor Salonu · Kuzey Aksı',
-      atmosphere: 'Dijital, yenilikçi, interaktif ekran ve ürün deneyimi odaklı teknoloji alanı.',
+      locationA: 'E Blok Spor Salonu · Kuzey Aksı & D Blok',
+      locationB: 'E Blok Spor Salonu · Kuzey Aksı & D Blok',
+      atmosphere: 'Yazılım, yapay zeka, bulut teknolojileri ve ürün deneyimi odaklı teknoloji alanı.',
       highlights: ['Yapay Zeka & Bulut Yazılım', 'İnteraktif Ürün Deneyimi', 'İstasyon TEDÜ Girişimleri']
     },
     {
@@ -84,7 +83,7 @@
       code: '02 · INDUSTRY',
       name: 'Industry & Engineering Zone',
       color: '#1E3A8A',
-      locationA: 'E Blok Spor Salonu & Aksu Aksı',
+      locationA: 'E Blok Spor Salonu · Merkez Alan',
       locationB: 'E Blok Spor Salonu · Merkez Alan',
       atmosphere: 'Savunma, havacılık, robotik ve ileri mühendislik üretim deneyimi.',
       highlights: ['Savunma & Havacılık AR-GE', 'Sistem & Gömülü Mühendislik', 'Endüstriyel Prototip Sergisi']
@@ -94,19 +93,19 @@
       code: '03 · BRAND',
       name: 'Brand & Retail World',
       color: '#EA580C',
-      locationA: 'Ziya Gökalp Aksı & İncesu Çadır Doğu',
-      locationB: 'DB Koridor & Fuaye Aktivasyon',
-      atmosphere: 'Renkli, hareketli, ürün deneyimleme ve marka aktivasyonu odaklı alan.',
-      highlights: ['FMCG & Perakende Liderleri', 'Marka Aktivasyon İstasyonları', 'Yaratıcı Pazarlama & Ürün']
+      locationA: 'DB Koridor & K Blok Fuaye Girişi',
+      locationB: 'DB Koridor & Fuaye + Orta Bahçe Karşılama',
+      atmosphere: 'Ürün deneyimleme, pazarlama ve marka etkileşimi odaklı kapalı galeri alanı.',
+      highlights: ['FMCG & Perakende Liderleri', 'Marka Aktivasyon Noktaları', 'Yaratıcı Pazarlama & Ürün']
     },
     {
       id: 'sec-mobility',
       code: '04 · MOBILITY',
       name: 'Mobility & Logistics',
       color: '#0D9488',
-      locationA: 'İncesu Çim Alan Çadır Güney',
+      locationA: 'E Blok Spor Salonu · Doğu Kanat',
       locationB: 'E Blok Spor Salonu · Doğu Kanat',
-      atmosphere: 'Küresel ağlar, ulaşım, mobilite ve tedarik zinciri odaklı dinamik yerleşim.',
+      atmosphere: 'Küresel ağlar, ulaşım, mobilite ve tedarik zinciri odaklı stant bölümü.',
       highlights: ['Akıllı Mobilite & Ulaşım', 'Küresel Tedarik Zinciri', 'Operasyon & Veri Optimizasyonu']
     },
     {
@@ -114,146 +113,146 @@
       code: '05 · GLOBAL',
       name: 'Education & Global Careers',
       color: '#7C3AED',
-      locationA: 'A / B Blok Revak & Çim Amfi',
-      locationB: 'A / B Blok Kapalı Galeri',
-      atmosphere: 'Uluslararası eğitim, yüksek lisans, gelişim ve keşif odaklı danışmanlık.',
-      highlights: ['Teacher+ & Akademik Kariyer', 'Global Staj & Değişim Programları', 'CV & Portfolyo Kliniği']
+      locationA: 'A / B Blok Kapalı Galeri & Mülakat Odaları',
+      locationB: 'A / B Blok Kapalı Galeri & Revak Altı',
+      atmosphere: 'Uluslararası eğitim, yüksek lisans, CV kliniği ve kariyer danışmanlığı odaları.',
+      highlights: ['Teacher+ & Akademik Kariyer', 'Global Staj & Değişim Programları', 'Kapalı Oda CV & Portfolyo Kliniği']
     },
     {
       id: 'sec-business',
       code: '06 · FINANCE',
       name: 'Business & Finance District',
       color: '#E41513',
-      locationA: 'K Blok Kırmızı Zon Fuaye',
-      locationB: 'K Blok Kırmızı Zon & Çok Amaçlı Salon',
-      atmosphere: 'Kurumsal, prestijli, liderlik ve Kırmızı Zon odaklı üst düzey iletişim alanı.',
+      locationA: 'K Blok Fuaye (Kırmızı Zon) & Çok Amaçlı Salon',
+      locationB: 'K Blok Fuaye (Kırmızı Zon) & Çok Amaçlı Salon',
+      atmosphere: 'Bankacılık, finans, danışmanlık ve üst düzey liderlik görüşmeleri için kapalı Fuaye alanı.',
       highlights: ['Bankacılık, Denetim & Holding', 'ERU × EFS Ortak Oturum Sinerjisi', '1:1 Mülakat & Yuvarlak Masa']
     }
   ];
 
   const SPECIAL_FOCUS_AREAS = [
     {
-      id: 'focus-tunnel',
+      id: 'focus-sportshall',
       code: 'ODAK 01',
-      title: 'Alt Geçit Dijital Deneyim Tüneli',
-      location: 'İncesu ↔ Aksu Bağlantı Alt Geçidi',
-      scenario: 'Senaryo A & B',
-      accent: '#0284C7',
-      desc: 'Sağ ve sol duvarlarda tam boy LED ekran entegrasyonu, tavan ve zeminde ayna folyo uygulaması ile iki yerleşke arasındaki geçişi etkileyici bir dijital marka koridoruna dönüştürür.',
-      specs: ['Sağ/Sol Tam Boy LED Duvar', 'Tavan & Zemin Ayna Folyo', 'Yüksek Sponsor Görünürlüğü']
+      title: 'E Blok Spor Salonu · Ana Fuar ve Stant Alanı',
+      location: 'E Blok Spor Merkezi (Mevcut Kapalı Salon)',
+      scenario: '2 Gün Sabit · Kapalı Alan',
+      accent: '#1E3A8A',
+      desc: 'TEDÜ\'nün geniş açıklıklı mevcut Spor Salonu içinde koruyucu fuar zemini, 6 m² standart stant dizilimleri, özel pavilyonlar ve rahat yaya koridorlarıyla Mart havasından etkilenmeyen ana kariyer fuarı.',
+      specs: ['Koruyucu Fuar Zemini', '50–60 Stant Kapasitesi', 'Mart İklimine Tam Uygun']
+    },
+    {
+      id: 'focus-foyer',
+      code: 'ODAK 02',
+      title: 'K Blok Fuaye · Bire Bir Görüşme, Çalışma & İkram Alanı',
+      location: 'K Blok Fuaye Galerisi (Mevcut Kapalı Alan)',
+      scenario: '2 Gün Sabit · Kapalı Alan',
+      accent: '#E41513',
+      desc: 'Mart soğuğunda dışarıda değil, doğrudan sıcak ve gün ışığı alan Fuaye Alanı içinde bire bir görüşme masaları (Meeting Point), kurumsal stantlar, oturma/çalışma köşeleri ve ikram noktaları.',
+      specs: ['Fuaye İçi Görüşme Masaları', 'Oturma, Çalışma & İkram', 'Kırmızı Zon Kurumsal Stantlar']
     },
     {
       id: 'focus-broadcast',
-      code: 'ODAK 02',
-      title: 'Canlı Yayın Alanı ve YouTube Cebi',
-      location: 'Alt Geçit Cebi & Çim Alan Önü',
-      scenario: 'Senaryo A & B',
-      accent: '#E41513',
-      desc: 'Röportaj ve söyleşiler için açık camlı ana canlı yayın sahnesi ile hemen yanında kompakt YouTube çekim cebi. RadioTEDU ve zirve içerik ekibi için profesyonel akustik ve ışık kurgusu.',
-      specs: ['Ana Röportaj Yayın Sahnesi', 'Kompakt YouTube Çekim Cebi', 'Akustik & Stüdyo Aydınlatma']
-    },
-    {
-      id: 'focus-social',
       code: 'ODAK 03',
-      title: 'Açık Alan Yeme-İçme ve Sosyalleşme Alanı',
-      location: 'Ziya Gökalp Caddesi Ana Giriş Aksı',
-      scenario: 'Senaryo A (Açık Alan)',
+      title: 'RadioTEDU Canlı Yayın & Söyleşi Köşesi',
+      location: 'K Blok Fuaye Alanı İçi',
+      scenario: '2 Gün Sabit · Kapalı Alan',
       accent: '#EA580C',
-      desc: 'Kampüs girişinde festival ve panayır atmosferi oluşturan ahşap/lacivert yeme-içme kioskları, gölgelikli bistro ve oturma grupları ile gün boyu sponsor aktivasyon noktaları.',
-      specs: ['Yeme-İçme & Kahve Kioskları', 'Bistro & Lounge Oturma Grupları', 'Engelsiz Yangın Koridoru']
+      desc: 'Fuaye Alanı içinde ayrılmış akustik köşede RadioTEDU canlı yayın masası ve konuşmacı/şirket yöneticisi kısa YouTube röportaj noktası.',
+      specs: ['Fuaye İçi Yayın Köşesi', 'Konuşmacı Söyleşi Masası', 'Canlı Soru-Cevap Entegrasyonu']
     },
     {
-      id: 'focus-tent',
+      id: 'focus-interviews',
       code: 'ODAK 04',
-      title: 'İncesu Çim Alan Çadır Sistemi',
-      location: 'İncesu Orta Bahçe Yeşil Alanı',
-      scenario: 'Senaryo A (Ana Fuar)',
+      title: 'Kapalı Bire Bir Mülakat & CV Kliniği Odaları',
+      location: 'K Blok ve A / B Blok Mevcut Odaları',
+      scenario: '2 Gün Sabit · Kapalı Alan',
       accent: '#292E6F',
-      desc: 'Yeşil alanın tamamını kapsayan şeffaf cepheli modüler fuar çadırı; net giriş-çıkış aksları, 3 m ana sirkülasyon koridorları ve 50–60 stantlık net kapasite hesabıyla tasarlandı.',
-      specs: ['Şeffaf Cepheli Fuar Çadırı', '6 m² + 10–12 m² Stant Düzeni', '3.0 m Ana Sirkülasyon Aksı']
+      desc: 'Dışarıda kabin kurmak yerine kampüsün mevcut sessiz kapalı odalarında şirket İK ekipleriyle 15 dakikalık bire bir mülakatlar ve 10 dakikalık CV/portfolyo değerlendirmeleri.',
+      specs: ['Mevcut Sessiz Kapalı Odalar', '15 Dk Bire Bir İK Mülakatı', '10 Dk CV & Portfolyo Kliniği']
     },
     {
-      id: 'focus-sportshall',
+      id: 'focus-tunnel',
       code: 'ODAK 05',
-      title: 'Spor Salonu Deneyim ve Sergi Alanı',
-      location: 'E Blok Spor Merkezi Ana Salon',
-      scenario: 'Senaryo A (Mühendislik) & Senaryo B (Ana Fuar)',
-      accent: '#1E3A8A',
-      desc: 'Geniş açıklıklı kapalı hacimde koruyucu zemin halısı, 6 m² stant dizilimleri, 10–12 m² özel teknoloji pavilyonları ve tavan askılı sektörel yönlendirme pankartları.',
-      specs: ['Koruyucu Modüler Fuar Halısı', 'Geniş Ölçekli Sergi & Robotik', 'Hava Muhalefeti Tam Yedeği']
+      title: 'Alt Geçit Bağlantı Koridoru & Canlı Bilgi Ekranları',
+      location: 'İncesu ↔ Aksu Yaya Alt Geçidi',
+      scenario: '2 Gün Sabit · Kapalı Geçiş',
+      accent: '#0284C7',
+      desc: 'İncesu ve Aksu yerleşkelerini birbirine bağlayan mevcut kapalı alt geçitte yaklaşan oturumları, boş giriş kapısını ve salon yönlendirmelerini gösteren canlı dijital bilgi ekranları.',
+      specs: ['Mevcut Kapalı Yaya Geçişi', 'Canlı Oturum & Kapı Ekranları', 'Sponsor Yönlendirme Panoları']
     },
     {
       id: 'focus-wayfinding',
       code: 'ODAK 06',
-      title: 'Kampüs Geneli Yönlendirme & Görsel Kimlik',
-      location: 'Tüm Girişler, Avlular & Blok Aksları',
-      scenario: 'Senaryo A & B',
+      title: 'Çok Amaçlı Salon & Ahmet Ersan Ana Sahnesi',
+      location: 'Çok Amaçlı Salon & Ahmet Ersan Konferans Salonu',
+      scenario: '2 Gün Sabit · Kapalı Salonlar',
       accent: '#7C3AED',
-      desc: '6 sektörel deneyim alanına özel renk kodlu yönlendirme panoları, karşılama noktaları, dijital totemler, sponsorluk yüzeyleri ve kampüs fotoğraf çekim noktaları.',
-      specs: ['6 Renk Kodlu Yönlendirme', 'Dijital Totem & Karşılama', 'Fotoğraf & Sponsor Yüzeyleri']
+      desc: 'İki gün boyunca Çok Amaçlı Salon\'da yuvarlak masa buluşmaları, Ahmet Ersan Konferans Salonu\'nda açılış konuşmaları ve liderlik panelleri.',
+      specs: ['2 Gün Yuvarlak Masalar', 'Ahmet Ersan Ana Sahne', 'A/B Blok ERU × EFS Amfisi']
     }
   ];
 
   const CONCEPT_RENDERS = [
     {
       id: 'concept-01',
-      image: './assets/concepts/concept-01-incesu-tent.jpg',
-      code: 'ÇİZİM 01 · SENARYO A',
-      scenarioTag: 'Senaryo A · Açık Alan',
-      title: 'İncesu Çim Alan Fuar Çadırı & 6 Sektörel Zon',
-      location: 'İncesu Orta Bahçe (TEDU360 Referanslı)',
-      summary: 'İncesu yeşil alanının tamamını kapsayan şeffaf cam ve beyaz alüminyum fuar çadırı, TED kırmızısı ve lacivert giriş portalları, renk kodlu sektörel stantlar ve açık hava bistro aksı.',
-      specs: ['50–60 Stant Ölçeği', 'Şeffaf Cepheli Modüler Çadır', '3.0 m Yaya & Acil Sirkülasyon']
+      image: './assets/wanted/wanted-roundtable.jpg',
+      code: 'MEKÂN 01 · ANA FUAR',
+      scenarioTag: 'Fuar & Fuaye · Kapalı Alan',
+      title: 'E Blok Spor Salonu · Ana Kariyer Fuarı ve Stantlar',
+      location: 'TED Üniversitesi E Blok Spor Salonu (Gerçek Kampüs Fotoğrafı)',
+      summary: 'TEDÜ E Blok Spor Salonu\'nun mevcut kapalı alanında kurulan 50–60 kurumsal stant; Mart hava koşullarından etkilenmeyen, ısıtmalı ve geniş koridorlu ana fuar düzeni.',
+      specs: ['Mevcut TEDÜ Spor Salonu', '50–60 Kurumsal Stant', '%100 Kapalı Mart Düzeni']
     },
     {
       id: 'concept-02',
-      image: './assets/concepts/concept-02-underpass-tunnel.jpg',
-      code: 'ÇİZİM 02 · SENARYO A & B',
-      scenarioTag: 'Senaryo A & B · Bağlantı Aksı',
-      title: 'Alt Geçit Dijital Deneyim Tüneli',
-      location: 'İncesu ↔ Aksu Yaya Alt Geçidi',
-      summary: 'Sağ ve sol duvarlarda tam boy senkronize LED ekranlar, tavan ve zeminde ayna folyo optik yansıması ile iki yerleşke arasında yüksek etkili sponsorluk ve marka geçiş tüneli.',
-      specs: ['Tam Boy LED Duvarlar', 'Tavan & Zemin Ayna Folyo', 'Dinamik Sponsor Görünürlüğü']
+      image: './assets/wanted/wanted-foyer.jpg',
+      code: 'MEKÂN 02 · FUAYE ALANI',
+      scenarioTag: 'Fuar & Fuaye · Kapalı Alan',
+      title: 'K Blok Fuaye Alanı · Stantlar, Görüşme Masaları ve Yayın Köşesi',
+      location: 'TED Üniversitesi K Blok Fuaye Galerisi (Gerçek Kampüs Fotoğrafı)',
+      summary: 'Dışarıda çalışma odası veya açık çadır yerine TEDÜ\'nün gün ışığı alan mevcut Fuaye Alanı\'nda kurumsal stantlar, bire bir görüşme masaları, oturma/çalışma alanları ve RadioTEDU yayın köşesi.',
+      specs: ['Mevcut K Blok Fuaye', 'Bire Bir Görüşme & Çalışma', 'RadioTEDU Yayın Köşesi']
     },
     {
       id: 'concept-03',
-      image: './assets/concepts/concept-03-broadcast-youtube.jpg',
-      code: 'ÇİZİM 03 · MEDYA & YAYIN',
-      scenarioTag: 'Senaryo A & B · Canlı Yayın',
-      title: 'Canlı Yayın Sahnesi ve YouTube Çekim Cebi',
-      location: 'Yeni Kısım Avlu & Çim Alan Önü (TEDU360 Referanslı)',
-      summary: 'Çelik-cam konstrüksiyonlu, ahşap akustik arka planlı ana röportaj sahnesi ile yanında kompakt YouTube çekim cebi. RadioTEDU canlı bağlantıları ve konuşmacı söyleşileri için hazırlandı.',
-      specs: ['Ana Söyleşi Sahnesi', 'Kompakt YouTube Kabini', 'RadioTEDU Canlı Stüdyo']
+      image: './assets/wanted/wanted-panel.jpg',
+      code: 'MEKÂN 03 · YUVARLAK MASALAR',
+      scenarioTag: 'Salonlar & Mülakat · Kapalı Alan',
+      title: 'Çok Amaçlı Salon · 2 Günlük Yuvarlak Masa Buluşmaları',
+      location: 'TED Üniversitesi Çok Amaçlı Salon (Gerçek Kampüs Fotoğrafı)',
+      summary: '24–25 Mart boyunca şirket yöneticileri, mezunlar ve öğrenciler aynı yuvarlak masalarda buluşur; her masada dört kenardan hızlı QR giriş yapılır.',
+      specs: ['Mevcut Çok Amaçlı Salon', '2 Gün Kesintisiz Tahsis', 'Masa Başı Hızlı QR Giriş']
     },
     {
       id: 'concept-04',
-      image: './assets/concepts/concept-04-ziya-gokalp-social.jpg',
-      code: 'ÇİZİM 04 · SENARYO A',
-      scenarioTag: 'Senaryo A · Karşılama',
-      title: 'Ziya Gökalp Girişi Yeme-İçme ve Sosyalleşme Alanı',
-      location: 'Ziya Gökalp Cad. Giriş Aksı (TEDU360 Referanslı)',
-      summary: 'Kampüs girişinde festival atmosferi yaratan ahşap-lacivert kahve/gastronomi kioskları, gölgelikli lounge oturma alanları, yüksek bistro masaları ve renkli yönlendirme totemleri.',
-      specs: ['Yeme-İçme Kiosk Hattı', 'Gölgelikli Lounge & Bistrolar', 'Geniş Merkez Acil Koridoru']
+      image: './assets/wanted/wanted-talk.jpg',
+      code: 'MEKÂN 04 · ANA SAHNE',
+      scenarioTag: 'Salonlar & Mülakat · Kapalı Alan',
+      title: 'Ahmet Ersan Konferans Salonu · Paneller ve Söyleşiler',
+      location: 'TED Üniversitesi Ahmet Ersan Konferans Salonu (Gerçek Kampüs Fotoğrafı)',
+      summary: 'Açılış konuşmaları, üst düzey liderlik panelleri ve sektör söyleşileri TEDÜ\'nün mevcut ana konferans salonunda canlı soru-cevap desteğiyle gerçekleşir.',
+      specs: ['Ahmet Ersan Konferans Salonu', 'Liderlik Panelleri', 'Canlı Soru-Cevap Akışı']
     },
     {
       id: 'concept-05',
-      image: './assets/concepts/concept-05-sports-hall-scenario-b.jpg',
-      code: 'ÇİZİM 05 · SENARYO B',
-      scenarioTag: 'Senaryo B · Hava Muhalefeti',
-      title: 'E Blok Spor Salonu Deneyim ve Sergi Alanı',
-      location: 'E Blok Spor Merkezi (TEDU360 Referanslı)',
-      summary: 'Hava muhalefeti durumunda ana fuar omurgasına dönüşen E Blok Spor Salonu: koruyucu antrasit fuar halısı, 6 m² standart stant dizilimleri, 10–12 m² özel pavilyonlar ve sektörel tavan pankartları.',
-      specs: ['6 m² Standart + 12 m² Özel Stant', '6 Sektörel Tavan Pankartı', '%100 Kapalı Alan Yedekliliği']
+      image: './assets/wanted/wanted-interview.jpg',
+      code: 'MEKÂN 05 · BİRE BİR MÜLAKAT',
+      scenarioTag: 'Salonlar & Mülakat · Kapalı Alan',
+      title: 'Kapalı Mülakat ve CV Kliniği Odaları',
+      location: 'TED Üniversitesi K & A/B Blok Kapalı Odaları (Gerçek Kampüs Fotoğrafı)',
+      summary: 'Mart ayında dışarıda çalışma/görüşme odası kurmak yerine kampüsün mevcut sessiz kapalı odalarında 15 dakikalık bire bir İK mülakatları ve CV kliniği yapılır.',
+      specs: ['Mevcut Kapalı Odalar', '15 Dk Bire Bir Mülakat', '10 Dk CV & Portfolyo Kliniği']
     },
     {
       id: 'concept-06',
-      image: './assets/concepts/concept-06-roundtable-redzone.jpg',
-      code: 'ÇİZİM 06 · 2 GÜN TAHSİSLİ',
-      scenarioTag: 'Senaryo A & B · Kırmızı Zon',
-      title: 'Çok Amaçlı Salon Yuvarlak Masa & Kırmızı Zon Görüşme Alanı',
-      location: 'Çok Amaçlı Salon (TEDU360 Referanslı)',
-      summary: '24–25 Mart boyunca 2 gün kesintisiz tahsisli Yuvarlak Masa adaları (01–04), masaüstü mikrofon sistemi, akustik Kırmızı Zon ayırıcılar ve arka planda ses yalıtımlı 1:1 cam görüşme kabinleri.',
-      specs: ['4 Adet Yuvarlak Masa Adası', '2 Gün Kesintisiz Tahsis', 'Ses Yalıtımlı 1:1 Kabinler']
+      image: './assets/wanted/wanted-keynote.jpg',
+      code: 'MEKÂN 06 · SEKTÖR MASALARI',
+      scenarioTag: 'Salonlar & Mülakat · Kapalı Alan',
+      title: 'Çok Amaçlı Salon · Geniş Katılımlı Sektör Oturumları',
+      location: 'TED Üniversitesi Çok Amaçlı Salon (Gerçek Kampüs Fotoğrafı)',
+      summary: 'Öğleden sonra oturumlarında sektör bazlı masa eşleşmeleri, şirket sunumları ve ERU × EFS ortak oturum bağlantıları mevcut salon altyapısında yürütülür.',
+      specs: ['Sektörel Masa Eşleşmesi', 'ERU × EFS Ortak Akışı', 'Mevcut Kampüs Altyapısı']
     }
   ];
 
@@ -2630,8 +2629,8 @@
       name: 'ASELSAN',
       standCode: 'Stant 01 (12 m² Özel Alan)',
       sector: 'Industry & Engineering Zone',
-      locA: 'İncesu Çadır Kuzey A-01 (Açık Alan Düzeni)',
-      locB: 'E Blok Spor Salonu Ana-01 (Kapalı Alan Düzeni)',
+      locA: 'E Blok Spor Salonu Ana-01 (Mart Kapalı Alan Düzeni)',
+      locB: 'E Blok Spor Salonu Ana-01 + Orta Bahçe Yönlendirme',
       vipGuest: 'Dr. Burak Özdemir · Aviyonik Sistemler',
       schedule: [
         { time: '09:00–17:30', title: 'Kurumsal Stant 01 (12 m² Özel Alan)', detail: 'DYNAMIC_LOC', badge: '2 GÜN', tone: 'neutral' },
@@ -2675,8 +2674,8 @@
       name: 'EY Türkiye',
       standCode: 'Stant 07 (6 m² Standart Alan)',
       sector: 'Business & Finance District',
-      locA: 'İncesu Çadır Güney BF-04 (Açık Alan Düzeni)',
-      locB: 'K Blok Fuaye Kapalı-04 (Kapalı Alan Düzeni)',
+      locA: 'K Blok Fuaye Galeri BF-04 (Mart Kapalı Alan Düzeni)',
+      locB: 'K Blok Fuaye Galeri BF-04 + Orta Bahçe Yönlendirme',
       vipGuest: 'Mert Yılmazer · Strateji ve Kurumsal Finansman',
       schedule: [
         { time: '09:00–17:30', title: 'Kurumsal Stant 07 (6 m²)', detail: 'DYNAMIC_LOC', badge: '2 GÜN', tone: 'neutral' },
