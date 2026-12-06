@@ -129,19 +129,19 @@
         </div>
         <div class="admin-kpi">
           <strong>${ops.participants.length} <small style="font-size:13px; color:#93B4FF;">(${redCount} Kırmızı)</small></strong>
-          <span>Örneklem · 50k Ölçekli Veritabanı Hazır</span>
+          <span>Kayıtlı Katılımcı &amp; Yetki Listesi</span>
         </div>
         <div class="admin-kpi">
-          <strong>G1 %${ops.gateLoad['gate-1']} · G2 %${ops.gateLoad['gate-2']}</strong>
-          <span>Giriş Yoğunluğu · 2. Kapı (Kolej) Daha Sakin</span>
+          <strong>1. Kapı %${ops.gateLoad['gate-1']} · 2. Kapı %${ops.gateLoad['gate-2']}</strong>
+          <span>Giriş Yoğunluğu · Kolej Metrosu Daha Sakin</span>
         </div>
         <div class="admin-kpi">
-          <strong>${openTickets} Destek · ${openSos} SOS</strong>
-          <span>Açık Stant &amp; Saha Bildirimleri</span>
+          <strong>${openTickets} Destek · ${openSos} Bildirim</strong>
+          <span>Açık Stant &amp; Saha Talepleri</span>
         </div>
         <div class="admin-kpi is-green">
           <strong>Sistem: Aktif</strong>
-          <span>TEDÜ Sunucusu &amp; QR Doğrulama Normal (34 ms)</span>
+          <span>Kampüs Sunucusu &amp; QR Doğrulama Sorunsuz</span>
         </div>
       `;
     }

@@ -208,8 +208,8 @@
         </div>
         <div>
           <div class="sectoral-loc-strip">
-            <div><strong>Senaryo A:</strong> ${z.locationA}</div>
-            <div><strong>Senaryo B:</strong> ${z.locationB}</div>
+            <div><strong>Açık Alan:</strong> ${z.locationA}</div>
+            <div><strong>Kapalı Alan (Yağışlı Hava):</strong> ${z.locationB}</div>
           </div>
           <div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:10px;">
             ${z.highlights.map((h) => `<span style="font-size:11px; font-weight:700; padding:3px 8px; background:#EFF3FB; color:#191F4F;">${h}</span>`).join('')}
@@ -524,13 +524,13 @@
 
     const gate = Core.GATES.find((g) => g.id === selectedKey);
     if (gate) {
-      kickerEl.textContent = `AKREDİTASYON & KARŞILAMA ÇADIRI · ${gate.code}`;
+      kickerEl.textContent = `GİRİŞ VE KARŞILAMA NOKTASI · ${gate.code}`;
       titleEl.textContent = gate.name;
       bldgEl.textContent = gate.location;
       sumEl.textContent = gate.role;
       capVal.textContent = 'Dijital Yaka Kartı & Hızlı QR Geçiş';
       sublist.innerHTML = `
-        <li><span>Öğrenci &amp; Mezun Akreditasyonu</span><code>LACİVERT KART</code></li>
+        <li><span>Öğrenci &amp; Mezun Girişi</span><code>MAVİ KART</code></li>
         <li><span>Kurumsal İK &amp; Şirket Heyeti</span><code>KIRMIZI KART</code></li>
         <li><span>Startup, Yatırımcı &amp; Konuşmacı</span><code>KONUK KARTI</code></li>
       `;
@@ -1073,7 +1073,7 @@
                 <label for="qa-text-inp">Sorunuz</label>
                 <textarea id="qa-text-inp" rows="3" required placeholder="Konuşmacıya yöneltmek istediğiniz soru..."></textarea>
               </div>
-              <button type="submit" class="btn-kinetic-red" style="justify-content:center;">SORUYU CANLI AKIŞA GÖNDER &rarr;</button>
+              <button type="submit" class="btn-kinetic-red" style="justify-content:center;">Soruyu Gönder &rarr;</button>
             </form>
           </div>
         </div>
@@ -1207,11 +1207,11 @@
             <span class="eyebrow-tag" style="margin-bottom:4px;">SOSYAL MEDYA · TEK TIK PAYLAŞIM KARTI</span>
             <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:19px;">LinkedIn &amp; Instagram Kartı Oluştur</h3>
             <p style="margin:0 0 14px; font-size:13px; color:#B8C7E8; line-height:1.55;">
-              Kayıt olan veya Kırmızı Zon sertifikasını alan her katılımcı, kendi adıyla markalı <strong>1200×627 LinkedIn</strong> ve <strong>1080×1350 Instagram</strong> görselini Eğitim &amp; Sertifika stüdyosundan tek tıkla PNG indirir.
+              Kayıt olan veya Kırmızı Zon sertifikasını alan her katılımcı, kendi adına özel <strong>LinkedIn ve Instagram paylaşım görselini</strong> Eğitim &amp; Sertifika sayfasından tek tıkla indirebilir.
             </p>
             <div style="display:flex; gap:10px; flex-wrap:wrap;">
-              <a href="./egitim/#ornek-sertifika" class="btn-kinetic-red" style="padding:10px 16px; font-size:11.5px;">Paylaşım Kartı Stüdyosunu Aç &rarr;</a>
-              <a href="./kayit/" class="btn-kinetic-ghost" style="padding:10px 14px; font-size:11.5px;">Akreditasyon Kartımı Al</a>
+              <a href="./egitim/#ornek-sertifika" class="btn-kinetic-red" style="padding:10px 16px; font-size:11.5px;">Paylaşım Görseli Oluştur &rarr;</a>
+              <a href="./kayit/" class="btn-kinetic-ghost" style="padding:10px 14px; font-size:11.5px;">Giriş Kartımı Al</a>
             </div>
           </div>
         </div>
@@ -1243,8 +1243,8 @@
             </div>
           </div>
           <div class="hub-subcard" style="border-left:4px solid #E41513;">
-            <span class="eyebrow-tag" style="margin-bottom:4px;">SAHA YARDIM · ACİL SAĞLIK &amp; KAYIP EŞYA (SOS)</span>
-            <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:19px;">Admin &amp; Görevli Paneline Anlık Bildir</h3>
+            <span class="eyebrow-tag" style="margin-bottom:4px;">KAMPÜS İÇİ DESTEK · SAĞLIK &amp; KAYIP EŞYA</span>
+            <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:19px;">Saha Ekibine Anlık Bildir</h3>
             <form id="hub-sos-form" class="dark-form-grid" style="grid-template-columns:1fr;">
               <div class="dark-field">
                 <label for="sos-kind">Bildirim Türü</label>
@@ -1263,7 +1263,7 @@
                 <label for="sos-det">Kısa Açıklama</label>
                 <input type="text" id="sos-det" required placeholder="Örn: Siyah sırt çantası danışma önüne bırakıldı">
               </div>
-              <button type="submit" class="btn-kinetic-red" style="justify-content:center;">KOMUTA MERKEZİNE İLET &rarr;</button>
+              <button type="submit" class="btn-kinetic-red" style="justify-content:center;">Saha Ekibine İlet &rarr;</button>
             </form>
             <div id="sos-ok-msg" style="margin-top:10px; font-size:12.5px; color:#34D399; font-weight:700;"></div>
           </div>
@@ -1295,19 +1295,20 @@
   // 14. TR / EN Language Switcher
   const SITE_I18N = {
     tr: {
-      nav_concepts: 'Çizimler',
-      nav_zones: 'Sektörel Zonlar',
+      nav_concepts: 'Görseller',
+      nav_zones: 'Deneyim Alanları',
       nav_academy: 'Eğitim',
       nav_speakers: 'Program',
-      nav_map: '3D Plan',
+      nav_map: 'Kampüs Haritası',
+      nav_tools: 'Katılımcı Araçları',
       nav_sponsors: 'Sponsorluk',
-      nav_become_sponsor: 'Etkinlik Sponsoru Ol',
-      nav_reg: 'Kayıt & Akreditasyon →',
+      nav_become_sponsor: 'Sponsor Ol',
+      nav_reg: 'Ücretsiz Kayıt Ol →',
       hero_title: 'TED Üniversitesi<br><span class="hero-gradient-word">Kariyer ve İnovasyon Zirvesi</span>',
-      hero_sub: '<strong>24–25 Mart 2027</strong> tarihlerinde TED Üniversitesi İncesu ve Aksu yerleşkelerinde; <strong>50–60 kurumsal stant</strong>, 6 renk kodlu sektörel deneyim alanı, Çok Amaçlı Salon yuvarlak masaları ve Fuaye <strong>Meeting Point</strong> bire bir görüşmeleriyle buluşuyoruz.',
-      cta_reg: '<span>KAYIT & AKREDİTASYON</span><span aria-hidden="true">→</span>',
-      cta_edu: '<span>EĞİTİMLER & SERTİFİKA</span><span aria-hidden="true">→</span>',
-      cta_concepts: '<span>MİMARİ KONSEPT ÇİZİMLERİ</span><span aria-hidden="true">↓</span>',
+      hero_sub: '<strong>24–25 Mart 2027</strong> tarihlerinde TED Üniversitesi İncesu ve Aksu yerleşkelerinde; <strong>50\'den fazla öncü kurum</strong>, 6 sektörel deneyim alanı, Çok Amaçlı Salon yuvarlak masaları ve bire bir kariyer görüşmeleriyle buluşuyoruz.',
+      cta_reg: '<span>Ücretsiz Kayıt Ol</span><span aria-hidden="true">→</span>',
+      cta_edu: '<span>Kırmızı Zon Eğitimi</span><span aria-hidden="true">→</span>',
+      cta_concepts: '<span>2 Günlük Program</span><span aria-hidden="true">↓</span>',
       countdown_dates: '24–25 MART 2027 · ANKARA',
       countdown_label: 'GERİ SAYIM',
       cd_days: 'GÜN',
@@ -1316,38 +1317,39 @@
       cd_secs: 'SANİYE',
       video_title: 'WanTED Kariyer Günleri Filmini İzle',
       video_sub: 'TEDÜ Yuvarlak Masa, mülakatlar & kariyer fuarı atmosferi',
-      concepts_kicker: 'TEDU360 REFERANSLI MİMARİ VİZYON',
-      concepts_title: 'Kampüs Mimari Konsept Çizimleri (6 Bölge)',
-      concepts_lead: 'TED Üniversitesi’nin 360° kampüs açıları referans alınarak hazırlanan; Senaryo A (Açık Alan Çadırı), Alt Geçit Dijital Tüneli, Canlı Yayın & YouTube Cebi, Ziya Gökalp Sosyalleşme Aksı, Senaryo B (E Blok Spor Salonu) ve Çok Amaçlı Salon Yuvarlak Masa tasarımları.',
-      zones_kicker: 'RENK KODLU TEMATİK KONUMLANDIRMA',
+      concepts_kicker: 'KAMPÜS DENEYİM GÖRSELLERİ',
+      concepts_title: 'Zirve Alanları ve Kampüs Tasarımları',
+      concepts_lead: 'İncesu Çim Alan Fuar Çadırı, Alt Geçit Dijital Deneyim Tüneli, Canlı Yayın & YouTube Stüdyosu, Ziya Gökalp Sosyalleşme Alanı, E Blok Spor Salonu ve Çok Amaçlı Salon Yuvarlak Masaları.',
+      zones_kicker: 'RENK KODLU TEMATİK ALANLAR',
       zones_title: '6 Sektörel Deneyim Alanı',
-      cert_home_kicker: 'GENÇ LİDERLER AKADEMİSİ & ÖN ELEME',
-      cert_home_title: 'Eğitim Sayfası & Örnek Sertifika Stüdyosu',
-      cert_home_desc: 'Kırmızı Zon\'a katılmak isteyen adaylar 4 modüllük eğitim derslerini ve yeterlilik sorularını tamamlar, ardından yaptıkları proje veya staj çıktısını beyan eder. Onaylanan her aday yandaki gibi QR doğrulamalı dijital sertifikasını hemen alır.',
-      cert_home_cta: 'Eğitimleri Aç & Sertifikamı Oluştur →',
-      spk_kicker: '24–25 MART 2027 · ENTEGRE PROGRAM VE KONUŞMACILAR',
-      spk_title: '2 Günlük Zirve Ajandası & Konuşmacılar (.ics)',
-      pos_kicker: 'STAJ, MT VE GENÇ YETENEK HAVUZU',
+      cert_home_kicker: 'GENÇ LİDERLER HAZIRLIK PROGRAMI',
+      cert_home_title: 'Kırmızı Zon Eğitimi ve Dijital Sertifika',
+      cert_home_desc: 'Üst düzey yöneticilerle yuvarlak masalarda ve bire bir görüşmelerde yer almak isteyen katılımcılar 4 kısa okuma ve grafik dersini tamamlar, projelerini paylaşır ve Kırmızı Zon giriş sertifikasını anında alır.',
+      cert_home_cta: 'Eğitime Başla →',
+      spk_kicker: '24–25 MART 2027 · PROGRAM VE KONUŞMACILAR',
+      spk_title: '2 Günlük Zirve Programı ve Konuşmacılar',
+      pos_kicker: 'STAJ, YÖNETİCİ ADAYI VE GENÇ YETENEK',
       pos_title: 'Kurumların Açık Pozisyonları',
-      spon_kicker: 'KURUMSAL ORTAKLIK & MARKA KONUMLANDIRMA',
-      spon_title: 'Sponsorluk Hiyerarşisi & Katılım Katmanları',
+      spon_kicker: 'KURUMSAL ORTAKLIK & DESTEKÇİLER',
+      spon_title: 'Sponsorluk ve Kurumsal Katılım',
       faq_kicker: 'KATILIMCI & KURUM REHBERİ',
       faq_title: 'Sıkça Sorulan Sorular'
     },
     en: {
-      nav_concepts: 'Concept Renders',
-      nav_zones: '6 Sectoral Zones',
-      nav_academy: 'Training & Cert',
+      nav_concepts: 'Visuals',
+      nav_zones: 'Experience Zones',
+      nav_academy: 'Training',
       nav_speakers: 'Agenda',
-      nav_map: '3D Campus Plan',
+      nav_map: 'Campus Map',
+      nav_tools: 'Attendee Tools',
       nav_sponsors: 'Sponsors',
-      nav_become_sponsor: 'Become a Sponsor',
-      nav_reg: 'Register & Pass →',
+      nav_become_sponsor: 'Sponsor Us',
+      nav_reg: 'Register Free →',
       hero_title: 'TED University<br><span class="hero-gradient-word">Career &amp; Innovation Summit</span>',
-      hero_sub: 'On <strong>March 24–25, 2027</strong> across TED University İncesu &amp; Aksu campuses: <strong>50–60 booths</strong>, 6 color-coded sectoral experience zones, 2-day Multipurpose Hall roundtables, and Fuaye <strong>Meeting Point</strong> 1:1 sessions.',
-      cta_reg: '<span>REGISTRATION & ACCREDITATION</span><span aria-hidden="true">→</span>',
-      cta_edu: '<span>TRAINING & CERTIFICATE</span><span aria-hidden="true">→</span>',
-      cta_concepts: '<span>ARCHITECTURAL CONCEPTS</span><span aria-hidden="true">↓</span>',
+      hero_sub: 'On <strong>March 24–25, 2027</strong> across TED University İncesu &amp; Aksu campuses: <strong>50+ leading organizations</strong>, 6 sectoral experience zones, 2-day executive roundtables, and 1:1 career interviews.',
+      cta_reg: '<span>Register Free</span><span aria-hidden="true">→</span>',
+      cta_edu: '<span>Red Zone Training</span><span aria-hidden="true">→</span>',
+      cta_concepts: '<span>2-Day Agenda</span><span aria-hidden="true">↓</span>',
       countdown_dates: 'MARCH 24–25, 2027 · ANKARA',
       countdown_label: 'COUNTDOWN',
       cd_days: 'DAYS',
@@ -1356,22 +1358,22 @@
       cd_secs: 'SECS',
       video_title: 'Watch WanTED Career Days Film',
       video_sub: 'TEDU Roundtables, 1:1 interviews & career fair highlights',
-      concepts_kicker: 'TEDU360-GROUNDED ARCHITECTURAL VISION',
-      concepts_title: 'Campus Architectural Concept Drawings (6 Areas)',
-      concepts_lead: 'Grounded in real TEDU360 campus views: Scenario A Lawn Exhibition Tent, Digital Underpass Tunnel, Live Broadcast & YouTube Pod, Ziya Gökalp Social Promenade, Scenario B Sports Hall, and 2-Day Roundtable Hall.',
-      zones_kicker: 'COLOR-CODED THEMATIC ARCHITECTURE',
+      concepts_kicker: 'CAMPUS EXPERIENCE PREVIEWS',
+      concepts_title: 'Summit Venues & Campus Designs',
+      concepts_lead: 'İncesu Lawn Exhibition Tent, Digital Underpass Tunnel, Live Broadcast & YouTube Studio, Ziya Gökalp Social Promenade, E-Block Sports Hall, and 2-Day Roundtable Hall.',
+      zones_kicker: 'COLOR-CODED EXPERIENCE ZONES',
       zones_title: '6 Sectoral Experience Zones',
-      cert_home_kicker: 'YOUNG LEADERS ACADEMY · PRE-SCREENING',
-      cert_home_title: 'Training Portal & Sample Certificate Studio',
-      cert_home_desc: 'Candidates aiming for the Red Zone complete 4 preparatory modules and declare concrete project or internship impact. Verified Young Leaders instantly unlock the QR-authenticated Red Zone certificate.',
-      cert_home_cta: 'Open Training & Generate Certificate →',
-      spk_kicker: 'MARCH 24–25, 2027 · INTEGRATED AGENDA & SPEAKERS',
-      spk_title: '2-Day Summit Agenda & Speakers (.ics)',
-      pos_kicker: 'INTERNSHIPS, MT & GRADUATE TALENT',
+      cert_home_kicker: 'YOUNG LEADERS PREPARATION PROGRAM',
+      cert_home_title: 'Red Zone Training & Digital Certificate',
+      cert_home_desc: 'Attendees aiming for executive roundtables and 1:1 interviews complete 4 short reading and chart modules, share their projects, and immediately receive their Red Zone entry pass.',
+      cert_home_cta: 'Start Training →',
+      spk_kicker: 'MARCH 24–25, 2027 · AGENDA & SPEAKERS',
+      spk_title: '2-Day Summit Agenda & Speakers',
+      pos_kicker: 'INTERNSHIPS, MT & GRADUATE ROLES',
       pos_title: 'Open Roles from Participating Partners',
-      spon_kicker: 'CORPORATE PARTNERSHIPS & PAVILIONS',
-      spon_title: 'Sponsor Hierarchy & Participation Tiers',
-      faq_kicker: 'PARTICIPANT & PARTNER GUIDE',
+      spon_kicker: 'CORPORATE PARTNERSHIPS',
+      spon_title: 'Sponsorship & Corporate Participation',
+      faq_kicker: 'ATTENDEE & PARTNER GUIDE',
       faq_title: 'Frequently Asked Questions'
     }
   };

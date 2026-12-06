@@ -29,16 +29,22 @@
   <header class="site-topbar">
     <div class="container topbar-inner">
       <a href="../" class="brand-lockup">
-        <img src="../assets/submitted-logo-ted-white.svg?v=4" alt="SummitTED 2027" class="topbar-logo-img">
+        <img src="../assets/submitted-logo-ted-white.svg?v=5" alt="SummitTED 2027" class="topbar-logo-img">
       </a>
       <nav class="topbar-nav">
         <a href="../" class="topbar-link">&larr; Ana Site</a>
-        <a href="../admin/" class="topbar-link">Admin Paneli</a>
+        <a href="../admin/" class="topbar-link">Yönetim Paneli</a>
         <a href="../staff/" class="topbar-link">Görevli Paneli</a>
-        <a href="../led/" class="topbar-link">Alt Geçit LED</a>
+        <a href="../led/" class="topbar-link">Alt Geçit Ekranı</a>
       </nav>
-      <div class="topbar-actions">
-        <span style="font-size:12px; font-weight:800; padding:6px 10px; background:rgba(228,21,19,0.22); border:1px solid #E41513; color:#FFF;">GATE-3 VIP · ASELSAN</span>
+      <div class="topbar-actions" style="display:flex; align-items:center; gap:8px;">
+        <select id="corp-company-switcher" aria-label="Kurum Seçimi" style="padding:6px 10px; background:#0B1433; border:1px solid rgba(255,255,255,0.28); color:#FFF; font-size:12px; font-weight:700;">
+          <option value="aselsan">ASELSAN</option>
+          <option value="denizbank">DenizBank</option>
+          <option value="akfen">Akfen Holding</option>
+          <option value="ey">EY Türkiye</option>
+        </select>
+        <span id="corp-topbar-badge" style="font-size:12px; font-weight:800; padding:6px 10px; background:rgba(228,21,19,0.22); border:1px solid #E41513; color:#FFF;">Protokol Girişi · ASELSAN</span>
       </div>
     </div>
   </header>
@@ -47,13 +53,13 @@
     <div class="container" style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:16px;">
       <div>
         <span class="eyebrow-tag" style="margin-bottom:4px;">DAVETLİ ŞİRKET &amp; İK PANELİ · KURUMSAL ERİŞİM</span>
-        <h1 style="margin:0; font-family:var(--font-display); font-size:clamp(26px,3.4vw,38px);">ASELSAN · Kurumsal Zirve Komuta Ekranı</h1>
+        <h1 id="corp-hero-title" style="margin:0; font-family:var(--font-display); font-size:clamp(26px,3.4vw,38px);">ASELSAN · Kurumsal Zirve Paneli</h1>
         <p style="margin:8px 0 0; color:#C2CFE9; font-size:14px;" id="corp-stand-location-banner">
-          Stant ST-01 (12 m² Özel Pavilyon) · Industry &amp; Engineering Zone · 14 Günlük Devam Eden Eşleşme Aktif
+          Stant 01 (12 m² Özel Alan) · Industry &amp; Engineering Zone · Zirve Sonrası 14 Gün Eşleşme Aktif
         </p>
       </div>
       <div style="display:flex; gap:10px; flex-wrap:wrap;">
-        <button type="button" id="btn-corp-export-csv" class="btn-kinetic-red">KVKK Onaylı Aday Listesi (CSV) &darr;</button>
+        <button type="button" id="btn-corp-export-csv" class="btn-kinetic-red">Excel Aday Listesi İndir &darr;</button>
       </div>
     </div>
   </section>
@@ -65,43 +71,8 @@
           <!-- Schedule: Which Table, What Time? -->
           <section class="corp-card" style="border-top:4px solid #E41513;">
             <span class="eyebrow-tag" style="color:#E41513; margin-bottom:4px;">SAAT KAÇTA HANGİ MASADAYIM?</span>
-            <h2 style="margin:0 0 14px; font-family:var(--font-display); font-size:22px;">24–25 Mart 2027 · Kurumsal Masa &amp; Oturum Takvimi</h2>
-
-            <div class="corp-timeline-row">
-              <strong style="font-family:var(--font-display); font-size:17px;">09:00–17:30</strong>
-              <div>
-                <strong>Kurumsal Stant ST-01 (12 m² Özel Pavilyon)</strong>
-                <div style="font-size:12.5px; color:#4B5878;" id="corp-scenario-loc">Aktif Konum: İncesu Çadır Kuzey A-01 (Senaryo A)</div>
-              </div>
-              <span style="font-size:11px; font-weight:800; padding:4px 9px; background:#EFF3FB; color:#191F4F;">2 GÜN</span>
-            </div>
-
-            <div class="corp-timeline-row is-red">
-              <strong style="font-family:var(--font-display); font-size:17px; color:#E41513;">12:30–13:45</strong>
-              <div>
-                <strong>D Blok Tech Amfisi · Mühendislik Söyleşisi</strong>
-                <div style="font-size:12.5px; color:#4B5878;">Dr. Burak Özdemir · Aviyonik ve Kritik Sistemler</div>
-              </div>
-              <span style="font-size:11px; font-weight:800; padding:4px 9px; background:#E41513; color:#FFF;">ANA KONUŞMA</span>
-            </div>
-
-            <div class="corp-timeline-row is-red">
-              <strong style="font-family:var(--font-display); font-size:17px; color:#7C3AED;">14:00–15:30</strong>
-              <div>
-                <strong>Çok Amaçlı Salon · Yuvarlak Masa 02 (RT-02)</strong>
-                <div style="font-size:12.5px; color:#4B5878;">12 Kırmızı Zon Adayı · Masada QR Giriş Aktif (11/12 Katılımcı Hazır)</div>
-              </div>
-              <span style="font-size:11px; font-weight:800; padding:4px 9px; background:#7C3AED; color:#FFF;">MASA RT-02</span>
-            </div>
-
-            <div class="corp-timeline-row">
-              <strong style="font-family:var(--font-display); font-size:17px;">15:45–16:45</strong>
-              <div>
-                <strong>Fuaye Meeting Point · Masa MP-17 &amp; MP-18 (15 Dk 1:1 Mülakat)</strong>
-                <div style="font-size:12.5px; color:#4B5878;">Kırmızı Zon onaylı 4 aday ile önceden planlı teknik görüşme</div>
-              </div>
-              <span style="font-size:11px; font-weight:800; padding:4px 9px; background:#059669; color:#FFF;">MP-17..18</span>
-            </div>
+            <h2 style="margin:0 0 14px; font-family:var(--font-display); font-size:22px;">24–25 Mart 2027 · Kurumsal Masa ve Oturum Takvimi</h2>
+            <div id="corp-schedule-list"></div>
           </section>
 
           <!-- HR Lead Evaluation Table + Offline Queue -->
@@ -153,38 +124,38 @@
                 </select>
               </div>
               <textarea id="cl-note" class="corp-inp" rows="2" placeholder="Kısa teknik mülakat notu..."></textarea>
-              <button type="submit" class="btn-kinetic-red" style="justify-content:center;">ADAYI KURUM HAVUZUNA KAYDET +</button>
+              <button type="submit" class="btn-kinetic-red" style="justify-content:center;">Adayı Havuza Kaydet +</button>
             </form>
           </section>
 
-          <!-- 1-Click Stand Technical Support Ticket -->
+          <!-- 1-Click Stand Support Request -->
           <section class="corp-card" style="border-left:4px solid #E41513;">
-            <span class="eyebrow-tag" style="color:#E41513; margin-bottom:4px;">TEK TIK STANT TEKNİK DESTEK BİLETİ</span>
-            <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:19px;">En Yakın Görevliyi Çağır (ST-01)</h3>
-            <p style="margin:0 0 10px; font-size:12.5px; color:#4B5878;">Talep doğrudan bölgenizdeki Saha Görevli Paneline ve Admin Komuta Merkezine düşer.</p>
+            <span class="eyebrow-tag" style="color:#E41513; margin-bottom:4px;">HIZLI STANT DESTEĞİ</span>
+            <h3 id="corp-support-title" style="margin:0 0 8px; font-family:var(--font-display); font-size:19px;">En Yakın Görevliyi Çağır (Stant 01)</h3>
+            <p style="margin:0 0 10px; font-size:12.5px; color:#4B5878;">Talebiniz doğrudan bölgenizdeki saha görevlisine ve Zirve Yönetimine iletilir.</p>
             <form id="corp-ticket-form" style="display:flex; flex-direction:column; gap:8px;">
               <select id="ct-cat" class="corp-inp">
                 <option>Elektrik / Priz Desteği</option>
-                <option>Wi-Fi / Ethernet Bağlantısı</option>
-                <option>Ek Masa / Bistro Sandalye</option>
+                <option>Wi-Fi / İnternet Bağlantısı</option>
+                <option>Ek Masa / Sandalye</option>
                 <option>Su / İkram / Lojistik</option>
-                <option>Ses / Ekran AV Desteği</option>
+                <option>Ses / Ekran Desteği</option>
               </select>
-              <input type="text" id="ct-note" class="corp-inp" required placeholder="Kısa detay (Örn: Ekran için HDMI adaptör)...">
-              <button type="submit" class="btn-kinetic-red" style="justify-content:center;">DESTEK BİLETİ AÇ &rarr;</button>
+              <input type="text" id="ct-note" class="corp-inp" required placeholder="Kısa detay (Örn: Ekran için HDMI kablo)...">
+              <button type="submit" class="btn-kinetic-red" style="justify-content:center;">Destek Talebi Gönder &rarr;</button>
             </form>
             <div id="ct-msg" style="margin-top:8px; font-size:12.5px; font-weight:700; color:#059669;"></div>
           </section>
 
-          <!-- Gate-3 VIP Team QR Badge -->
+          <!-- Protocol Team QR Badge -->
           <section class="corp-card">
-            <span class="eyebrow-tag" style="color:#191F4F; margin-bottom:4px;">GATE-3 VIP PROTOKOL KARTI</span>
+            <span class="eyebrow-tag" style="color:#191F4F; margin-bottom:4px;">KURUM TEMSİLCİSİ PROTOKOL KARTI</span>
             <div style="display:flex; align-items:center; gap:14px;">
               <div id="corp-vip-qr" style="width:92px; height:92px; border:1px solid #191F4F; padding:4px; flex-shrink:0;"></div>
               <div style="font-size:12.5px; color:#334063;">
-                <strong style="display:block; font-size:14.5px; color:#0D152E;">Dr. Burak Özdemir</strong>
-                <div>ASELSAN · Aviyonik Lideri</div>
-                <div style="margin-top:4px; color:#E41513; font-weight:800;">GATE-3 VIP · KIRMIZI FUAYE</div>
+                <strong id="corp-vip-name" style="display:block; font-size:14.5px; color:#0D152E;">Dr. Burak Özdemir</strong>
+                <div id="corp-vip-org">ASELSAN · Aviyonik Sistemler</div>
+                <div style="margin-top:4px; color:#E41513; font-weight:800;">Protokol Girişi · Kırmızı Fuaye</div>
               </div>
             </div>
           </section>
@@ -193,8 +164,8 @@
     </div>
   </main>
 
-  <script src="../vendor/qrcode.min.js?v=13"></script>
-  <script src="../summitted-core.js?v=13"></script>
-  <script src="./kurumsal.js?v=13"></script>
+  <script src="../vendor/qrcode.min.js?v=16"></script>
+  <script src="../summitted-core.js?v=16"></script>
+  <script src="./kurumsal.js?v=16"></script>
 </body>
 </html>

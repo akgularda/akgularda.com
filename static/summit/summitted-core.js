@@ -2612,16 +2612,79 @@
   const ADMIN_SESSION_KEY = 'summitted_2027_admin_sess_v13';
 
   const ADMIN_ROSTER = [
-    { id: 'adm-01', name: 'Davut Can Aslan', email: 'dcan.aslan@tedu.edu.tr', role: 'SUPER_ADMIN', unit: 'Zirve Koordinatörlüğü', status: 'Aktif · 2FA' },
-    { id: 'adm-02', name: 'Aslı Bal', email: 'asli.bal@tedu.edu.tr', role: 'SUPER_ADMIN', unit: 'TEDÜ Kariyer Merkezi', status: 'Aktif · 2FA' },
-    { id: 'adm-03', name: 'Arda Akgül', email: 'arda.akgul@tedu.edu.tr', role: 'SUPER_ADMIN', unit: 'Platform & Sistem Mimarisi', status: 'Aktif · 2FA' },
-    { id: 'adm-04', name: 'Kariyer Merkezi Kurumsal Masası', email: 'kariyer.kurumsal@tedu.edu.tr', role: 'OPS_ADMIN', unit: '50–60 Stant & İK İlişkileri', status: 'Aktif' },
-    { id: 'adm-05', name: 'İstasyon TEDÜ Ekibi', email: 'istasyon@tedu.edu.tr', role: 'OPS_ADMIN', unit: 'Girişimcilik & 5 Dk Pitch', status: 'Aktif' },
-    { id: 'adm-06', name: 'ERU × EFS Ortak Divanı', email: 'eru.efs@tedu.edu.tr', role: 'OPS_ADMIN', unit: '11:00 Ortak Oturum & Yuvarlak Masa', status: 'Aktif' },
-    { id: 'adm-07', name: 'RadioTEDU Yayın Masası', email: 'yayin@radiotedu.edu.tr', role: 'OPS_ADMIN', unit: 'Canlı Yayın & YouTube Cebi', status: 'Aktif' },
-    { id: 'adm-08', name: 'TEDÜ Yapı İşleri & AV', email: 'teknik@tedu.edu.tr', role: 'OPS_ADMIN', unit: 'Senaryo A/B, Çadır & Elektrik', status: 'Aktif' },
-    { id: 'adm-09', name: 'TEDÜ Güvenlik & Sağlık', email: 'guvenlik@tedu.edu.tr', role: 'OPS_ADMIN', unit: 'Kapı Yük Dengeleme & SOS', status: 'Aktif' },
-    { id: 'adm-10', name: 'TEDÜ Bilgi İşlem Nöbet', email: 'bim.nobet@tedu.edu.tr', role: 'SUPER_ADMIN', unit: 'On-Premise Sunucu, Redis & DB', status: 'Aktif · 2FA' }
+    { id: 'adm-01', name: 'Davut Can Aslan', email: 'dcan.aslan@tedu.edu.tr', role: 'Koordinatör', unit: 'Zirve Koordinatörlüğü', status: 'Aktif · Çift Doğrulama' },
+    { id: 'adm-02', name: 'Aslı Bal', email: 'asli.bal@tedu.edu.tr', role: 'Koordinatör', unit: 'TEDÜ Kariyer Merkezi', status: 'Aktif · Çift Doğrulama' },
+    { id: 'adm-03', name: 'Arda Akgül', email: 'arda.akgul@tedu.edu.tr', role: 'Koordinatör', unit: 'Dijital Platform Yönetimi', status: 'Aktif · Çift Doğrulama' },
+    { id: 'adm-04', name: 'Kariyer Merkezi Kurumsal Masası', email: 'kariyer.kurumsal@tedu.edu.tr', role: 'Birim Sorumlusu', unit: 'Kurumsal Stant & İK İlişkileri', status: 'Aktif' },
+    { id: 'adm-05', name: 'İstasyon TEDÜ Ekibi', email: 'istasyon@tedu.edu.tr', role: 'Birim Sorumlusu', unit: 'Girişimcilik & Sunum Sahnesi', status: 'Aktif' },
+    { id: 'adm-06', name: 'ERU × EFS Ortak Divanı', email: 'eru.efs@tedu.edu.tr', role: 'Birim Sorumlusu', unit: 'Ortak Oturum & Yuvarlak Masalar', status: 'Aktif' },
+    { id: 'adm-07', name: 'RadioTEDU Yayın Masası', email: 'yayin@radiotedu.edu.tr', role: 'Birim Sorumlusu', unit: 'Canlı Yayın & Söyleşi Stüdyosu', status: 'Aktif' },
+    { id: 'adm-08', name: 'TEDÜ Yapı İşleri & Teknik', email: 'teknik@tedu.edu.tr', role: 'Birim Sorumlusu', unit: 'Alan Yerleşimi, Çadır & Elektrik', status: 'Aktif' },
+    { id: 'adm-09', name: 'TEDÜ Güvenlik & Sağlık', email: 'guvenlik@tedu.edu.tr', role: 'Birim Sorumlusu', unit: 'Giriş Yönlendirme & İlk Yardım', status: 'Aktif' },
+    { id: 'adm-10', name: 'TEDÜ Bilgi İşlem Destek', email: 'bim.nobet@tedu.edu.tr', role: 'Koordinatör', unit: 'Kampüs Sunucu & Ağ Yönetimi', status: 'Aktif · Çift Doğrulama' }
+  ];
+
+  const CORPORATE_PROFILES = [
+    {
+      id: 'aselsan',
+      name: 'ASELSAN',
+      standCode: 'Stant 01 (12 m² Özel Alan)',
+      sector: 'Industry & Engineering Zone',
+      locA: 'İncesu Çadır Kuzey A-01 (Açık Alan Düzeni)',
+      locB: 'E Blok Spor Salonu Ana-01 (Kapalı Alan Düzeni)',
+      vipGuest: 'Dr. Burak Özdemir · Aviyonik Sistemler',
+      schedule: [
+        { time: '09:00–17:30', title: 'Kurumsal Stant 01 (12 m² Özel Alan)', detail: 'DYNAMIC_LOC', badge: '2 GÜN', tone: 'neutral' },
+        { time: '12:30–13:45', title: 'D Blok Amfisi · Mühendislik Söyleşisi', detail: 'Dr. Burak Özdemir · Aviyonik ve Kritik Sistemler', badge: 'ANA KONUŞMA', tone: 'red' },
+        { time: '14:00–15:30', title: 'Çok Amaçlı Salon · Yuvarlak Masa 2', detail: '12 Kırmızı Zon adayı · Masada QR ile 11/12 katılım onaylandı', badge: 'MASA 2', tone: 'purple' },
+        { time: '15:45–16:45', title: 'Fuaye Görüşme Masaları 17–18 (15 Dk Bire Bir)', detail: 'Kırmızı Zon onaylı 4 aday ile planlı teknik görüşme', badge: 'BİRE BİR', tone: 'green' }
+      ]
+    },
+    {
+      id: 'denizbank',
+      name: 'DenizBank',
+      standCode: 'Stant 03 (10 m² Özel Alan)',
+      sector: 'Business & Finance District',
+      locA: 'K Blok Kırmızı Zon R-02',
+      locB: 'K Blok Kırmızı Zon R-02 (Sabit Kapalı Alan)',
+      vipGuest: 'Ece Demirtaş · Dijital Bankacılık Ürün Müdürü',
+      schedule: [
+        { time: '09:00–17:30', title: 'Kurumsal Stant 03 (10 m² Özel Alan)', detail: 'DYNAMIC_LOC', badge: '2 GÜN', tone: 'neutral' },
+        { time: '11:00–12:00', title: 'A / B Blok Amfi · ERU × EFS Ortak Oturumu', detail: 'Ece Demirtaş · Sermaye Piyasaları ve FinTech', badge: 'ORTAK OTURUM', tone: 'red' },
+        { time: '14:10–14:20', title: 'CV & Portfolyo Kliniği · Bire Bir Değerlendirme', detail: 'FinTech ve ürün yönetimi adayları için portfolyo incelemesi', badge: 'CV KLİNİĞİ', tone: 'purple' },
+        { time: '15:00–16:00', title: 'Fuaye Görüşme Masası 19 (15 Dk Bire Bir)', detail: 'Yönetici Adayı (MT) programı ön görüşmeleri', badge: 'BİRE BİR', tone: 'green' }
+      ]
+    },
+    {
+      id: 'akfen',
+      name: 'Akfen Holding',
+      standCode: 'Stant 02 (12 m² Özel Alan)',
+      sector: 'Business & Finance District',
+      locA: 'K Blok Kırmızı Zon R-01',
+      locB: 'K Blok Kırmızı Zon R-01 (Sabit Kapalı Alan)',
+      vipGuest: 'Dr. Pelin Akın Özalp · Yönetim Kurulu',
+      schedule: [
+        { time: '09:00–17:30', title: 'Kurumsal Stant 02 (12 m² Özel Alan)', detail: 'DYNAMIC_LOC', badge: '2 GÜN', tone: 'neutral' },
+        { time: '10:30–11:15', title: 'Ahmet Ersan Konferans Salonu · Liderlik Paneli', detail: 'Dr. Pelin Akın Özalp · Kurumsal Dönüşüm ve Yatırım', badge: 'ANA SAHNE', tone: 'red' },
+        { time: '15:00–16:30', title: 'Çok Amaçlı Salon · Yuvarlak Masa 4 (25 Mart)', detail: 'Global kariyer ve girişim sermayesi sohbeti (10/12 katılım)', badge: 'MASA 4', tone: 'purple' },
+        { time: '16:30–17:15', title: 'Fuaye Görüşme Masası 20 (15 Dk Bire Bir)', detail: 'Enerji ve altyapı yatırımları genç yetenek görüşmeleri', badge: 'BİRE BİR', tone: 'green' }
+      ]
+    },
+    {
+      id: 'ey',
+      name: 'EY Türkiye',
+      standCode: 'Stant 07 (6 m² Standart Alan)',
+      sector: 'Business & Finance District',
+      locA: 'İncesu Çadır Güney BF-04 (Açık Alan Düzeni)',
+      locB: 'K Blok Fuaye Kapalı-04 (Kapalı Alan Düzeni)',
+      vipGuest: 'Mert Yılmazer · Strateji ve Kurumsal Finansman',
+      schedule: [
+        { time: '09:00–17:30', title: 'Kurumsal Stant 07 (6 m²)', detail: 'DYNAMIC_LOC', badge: '2 GÜN', tone: 'neutral' },
+        { time: '13:30–14:00', title: 'CV & Portfolyo Kliniği · Finans & Danışmanlık', detail: 'Mert Yılmazer · Vaka mülakatı ve CV geri bildirimi', badge: 'CV KLİNİĞİ', tone: 'red' },
+        { time: '14:00–15:30', title: 'Çok Amaçlı Salon · Yuvarlak Masa 1', detail: '12 Kırmızı Zon adayı · Strateji ve danışmanlık masası', badge: 'MASA 1', tone: 'purple' },
+        { time: '15:45–16:30', title: 'Fuaye Görüşme Masası 21 (15 Dk Bire Bir)', detail: 'Denetim ve danışmanlık uzun dönem staj görüşmeleri', badge: 'BİRE BİR', tone: 'green' }
+      ]
+    }
   ];
 
   // Deterministic salted credential verifier (no raw password literal in HTML)
@@ -2715,9 +2778,9 @@
         { code: 'USR-1001', holder: 'Elif Yılmaz', item: 'Ziya Gökalp Sponsor Filtre Kahve', kiosk: 'Kiosk-02', ts: '10:35' }
       ],
       auditLogs: [
-        { ts: '09:30', actor: 'Davut Can Aslan', action: 'Senaryo A (İncesu Çim Alan Çadırı) canlı modda onaylandı.' },
-        { ts: '10:15', actor: 'Aslı Bal', action: 'Çok Amaçlı Salon Masa 01–04 4lü QR check-in aktif edildi.' },
-        { ts: '10:48', actor: 'TEDÜ Bilgi İşlem Nöbet', action: 'PostgreSQL/PgBouncer & Redis bellek sağlık testi OK (p95: 34ms).' }
+        { ts: '09:30', actor: 'Davut Can Aslan', action: 'İncesu Çim Alan Çadırı açık alan yerleşimi yayına alındı.' },
+        { ts: '10:15', actor: 'Aslı Bal', action: 'Çok Amaçlı Salon Yuvarlak Masaları (Masa 1–4) QR girişi açıldı.' },
+        { ts: '10:48', actor: 'TEDÜ Bilgi İşlem Destek', action: 'Kampüs sunucusu ve kapı doğrulama bağlantıları kontrol edildi (Sorunsuz).' }
       ]
     };
   }
@@ -3007,6 +3070,7 @@
     SPONSOR_HIERARCHY,
     PASS_CATEGORIES,
     ADMIN_ROSTER,
+    CORPORATE_PROFILES,
     ACCESSIBILITY_POIS,
     GATES,
     ZONES,

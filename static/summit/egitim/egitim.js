@@ -22,62 +22,62 @@
   // Publication-grade Text + Interactive SVG Charts per Module (TR & EN)
   const MODULE_CHARTS = {
     'mod-01': {
-      trTitle: 'İnteraktif Grafik 01 · STAR Çıktı & Yetkinlik Ölçüm Matrisi',
-      enTitle: 'Interactive Chart 01 · STAR Quantified Output Matrix',
-      trReading: 'Kırmızı Zon değerlendirmesinde "çok çalıştım" gibi genel ifadeler 18/100 bandında kalırken; ölçülebilir metrik (ör. MAE hatası -%18, süre 4 saatten 45 dkya) ve doğrulanabilir repo/rapor kanıtı 92/100 bandına çıkar.',
-      enReading: 'In Red Zone screening, vague claims score around 18/100, whereas quantified impact (e.g., -18% MAE error, 4h to 45m cycle reduction) backed by verifiable repos reaches 92/100.',
+      trTitle: 'Grafik 1 · Projeleri Somut Sonuçlarla Anlatma',
+      enTitle: 'Chart 1 · Presenting Projects with Measurable Results',
+      trReading: 'Mülakat değerlendirmelerinde "çok çalıştım" gibi genel ifadeler zayıf kalırken; ölçülebilir sonuç (ör. hata oranını %18 azaltma, süreci 4 saatten 45 dakikaya indirme) ve paylaşılabilir proje bağlantısı aday skorunu 92/100 bandına taşır.',
+      enReading: 'In interviews, vague claims score around 18/100, whereas quantified impact (e.g., -18% error reduction, 4h to 45m workflow improvement) backed by a project link reaches 92/100.',
       svg: `
         <svg viewBox="0 0 420 132" style="width:100%; height:auto; display:block; background:#050B1F; border:1px solid rgba(255,255,255,0.12);">
-          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">KIRMIZI ZON RUBRİK ETKİ SKORU (0-100)</text>
+          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">PROJE ANLATIMI ETKİ PUANI (0-100)</text>
           <rect x="14" y="34" width="68" height="18" fill="#475569"/><text x="88" y="47" fill="#CBD5E1" font-size="10">Genel Özet (18p)</text>
           <rect x="14" y="60" width="168" height="18" fill="#292E6F"/><text x="188" y="73" fill="#DCE6FF" font-size="10">Ders Notu + CV (46p)</text>
           <rect x="14" y="86" width="265" height="18" fill="#0284C7"/><text x="285" y="99" fill="#E0F2FE" font-size="10">Proje + Link (74p)</text>
-          <rect x="14" y="108" width="286" height="16" fill="#E41513"/><text x="306" y="120" fill="#FFFFFF" font-size="10" font-weight="700">Metrik + Kanıt (92p)</text>
+          <rect x="14" y="108" width="286" height="16" fill="#E41513"/><text x="306" y="120" fill="#FFFFFF" font-size="10" font-weight="700">Sonuç + Kanıt (92p)</text>
         </svg>`
     },
     'mod-02': {
-      trTitle: 'İnteraktif Grafik 02 · 300 Saniye Meeting Point Zaman Bloku',
-      enTitle: 'Interactive Chart 02 · 300-Second Meeting Point Timeline',
-      trReading: '5 dakikalık Fuaye Meeting Point görüşmesi 3 disiplinli faza ayrılır: 0–60 sn net konumlanma, 60–240 sn hedef ekibin problemine yönelik somut katkı, 240–300 sn teknik vaka / sonraki adım netleştirmesi.',
-      enReading: 'A 5-minute Fuaye Meeting Point follows 3 strict phases: 0–60s positioning, 60–240s domain-matched impact proof, and 240–300s concrete next-step alignment.',
+      trTitle: 'Grafik 2 · 5 Dakikalık Bire Bir Görüşme Akışı',
+      enTitle: 'Chart 2 · 5-Minute 1:1 Interview Structure',
+      trReading: '5 dakikalık bire bir görüşme 3 net bölümden oluşur: ilk 1 dakikada kendinizi ve hedefinizi net anlatma, ortadaki 3 dakikada kurumun alanına uygun somut bir projenizi paylaşma ve son 1 dakikada sonraki adımı netleştirme.',
+      enReading: 'A 5-minute 1:1 interview follows 3 clear steps: 0–60s concise positioning, 60–240s relevant project impact, and 240–300s concrete next step.',
       svg: `
         <svg viewBox="0 0 420 116" style="width:100%; height:auto; display:block; background:#050B1F; border:1px solid rgba(255,255,255,0.12);">
-          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">300 SANİYE GÖRÜŞME MİMARİSİ (MP-01..24)</text>
-          <rect x="14" y="34" width="84" height="36" fill="#E41513"/><text x="22" y="50" fill="#FFF" font-size="10" font-weight="700">0–60 sn</text><text x="22" y="63" fill="#FFE4E4" font-size="9">Net Konum</text>
-          <rect x="104" y="34" width="212" height="36" fill="#292E6F"/><text x="114" y="50" fill="#FFF" font-size="10" font-weight="700">60–240 sn · Çekirdek Değer</text><text x="114" y="63" fill="#CBD6EE" font-size="9">Ölçülebilir Proje &amp; Kurum Uyumu</text>
+          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">5 DAKİKALIK BİRE BİR GÖRÜŞME PLANI</text>
+          <rect x="14" y="34" width="84" height="36" fill="#E41513"/><text x="22" y="50" fill="#FFF" font-size="10" font-weight="700">0–60 sn</text><text x="22" y="63" fill="#FFE4E4" font-size="9">Net Tanıtım</text>
+          <rect x="104" y="34" width="212" height="36" fill="#292E6F"/><text x="114" y="50" fill="#FFF" font-size="10" font-weight="700">60–240 sn · Temel Değer</text><text x="114" y="63" fill="#CBD6EE" font-size="9">Ölçülebilir Proje &amp; Kurum Uyumu</text>
           <rect x="322" y="34" width="84" height="36" fill="#059669"/><text x="330" y="50" fill="#FFF" font-size="10" font-weight="700">240–300 sn</text><text x="330" y="63" fill="#D1FAE5" font-size="9">Sonraki Adım</text>
-          <text x="14" y="96" fill="#93B4FF" font-size="10">Kural: 4lü Masa QR okutulduğunda kronometre her iki cihazda otomatik başlar.</text>
+          <text x="14" y="96" fill="#93B4FF" font-size="10">İpucu: Masadaki QR okutulduğunda görüşme sayacı iki telefonda aynı anda başlar.</text>
         </svg>`
     },
     'mod-03': {
-      trTitle: 'İnteraktif Grafik 03 · LTV / CAC & Churn Duyarlılık Eğrisi (ERU × EFS)',
-      enTitle: 'Interactive Chart 03 · LTV / CAC & Churn Sensitivity (ERU × EFS)',
-      trReading: 'Birim ekonomide ARPU = 500 TL, Brüt Marj = %60 iken aylık net katkı 300 TLdir. Aylık Churn %10da LTV = 3.000 TL (2.5x CAC); Churn %5e indiğinde LTV = 6.000 TL (5.0x CAC) ile sağlıklı büyüme eşiği (>= 3x) aşılır.',
-      enReading: 'With ARPU=500 and 60% gross margin (300/mo contribution), 10% monthly churn yields LTV=3,000 (2.5x CAC); cutting churn to 5% doubles LTV to 6,000 (5.0x CAC), clearing the >=3x benchmark.',
+      trTitle: 'Grafik 3 · Şirket Büyüme Sağlığı ve Müşteri Tutma (ERU × EFS)',
+      enTitle: 'Chart 3 · Company Growth Health & Retention (ERU × EFS)',
+      trReading: 'Kullanıcı başına aylık gelir 500 TL ve brüt marj %60 iken aylık net katkı 300 TLdir. Aylık müşteri kaybı %10da 2.5x kalan değer/maliyet oranı, kayıp %5e indiğinde 5.0x düzeyine çıkarak sağlıklı büyüme eşiğini (3x ve üzeri) aşar.',
+      enReading: 'With 500 monthly ARPU and 60% gross margin (300/mo contribution), 10% churn yields 2.5x LTV/CAC; reducing churn to 5% lifts it to 5.0x, clearing the >=3x healthy growth bar.',
       svg: `
         <svg viewBox="0 0 420 132" style="width:100%; height:auto; display:block; background:#050B1F; border:1px solid rgba(255,255,255,0.12);">
-          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">CHURN ORANINA GÖRE LTV / CAC ÇARPANI (HEDEF &ge; 3.0x)</text>
+          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">MÜŞTERİ KAYBINA GÖRE BÜYÜME ÇARPANI (HEDEF &ge; 3.0x)</text>
           <line x1="14" y1="54" x2="404" y2="54" stroke="#10B981" stroke-dasharray="4 3" stroke-width="1.2"/>
           <text x="328" y="49" fill="#34D399" font-size="9.5" font-weight="700">Sağlıklı Eşik 3.0x</text>
-          <rect x="34" y="92" width="54" height="24" fill="#DC2626"/><text x="39" y="87" fill="#FCA5A5" font-size="10">1.5x</text><text x="38" y="127" fill="#9FB0D4" font-size="9">Churn %15</text>
-          <rect x="134" y="76" width="54" height="40" fill="#F59E0B"/><text x="139" y="71" fill="#FDE68A" font-size="10">2.5x</text><text x="138" y="127" fill="#9FB0D4" font-size="9">Churn %10</text>
-          <rect x="234" y="42" width="54" height="74" fill="#0284C7"/><text x="239" y="37" fill="#7DD3FC" font-size="10" font-weight="700">5.0x</text><text x="241" y="127" fill="#9FB0D4" font-size="9">Churn %5</text>
-          <rect x="334" y="28" width="54" height="88" fill="#10B981"/><text x="339" y="24" fill="#6EE7B7" font-size="10" font-weight="700">8.3x</text><text x="341" y="127" fill="#9FB0D4" font-size="9">Churn %3</text>
+          <rect x="34" y="92" width="54" height="24" fill="#DC2626"/><text x="39" y="87" fill="#FCA5A5" font-size="10">1.5x</text><text x="38" y="127" fill="#9FB0D4" font-size="9">Kayıp %15</text>
+          <rect x="134" y="76" width="54" height="40" fill="#F59E0B"/><text x="139" y="71" fill="#FDE68A" font-size="10">2.5x</text><text x="138" y="127" fill="#9FB0D4" font-size="9">Kayıp %10</text>
+          <rect x="234" y="42" width="54" height="74" fill="#0284C7"/><text x="239" y="37" fill="#7DD3FC" font-size="10" font-weight="700">5.0x</text><text x="241" y="127" fill="#9FB0D4" font-size="9">Kayıp %5</text>
+          <rect x="334" y="28" width="54" height="88" fill="#10B981"/><text x="339" y="24" fill="#6EE7B7" font-size="10" font-weight="700">8.3x</text><text x="341" y="127" fill="#9FB0D4" font-size="9">Kayıp %3</text>
         </svg>`
     },
     'mod-04': {
-      trTitle: 'İnteraktif Grafik 04 · Sistem Doğrulama (V-Model) & KVKK Karar Akışı',
-      enTitle: 'Interactive Chart 04 · V-Model Verification & Privacy Decision Flow',
-      trReading: 'Savunma ve FinTech projelerinde her gereksinim tasarım→birim→entegrasyon→kabul testleriyle izlenir; kişisel/kurumsal veriler anonimleştirilmeden asla harici araçlara veya açık repolara yüklenmez.',
-      enReading: 'In defense and FinTech engineering, every requirement traces through unit, integration, and acceptance tests; PII/corporate datasets must never leave authorized boundaries un-anonymized.',
+      trTitle: 'Grafik 4 · Mühendislik Kalite Adımları ve Veri Gizliliği',
+      enTitle: 'Chart 4 · Engineering Quality Steps & Data Privacy',
+      trReading: 'Savunma ve finans projelerinde her gereksinim tasarım, geliştirme ve kabul testleriyle adım adım doğrulanır; kişisel veya kurumsal veriler anonimleştirilmeden asla dış araçlara ya da açık depolara yüklenmez.',
+      enReading: 'In defense and FinTech teams, every requirement is verified step-by-step through design, testing, and acceptance; personal or corporate data is never shared outside authorized environments.',
       svg: `
         <svg viewBox="0 0 420 116" style="width:100%; height:auto; display:block; background:#050B1F; border:1px solid rgba(255,255,255,0.12);">
-          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">V-MODEL İZLENEBİLİRLİK &amp; ETİK/KVKK KAPILARI</text>
+          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">KALİTE DOĞRULAMA VE VERİ GİZLİLİĞİ AKIŞI</text>
           <polyline points="38,38 118,86 210,96 302,86 382,38" fill="none" stroke="#E41513" stroke-width="2.5"/>
           <circle cx="38" cy="38" r="5" fill="#0284C7"/><text x="14" y="54" fill="#E2E9FA" font-size="9">Gereksinim</text>
-          <circle cx="118" cy="86" r="5" fill="#292E6F"/><text x="84" y="104" fill="#E2E9FA" font-size="9">Mimari &amp; KVKK</text>
-          <circle cx="210" cy="96" r="5" fill="#E41513"/><text x="184" y="84" fill="#FFB4B2" font-size="9" font-weight="700">Uygulama</text>
-          <circle cx="302" cy="86" r="5" fill="#0284C7"/><text x="272" y="104" fill="#E2E9FA" font-size="9">Entegrasyon/HIL</text>
+          <circle cx="118" cy="86" r="5" fill="#292E6F"/><text x="84" y="104" fill="#E2E9FA" font-size="9">Tasarım &amp; Gizlilik</text>
+          <circle cx="210" cy="96" r="5" fill="#E41513"/><text x="184" y="84" fill="#FFB4B2" font-size="9" font-weight="700">Geliştirme</text>
+          <circle cx="302" cy="86" r="5" fill="#0284C7"/><text x="276" y="104" fill="#E2E9FA" font-size="9">Sistem Testi</text>
           <circle cx="382" cy="38" r="5" fill="#10B981"/><text x="336" y="54" fill="#6EE7B7" font-size="9" font-weight="700">Kabul Onayı</text>
         </svg>`
     }
@@ -286,7 +286,7 @@
               ${m.code} &middot; ${m.duration.toUpperCase()}
             </span>
             <span style="padding:4px 9px; font-size:10.5px; font-weight:800; background:${done ? '#065F46' : 'rgba(255,255,255,0.08)'}; color:#FFFFFF;">
-              ${done ? '3/3 VAKA GEÇİLDİ' : (watched ? 'TEST AÇIK' : 'GRAFİK KİLİTLİ')}
+              ${done ? 'TAMAMLANDI ✓' : (watched ? 'SORULAR AÇIK' : 'ÖNCE GRAFİĞİ İNCELE')}
             </span>
           </div>
 
@@ -665,7 +665,7 @@
     a.click();
     a.remove();
     const st = document.getElementById('share-card-status');
-    if (st) st.textContent = `${isIg ? 'Instagram (1080×1350)' : 'LinkedIn (1200×627)'} paylaşım kartı PNG olarak indirildi ✓`;
+    if (st) st.textContent = `${isIg ? 'Instagram' : 'LinkedIn'} paylaşım görseliniz indirildi ✓`;
   }
 
   document.getElementById('btn-share-linkedin')?.addEventListener('click', () => exportShareCard('linkedin'));

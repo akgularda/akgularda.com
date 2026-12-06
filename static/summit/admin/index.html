@@ -128,13 +128,13 @@
   <header class="site-topbar">
     <div class="container topbar-inner">
       <a href="../" class="brand-lockup">
-        <img src="../assets/submitted-logo-ted-white.svg?v=4" alt="SummitTED 2027" class="topbar-logo-img">
+        <img src="../assets/submitted-logo-ted-white.svg?v=5" alt="SummitTED 2027" class="topbar-logo-img">
       </a>
       <nav class="topbar-nav" aria-label="Operasyon Panelleri">
         <a href="../" class="topbar-link">&larr; Ana Site</a>
         <a href="../staff/" class="topbar-link">Görevli Paneli</a>
         <a href="../kurumsal/" class="topbar-link">Davetli Şirket Paneli</a>
-        <a href="../led/" class="topbar-link">Alt Geçit LED</a>
+        <a href="../led/" class="topbar-link">Alt Geçit Ekranı</a>
       </nav>
       <div class="topbar-actions">
         <span id="admin-user-pill" hidden style="font-size:12px; font-weight:700; color:#D1FAE5; padding:6px 10px; background:rgba(16,185,129,0.16); border:1px solid #10B981;"></span>
@@ -146,14 +146,14 @@
   <!-- Authenticated Gate (Davut Can Aslan & 10+ Authorized Admins) -->
   <section class="admin-login-wrap" id="admin-login-view">
     <div class="admin-login-card">
-      <span class="eyebrow-tag" style="margin-bottom:4px;">SUMMITTED 2027 · 10+ YETKİLİ YÖNETİM KAPISI</span>
-      <h1 style="margin:0 0 8px; font-family:var(--font-display); font-size:26px;">Admin Komuta Paneli Girişi</h1>
+      <span class="eyebrow-tag" style="margin-bottom:4px;">SUMMITTED 2027 · KARİYER MERKEZİ &amp; KOORDİNATÖRLÜK</span>
+      <h1 style="margin:0 0 8px; font-family:var(--font-display); font-size:26px;">Zirve Yönetim Paneli Girişi</h1>
       <p style="margin:0 0 20px; font-size:13.5px; color:#B8C7E8;">
-        TED Üniversitesi Kariyer Merkezi, Zirve Koordinatörlüğü ve Teknik Nöbet ekibi için yetkili oturum açma ekranı.
+        TED Üniversitesi Kariyer Merkezi, Zirve Koordinatörlüğü ve görevli yönetim ekibi için yetkili oturum açma ekranı.
       </p>
       <form id="admin-login-form" class="dark-form-grid" style="grid-template-columns:1fr;">
         <div class="dark-field">
-          <label for="adm-email">Kurumsal Admin E-Postası</label>
+          <label for="adm-email">Kurumsal E-Posta</label>
           <input type="email" id="adm-email" required placeholder="ad.soyad@tedu.edu.tr" autocomplete="username">
         </div>
         <div class="dark-field">
@@ -161,26 +161,26 @@
           <input type="password" id="adm-pass" required placeholder="••••••••" autocomplete="current-password">
         </div>
         <button type="submit" class="btn-kinetic-red hero-cta-lg" style="width:100%; justify-content:center;">
-          KOMUTA PANELİNE GİRİŞ YAP &rarr;
+          Yönetim Paneline Giriş Yap &rarr;
         </button>
       </form>
       <div id="admin-login-err" hidden style="margin-top:14px; padding:11px 13px; background:rgba(228,21,19,0.18); border-left:3px solid #E41513; font-size:13px; color:#FECACA;"></div>
       <div style="margin-top:18px; padding-top:14px; border-top:1px solid rgba(255,255,255,0.12); font-size:12px; color:#9FB0D4;">
-        <strong>Güvenlik &amp; Denetim:</strong> Tüm masa atamaları, Senaryo A↔B değişiklikleri ve yetki güncellemeleri <code>audit_logs</code> tablosuna yönetici adıyla kaydedilir.
+        <strong>Güvenlik ve İşlem Geçmişi:</strong> Tüm masa atamaları, kampüs yerleşimi değişiklikleri ve yetki güncellemeleri yönetici adıyla kayıt altına alınır.
       </div>
     </div>
   </section>
 
-  <!-- Main Admin Command Workspace -->
+  <!-- Main Admin Workspace -->
   <main class="admin-shell" id="admin-workspace" hidden>
     <div class="container">
       <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:14px; margin-bottom:20px;">
         <div>
-          <span class="eyebrow-tag" style="margin-bottom:4px;">CANLI KOMUTA MERKEZİ · TED ÜNİVERSİTESİ KARİYER MERKEZİ</span>
+          <span class="eyebrow-tag" style="margin-bottom:4px;">ZİRVE YÖNETİM PANELİ · TED ÜNİVERSİTESİ KARİYER MERKEZİ</span>
           <h1 style="margin:0; font-family:var(--font-display); font-size:clamp(24px,3vw,34px);" id="admin-welcome-title">Hoş Geldiniz</h1>
         </div>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <button type="button" class="btn-kinetic-red" id="btn-export-impact">Etki Raporu (CSV) &darr;</button>
+          <button type="button" class="btn-kinetic-red" id="btn-export-impact">Zirve Raporu (Excel) &darr;</button>
           <button type="button" class="btn-kinetic-ghost" id="btn-print-qrkit">Baskı QR Kiti Yazdır</button>
         </div>
       </div>
@@ -216,15 +216,15 @@
         <button type="button" class="admin-tab-btn" data-adm-tab="tables_stands">Yuvarlak Masalar &amp; Stantlar</button>
         <button type="button" class="admin-tab-btn" data-adm-tab="ops_live">Q&amp;A, Stant Destek, SOS &amp; Kuponlar</button>
         <button type="button" class="admin-tab-btn" data-adm-tab="qr_kit">Baskı QR Kiti</button>
-        <button type="button" class="admin-tab-btn" data-adm-tab="admins_audit">10+ Yetkili Admin &amp; Audit Log</button>
+        <button type="button" class="admin-tab-btn" data-adm-tab="admins_audit">Yetkili Ekip (10+) &amp; İşlem Geçmişi</button>
       </div>
 
       <div id="admin-tab-content"></div>
     </div>
   </main>
 
-  <script src="../vendor/qrcode.min.js?v=13"></script>
-  <script src="../summitted-core.js?v=15"></script>
-  <script src="./admin.js?v=15"></script>
+  <script src="../vendor/qrcode.min.js?v=16"></script>
+  <script src="../summitted-core.js?v=16"></script>
+  <script src="./admin.js?v=16"></script>
 </body>
 </html>
