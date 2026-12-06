@@ -272,7 +272,7 @@
           title: 'SummitTED 2027 Açılış Konuşmaları: Geleceğin Yetenek Mimarisi',
           summary: 'TED Üniversitesi akademik liderliği, Türk Eğitim Derneği vizyonu ve 6 sektörel deneyim alanının açılış manifestosu.',
           speakers: [
-            { name: 'Prof. Dr. İhsan Sabuncuoğlu', role: 'Rektör', org: 'TED Üniversitesi', initials: 'İS', accent: '#E41513' },
+            { name: 'Prof. Dr. Levent Akdeniz', role: 'Rektör Vekili', org: 'TED Üniversitesi', initials: 'LA', accent: '#E41513' },
             { name: 'Selçuk Pehlivanoğlu', role: 'Genel Başkan', org: 'Türk Eğitim Derneği (TED)', initials: 'SP', accent: '#292E6F' }
           ]
         },
@@ -1525,7 +1525,7 @@
   const SPEAKERS = [
     {
       id: 'spk-01',
-      name: 'Prof. Dr. İhsan Sabuncuoğlu & TEDÜ Liderlik Masası',
+      name: 'Prof. Dr. Levent Akdeniz & TEDÜ Liderlik Masası',
       role: 'Zirve Açılış Konuşmacısı · TED Üniversitesi',
       topic: 'Kariyer ve İnovasyon Ekosisteminde Yeni Dönem',
       sessionId: 'ses-01',
@@ -1649,7 +1649,7 @@
   ];
 
   const RADIO_SCHEDULE = [
-    { time: '10:15', guest: 'Açılış Rektörlük & Kariyer Merkezi Özel Röportajı', host: 'RadioTEDU Çim Amfi Stüdyosu' },
+    { time: '10:15', guest: 'Açılış Rektörlük & Kariyer Merkezi Özel Röportajı', host: 'RadioTEDU K Blok Fuaye Yayın Köşesi' },
     { time: '12:05', guest: 'ERU × EFS Ortak Oturum Çıkışı: Ekonomi & Piyasa Değerlendirmesi', host: 'Canlı Podcast Masası' },
     { time: '13:30', guest: 'ASELSAN & MİLSOFT Ar-Ge Liderleriyle Genç Mühendis Olmak', host: 'RadioTEDU Teknolojileri' },
     { time: '15:00', guest: 'Kırmızı Zon Genç Liderleri & İstasyon TEDÜ Kurucuları', host: 'Zirve Kapanış Yayını' }
