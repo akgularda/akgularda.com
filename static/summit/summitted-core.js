@@ -493,10 +493,10 @@
         title: 'Standart Kurumsal Stant Talebi (6 m²)',
         badge: '50–60 STANT HAVUZU',
         accent: '#292E6F',
-        days: '24–25 Mart 2027 (Senaryo A/B Uyumlu)',
+        days: '24–25 Mart 2027 (Kapalı Kampüs Düzeni)',
         requiresCert: false,
-        desc: '6 sektörel deneyim alanından seçeceğiniz bölgede 6 m² modüler kurumsal stant, 1 kW elektrik, sektörel renk kodlu alınlık ve dijital QR aday toplama sistemi.',
-        perks: ['Senaryo A (Çim Alan Çadırı) & Senaryo B (Spor Salonu/DB) garantili yerleşim', '1 kW elektrik, banko ve kurumsal temsilci yaka kartları', 'SummitTED Katılımcı Uygulaması kurumsal eşleşme profili']
+        desc: 'E Blok Spor Salonu, K Blok Fuaye ve DB Koridor kapalı alanlarında 6 sektörel deneyim bölgesinden birinde 6 m² kurumsal stant ve dijital QR aday kayıt sistemi.',
+        perks: ['E Blok Spor Salonu ve DB Koridor kapalı alanında garantili yerleşim', 'Elektrik, masa-sandalye ve kurumsal temsilci yaka kartları', 'SummitTED Davetli Şirket Paneli erişimi ve Excel aday listesi']
       },
       {
         id: 'corp-pavilion-12',
@@ -511,9 +511,9 @@
       },
       {
         id: 'corp-delegate',
-        code: 'GATE-3 VIP HEYET',
-        title: 'Kurumsal İK, Yönetici & Konuşmacı Heyeti',
-        badge: 'PROTOKOL AKREDİTASYONU',
+        code: 'PROTOKOL HEYETİ',
+        title: 'Kurumsal İK, Yönetici ve Konuşmacı Heyeti',
+        badge: 'PROTOKOL GİRİŞİ',
         accent: '#0D9488',
         days: '24–25 Mart 2027',
         requiresCert: false,

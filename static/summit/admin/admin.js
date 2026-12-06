@@ -124,8 +124,8 @@
     if (kpiHost) {
       kpiHost.innerHTML = `
         <div class="admin-kpi is-red">
-          <strong>${ops.scenario === 'scenarioB' ? 'SENARYO B' : 'SENARYO A'}</strong>
-          <span>${ops.scenario === 'scenarioB' ? 'Kapalı Alan · Spor Salonu & DB' : 'Açık Alan · İncesu Çim Çadırı'}</span>
+          <strong>KIRMIZI ≥ %80</strong>
+          <span>Eğitim Barajı Aktif · Spor Salonu &amp; Fuaye</span>
         </div>
         <div class="admin-kpi">
           <strong>${ops.participants.length} <small style="font-size:13px; color:#93B4FF;">(${redCount} Kırmızı)</small></strong>

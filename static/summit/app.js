@@ -208,8 +208,8 @@
         </div>
         <div>
           <div class="sectoral-loc-strip">
-            <div><strong>Mart Ana Düzeni:</strong> ${z.locationA}</div>
-            <div><strong>Ilık Hava Ek Alanı:</strong> ${z.locationB}</div>
+            <div><strong>Kapalı Alan Konumu:</strong> ${z.locationA}</div>
+            <div><strong>Erişim Statüsü:</strong> ${z.id === 'sec-business' ? 'Kırmızı Zon (Eğitimi Geçenler)' : 'Mavi Zon (Herkese Açık)'}</div>
           </div>
           <div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:10px;">
             ${z.highlights.map((h) => `<span style="font-size:11px; font-weight:700; padding:3px 8px; background:#EFF3FB; color:#191F4F;">${h}</span>`).join('')}
@@ -403,49 +403,30 @@
     });
   }
 
-  // 4. TEDU360-Grounded 2D Master Plan Blueprint (Senaryo A & Senaryo B) & Inspector
-  const BLUEPRINT_NODES_A = [
-    { key: 'gate-2', cat: 'gates', x: 356, y: 236, w: 66, h: 56, code: 'GATE-2', title: 'Yeni Kısım', sub: 'Metro Girişi', fill: '#292E6F' },
-    { key: 'gate-1', cat: 'gates', x: 478, y: 236, w: 66, h: 56, code: 'GATE-1', title: 'Ziya Gökalp', sub: 'Yeme-İçme Aksı', fill: '#EA580C' },
-    { key: 'gate-3', cat: 'gates', x: 850, y: 88, w: 74, h: 48, code: 'GATE-3', title: 'VIP Çadırı', sub: 'K Blok Doğu', fill: '#0B1330' },
+  // 4. Real Indoor TEDU 2D Campus Map (Mavi Zon = Herkese Açık, Kırmızı Zon = Sadece Eğitimi Geçenler)
+  let currentTierView = 'all';
+  const BLUEPRINT_NODES = [
+    { key: 'gate-2', cat: 'gates', tier: 'blue', x: 356, y: 236, w: 66, h: 56, code: '2. KAPI', title: 'Kolej Metrosu', sub: 'Hızlı Giriş', fill: '#292E6F' },
+    { key: 'gate-1', cat: 'gates', tier: 'blue', x: 478, y: 236, w: 66, h: 56, code: '1. KAPI', title: 'Ziya Gökalp', sub: 'Ana Giriş', fill: '#1E3A8A' },
+    { key: 'gate-3', cat: 'gates', tier: 'red', x: 850, y: 88, w: 74, h: 48, code: 'PROTOKOL', title: 'Kurum Girişi', sub: 'K Blok Doğu', fill: '#7F1D1D' },
 
-    // Yeni Kısım & Aksu Wing (West)
-    { key: 'tech', cat: 'stage', x: 40, y: 92, w: 102, h: 210, code: 'D BLOK', title: 'Çok Amaçlı', sub: '2 Gün Yuvarlak Masa', fill: '#7C3AED' },
-    { key: 'blue', cat: 'company', x: 154, y: 92, w: 252, h: 102, code: 'E BLOK', title: 'Spor Salonu · Industry', sub: 'ASELSAN · TUSAŞ · MİLSOFT · ROKETSAN', fill: '#1E3A8A' },
-    { key: 'innovation', cat: 'innovation', x: 154, y: 206, w: 190, h: 96, code: 'YAYIN CEBİ', title: 'Canlı Yayın & YouTube', sub: 'İstasyon TEDÜ & RadioTEDU', fill: '#0284C7' },
-    { key: 'communities', cat: 'community', x: 40, y: 314, w: 366, h: 104, code: 'ÇİM AMFİ', title: 'Topluluklar Köyü · Education & Global', sub: 'ERU × EFS · 8 Öğrenci Topluluğu & Canlı Yayın', fill: '#D92D20' },
+    // Aksu / Yeni Kısım Kapalı Alanlar
+    { key: 'tech', cat: 'stage', tier: 'red', x: 40, y: 92, w: 102, h: 210, code: 'KIRMIZI ZON', title: 'Çok Amaçlı Salon', sub: 'Yuvarlak Masalar (Eğitimli)', fill: '#E41513' },
+    { key: 'blue', cat: 'company', tier: 'blue', x: 154, y: 92, w: 252, h: 136, code: 'MAVİ ZON · HERKESE AÇIK', title: 'E Blok Spor Salonu · Ana Fuar', sub: '50+ Stant · Savunma, Teknoloji & Mobilite', fill: '#1E3A8A' },
+    { key: 'innovation', cat: 'innovation', tier: 'blue', x: 154, y: 236, w: 190, h: 66, code: 'MAVİ ZON', title: 'D Blok & İstasyon TEDÜ', sub: 'Girişimcilik & Mühendislik Amfisi', fill: '#0284C7' },
+    { key: 'communities', cat: 'community', tier: 'blue', x: 40, y: 314, w: 366, h: 104, code: 'MAVİ ZON · DB KORİDOR', title: 'DB Koridor Kapalı Stant & Topluluk Hattı', sub: 'Brand & Retail · Öğrenci Toplulukları · Keşif Alanı', fill: '#0D9488' },
 
-    // İncesu & Orta Bahçe Wing (East — Senaryo A İncesu Çim Alan Fuar Çadırı!)
-    { key: 'matchmaking', cat: 'matchmaking', x: 492, y: 92, w: 192, h: 112, code: 'MP-01..24', title: 'Fuaye · Meeting Point', sub: 'Alt Geçit LED Tüneli & 1:1', fill: '#E41513' },
-    { key: 'promenade', cat: 'company', x: 696, y: 92, w: 142, h: 112, code: 'SENARYO A', title: 'Ziya Gökalp Sosyal', sub: 'Yeme-İçme · Bistro', fill: '#EA580C' },
-    { key: 'plaza', cat: 'company', x: 556, y: 216, w: 198, h: 112, code: 'ÇİM ÇADIR', title: 'İncesu Fuar Çadırı', sub: '50–60 Stant · 6 Sektörel Zon', fill: '#0284C7' },
-    { key: 'red', cat: 'company', x: 766, y: 216, w: 158, h: 112, code: 'KIRMIZI ZON', title: 'Business & Finance', sub: 'Akfen · DenizBank · EY · KPMG', fill: '#E41513' },
-    { key: 'plenary', cat: 'stage', x: 766, y: 340, w: 158, h: 78, code: 'B/K BLOK', title: 'Ahmet Ersan', sub: 'Ana Konferans Salonu', fill: '#1E293B' },
-    { key: 'teacher-plus', cat: 'stage', x: 492, y: 340, w: 262, h: 78, code: 'A / B BLOK', title: 'ERU × EFS & Teacher+', sub: '11:00–12:00 Ortak Oturum & Amfiler', fill: '#292E6F' }
-  ];
-
-  const BLUEPRINT_NODES_B = [
-    { key: 'gate-2', cat: 'gates', x: 356, y: 236, w: 66, h: 56, code: 'GATE-2', title: 'Kapalı Giriş', sub: 'E Blok Yönü', fill: '#292E6F' },
-    { key: 'gate-1', cat: 'gates', x: 478, y: 236, w: 66, h: 56, code: 'ALT GEÇİT', title: 'LED Tüneli', sub: 'Kapalı Geçiş', fill: '#0284C7' },
-    { key: 'gate-3', cat: 'gates', x: 850, y: 88, w: 74, h: 48, code: 'GATE-3', title: 'VIP Kapısı', sub: 'K Blok Doğu', fill: '#0B1330' },
-
-    // Senaryo B: E Blok Spor Salonu + DB Koridor Ana Kapalı Fuar Omurgası
-    { key: 'tech', cat: 'stage', x: 40, y: 92, w: 102, h: 210, code: 'ÇOK AMAÇLI', title: 'Yuvarlak Masa', sub: '2 Gün Sabit Tahsis', fill: '#7C3AED' },
-    { key: 'blue', cat: 'company', x: 154, y: 92, w: 252, h: 136, code: 'SENARYO B ANA', title: 'E Blok Spor Salonu · Ana Fuar', sub: '35+ Stant (6 m² + 12 m² Pavilyon)', fill: '#E41513' },
-    { key: 'innovation', cat: 'innovation', x: 154, y: 236, w: 190, h: 66, code: 'KAPALI YAYIN', title: 'Canlı Yayın & YouTube', sub: 'Alt Geçit Cebi · Akustik', fill: '#0284C7' },
-    { key: 'communities', cat: 'community', x: 40, y: 314, w: 366, h: 104, code: 'DB KORİDOR', title: 'DB Koridor Kapalı Stant & Topluluk Hattı', sub: 'Brand & Retail · Mobility · Education Stantları', fill: '#0D9488' },
-
-    // İncesu Kapalı Hacimler
-    { key: 'matchmaking', cat: 'matchmaking', x: 492, y: 92, w: 192, h: 112, code: 'MP-01..24', title: 'Fuaye · Meeting Point', sub: 'Kapalı Atriyum 1:1 Masalar', fill: '#E41513' },
-    { key: 'promenade', cat: 'company', x: 696, y: 92, w: 142, h: 112, code: 'K FUAYE', title: 'Kapalı İkram', sub: 'Networking Lounge', fill: '#475569' },
-    { key: 'plaza', cat: 'lounge', x: 556, y: 216, w: 198, h: 112, code: 'YEDEK ALAN', title: 'Orta Bahçe (Yedek)', sub: 'Hava Muhalefeti Nedeniyle Boş', fill: '#334155' },
-    { key: 'red', cat: 'company', x: 766, y: 216, w: 158, h: 112, code: 'KIRMIZI ZON', title: 'Business & Finance', sub: 'K Blok Kapalı Kurumsal Fuaye', fill: '#E41513' },
-    { key: 'plenary', cat: 'stage', x: 766, y: 340, w: 158, h: 78, code: 'B/K BLOK', title: 'Ahmet Ersan', sub: 'Ana Konferans Salonu', fill: '#1E293B' },
-    { key: 'teacher-plus', cat: 'stage', x: 492, y: 340, w: 262, h: 78, code: 'A / B BLOK', title: 'A/B Koridor & ERU × EFS', sub: 'Kapalı Revak Stantları & Ortak Oturum', fill: '#292E6F' }
+    // İncesu Kapalı Alanlar (K Blok Fuaye + Konferans + Mülakat Odaları)
+    { key: 'matchmaking', cat: 'matchmaking', tier: 'red', x: 492, y: 92, w: 192, h: 112, code: 'KIRMIZI ZON · FUAYE', title: 'K Blok Fuaye · Görüşme & Yayın', sub: 'Bire Bir Masalar, Çalışma & RadioTEDU', fill: '#E41513' },
+    { key: 'promenade', cat: 'company', tier: 'red', x: 696, y: 92, w: 142, h: 112, code: 'KIRMIZI ZON', title: 'Kapalı Mülakat Odaları', sub: '15 Dk Bire Bir & CV Kliniği', fill: '#B91C1C' },
+    { key: 'plaza', cat: 'lounge', tier: 'blue', x: 556, y: 216, w: 198, h: 112, code: 'MAVİ ZON · GEÇİŞ', title: 'Alt Geçit & Bilgi Ekranları', sub: 'İncesu ↔ Aksu Kapalı Yaya Geçişi', fill: '#334155' },
+    { key: 'red', cat: 'company', tier: 'red', x: 766, y: 216, w: 158, h: 112, code: 'KIRMIZI ZON · EĞİTİMLİ', title: 'Business & Finance', sub: 'K Blok Fuaye Kurumsal Stantlar', fill: '#E41513' },
+    { key: 'plenary', cat: 'stage', tier: 'blue', x: 766, y: 340, w: 158, h: 78, code: 'MAVİ ZON', title: 'Ahmet Ersan', sub: 'Ana Konferans Salonu', fill: '#1E293B' },
+    { key: 'teacher-plus', cat: 'stage', tier: 'blue', x: 492, y: 340, w: 262, h: 78, code: 'MAVİ ZON · A/B BLOK', title: 'ERU × EFS & Eğitim Odaları', sub: '11:00–12:00 Ortak Oturum & Amfiler', fill: '#292E6F' }
   ];
 
   function getActiveBlueprintNodes() {
-    return currentScenario === 'scenarioB' ? BLUEPRINT_NODES_B : BLUEPRINT_NODES_A;
+    return BLUEPRINT_NODES;
   }
 
   function render2DBlueprint() {
@@ -456,7 +437,9 @@
 
     getActiveBlueprintNodes().forEach((n) => {
       const g = document.createElementNS(ns, 'g');
-      const dimmed = currentFilter !== 'all' && n.cat !== currentFilter;
+      const catDimmed = currentFilter !== 'all' && n.cat !== currentFilter;
+      const tierDimmed = currentTierView !== 'all' && n.tier !== currentTierView;
+      const dimmed = catDimmed || tierDimmed;
       g.setAttribute('class', `bp-zone-node${n.key === selectedKey ? ' is-selected' : ''}${dimmed ? ' is-dimmed' : ''}`);
 
       const rect = document.createElementNS(ns, 'rect');
@@ -585,21 +568,22 @@
   modeBtns.forEach((b) => b.addEventListener('click', () => setMapMode(b.dataset.mapMode)));
   document.addEventListener('summitted-force-2d', () => setMapMode('2d'));
 
-  // Scenario A / B Switcher Wiring
-  document.querySelectorAll('[data-scenario]').forEach((btn) => {
+  // Training-Based Zone Tier Switcher (Mavi Zon vs Kırmızı Zon)
+  document.querySelectorAll('[data-tier-view]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      currentScenario = btn.dataset.scenario || 'scenarioA';
-      document.querySelectorAll('[data-scenario]').forEach((b) => b.classList.toggle('is-active', b === btn));
-      const scObj = Core.LAYOUT_SCENARIOS && Core.LAYOUT_SCENARIOS[currentScenario];
+      currentTierView = btn.dataset.tierView || 'all';
+      document.querySelectorAll('[data-tier-view]').forEach((b) => b.classList.toggle('is-active', b === btn));
       const briefEl = document.getElementById('scenario-brief-text');
-      if (briefEl && scObj) {
-        briefEl.innerHTML = `<strong>${scObj.code} · ${scObj.weatherNote}:</strong> ${scObj.summary}`;
-      }
-      document.dispatchEvent(new CustomEvent('summitted-scenario-changed', { detail: { scenario: currentScenario } }));
-      if (currentScenario === 'scenarioB') {
-        selectedKey = 'blue';
-      } else {
-        selectedKey = 'promenade';
+      if (briefEl) {
+        if (currentTierView === 'red') {
+          briefEl.innerHTML = '<strong>Kırmızı Zon (Sadece Eğitimi Geçenler İçin):</strong> Hazırlık eğitimini ve en az <strong>%80</strong> sınav barajını geçen adaylara özel K Blok Fuaye, Çok Amaçlı Salon Yuvarlak Masaları ve 15 dk kapalı mülakat odaları.';
+          selectedKey = 'red';
+        } else if (currentTierView === 'blue') {
+          briefEl.innerHTML = '<strong>Mavi Zon (Herkese Açık):</strong> Ücretsiz kayıt olan tüm katılımcılara açık E Blok Spor Salonu ana fuarı, DB Koridor, Ahmet Ersan Salonu ve A/B Blok (ERU × EFS) oturumları.';
+          selectedKey = 'blue';
+        } else {
+          briefEl.innerHTML = '<strong>Eğitim Temelli Erişim Ayrımı:</strong> <strong>Mavi Zon</strong> ücretsiz kayıtla herkese açıktır. <strong>Kırmızı Zon</strong> (K Blok Fuaye, Yuvarlak Masalar ve 1:1 Mülakat Odaları) yalnızca hazırlık eğitimini ve %80 değerlendirmeyi geçen adaylara açılır.';
+        }
       }
       updateInspector();
       render2DBlueprint();
