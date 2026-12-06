@@ -14,6 +14,241 @@
   let selectedKey = 'matchmaking';
   let currentFilter = 'all';
   let currentMapMode = '3d';
+  let currentScenario = 'scenarioA';
+  let currentAgendaDay = 'day-1';
+  let currentConceptFilter = 'all';
+  let activeLightboxIdx = 0;
+
+  // 0. Live Countdown Clock (24–25 Mart 2027)
+  const targetStartMs = new Date((Core.EVENT_META && Core.EVENT_META.startIso) || '2027-03-24T09:30:00+03:00').getTime();
+  function updateCountdown() {
+    const dEl = document.getElementById('cd-days');
+    const hEl = document.getElementById('cd-hours');
+    const mEl = document.getElementById('cd-mins');
+    const sEl = document.getElementById('cd-secs');
+    if (!dEl) return;
+    const diff = Math.max(0, targetStartMs - Date.now());
+    const days = Math.floor(diff / 86400000);
+    const hours = Math.floor((diff % 86400000) / 3600000);
+    const mins = Math.floor((diff % 3600000) / 60000);
+    const secs = Math.floor((diff % 60000) / 1000);
+    dEl.textContent = String(days).padStart(2, '0');
+    hEl.textContent = String(hours).padStart(2, '0');
+    mEl.textContent = String(mins).padStart(2, '0');
+    sEl.textContent = String(secs).padStart(2, '0');
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+  // 0B. Executive Modals (Video Manifesto, Sponsor Inquiry, Concept Lightbox)
+  function openModal(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.hidden = false;
+    document.body.style.overflow = 'hidden';
+    if (id === 'video-modal') {
+      const player = document.getElementById('manifesto-player');
+      if (player) player.play().catch(() => {});
+    }
+  }
+
+  function closeModal(id) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.hidden = true;
+    document.body.style.overflow = '';
+    if (id === 'video-modal') {
+      const player = document.getElementById('manifesto-player');
+      if (player) player.pause();
+    }
+  }
+
+  document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+    btn.addEventListener('click', () => closeModal(btn.dataset.closeModal));
+  });
+
+  document.querySelectorAll('.summit-modal-backdrop').forEach((bg) => {
+    bg.addEventListener('click', (ev) => {
+      if (ev.target === bg) closeModal(bg.id);
+    });
+  });
+
+  document.addEventListener('keydown', (ev) => {
+    if (ev.key === 'Escape') {
+      ['video-modal', 'sponsor-modal', 'concept-lightbox'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el && !el.hidden) closeModal(id);
+      });
+    } else if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft') {
+      const lb = document.getElementById('concept-lightbox');
+      if (lb && !lb.hidden && Array.isArray(Core.CONCEPT_RENDERS)) {
+        const step = ev.key === 'ArrowRight' ? 1 : -1;
+        showLightbox((activeLightboxIdx + step + Core.CONCEPT_RENDERS.length) % Core.CONCEPT_RENDERS.length);
+      }
+    }
+  });
+
+  const btnOpenVideo = document.getElementById('btn-open-video');
+  if (btnOpenVideo) btnOpenVideo.addEventListener('click', () => openModal('video-modal'));
+
+  ['btn-open-sponsor-modal', 'btn-sponsor-section-cta'].forEach((id) => {
+    const b = document.getElementById(id);
+    if (b) b.addEventListener('click', () => openModal('sponsor-modal'));
+  });
+
+  const sponsorModalForm = document.getElementById('sponsor-modal-form');
+  const sponsorModalFeedback = document.getElementById('sponsor-modal-feedback');
+  if (sponsorModalForm) {
+    sponsorModalForm.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const company = document.getElementById('sm-company').value.trim();
+      const person = document.getElementById('sm-person').value.trim();
+      const tierSel = document.getElementById('sm-tier');
+      const tierLabel = tierSel ? tierSel.options[tierSel.selectedIndex].text : '';
+      if (sponsorModalFeedback) {
+        sponsorModalFeedback.hidden = false;
+        sponsorModalFeedback.innerHTML = `<strong>Teşekkürler ${person} (${company})!</strong> <em>${tierLabel}</em> için kurumsal sponsorluk ve stant dosyanız TED Üniversitesi Kariyer Merkezi ekibine iletildi. Dilerseniz <a href="./kayit/?tip=kurumsal" style="color:#FFFFFF; font-weight:800;">Kurumsal Akreditasyon Sihirbazı &rarr;</a> üzerinden doğrudan stant kaydınızı başlatabilirsiniz.`;
+      }
+      sponsorModalForm.reset();
+    });
+  }
+
+  // 0C. Architectural Concept Drawings Gallery & Lightbox
+  function showLightbox(idx) {
+    const list = Core.CONCEPT_RENDERS || [];
+    const item = list[idx];
+    if (!item) return;
+    activeLightboxIdx = idx;
+    const codeEl = document.getElementById('lb-code');
+    const titleEl = document.getElementById('lb-title');
+    const locEl = document.getElementById('lb-loc');
+    const imgEl = document.getElementById('lb-img');
+    const sumEl = document.getElementById('lb-summary');
+    const specsEl = document.getElementById('lb-specs');
+    const dlEl = document.getElementById('lb-download');
+    if (codeEl) codeEl.textContent = `${item.code} · ${item.scenarioTag}`;
+    if (titleEl) titleEl.textContent = item.title;
+    if (locEl) locEl.textContent = item.location;
+    if (imgEl) {
+      imgEl.src = item.image;
+      imgEl.alt = item.title;
+    }
+    if (sumEl) sumEl.textContent = item.summary;
+    if (specsEl) specsEl.innerHTML = (item.specs || []).map((s) => `<span class="glass-pill">${s}</span>`).join('');
+    if (dlEl) {
+      dlEl.href = item.image;
+      dlEl.setAttribute('download', `${item.id}.jpg`);
+    }
+    openModal('concept-lightbox');
+  }
+
+  function renderConceptGallery() {
+    const host = document.getElementById('concept-gallery-grid');
+    if (!host || !Array.isArray(Core.CONCEPT_RENDERS)) return;
+    const items = Core.CONCEPT_RENDERS.map((item, idx) => Object.assign({ _idx: idx }, item)).filter((item) => {
+      if (currentConceptFilter === 'all') return true;
+      if (currentConceptFilter === 'scenarioA') return item.scenarioTag.includes('Senaryo A') && !item.scenarioTag.includes('& B');
+      if (currentConceptFilter === 'scenarioB') return item.scenarioTag.includes('Senaryo B');
+      return item.scenarioTag.includes('& B');
+    });
+    host.innerHTML = items.map((c) => `
+      <article class="concept-card">
+        <button type="button" class="concept-thumb-btn" data-open-concept="${c._idx}" aria-label="${c.title} tam ekran görüntüle">
+          <img src="${c.image}" alt="${c.title}" loading="lazy">
+          <span class="concept-thumb-badge">${c.scenarioTag}</span>
+          <span class="concept-zoom-chip">Tam Ekran &#8599;</span>
+        </button>
+        <div class="concept-card-body">
+          <div>
+            <span style="font-family:var(--font-condensed); font-size:11.5px; font-weight:700; letter-spacing:1px; color:#FF7B79;">${c.code} · ${c.location}</span>
+            <h3>${c.title}</h3>
+            <p>${c.summary}</p>
+          </div>
+          <div class="pill-cluster" style="margin-top:0;">
+            ${(c.specs || []).map((s) => `<span class="glass-pill" style="font-size:10.5px; padding:4px 8px;">${s}</span>`).join('')}
+          </div>
+        </div>
+      </article>
+    `).join('');
+
+    host.querySelectorAll('[data-open-concept]').forEach((btn) => {
+      btn.addEventListener('click', () => showLightbox(parseInt(btn.dataset.openConcept, 10)));
+    });
+  }
+
+  document.querySelectorAll('[data-concept-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      currentConceptFilter = btn.dataset.conceptFilter;
+      document.querySelectorAll('[data-concept-filter]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      renderConceptGallery();
+    });
+  });
+
+  const lbPrev = document.getElementById('lb-prev');
+  const lbNext = document.getElementById('lb-next');
+  if (lbPrev) lbPrev.addEventListener('click', () => {
+    const len = (Core.CONCEPT_RENDERS || []).length;
+    if (len) showLightbox((activeLightboxIdx - 1 + len) % len);
+  });
+  if (lbNext) lbNext.addEventListener('click', () => {
+    const len = (Core.CONCEPT_RENDERS || []).length;
+    if (len) showLightbox((activeLightboxIdx + 1) % len);
+  });
+  renderConceptGallery();
+
+  // 0D. 6 Sectoral Experience Zones, 6 Special Focus Areas & Stand Specs Table
+  const sectoralHost = document.getElementById('sectoral-zones-grid');
+  if (sectoralHost && Array.isArray(Core.SECTORAL_ZONES)) {
+    sectoralHost.innerHTML = Core.SECTORAL_ZONES.map((z) => `
+      <article class="sectoral-card" style="--zone-accent:${z.color};">
+        <div>
+          <span style="font-family:var(--font-condensed); font-size:12px; font-weight:700; letter-spacing:1.1px; color:${z.color};">${z.code}</span>
+          <h3>${z.name}</h3>
+          <p>${z.atmosphere}</p>
+        </div>
+        <div>
+          <div class="sectoral-loc-strip">
+            <div><strong>Senaryo A:</strong> ${z.locationA}</div>
+            <div><strong>Senaryo B:</strong> ${z.locationB}</div>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:5px; margin-top:10px;">
+            ${z.highlights.map((h) => `<span style="font-size:11px; font-weight:700; padding:3px 8px; background:#EFF3FB; color:#191F4F;">${h}</span>`).join('')}
+          </div>
+        </div>
+      </article>
+    `).join('');
+  }
+
+  const focusHost = document.getElementById('special-focus-grid');
+  if (focusHost && Array.isArray(Core.SPECIAL_FOCUS_AREAS)) {
+    focusHost.innerHTML = Core.SPECIAL_FOCUS_AREAS.map((f) => `
+      <article class="focus-area-card" style="--focus-accent:${f.accent};">
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
+            <span style="font-family:var(--font-condensed); font-size:12px; font-weight:700; letter-spacing:1px; color:#FF7B79;">${f.code}</span>
+            <span class="glass-pill" style="font-size:10.5px; padding:3px 8px;">${f.scenario}</span>
+          </div>
+          <h3>${f.title}</h3>
+          <div style="font-size:12px; color:#93B4FF; font-weight:600; margin-bottom:6px;">${f.location}</div>
+          <p>${f.desc}</p>
+        </div>
+        <div class="pill-cluster" style="margin-top:0;">
+          ${f.specs.map((s) => `<span class="glass-pill" style="font-size:10.5px; padding:4px 8px;">${s}</span>`).join('')}
+        </div>
+      </article>
+    `).join('');
+  }
+
+  const specsTbody = document.getElementById('stand-specs-tbody');
+  if (specsTbody && Core.LAYOUT_SCENARIOS && Array.isArray(Core.LAYOUT_SCENARIOS.standSpecs)) {
+    specsTbody.innerHTML = Core.LAYOUT_SCENARIOS.standSpecs.map((row) => `
+      <tr>
+        <td><strong>${row.label}</strong></td>
+        <td>${row.value}</td>
+        <td>${row.detail}</td>
+      </tr>
+    `).join('');
+  }
 
   // 1. Mobile Navigation Drawer
   const mobileToggle = document.getElementById('mobile-toggle');
@@ -168,26 +403,50 @@
     });
   }
 
-  // 4. TEDU360-Grounded 2D Master Plan Blueprint & Inspector
-  const BLUEPRINT_NODES = [
+  // 4. TEDU360-Grounded 2D Master Plan Blueprint (Senaryo A & Senaryo B) & Inspector
+  const BLUEPRINT_NODES_A = [
     { key: 'gate-2', cat: 'gates', x: 356, y: 236, w: 66, h: 56, code: 'GATE-2', title: 'Yeni Kısım', sub: 'Metro Girişi', fill: '#292E6F' },
-    { key: 'gate-1', cat: 'gates', x: 478, y: 236, w: 66, h: 56, code: 'GATE-1', title: 'Ana Giriş', sub: 'Hoşgeldiniz', fill: '#E41513' },
+    { key: 'gate-1', cat: 'gates', x: 478, y: 236, w: 66, h: 56, code: 'GATE-1', title: 'Ziya Gökalp', sub: 'Yeme-İçme Aksı', fill: '#EA580C' },
     { key: 'gate-3', cat: 'gates', x: 850, y: 88, w: 74, h: 48, code: 'GATE-3', title: 'VIP Çadırı', sub: 'K Blok Doğu', fill: '#0B1330' },
 
     // Yeni Kısım & Aksu Wing (West)
-    { key: 'tech', cat: 'stage', x: 40, y: 92, w: 102, h: 210, code: 'D BLOK', title: 'Tech&Innovation', sub: 'Amfi & Çok Amaçlı', fill: '#1D4ED8' },
-    { key: 'blue', cat: 'company', x: 154, y: 92, w: 252, h: 102, code: 'E BLOK', title: 'Blue Zone · Spor Mrk.', sub: 'ASELSAN · TUSAŞ · MİLSOFT · ROKETSAN', fill: '#292E6F' },
-    { key: 'innovation', cat: 'innovation', x: 154, y: 206, w: 190, h: 96, code: 'İSTASYON', title: 'Innovation Alley', sub: 'Startup & 5 Dk Pitch', fill: '#0284C7' },
-    { key: 'communities', cat: 'community', x: 40, y: 314, w: 366, h: 104, code: 'ÇİM AMFİ', title: 'Topluluklar Köyü · Kademeli Çim Amfi', sub: '8 Öğrenci Topluluğu Çadırı & RadioTEDU Canlı Yayın', fill: '#D92D20' },
+    { key: 'tech', cat: 'stage', x: 40, y: 92, w: 102, h: 210, code: 'D BLOK', title: 'Çok Amaçlı', sub: '2 Gün Yuvarlak Masa', fill: '#7C3AED' },
+    { key: 'blue', cat: 'company', x: 154, y: 92, w: 252, h: 102, code: 'E BLOK', title: 'Spor Salonu · Industry', sub: 'ASELSAN · TUSAŞ · MİLSOFT · ROKETSAN', fill: '#1E3A8A' },
+    { key: 'innovation', cat: 'innovation', x: 154, y: 206, w: 190, h: 96, code: 'YAYIN CEBİ', title: 'Canlı Yayın & YouTube', sub: 'İstasyon TEDÜ & RadioTEDU', fill: '#0284C7' },
+    { key: 'communities', cat: 'community', x: 40, y: 314, w: 366, h: 104, code: 'ÇİM AMFİ', title: 'Topluluklar Köyü · Education & Global', sub: 'ERU × EFS · 8 Öğrenci Topluluğu & Canlı Yayın', fill: '#D92D20' },
 
-    // İncesu & Orta Bahçe Wing (East — Fuaye Meeting Point right inside!)
-    { key: 'matchmaking', cat: 'matchmaking', x: 492, y: 92, w: 192, h: 112, code: 'MP-01..24', title: 'Fuaye · Meeting Point', sub: '5 Dk Eşleşme & 1:1 Mülakat', fill: '#E41513' },
-    { key: 'promenade', cat: 'company', x: 696, y: 92, w: 142, h: 112, code: 'BULVAR', title: 'Kurumsal Çadırlar', sub: 'BBVA · Turkcell · HAVELSAN', fill: '#B91C1C' },
-    { key: 'plaza', cat: 'lounge', x: 556, y: 216, w: 198, h: 112, code: 'ORTA BAHÇE', title: 'Orta Bahçe & Avlu', sub: 'Yükseltilmiş Çim · Coffee Break', fill: '#475569' },
-    { key: 'red', cat: 'company', x: 766, y: 216, w: 158, h: 112, code: 'K FUAYE', title: 'Red Zone Fuaye', sub: 'Akfen · DenizBank · EY · KPMG', fill: '#E41513' },
+    // İncesu & Orta Bahçe Wing (East — Senaryo A İncesu Çim Alan Fuar Çadırı!)
+    { key: 'matchmaking', cat: 'matchmaking', x: 492, y: 92, w: 192, h: 112, code: 'MP-01..24', title: 'Fuaye · Meeting Point', sub: 'Alt Geçit LED Tüneli & 1:1', fill: '#E41513' },
+    { key: 'promenade', cat: 'company', x: 696, y: 92, w: 142, h: 112, code: 'SENARYO A', title: 'Ziya Gökalp Sosyal', sub: 'Yeme-İçme · Bistro', fill: '#EA580C' },
+    { key: 'plaza', cat: 'company', x: 556, y: 216, w: 198, h: 112, code: 'ÇİM ÇADIR', title: 'İncesu Fuar Çadırı', sub: '50–60 Stant · 6 Sektörel Zon', fill: '#0284C7' },
+    { key: 'red', cat: 'company', x: 766, y: 216, w: 158, h: 112, code: 'KIRMIZI ZON', title: 'Business & Finance', sub: 'Akfen · DenizBank · EY · KPMG', fill: '#E41513' },
     { key: 'plenary', cat: 'stage', x: 766, y: 340, w: 158, h: 78, code: 'B/K BLOK', title: 'Ahmet Ersan', sub: 'Ana Konferans Salonu', fill: '#1E293B' },
-    { key: 'teacher-plus', cat: 'stage', x: 492, y: 340, w: 262, h: 78, code: 'A / B BLOK', title: 'Teacher+ Forumu', sub: 'Revaklı Akademik Kanat & Amfiler', fill: '#292E6F' }
+    { key: 'teacher-plus', cat: 'stage', x: 492, y: 340, w: 262, h: 78, code: 'A / B BLOK', title: 'ERU × EFS & Teacher+', sub: '11:00–12:00 Ortak Oturum & Amfiler', fill: '#292E6F' }
   ];
+
+  const BLUEPRINT_NODES_B = [
+    { key: 'gate-2', cat: 'gates', x: 356, y: 236, w: 66, h: 56, code: 'GATE-2', title: 'Kapalı Giriş', sub: 'E Blok Yönü', fill: '#292E6F' },
+    { key: 'gate-1', cat: 'gates', x: 478, y: 236, w: 66, h: 56, code: 'ALT GEÇİT', title: 'LED Tüneli', sub: 'Kapalı Geçiş', fill: '#0284C7' },
+    { key: 'gate-3', cat: 'gates', x: 850, y: 88, w: 74, h: 48, code: 'GATE-3', title: 'VIP Kapısı', sub: 'K Blok Doğu', fill: '#0B1330' },
+
+    // Senaryo B: E Blok Spor Salonu + DB Koridor Ana Kapalı Fuar Omurgası
+    { key: 'tech', cat: 'stage', x: 40, y: 92, w: 102, h: 210, code: 'ÇOK AMAÇLI', title: 'Yuvarlak Masa', sub: '2 Gün Sabit Tahsis', fill: '#7C3AED' },
+    { key: 'blue', cat: 'company', x: 154, y: 92, w: 252, h: 136, code: 'SENARYO B ANA', title: 'E Blok Spor Salonu · Ana Fuar', sub: '35+ Stant (6 m² + 12 m² Pavilyon)', fill: '#E41513' },
+    { key: 'innovation', cat: 'innovation', x: 154, y: 236, w: 190, h: 66, code: 'KAPALI YAYIN', title: 'Canlı Yayın & YouTube', sub: 'Alt Geçit Cebi · Akustik', fill: '#0284C7' },
+    { key: 'communities', cat: 'community', x: 40, y: 314, w: 366, h: 104, code: 'DB KORİDOR', title: 'DB Koridor Kapalı Stant & Topluluk Hattı', sub: 'Brand & Retail · Mobility · Education Stantları', fill: '#0D9488' },
+
+    // İncesu Kapalı Hacimler
+    { key: 'matchmaking', cat: 'matchmaking', x: 492, y: 92, w: 192, h: 112, code: 'MP-01..24', title: 'Fuaye · Meeting Point', sub: 'Kapalı Atriyum 1:1 Masalar', fill: '#E41513' },
+    { key: 'promenade', cat: 'company', x: 696, y: 92, w: 142, h: 112, code: 'K FUAYE', title: 'Kapalı İkram', sub: 'Networking Lounge', fill: '#475569' },
+    { key: 'plaza', cat: 'lounge', x: 556, y: 216, w: 198, h: 112, code: 'YEDEK ALAN', title: 'Orta Bahçe (Yedek)', sub: 'Hava Muhalefeti Nedeniyle Boş', fill: '#334155' },
+    { key: 'red', cat: 'company', x: 766, y: 216, w: 158, h: 112, code: 'KIRMIZI ZON', title: 'Business & Finance', sub: 'K Blok Kapalı Kurumsal Fuaye', fill: '#E41513' },
+    { key: 'plenary', cat: 'stage', x: 766, y: 340, w: 158, h: 78, code: 'B/K BLOK', title: 'Ahmet Ersan', sub: 'Ana Konferans Salonu', fill: '#1E293B' },
+    { key: 'teacher-plus', cat: 'stage', x: 492, y: 340, w: 262, h: 78, code: 'A / B BLOK', title: 'A/B Koridor & ERU × EFS', sub: 'Kapalı Revak Stantları & Ortak Oturum', fill: '#292E6F' }
+  ];
+
+  function getActiveBlueprintNodes() {
+    return currentScenario === 'scenarioB' ? BLUEPRINT_NODES_B : BLUEPRINT_NODES_A;
+  }
 
   function render2DBlueprint() {
     const layer = document.getElementById('bp-nodes-layer');
@@ -195,7 +454,7 @@
     const ns = 'http://www.w3.org/2000/svg';
     layer.innerHTML = '';
 
-    BLUEPRINT_NODES.forEach((n) => {
+    getActiveBlueprintNodes().forEach((n) => {
       const g = document.createElementNS(ns, 'g');
       const dimmed = currentFilter !== 'all' && n.cat !== currentFilter;
       g.setAttribute('class', `bp-zone-node${n.key === selectedKey ? ' is-selected' : ''}${dimmed ? ' is-dimmed' : ''}`);
@@ -326,13 +585,34 @@
   modeBtns.forEach((b) => b.addEventListener('click', () => setMapMode(b.dataset.mapMode)));
   document.addEventListener('summitted-force-2d', () => setMapMode('2d'));
 
+  // Scenario A / B Switcher Wiring
+  document.querySelectorAll('[data-scenario]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      currentScenario = btn.dataset.scenario || 'scenarioA';
+      document.querySelectorAll('[data-scenario]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      const scObj = Core.LAYOUT_SCENARIOS && Core.LAYOUT_SCENARIOS[currentScenario];
+      const briefEl = document.getElementById('scenario-brief-text');
+      if (briefEl && scObj) {
+        briefEl.innerHTML = `<strong>${scObj.code} · ${scObj.weatherNote}:</strong> ${scObj.summary}`;
+      }
+      document.dispatchEvent(new CustomEvent('summitted-scenario-changed', { detail: { scenario: currentScenario } }));
+      if (currentScenario === 'scenarioB') {
+        selectedKey = 'blue';
+      } else {
+        selectedKey = 'promenade';
+      }
+      updateInspector();
+      render2DBlueprint();
+    });
+  });
+
   document.querySelectorAll('[data-zone-filter]').forEach((chip) => {
     chip.addEventListener('click', () => {
       currentFilter = chip.dataset.zoneFilter;
       document.querySelectorAll('[data-zone-filter]').forEach((c) => c.classList.toggle('is-active', c === chip));
       document.dispatchEvent(new CustomEvent('summitted-filter-changed', { detail: { filter: currentFilter } }));
       if (currentFilter !== 'all') {
-        const match = BLUEPRINT_NODES.find((n) => n.cat === currentFilter);
+        const match = getActiveBlueprintNodes().find((n) => n.cat === currentFilter);
         if (match) {
           selectedKey = match.key;
           updateInspector();
@@ -440,23 +720,25 @@
     homeQrEl.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 1, scalable: true });
   }
 
-  // 8. One-Click .ics Calendar Event Download
-  function downloadSessionICS(spk) {
-    const times = String(spk.time || '11:00–12:00').replace(/\s+/g, '').split(/[–-]/);
+  // 8. One-Click .ics Calendar Event Download (24–25 Mart 2027)
+  function downloadSessionICS(session, isoDate) {
+    const times = String(session.time || '11:00–12:00').replace(/\s+/g, '').split(/[–-]/);
     const startHHMM = (times[0] || '11:00').replace(':', '');
     const endHHMM = (times[1] || '12:00').replace(':', '');
+    const dateStr = isoDate || '20270324';
+    const spkSummary = (session.speakers || []).map((s) => `${s.name} (${s.org})`).join(', ');
     const ics = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
-      'PRODID:-//TED Universitesi//SummitTED 2026//TR',
+      'PRODID:-//TED Universitesi//SummitTED 2027//TR',
       'BEGIN:VEVENT',
-      `UID:${spk.id || spk.sessionId}@summitted.tedu.edu.tr`,
-      `DTSTAMP:20261020T070000Z`,
-      `DTSTART;TZID=Europe/Istanbul:20261020T${startHHMM}00`,
-      `DTEND;TZID=Europe/Istanbul:20261020T${endHHMM}00`,
-      `SUMMARY:${spk.topic}`,
-      `DESCRIPTION:${spk.name} (${spk.role}) — SummitTED 2026`,
-      `LOCATION:TED Universitesi · ${spk.stage}, Ankara`,
+      `UID:${session.id}@summitted.tedu.edu.tr`,
+      `DTSTAMP:${dateStr}T060000Z`,
+      `DTSTART;TZID=Europe/Istanbul:${dateStr}T${startHHMM}00`,
+      `DTEND;TZID=Europe/Istanbul:${dateStr}T${endHHMM}00`,
+      `SUMMARY:${session.title}`,
+      `DESCRIPTION:${spkSummary} — SummitTED 2027`,
+      `LOCATION:TED Universitesi · ${session.stage}, Ankara`,
       'END:VEVENT',
       'END:VCALENDAR'
     ].join('\r\n');
@@ -464,48 +746,103 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `SummitTED-${spk.sessionId || spk.id}.ics`;
+    a.download = `SummitTED-2027-${session.id}.ics`;
     document.body.appendChild(a);
     a.click();
     a.remove();
     URL.revokeObjectURL(url);
   }
 
-  // 9. Speakers & Sessions Grid
-  const spkGrid = document.getElementById('speakers-grid');
-  if (spkGrid && Array.isArray(Core.SPEAKERS)) {
-    spkGrid.innerHTML = Core.SPEAKERS.map((spk) => {
-      const isJoint = spk.sessionId === 'ses-eru-efs';
-      return `
-        <article class="speaker-card ${isJoint ? 'is-joint' : ''}">
+  // 9. HBR-Style 2-Day Integrated Agenda & Embedded Speakers
+  function renderAgendaDay(dayId) {
+    const host = document.getElementById('agenda-timeline-list');
+    const themeEl = document.getElementById('agenda-day-theme');
+    if (!host || !Array.isArray(Core.AGENDA_DAYS)) return;
+    const dayObj = Core.AGENDA_DAYS.find((d) => d.id === dayId) || Core.AGENDA_DAYS[0];
+    if (themeEl) themeEl.textContent = `${dayObj.label} — ${dayObj.theme}`;
+
+    host.innerHTML = dayObj.sessions.map((ses) => {
+      const rowCls = ses.isJoint ? 'is-joint' : (ses.isRoundtable ? 'is-roundtable' : '');
+      const modChip = ses.moderator ? `
+        <div class="agenda-speaker-chip is-mod">
+          <div class="speaker-monogram" style="--avatar-bg:${ses.moderator.accent};">${ses.moderator.initials}</div>
           <div>
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
-              <span style="font-family:var(--font-condensed); font-size:11.5px; font-weight:700; letter-spacing:1px; color:${isJoint ? '#E31E24' : '#191F4F'};">
-                ${spk.time} &middot; ${spk.zoneBadge}
-              </span>
-              <span style="font-size:11px; font-weight:700; color:#5C6886;">${spk.stage}</span>
-            </div>
-            <h3 style="margin:0 0 6px; font-family:var(--font-display); font-size:17.5px; line-height:1.25;">${spk.topic}</h3>
-            <div style="font-size:13px; font-weight:700; color:#191F4F;">${spk.name}</div>
-            <div style="font-size:12px; color:#5C6886; margin-top:2px;">${spk.role}</div>
+            <strong>${ses.moderator.name}</strong>
+            <span>${ses.moderator.role} · ${ses.moderator.org}</span>
           </div>
-          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding-top:10px; border-top:1px solid #E5EAF5;">
-            <span style="font-size:11.5px; font-weight:700; color:#334063;">${spk.org}</span>
-            <button type="button" class="btn-ics-sm" data-ics-id="${spk.id}">Takvime Ekle (.ics) &darr;</button>
+        </div>
+      ` : '';
+      const spkChips = (ses.speakers || []).map((sp) => `
+        <div class="agenda-speaker-chip">
+          <div class="speaker-monogram" style="--avatar-bg:${sp.accent};">${sp.initials}</div>
+          <div>
+            <strong>${sp.name}</strong>
+            <span>${sp.role} · ${sp.org}</span>
+          </div>
+        </div>
+      `).join('');
+
+      return `
+        <article class="agenda-session-row ${rowCls}">
+          <div class="agenda-time-col">
+            <span class="agenda-zone-badge">${ses.zoneBadge}</span>
+            <div class="agenda-time-strong">${ses.time}</div>
+            <div class="agenda-stage-pill">${ses.stage}</div>
+            <button type="button" class="btn-ics-sm" data-ics-session="${ses.id}" style="margin-top:4px; align-self:flex-start;">
+              Takvime Ekle (.ics) &darr;
+            </button>
+          </div>
+          <div class="agenda-content-col">
+            <h3>${ses.title}</h3>
+            <p>${ses.summary}</p>
+            <div class="agenda-speakers-inline">
+              ${modChip}
+              ${spkChips}
+            </div>
           </div>
         </article>
       `;
     }).join('');
 
-    spkGrid.querySelectorAll('[data-ics-id]').forEach((btn) => {
+    host.querySelectorAll('[data-ics-session]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const spk = Core.SPEAKERS.find((x) => x.id === btn.dataset.icsId);
-        if (spk) {
-          downloadSessionICS(spk);
+        const ses = dayObj.sessions.find((s) => s.id === btn.dataset.icsSession);
+        if (ses) {
+          downloadSessionICS(ses, dayObj.isoDate);
           btn.textContent = 'Takvim İndirildi ✓';
         }
       });
     });
+  }
+
+  document.querySelectorAll('[data-agenda-day]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      currentAgendaDay = btn.dataset.agendaDay;
+      document.querySelectorAll('[data-agenda-day]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      renderAgendaDay(currentAgendaDay);
+    });
+  });
+  renderAgendaDay(currentAgendaDay);
+
+  // 9B. Proportional Sponsor Hierarchy Showcase
+  const spHierHost = document.getElementById('sponsor-hierarchy-wrap');
+  if (spHierHost && Array.isArray(Core.SPONSOR_HIERARCHY)) {
+    spHierHost.innerHTML = Core.SPONSOR_HIERARCHY.map((group) => `
+      <div class="sponsor-tier-block">
+        <div class="sponsor-tier-head">
+          <strong>${group.tier}</strong>
+          <span>${group.desc}</span>
+        </div>
+        <div class="sponsor-logo-grid size-${group.size}">
+          ${group.partners.map((p) => `
+            <div class="sponsor-tile" style="--sp-accent:${p.accent};">
+              <strong>${p.name}</strong>
+              <span>${p.sector}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `).join('');
   }
 
   // 10. Open Positions Pool
@@ -612,56 +949,82 @@
   // 14. TR / EN Language Switcher
   const SITE_I18N = {
     tr: {
-      nav_vision: 'Vizyon & Zonlar',
-      nav_academy: 'Eğitim & Sertifika',
-      nav_speakers: 'Konuşmacılar & Pozisyonlar',
-      nav_map: '3D Kampüs Planı',
+      nav_concepts: 'Çizimler',
+      nav_zones: 'Sektörel Zonlar',
+      nav_academy: 'Eğitim',
+      nav_speakers: 'Program',
+      nav_map: '3D Plan',
       nav_sponsors: 'Sponsorluk',
-      nav_faq: 'SSS',
-      nav_app: 'Katılımcı Uygulaması',
-      nav_reg: 'Ön Kayıt Ol →',
+      nav_become_sponsor: 'Etkinlik Sponsoru Ol',
+      nav_reg: 'Kayıt & Akreditasyon →',
       hero_title: 'TED Üniversitesi<br><span class="hero-gradient-word">Kariyer ve İnovasyon Zirvesi</span>',
-      hero_sub: '<strong>SummitTED 2026</strong>; kurumları, girişimleri, öğrenci topluluklarını ve Fuaye <strong>Meeting Point</strong> bire bir görüşmelerini TED Üniversitesi kampüsünde bir araya getirir.',
-      cta_reg: '<span>ERKEN KAYIT & KURUMSAL BAŞVURU</span><span aria-hidden="true">→</span>',
-      cta_edu: '<span>EĞİTİMLER & ÖRNEK SERTİFİKA</span><span aria-hidden="true">→</span>',
-      cta_app: '<span>KATILIMCI UYGULAMASINA GİR</span><span aria-hidden="true">↗</span>',
+      hero_sub: '<strong>24–25 Mart 2027</strong> tarihlerinde TED Üniversitesi İncesu ve Aksu yerleşkelerinde; <strong>50–60 kurumsal stant</strong>, 6 renk kodlu sektörel deneyim alanı, Çok Amaçlı Salon yuvarlak masaları ve Fuaye <strong>Meeting Point</strong> bire bir görüşmeleriyle buluşuyoruz.',
+      cta_reg: '<span>KAYIT & AKREDİTASYON</span><span aria-hidden="true">→</span>',
+      cta_edu: '<span>EĞİTİMLER & SERTİFİKA</span><span aria-hidden="true">→</span>',
+      cta_concepts: '<span>MİMARİ KONSEPT ÇİZİMLERİ</span><span aria-hidden="true">↓</span>',
+      countdown_dates: '24–25 MART 2027 · ANKARA',
+      countdown_label: 'GERİ SAYIM',
+      cd_days: 'GÜN',
+      cd_hours: 'SAAT',
+      cd_mins: 'DAKİKA',
+      cd_secs: 'SANİYE',
+      video_title: 'SummitTED 2027 Tanıtım Filmini İzle',
+      video_sub: 'İncesu & Aksu yerleşkesi vizyon manifestosu · Tam ekran oynatıcı',
+      concepts_kicker: 'TEDU360 REFERANSLI MİMARİ VİZYON',
+      concepts_title: 'Kampüs Mimari Konsept Çizimleri (6 Bölge)',
+      concepts_lead: 'TED Üniversitesi’nin 360° kampüs açıları referans alınarak hazırlanan; Senaryo A (Açık Alan Çadırı), Alt Geçit Dijital Tüneli, Canlı Yayın & YouTube Cebi, Ziya Gökalp Sosyalleşme Aksı, Senaryo B (E Blok Spor Salonu) ve Çok Amaçlı Salon Yuvarlak Masa tasarımları.',
+      zones_kicker: 'RENK KODLU TEMATİK KONUMLANDIRMA',
+      zones_title: '6 Sektörel Deneyim Alanı',
       cert_home_kicker: 'GENÇ LİDERLER AKADEMİSİ & ÖN ELEME',
       cert_home_title: 'Eğitim Sayfası & Örnek Sertifika Stüdyosu',
       cert_home_desc: 'Kırmızı Zon\'a katılmak isteyen adaylar 4 modüllük eğitim derslerini ve yeterlilik sorularını tamamlar, ardından yaptıkları proje veya staj çıktısını beyan eder. Onaylanan her aday yandaki gibi QR doğrulamalı dijital sertifikasını hemen alır.',
       cert_home_cta: 'Eğitimleri Aç & Sertifikamı Oluştur →',
-      spk_kicker: 'KONUŞMACILAR VE TAKVİM ENTEGRASYONU',
-      spk_title: 'Öne Çıkan Konuşmacılar & Oturumlar (.ics)',
+      spk_kicker: '24–25 MART 2027 · ENTEGRE PROGRAM VE KONUŞMACILAR',
+      spk_title: '2 Günlük Zirve Ajandası & Konuşmacılar (.ics)',
       pos_kicker: 'STAJ, MT VE GENÇ YETENEK HAVUZU',
       pos_title: 'Kurumların Açık Pozisyonları',
       spon_kicker: 'KURUMSAL ORTAKLIK & MARKA KONUMLANDIRMA',
-      spon_title: 'Sponsorluk Katmanları',
+      spon_title: 'Sponsorluk Hiyerarşisi & Katılım Katmanları',
       faq_kicker: 'KATILIMCI & KURUM REHBERİ',
       faq_title: 'Sıkça Sorulan Sorular'
     },
     en: {
-      nav_vision: 'Vision & Zones',
-      nav_academy: 'Training & Certificate',
-      nav_speakers: 'Speakers & Roles',
+      nav_concepts: 'Concept Renders',
+      nav_zones: '6 Sectoral Zones',
+      nav_academy: 'Training & Cert',
+      nav_speakers: 'Agenda',
       nav_map: '3D Campus Plan',
-      nav_sponsors: 'Sponsorship',
-      nav_faq: 'FAQ',
-      nav_app: 'Participant App',
-      nav_reg: 'Pre-Register →',
+      nav_sponsors: 'Sponsors',
+      nav_become_sponsor: 'Become a Sponsor',
+      nav_reg: 'Register & Pass →',
       hero_title: 'TED University<br><span class="hero-gradient-word">Career &amp; Innovation Summit</span>',
-      hero_sub: '<strong>SummitTED 2026</strong> brings employers, startups, student communities, and Fuaye <strong>Meeting Point</strong> 1:1 sessions together on the TED University campus.',
-      cta_reg: '<span>EARLY REGISTRATION & PARTNERSHIPS</span><span aria-hidden="true">→</span>',
-      cta_edu: '<span>TRAINING & SAMPLE CERTIFICATE</span><span aria-hidden="true">→</span>',
-      cta_app: '<span>OPEN PARTICIPANT APP</span><span aria-hidden="true">↗</span>',
+      hero_sub: 'On <strong>March 24–25, 2027</strong> across TED University İncesu &amp; Aksu campuses: <strong>50–60 booths</strong>, 6 color-coded sectoral experience zones, 2-day Multipurpose Hall roundtables, and Fuaye <strong>Meeting Point</strong> 1:1 sessions.',
+      cta_reg: '<span>REGISTRATION & ACCREDITATION</span><span aria-hidden="true">→</span>',
+      cta_edu: '<span>TRAINING & CERTIFICATE</span><span aria-hidden="true">→</span>',
+      cta_concepts: '<span>ARCHITECTURAL CONCEPTS</span><span aria-hidden="true">↓</span>',
+      countdown_dates: 'MARCH 24–25, 2027 · ANKARA',
+      countdown_label: 'COUNTDOWN',
+      cd_days: 'DAYS',
+      cd_hours: 'HOURS',
+      cd_mins: 'MINS',
+      cd_secs: 'SECS',
+      video_title: 'Watch SummitTED 2027 Manifesto Film',
+      video_sub: 'İncesu & Aksu campus vision showcase · Full-screen player',
+      concepts_kicker: 'TEDU360-GROUNDED ARCHITECTURAL VISION',
+      concepts_title: 'Campus Architectural Concept Drawings (6 Areas)',
+      concepts_lead: 'Grounded in real TEDU360 campus views: Scenario A Lawn Exhibition Tent, Digital Underpass Tunnel, Live Broadcast & YouTube Pod, Ziya Gökalp Social Promenade, Scenario B Sports Hall, and 2-Day Roundtable Hall.',
+      zones_kicker: 'COLOR-CODED THEMATIC ARCHITECTURE',
+      zones_title: '6 Sectoral Experience Zones',
       cert_home_kicker: 'YOUNG LEADERS ACADEMY · PRE-SCREENING',
       cert_home_title: 'Training Portal & Sample Certificate Studio',
       cert_home_desc: 'Candidates aiming for the Red Zone complete 4 preparatory modules and declare concrete project or internship impact. Verified Young Leaders instantly unlock the QR-authenticated Red Zone certificate.',
       cert_home_cta: 'Open Training & Generate Certificate →',
-      spk_kicker: 'KEYNOTE SPEAKERS & CALENDAR SYNC',
-      spk_title: 'Featured Speakers & Sessions (.ics)',
+      spk_kicker: 'MARCH 24–25, 2027 · INTEGRATED AGENDA & SPEAKERS',
+      spk_title: '2-Day Summit Agenda & Speakers (.ics)',
       pos_kicker: 'INTERNSHIPS, MT & GRADUATE TALENT',
       pos_title: 'Open Roles from Participating Partners',
       spon_kicker: 'CORPORATE PARTNERSHIPS & PAVILIONS',
-      spon_title: 'Sponsorship Packages',
+      spon_title: 'Sponsor Hierarchy & Participation Tiers',
       faq_kicker: 'PARTICIPANT & PARTNER GUIDE',
       faq_title: 'Frequently Asked Questions'
     }

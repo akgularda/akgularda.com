@@ -11,6 +11,526 @@
   const BADGE_KEY = 'summitted_2026_badge_v8';
   const CHANNEL_NAME = 'summitted_2026_channel_v8';
 
+  const EVENT_META = {
+    title: 'SummitTED Kariyer ve İnovasyon Zirvesi 2027',
+    shortTitle: 'SummitTED 2027',
+    datesLabelTr: '24–25 Mart 2027',
+    datesLabelEn: 'March 24–25, 2027',
+    startIso: '2027-03-24T09:30:00+03:00',
+    endIso: '2027-03-25T18:00:00+03:00',
+    campusLabel: 'TED Üniversitesi · İncesu & Aksu Yerleşkeleri, Ankara',
+    standTarget: '50–60 Stant',
+    standBreakdown: '46–56 Adet 6 m² Standart + 3–4 Adet 10–12 m² Özel Tasarım Pavilyon'
+  };
+
+  const LAYOUT_SCENARIOS = {
+    scenarioA: {
+      id: 'scenarioA',
+      code: 'SENARYO A',
+      title: 'Açık Alan Ağırlıklı Kurgu (İncesu Çim Alan & Aksu)',
+      shortLabel: 'Senaryo A · Açık Alan',
+      weatherNote: 'Bahar / Açık Hava Ana Planı',
+      summary: 'İncesu Çim Alanın tamamını kapsayan şeffaf cepheli fuar çadır sistemi merkezdedir. Aksu açık alanları, Ziya Gökalp yeme-içme/sosyalleşme bulvarı ve Çim Amfi topluluk köyü ile 50–60 stantlık kesintisiz kampüs sirkülasyonu kurgulanır.',
+      primaryHubs: [
+        'İncesu Çim Alan Fuar Çadırı (6 Sektörel Deneyim Alanı)',
+        'Ziya Gökalp Girişi Yeme-İçme & Sosyalleşme Festival Alanı',
+        'Alt Geçit Dijital Deneyim Tüneli (LED Duvar + Ayna Folyo)',
+        'Canlı Yayın Sahnesi & YouTube Çekim Cebi (Alt Geçit Cebi / Çim Alan Önü)',
+        'Çok Amaçlı Salon · 2 Gün Boyunca Yuvarlak Masa Buluşmaları'
+      ],
+      capacityBadge: '50–60 Stant · 6 m² + 10–12 m² Özel Pavilyon',
+      activeHighlight: 'İncesu Çim Alan Çadırı & Ziya Gökalp Açık Aksı Aktif'
+    },
+    scenarioB: {
+      id: 'scenarioB',
+      code: 'SENARYO B',
+      title: 'Hava Muhalefeti / Kapalı Alan Kurgusu (Spor Salonu & DB Koridor)',
+      shortLabel: 'Senaryo B · Kapalı Alan',
+      weatherNote: 'Yağış / Rüzgâr Tam Yedekli Plan',
+      summary: 'Olumsuz hava koşullarında açık alan stantları kesintisiz biçimde E Blok Spor Salonu ana sergi alanına, DB Koridor hattına ve K Blok Fuaye kapalı hacimlerine aktarılır; Çok Amaçlı Salon 2 gün boyunca Yuvarlak Masa buluşmalarına tahsisli kalır.',
+      primaryHubs: [
+        'E Blok Spor Salonu Deneyim ve Sergi Alanı (Ana Kapalı Fuar Omurgası)',
+        'DB Koridor & A/B Blok Revaklı Kapalı Stant Hattı',
+        'Alt Geçit Dijital Deneyim Tüneli (İki Yerleşke Arası Kapalı Geçiş)',
+        'K Blok Fuaye Kırmızı Zon & Meeting Point (MP-01..24)',
+        'Çok Amaçlı Salon · 2 Gün Boyunca Yuvarlak Masa Buluşmaları'
+      ],
+      capacityBadge: '50–60 Stant · %100 Kapalı Alan Yedekli',
+      activeHighlight: 'E Blok Spor Salonu & DB Koridor Kapalı Fuar Planı Aktif'
+    },
+    standSpecs: [
+      { label: 'Toplam Stant Kapasite Hedefi', value: '50–60 Adet Stant', detail: 'İncesu Çim Alan Çadırı (Senaryo A) veya Spor Salonu + DB Koridor (Senaryo B) ölçeğinde dengeli yerleşim.' },
+      { label: 'Standart Kurumsal Stant', value: '6 m² (3m × 2m)', detail: '46–56 adet modüler alüminyum karkas, sektörel renk kodlu alınlık, banko ve dijital QR lead terminali.' },
+      { label: 'Özel Tasarım Ana Pavilyon', value: '10–12 m² (3–4 Adet)', detail: 'Ana giriş akslarında çift cepheli, LED ekran entegreli üst düzey kurumsal marka deneyim alanları.' },
+      { label: 'Sirkülasyon & Yangın Güvenliği', value: 'Min. 3.0 m Ana Koridor', detail: 'Çift yönlü engelsiz erişim rampaları, kesintisiz acil çıkış aksları ve kapı yoğunluk dengelemesi.' },
+      { label: 'Elektrik, AV & Aydınlatma', value: '1 kW / Stant + Yayın Hattı', detail: 'Her stantta korumalı priz grubu, Alt Geçit LED duvar senkronizasyonu ve Canlı Yayın / YouTube akustik enerji hattı.' },
+      { label: 'Çok Amaçlı Salon Tahsisi', value: '2 Gün · Yuvarlak Masa', detail: '24–25 Mart boyunca her iki senaryoda da C-level ve Genç Liderler yuvarlak masa oturumlarına özel sabit tahsis.' }
+    ]
+  };
+
+  const SECTORAL_ZONES = [
+    {
+      id: 'sec-tech',
+      code: '01 · TECH',
+      name: 'Tech & Innovation Hub',
+      color: '#0284C7',
+      locationA: 'İncesu Çadır Kuzey + D Blok',
+      locationB: 'E Blok Spor Salonu · Kuzey Aksı',
+      atmosphere: 'Dijital, yenilikçi, interaktif ekran ve ürün deneyimi odaklı teknoloji alanı.',
+      highlights: ['Yapay Zeka & Bulut Yazılım', 'İnteraktif Ürün Deneyimi', 'İstasyon TEDÜ Girişimleri']
+    },
+    {
+      id: 'sec-industry',
+      code: '02 · INDUSTRY',
+      name: 'Industry & Engineering Zone',
+      color: '#1E3A8A',
+      locationA: 'E Blok Spor Salonu & Aksu Aksı',
+      locationB: 'E Blok Spor Salonu · Merkez Alan',
+      atmosphere: 'Savunma, havacılık, robotik ve ileri mühendislik üretim deneyimi.',
+      highlights: ['Savunma & Havacılık AR-GE', 'Sistem & Gömülü Mühendislik', 'Endüstriyel Prototip Sergisi']
+    },
+    {
+      id: 'sec-brand',
+      code: '03 · BRAND',
+      name: 'Brand & Retail World',
+      color: '#EA580C',
+      locationA: 'Ziya Gökalp Aksı & İncesu Çadır Doğu',
+      locationB: 'DB Koridor & Fuaye Aktivasyon',
+      atmosphere: 'Renkli, hareketli, ürün deneyimleme ve marka aktivasyonu odaklı alan.',
+      highlights: ['FMCG & Perakende Liderleri', 'Marka Aktivasyon İstasyonları', 'Yaratıcı Pazarlama & Ürün']
+    },
+    {
+      id: 'sec-mobility',
+      code: '04 · MOBILITY',
+      name: 'Mobility & Logistics',
+      color: '#0D9488',
+      locationA: 'İncesu Çim Alan Çadır Güney',
+      locationB: 'E Blok Spor Salonu · Doğu Kanat',
+      atmosphere: 'Küresel ağlar, ulaşım, mobilite ve tedarik zinciri odaklı dinamik yerleşim.',
+      highlights: ['Akıllı Mobilite & Ulaşım', 'Küresel Tedarik Zinciri', 'Operasyon & Veri Optimizasyonu']
+    },
+    {
+      id: 'sec-education',
+      code: '05 · GLOBAL',
+      name: 'Education & Global Careers',
+      color: '#7C3AED',
+      locationA: 'A / B Blok Revak & Çim Amfi',
+      locationB: 'A / B Blok Kapalı Galeri',
+      atmosphere: 'Uluslararası eğitim, yüksek lisans, gelişim ve keşif odaklı danışmanlık.',
+      highlights: ['Teacher+ & Akademik Kariyer', 'Global Staj & Değişim Programları', 'CV & Portfolyo Kliniği']
+    },
+    {
+      id: 'sec-business',
+      code: '06 · FINANCE',
+      name: 'Business & Finance District',
+      color: '#E41513',
+      locationA: 'K Blok Kırmızı Zon Fuaye',
+      locationB: 'K Blok Kırmızı Zon & Çok Amaçlı Salon',
+      atmosphere: 'Kurumsal, prestijli, liderlik ve Kırmızı Zon odaklı üst düzey iletişim alanı.',
+      highlights: ['Bankacılık, Denetim & Holding', 'ERU × EFS Ortak Oturum Sinerjisi', '1:1 Mülakat & Yuvarlak Masa']
+    }
+  ];
+
+  const SPECIAL_FOCUS_AREAS = [
+    {
+      id: 'focus-tunnel',
+      code: 'ODAK 01',
+      title: 'Alt Geçit Dijital Deneyim Tüneli',
+      location: 'İncesu ↔ Aksu Bağlantı Alt Geçidi',
+      scenario: 'Senaryo A & B',
+      accent: '#0284C7',
+      desc: 'Sağ ve sol duvarlarda tam boy LED ekran entegrasyonu, tavan ve zeminde ayna folyo uygulaması ile iki yerleşke arasındaki geçişi etkileyici bir dijital marka koridoruna dönüştürür.',
+      specs: ['Sağ/Sol Tam Boy LED Duvar', 'Tavan & Zemin Ayna Folyo', 'Yüksek Sponsor Görünürlüğü']
+    },
+    {
+      id: 'focus-broadcast',
+      code: 'ODAK 02',
+      title: 'Canlı Yayın Alanı ve YouTube Cebi',
+      location: 'Alt Geçit Cebi & Çim Alan Önü',
+      scenario: 'Senaryo A & B',
+      accent: '#E41513',
+      desc: 'Röportaj ve söyleşiler için açık camlı ana canlı yayın sahnesi ile hemen yanında kompakt YouTube çekim cebi. RadioTEDU ve zirve içerik ekibi için profesyonel akustik ve ışık kurgusu.',
+      specs: ['Ana Röportaj Yayın Sahnesi', 'Kompakt YouTube Çekim Cebi', 'Akustik & Stüdyo Aydınlatma']
+    },
+    {
+      id: 'focus-social',
+      code: 'ODAK 03',
+      title: 'Açık Alan Yeme-İçme ve Sosyalleşme Alanı',
+      location: 'Ziya Gökalp Caddesi Ana Giriş Aksı',
+      scenario: 'Senaryo A (Açık Alan)',
+      accent: '#EA580C',
+      desc: 'Kampüs girişinde festival ve panayır atmosferi oluşturan ahşap/lacivert yeme-içme kioskları, gölgelikli bistro ve oturma grupları ile gün boyu sponsor aktivasyon noktaları.',
+      specs: ['Yeme-İçme & Kahve Kioskları', 'Bistro & Lounge Oturma Grupları', 'Engelsiz Yangın Koridoru']
+    },
+    {
+      id: 'focus-tent',
+      code: 'ODAK 04',
+      title: 'İncesu Çim Alan Çadır Sistemi',
+      location: 'İncesu Orta Bahçe Yeşil Alanı',
+      scenario: 'Senaryo A (Ana Fuar)',
+      accent: '#292E6F',
+      desc: 'Yeşil alanın tamamını kapsayan şeffaf cepheli modüler fuar çadırı; net giriş-çıkış aksları, 3 m ana sirkülasyon koridorları ve 50–60 stantlık net kapasite hesabıyla tasarlandı.',
+      specs: ['Şeffaf Cepheli Fuar Çadırı', '6 m² + 10–12 m² Stant Düzeni', '3.0 m Ana Sirkülasyon Aksı']
+    },
+    {
+      id: 'focus-sportshall',
+      code: 'ODAK 05',
+      title: 'Spor Salonu Deneyim ve Sergi Alanı',
+      location: 'E Blok Spor Merkezi Ana Salon',
+      scenario: 'Senaryo A (Mühendislik) & Senaryo B (Ana Fuar)',
+      accent: '#1E3A8A',
+      desc: 'Geniş açıklıklı kapalı hacimde koruyucu zemin halısı, 6 m² stant dizilimleri, 10–12 m² özel teknoloji pavilyonları ve tavan askılı sektörel yönlendirme pankartları.',
+      specs: ['Koruyucu Modüler Fuar Halısı', 'Geniş Ölçekli Sergi & Robotik', 'Hava Muhalefeti Tam Yedeği']
+    },
+    {
+      id: 'focus-wayfinding',
+      code: 'ODAK 06',
+      title: 'Kampüs Geneli Yönlendirme & Görsel Kimlik',
+      location: 'Tüm Girişler, Avlular & Blok Aksları',
+      scenario: 'Senaryo A & B',
+      accent: '#7C3AED',
+      desc: '6 sektörel deneyim alanına özel renk kodlu yönlendirme panoları, karşılama noktaları, dijital totemler, sponsorluk yüzeyleri ve kampüs fotoğraf çekim noktaları.',
+      specs: ['6 Renk Kodlu Yönlendirme', 'Dijital Totem & Karşılama', 'Fotoğraf & Sponsor Yüzeyleri']
+    }
+  ];
+
+  const CONCEPT_RENDERS = [
+    {
+      id: 'concept-01',
+      image: './assets/concepts/concept-01-incesu-tent.jpg',
+      code: 'ÇİZİM 01 · SENARYO A',
+      scenarioTag: 'Senaryo A · Açık Alan',
+      title: 'İncesu Çim Alan Fuar Çadırı & 6 Sektörel Zon',
+      location: 'İncesu Orta Bahçe (TEDU360 Referanslı)',
+      summary: 'İncesu yeşil alanının tamamını kapsayan şeffaf cam ve beyaz alüminyum fuar çadırı, TED kırmızısı ve lacivert giriş portalları, renk kodlu sektörel stantlar ve açık hava bistro aksı.',
+      specs: ['50–60 Stant Ölçeği', 'Şeffaf Cepheli Modüler Çadır', '3.0 m Yaya & Acil Sirkülasyon']
+    },
+    {
+      id: 'concept-02',
+      image: './assets/concepts/concept-02-underpass-tunnel.jpg',
+      code: 'ÇİZİM 02 · SENARYO A & B',
+      scenarioTag: 'Senaryo A & B · Bağlantı Aksı',
+      title: 'Alt Geçit Dijital Deneyim Tüneli',
+      location: 'İncesu ↔ Aksu Yaya Alt Geçidi',
+      summary: 'Sağ ve sol duvarlarda tam boy senkronize LED ekranlar, tavan ve zeminde ayna folyo optik yansıması ile iki yerleşke arasında yüksek etkili sponsorluk ve marka geçiş tüneli.',
+      specs: ['Tam Boy LED Duvarlar', 'Tavan & Zemin Ayna Folyo', 'Dinamik Sponsor Görünürlüğü']
+    },
+    {
+      id: 'concept-03',
+      image: './assets/concepts/concept-03-broadcast-youtube.jpg',
+      code: 'ÇİZİM 03 · MEDYA & YAYIN',
+      scenarioTag: 'Senaryo A & B · Canlı Yayın',
+      title: 'Canlı Yayın Sahnesi ve YouTube Çekim Cebi',
+      location: 'Yeni Kısım Avlu & Çim Alan Önü (TEDU360 Referanslı)',
+      summary: 'Çelik-cam konstrüksiyonlu, ahşap akustik arka planlı ana röportaj sahnesi ile yanında kompakt YouTube çekim cebi. RadioTEDU canlı bağlantıları ve konuşmacı söyleşileri için hazırlandı.',
+      specs: ['Ana Söyleşi Sahnesi', 'Kompakt YouTube Kabini', 'RadioTEDU Canlı Stüdyo']
+    },
+    {
+      id: 'concept-04',
+      image: './assets/concepts/concept-04-ziya-gokalp-social.jpg',
+      code: 'ÇİZİM 04 · SENARYO A',
+      scenarioTag: 'Senaryo A · Karşılama',
+      title: 'Ziya Gökalp Girişi Yeme-İçme ve Sosyalleşme Alanı',
+      location: 'Ziya Gökalp Cad. Giriş Aksı (TEDU360 Referanslı)',
+      summary: 'Kampüs girişinde festival atmosferi yaratan ahşap-lacivert kahve/gastronomi kioskları, gölgelikli lounge oturma alanları, yüksek bistro masaları ve renkli yönlendirme totemleri.',
+      specs: ['Yeme-İçme Kiosk Hattı', 'Gölgelikli Lounge & Bistrolar', 'Geniş Merkez Acil Koridoru']
+    },
+    {
+      id: 'concept-05',
+      image: './assets/concepts/concept-05-sports-hall-scenario-b.jpg',
+      code: 'ÇİZİM 05 · SENARYO B',
+      scenarioTag: 'Senaryo B · Hava Muhalefeti',
+      title: 'E Blok Spor Salonu Deneyim ve Sergi Alanı',
+      location: 'E Blok Spor Merkezi (TEDU360 Referanslı)',
+      summary: 'Hava muhalefeti durumunda ana fuar omurgasına dönüşen E Blok Spor Salonu: koruyucu antrasit fuar halısı, 6 m² standart stant dizilimleri, 10–12 m² özel pavilyonlar ve sektörel tavan pankartları.',
+      specs: ['6 m² Standart + 12 m² Özel Stant', '6 Sektörel Tavan Pankartı', '%100 Kapalı Alan Yedekliliği']
+    },
+    {
+      id: 'concept-06',
+      image: './assets/concepts/concept-06-roundtable-redzone.jpg',
+      code: 'ÇİZİM 06 · 2 GÜN TAHSİSLİ',
+      scenarioTag: 'Senaryo A & B · Kırmızı Zon',
+      title: 'Çok Amaçlı Salon Yuvarlak Masa & Kırmızı Zon Görüşme Alanı',
+      location: 'Çok Amaçlı Salon (TEDU360 Referanslı)',
+      summary: '24–25 Mart boyunca 2 gün kesintisiz tahsisli Yuvarlak Masa adaları (01–04), masaüstü mikrofon sistemi, akustik Kırmızı Zon ayırıcılar ve arka planda ses yalıtımlı 1:1 cam görüşme kabinleri.',
+      specs: ['4 Adet Yuvarlak Masa Adası', '2 Gün Kesintisiz Tahsis', 'Ses Yalıtımlı 1:1 Kabinler']
+    }
+  ];
+
+  const AGENDA_DAYS = [
+    {
+      id: 'day-1',
+      isoDate: '20270324',
+      label: '1. Gün · 24 Mart 2027',
+      shortLabel: '24 Mart · 1. Gün',
+      theme: 'Liderlik, Makroekonomi, Teknoloji & Genç Liderler Açılışı',
+      sessions: [
+        {
+          id: 'd1-01',
+          time: '09:30–10:15',
+          stage: 'Ahmet Ersan Konferans Salonu',
+          zoneBadge: 'AÇILIŞ · ANA SAHNE',
+          title: 'SummitTED 2027 Açılış Konuşmaları: Geleceğin Yetenek Mimarisi',
+          summary: 'TED Üniversitesi akademik liderliği, Türk Eğitim Derneği vizyonu ve 6 sektörel deneyim alanının açılış manifestosu.',
+          speakers: [
+            { name: 'Prof. Dr. İhsan Sabuncuoğlu', role: 'Rektör', org: 'TED Üniversitesi', initials: 'İS', accent: '#E41513' },
+            { name: 'Selçuk Pehlivanoğlu', role: 'Genel Başkan', org: 'Türk Eğitim Derneği (TED)', initials: 'SP', accent: '#292E6F' }
+          ]
+        },
+        {
+          id: 'd1-02',
+          time: '10:30–11:15',
+          stage: 'Ahmet Ersan Konferans Salonu',
+          zoneBadge: 'KIRMIZI ZON PANELİ',
+          title: 'Belirsizlik Çağında Kurumsal Dönüşüm, Yatırım ve Yeni Nesil Liderlik',
+          summary: 'Holding, bankacılık ve küresel danışmanlık liderleriyle stratejik sermaye yönetimi ve genç yeteneklerin karar masalarındaki rolü.',
+          moderator: { name: 'Dr. Pelin Akın Özalp', role: 'Moderatör · Yönetim Kurulu', org: 'Akfen Holding', initials: 'PÖ', accent: '#E41513' },
+          speakers: [
+            { name: 'Hakan Ateş Liderlik Masası', role: 'Dijital Bankacılık & FinTech', org: 'DenizBank', initials: 'DB', accent: '#0284C7' },
+            { name: 'Mert Yılmazer', role: 'Strateji & Kurumsal Finansman', org: 'EY Türkiye', initials: 'MY', accent: '#292E6F' }
+          ]
+        },
+        {
+          id: 'ses-eru-efs',
+          time: '11:00–12:00',
+          stage: 'A / B Blok Amfi · ERU × EFS Ortak Oturumu',
+          zoneBadge: 'ERU × EFS · 1 SAAT ORTAK',
+          isJoint: true,
+          title: 'ERU × EFS 1 Saatlik Ortak Oturum: Küresel Makroekonomi, Sermaye Piyasaları ve FinTech',
+          summary: 'TEDU Economics Research Union (ERU) ve Ekonomi ve Finans Topluluğu (EFS) ortaklığında para politikası, şirket değerleme ve finansal teknolojiler özel oturumu.',
+          moderator: { name: 'ERU × EFS Ortak Divanı', role: 'Moderatör · Öğrenci Toplulukları', org: 'TEDÜ ERU & EFS', initials: 'EE', accent: '#E41513' },
+          speakers: [
+            { name: 'Ece Demirtaş', role: 'Dijital Bankacılık Ürün Müdürü', org: 'DenizBank', initials: 'ED', accent: '#292E6F' },
+            { name: 'Zeynep Karahan', role: 'Enerji & Altyapı Yatırımları', org: 'Akfen Holding', initials: 'ZK', accent: '#0D9488' }
+          ]
+        },
+        {
+          id: 'd1-04',
+          time: '12:30–13:45',
+          stage: 'D Blok Tech Amfisi',
+          zoneBadge: 'TECH & INDUSTRY ZONE',
+          title: 'Kritik Teknolojiler, Aviyonik ve Yapay Zeka Tabanlı Sistem Mühendisliği',
+          summary: 'Savunma ve yazılım Ar-Ge liderleriyle gerçek zamanlı veri füzyonu, gömülü sistemler ve aday mühendislik kariyer yolları.',
+          speakers: [
+            { name: 'Dr. Burak Özdemir', role: 'Aviyonik Sistemler Takım Lideri', org: 'ASELSAN', initials: 'BÖ', accent: '#1E3A8A' },
+            { name: 'Kaan Arslan', role: 'Yapay Zeka & Veri Füzyonu Mimarı', org: 'MİLSOFT', initials: 'KA', accent: '#0284C7' }
+          ]
+        },
+        {
+          id: 'd1-05',
+          time: '14:00–15:30',
+          stage: 'Çok Amaçlı Salon · Masa 01–04',
+          zoneBadge: 'YUVARLAK MASA · 2 GÜN TAHSİSLİ',
+          isRoundtable: true,
+          title: 'Yuvarlak Masa Buluşmaları — 1. Gün: Finans, Savunma AR-GE & Sürdürülebilir Mobilite',
+          summary: 'Çok Amaçlı Salon’da 4 ayrı yuvarlak masa adasında Kırmızı Zon Genç Liderleri ile üst düzey yöneticilerin 90 dakikalık vaka ve mentorluk oturumları.',
+          speakers: [
+            { name: 'Masa 01 · Business & Finance', role: 'Kurumsal Finans & Denetim', org: 'KPMG & EY Türkiye', initials: 'M1', accent: '#E41513' },
+            { name: 'Masa 02 · Industry & Defense', role: 'Havacılık & Sistem AR-GE', org: 'TUSAŞ & ROKETSAN', initials: 'M2', accent: '#1E3A8A' }
+          ]
+        },
+        {
+          id: 'd1-06',
+          time: '15:45–17:00',
+          stage: 'A / B Blok · Teacher+ Sahnesi',
+          zoneBadge: 'EDUCATION & GLOBAL CAREERS',
+          title: 'Teacher+ Konferansı: Yapay Zeka Çağında Öğrenme ve Uluslararası Kariyer',
+          summary: 'Akademi, eğitim teknolojileri ve TED okulları insan kaynakları liderleriyle disiplinlerarası yetkinlik dönüşümü.',
+          speakers: [
+            { name: 'Prof. Dr. Kürşat Çağıltay', role: 'Eğitim Teknolojileri & İnovasyon', org: 'TED Üniversitesi', initials: 'KÇ', accent: '#7C3AED' },
+            { name: 'Pınar Aksoy', role: 'İK & Akademik Gelişim Uzmanı', org: 'TED Ankara Koleji', initials: 'PA', accent: '#292E6F' }
+          ]
+        }
+      ]
+    },
+    {
+      id: 'day-2',
+      isoDate: '20270325',
+      label: '2. Gün · 25 Mart 2027',
+      shortLabel: '25 Mart · 2. Gün',
+      theme: 'Marka Aktivasyonu, Girişimcilik, Mobilite & Canlı Yayın Kapanışı',
+      sessions: [
+        {
+          id: 'd2-01',
+          time: '10:00–11:00',
+          stage: 'Ahmet Ersan Konferans Salonu',
+          zoneBadge: 'BRAND & RETAIL WORLD',
+          title: 'Küresel Markalarda Tüketici Deneyimi, Veri ve Hızlı Ticaret Dönüşümü',
+          summary: 'FMCG ve perakende teknoloji liderleriyle yeni nesil marka aktivasyonu, tedarik zinciri ve global MT programları.',
+          speakers: [
+            { name: 'Coca-Cola İçecek Liderlik Ekibi', role: 'Ticari Liderlik & Operasyon', org: 'Coca-Cola İçecek', initials: 'CC', accent: '#EA580C' },
+            { name: 'Anadolu Efes & Migros Up', role: 'Veri Bilimi & Perakende Tech', org: 'Global FMCG Paneli', initials: 'AE', accent: '#E41513' }
+          ]
+        },
+        {
+          id: 'd2-02',
+          time: '11:15–12:15',
+          stage: 'D Blok Tech Amfisi',
+          zoneBadge: 'MOBILITY & LOGISTICS',
+          title: 'Akıllı Mobilite, Küresel Lojistik Ağları ve Bulut Ölçekli Operasyonlar',
+          summary: 'Telekom, finansal bulut mimarisi ve küresel lojistik operasyonlarında yapay zeka destekli karar sistemleri.',
+          speakers: [
+            { name: 'Emre Çelik', role: 'Bulut Platformları Mühendislik Lideri', org: 'Garanti BBVA Teknoloji', initials: 'EÇ', accent: '#0D9488' },
+            { name: 'Derya Aydın', role: 'Üretken Yapay Zeka Ürün Lideri', org: 'Turkcell AI', initials: 'DA', accent: '#0284C7' }
+          ]
+        },
+        {
+          id: 'd2-03',
+          time: '13:30–14:45',
+          stage: 'İstasyon TEDÜ & YouTube Canlı Yayın Sahnesi',
+          zoneBadge: 'STARTUP PITCH & CANLI YAYIN',
+          title: '5 Dakikalık Açık Startup Pitch & RadioTEDU Özel Canlı Yayını',
+          summary: 'İstasyon TEDÜ kuluçka girişimleri ve öğrenci takımlarının yatırımcı jürisi önünde canlı sunumları ve YouTube Cebi özel röportajları.',
+          speakers: [
+            { name: 'Hakan Soylu', role: 'Tohum Yatırım Ortağı', org: 'Ankara Teknokent Fonu', initials: 'HS', accent: '#0284C7' },
+            { name: 'Elif Naz Koç', role: 'Kurucu Ortak', org: 'GridPulse Enerji AI', initials: 'EK', accent: '#0D9488' }
+          ]
+        },
+        {
+          id: 'd2-04',
+          time: '15:00–16:30',
+          stage: 'Çok Amaçlı Salon · Masa 01–04',
+          zoneBadge: 'YUVARLAK MASA · 2. GÜN',
+          isRoundtable: true,
+          title: 'Yuvarlak Masa Buluşmaları — 2. Gün: Yapay Zeka Ürünleri, Global Kariyer & Girişim Yatırımı',
+          summary: '2. gün kapanış öncesi son 4 yuvarlak masa oturumu, doğrudan staj/MT değerlendirme görüşmeleri ve Fuaye MP final eşleşmeleri.',
+          speakers: [
+            { name: 'Masa 03 · Tech & AI Product', role: 'Bulut, LLM & Siber Güvenlik', org: 'HAVELSAN & Turkcell', initials: 'M3', accent: '#0284C7' },
+            { name: 'Masa 04 · Global & VC', role: 'Yatırım & Uluslararası Kariyer', org: 'İstasyon TEDÜ & Mezunlar', initials: 'M4', accent: '#7C3AED' }
+          ]
+        },
+        {
+          id: 'd2-05',
+          time: '16:45–17:45',
+          stage: 'Ahmet Ersan Konferans Salonu',
+          zoneBadge: 'KAPANIŞ & ÖDÜL TÖRENİ',
+          title: 'SummitTED 2027 Kapanış Oturumu & Genç Liderler Sertifika Takdimi',
+          summary: '2 günün öne çıkan eşleşme verileri, topluluk başarı ödülleri ve Kırmızı Zon Genç Liderler dönem kapanışı.',
+          speakers: [
+            { name: 'TEDÜ Kariyer Merkezi & Topluluklar', role: 'Zirve Organizasyon Kurulu', org: 'SummitTED 2027', initials: 'ST', accent: '#E41513' }
+          ]
+        }
+      ]
+    }
+  ];
+
+  const SPONSOR_HIERARCHY = [
+    {
+      tier: 'ANA SPONSORLAR',
+      size: 'lg',
+      desc: 'İncesu Çim Alan 10–12 m² Özel Pavilyon, Alt Geçit Dijital Tünel & Ana Sahne Liderliği',
+      partners: [
+        { name: 'ASELSAN', sector: 'Industry & Engineering', accent: '#1E3A8A' },
+        { name: 'AKFEN HOLDİNG', sector: 'Business & Finance', accent: '#E41513' },
+        { name: 'DENİZBANK', sector: 'FinTech & Bankacılık', accent: '#0284C7' }
+      ]
+    },
+    {
+      tier: 'ELMAS & SEKTÖREL PARTNERLER',
+      size: 'md',
+      desc: '6 Sektörel Deneyim Alanı İsim Hakları & Çok Amaçlı Salon Yuvarlak Masa Moderasyonu',
+      partners: [
+        { name: 'TUSAŞ', sector: 'Havacılık & Uzay', accent: '#1E3A8A' },
+        { name: 'EY TÜRKİYE', sector: 'Strateji & Denetim', accent: '#292E6F' },
+        { name: 'GARANTİ BBVA TEKNOLOJİ', sector: 'Tech & Innovation', accent: '#0284C7' },
+        { name: 'COCA-COLA İÇECEK', sector: 'Brand & Retail World', accent: '#EA580C' }
+      ]
+    },
+    {
+      tier: 'PLATİN & EKOSİSTEM DESTEKÇİLERİ',
+      size: 'sm',
+      desc: 'Canlı Yayın Sahnesi, YouTube Cebi, Topluluklar Köyü ve 6 m² Deneyim Stantları',
+      partners: [
+        { name: 'MİLSOFT', sector: 'Yapay Zeka', accent: '#0284C7' },
+        { name: 'ROKETSAN', sector: 'Savunma AR-GE', accent: '#1E3A8A' },
+        { name: 'KPMG TÜRKİYE', sector: 'Danışmanlık', accent: '#292E6F' },
+        { name: 'TURKCELL AI', sector: 'Telekom & LLM', accent: '#0D9488' },
+        { name: 'ANADOLU EFES', sector: 'Global FMCG', accent: '#EA580C' },
+        { name: 'HAVELSAN', sector: 'Siber Güvenlik', accent: '#1E3A8A' }
+      ]
+    }
+  ];
+
+  const PASS_CATEGORIES = {
+    bireysel: [
+      {
+        id: 'pass-blue',
+        code: 'MAVİ ZON PASS',
+        title: 'Mavi Zon · Genel Katılım Akreditasyonu',
+        badge: 'ÜCRETSİZ · ANINDA ONAY',
+        accent: '#292E6F',
+        days: '24–25 Mart 2027 (2 Gün)',
+        requiresCert: false,
+        desc: '6 sektörel deneyim alanı, İncesu Çim Alan çadırı, E Blok Spor Salonu, konferans amfileri, ERU × EFS ortak oturumu ve Topluluklar Köyü tam erişimi.',
+        perks: ['50–60 kurumsal stant ve deneyim alanına giriş', 'Ahmet Ersan, D Blok ve A/B Blok tüm açık oturumlar', 'Dijital QR Yaka Kartı & 5 Dk Meeting Point (MP-01..16)']
+      },
+      {
+        id: 'pass-red',
+        code: 'KIRMIZI ZON · ÖN ELEMELİ',
+        title: 'Kırmızı Zon · Genç Liderler Akreditasyonu',
+        badge: 'SERTİFİKA KODU GEREKLİ',
+        accent: '#E41513',
+        days: '24–25 Mart 2027 (VIP Fuaye)',
+        requiresCert: true,
+        desc: '/summit/egitim/ 3 aşamalı ön eleme akademisini tamamlayıp imzalı SMTED-KZ sertifika kodunu alan Genç Liderlere özel kurumsal fuaye ve 15 dk 1:1 mülakat erişimi.',
+        perks: ['K Blok Kırmızı Zon Kurumsal Fuaye öncelikli giriş', 'MP-17..24 numaralı 15 Dk 1:1 kurumsal mülakat masaları', 'İmzalı SMTED-KZ dijital yetkinlik rozeti']
+      },
+      {
+        id: 'pass-roundtable',
+        code: 'ÇOK AMAÇLI SALON',
+        title: 'Yuvarlak Masa Oturumu Başvurusu',
+        badge: 'KONTENJANLI · 2 GÜN',
+        accent: '#7C3AED',
+        days: '24 veya 25 Mart 2027',
+        requiresCert: false,
+        desc: 'Çok Amaçlı Salon’daki 01–04 numaralı yuvarlak masa adalarında sektör yöneticileriyle 12 kişilik odaklanmış vaka ve kariyer tartışmasına katılım talebi.',
+        perks: ['Sektör liderleriyle doğrudan masa başı soru-cevap', 'Masa 01–04 (Finans, Mühendislik, AI, Global) tercihi', 'Ön onay sonrası kesin masa & saat QR bildirimi']
+      }
+    ],
+    kurumsal: [
+      {
+        id: 'corp-stand-6',
+        code: 'KURUMSAL · 6 M²',
+        title: 'Standart Kurumsal Stant Talebi (6 m²)',
+        badge: '50–60 STANT HAVUZU',
+        accent: '#292E6F',
+        days: '24–25 Mart 2027 (Senaryo A/B Uyumlu)',
+        requiresCert: false,
+        desc: '6 sektörel deneyim alanından seçeceğiniz bölgede 6 m² modüler kurumsal stant, 1 kW elektrik, sektörel renk kodlu alınlık ve dijital QR aday toplama sistemi.',
+        perks: ['Senaryo A (Çim Alan Çadırı) & Senaryo B (Spor Salonu/DB) garantili yerleşim', '1 kW elektrik, banko ve kurumsal temsilci yaka kartları', 'SummitTED Katılımcı Uygulaması kurumsal eşleşme profili']
+      },
+      {
+        id: 'corp-pavilion-12',
+        code: 'ANA AKS · 10–12 M²',
+        title: 'Özel Tasarım Kurumsal Pavilyon (10–12 m²)',
+        badge: 'SINIRLI · 3–4 ADET',
+        accent: '#E41513',
+        days: '24–25 Mart 2027 (Ana Sponsorluk)',
+        requiresCert: false,
+        desc: 'Ana sirkülasyon akslarında çift cepheli 10–12 m² özel tasarım kurumsal pavilyon, Alt Geçit Dijital Deneyim Tüneli LED duvar görünürlüğü ve Yuvarlak Masa moderasyonu.',
+        perks: ['Çift cepheli 10–12 m² özel mimari pavilyon alanı', 'Alt Geçit LED duvar ve Canlı Yayın / YouTube Cebi görünürlüğü', 'Çok Amaçlı Salon Yuvarlak Masa ev sahipliği & Kırmızı Zon aday havuzu']
+      },
+      {
+        id: 'corp-delegate',
+        code: 'GATE-3 VIP HEYET',
+        title: 'Kurumsal İK, Yönetici & Konuşmacı Heyeti',
+        badge: 'PROTOKOL AKREDİTASYONU',
+        accent: '#0D9488',
+        days: '24–25 Mart 2027',
+        requiresCert: false,
+        desc: 'Stant kurmadan zirveye katılacak şirket İK ekipleri, üst düzey yöneticiler, yatırımcılar ve konuşmacılar için Gate-3 VIP giriş ve Kırmızı Zon fuaye akreditasyonu.',
+        perks: ['Gate-3 K Blok Doğu Protokol kapısından hızlı yaka kartı teslimi', 'Kırmızı Zon Fuaye & 1:1 Meeting Point görüşme erişimi', 'Çok Amaçlı Salon dinleyici / konuk yönetici geçişi']
+      }
+    ]
+  };
+
+  const INVITE_CODES = {
+    'TEDU-CORP-2027': { tier: 'KURUMSAL DAVETLİ · VIP', scope: 'kurumsal', label: 'TEDÜ Kurumsal İş Ortağı Davet Kodu doğrulandı (Gate-3 VIP & Öncelikli Yerleşim).' },
+    'TEDU-VIP-2027': { tier: 'PROTOKOL & KONUŞMACI', scope: 'all', label: 'SummitTED 2027 Protokol & Konuşmacı Daveti doğrulandı.' },
+    'ERU-EFS-2027': { tier: 'ERU × EFS ORTAK OTURUM', scope: 'bireysel', label: 'ERU × EFS 1 Saatlik Ortak Oturum ön sıra kontenjan kodu doğrulandı.' },
+    'RADIOTEDU-2027': { tier: 'MEDYA & CANLI YAYIN', scope: 'all', label: 'RadioTEDU Canlı Yayın & YouTube Cebi basın akreditasyonu doğrulandı.' }
+  };
+
   const GATES = [
     {
       id: 'gate-1',
@@ -1323,7 +1843,7 @@
   const bootEpoch = Date.now();
   function getSummitClock() {
     const now = new Date();
-    const isSummitDay = now.getFullYear() === 2026 && now.getMonth() === 9 && (now.getDate() === 20 || now.getDate() === 21);
+    const isSummitDay = now.getFullYear() === 2027 && now.getMonth() === 2 && (now.getDate() === 24 || now.getDate() === 25);
     const realMinutes = now.getHours() * 60 + now.getMinutes();
     if (isSummitDay && realMinutes >= 570 && realMinutes <= 1080) {
       return {
@@ -1823,6 +2343,41 @@
     };
   }
 
+  function verifyInviteOrCertCode(rawCode) {
+    const code = String(rawCode || '').trim().toUpperCase();
+    if (!code) return { valid: false, message: 'Lütfen bir davet veya SMTED-KZ sertifika kodu girin.' };
+    if (INVITE_CODES[code]) {
+      return Object.assign({ valid: true, kind: 'invite', code }, INVITE_CODES[code]);
+    }
+    if (code.startsWith('SMTED-KZ-')) {
+      const cert = verifyCertificateCode(code);
+      if (cert && cert.valid) {
+        return {
+          valid: true,
+          kind: 'certificate',
+          code: cert.certificateId,
+          tier: cert.tier || 'KIRMIZI ZON · İMZA DOĞRULANDI',
+          name: cert.name,
+          org: cert.org,
+          label: `${cert.name} adına imzalı Kırmızı Zon Genç Liderler Sertifikası doğrulandı (${cert.certificateId}).`
+        };
+      }
+      return {
+        valid: false,
+        kind: 'certificate',
+        code,
+        isSampleTemplate: Boolean(cert && cert.isSampleTemplate),
+        message: (cert && cert.message) || 'Geçersiz veya imzası doğrulanamayan Kırmızı Zon sertifika kodu.'
+      };
+    }
+    return {
+      valid: false,
+      kind: 'unknown',
+      code,
+      message: 'Girilen kod sistemde bulunamadı. Kırmızı Zon için /summit/egitim/ üzerinden imzalı SMTED-KZ kodu alın veya kurumsal davet kodunuzu kontrol edin.'
+    };
+  }
+
   // Matchmaking Actions
   function sendMatchRequest({ peerId, slot, note }) {
     const peer = PEERS.find((p) => p.id === peerId);
@@ -2057,6 +2612,14 @@
   setInterval(() => emit(), 5000);
 
   global.SummitTEDCore = {
+    EVENT_META,
+    LAYOUT_SCENARIOS,
+    SECTORAL_ZONES,
+    SPECIAL_FOCUS_AREAS,
+    CONCEPT_RENDERS,
+    AGENDA_DAYS,
+    SPONSOR_HIERARCHY,
+    PASS_CATEGORIES,
     GATES,
     ZONES,
     SESSIONS,
@@ -2082,6 +2645,7 @@
     issueHardenedCertificate,
     issueRedZoneCertificate,
     verifyCertificateCode,
+    verifyInviteOrCertCode,
     sendMatchRequest,
     respondToMeeting,
     startMeetingTimer,

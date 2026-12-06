@@ -1,4 +1,4 @@
-const CACHE_NAME = 'summitted-2026-v10';
+const CACHE_NAME = 'summitted-2027-v11';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -9,6 +9,9 @@ const CORE_ASSETS = [
   './egitim/',
   './egitim/index.html',
   './egitim/egitim.js',
+  './kayit/',
+  './kayit/index.html',
+  './kayit/kayit.js',
   './assets/submitted-mark.svg',
   './assets/submitted-logo-ted-white.svg'
 ];

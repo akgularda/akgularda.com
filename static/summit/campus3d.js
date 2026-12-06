@@ -312,6 +312,48 @@ function initCampus3D(renderer) {
   }
   cyl(4.0, 4.0, 0.18, 6.2, 1.1, 2, m.oak, groups.plaza, 28);
 
+  // Senaryo A Dynamic Group: İncesu Çim Alan Şeffaf Fuar Çadırı & Ziya Gökalp Sosyalleşme Kioskları
+  const scenarioAGroup = new THREE.Group();
+  scenarioAGroup.userData.zone = 'promenade';
+  scene.add(scenarioAGroup);
+  // Transparent glass + aluminum frame exhibition tent over İncesu green lawn (50–60 stant ölçeği)
+  box(22.4, 0.18, 15.2, 1, 1.12, 2, m.pavingLight, scenarioAGroup);
+  box(22.6, 0.22, 15.4, 1, 4.45, 2, m.archWhite, scenarioAGroup);
+  box(22.7, 0.16, 0.28, 1, 4.62, -5.65, m.tedRed, scenarioAGroup);
+  box(22.7, 0.16, 0.28, 1, 4.62, 9.65, m.tedNavy, scenarioAGroup);
+  box(22.2, 3.2, 0.08, 1, 2.75, -5.5, m.glassSkylight, scenarioAGroup);
+  box(22.2, 3.2, 0.08, 1, 2.75, 9.5, m.glassSkylight, scenarioAGroup);
+  box(0.08, 3.2, 15.0, -10.1, 2.75, 2, m.glassSkylight, scenarioAGroup);
+  box(0.08, 3.2, 15.0, 12.1, 2.75, 2, m.glassSkylight, scenarioAGroup);
+  // 6 Color-Coded Sectoral Interior Booth Rows inside İncesu Tent
+  const sectoralHex = ['#0284C7', '#1E3A8A', '#EA580C', '#0D9488', '#7C3AED', '#E41513'];
+  sectoralHex.forEach((hex, idx) => {
+    const col = idx % 3;
+    const row = Math.floor(idx / 3);
+    const sx = -5.8 + col * 6.8;
+    const sz = row === 0 ? -1.4 : 5.4;
+    box(5.0, 1.7, 2.6, sx, 2.0, sz, mat(hex, 0.12, 0.48), scenarioAGroup);
+  });
+  // Ziya Gökalp Girişi Yeme-İçme & Sosyalleşme Kioskları (Senaryo A)
+  for (const kz of [-16, -9, -2]) {
+    box(2.4, 2.2, 3.4, -35.8, 1.35, kz, m.tedNavy, scenarioAGroup);
+    box(2.5, 0.18, 3.5, -35.8, 2.52, kz, m.oak, scenarioAGroup);
+  }
+
+  // Senaryo B Dynamic Group: Hava Muhalefeti Kapalı Alan Vurgu Çerçeveleri (Spor Salonu + DB Koridor)
+  const scenarioBGroup = new THREE.Group();
+  scenarioBGroup.visible = false;
+  scene.add(scenarioBGroup);
+  box(10.2, 0.34, 25.8, -51, 8.72, -6.5, m.tedRed, scenarioBGroup);
+  box(8.8, 0.34, 35.8, -91, 10.32, 1, m.skyAccent, scenarioBGroup);
+  box(51.4, 0.3, 8.4, 1, 11.32, 21.5, m.tedRed, scenarioBGroup);
+
+  // Alt Geçit Dijital Deneyim Tüneli LED Portal & Canlı Yayın / YouTube Cebi (Her iki senaryoda aktif)
+  box(11.4, 0.24, 1.8, -39, 0.42, 8, m.ledBlue, groups.matchmaking);
+  box(5.4, 2.8, 3.4, -67, 1.65, -10.5, m.darkFrame, groups.communities);
+  box(5.5, 0.2, 3.5, -67, 3.12, -10.5, m.tedRed, groups.communities);
+  box(2.4, 2.4, 2.4, -62.5, 1.45, -10.5, m.oak, groups.communities);
+
   // Yeni Kısım Square Travertine Tree Planters with Cantilevered Oak Benches
   benchPlanter(-64, -4.5);
   benchPlanter(-74, -4.5);
@@ -616,6 +658,18 @@ function initCampus3D(renderer) {
       if (firstMatch) selectItem(firstMatch[0], true);
     } else {
       setView('campus');
+    }
+  });
+
+  document.addEventListener('summitted-scenario-changed', (ev) => {
+    const sc = ev.detail?.scenario || 'scenarioA';
+    const isB = sc === 'scenarioB';
+    scenarioAGroup.visible = !isB;
+    scenarioBGroup.visible = isB;
+    if (isB) {
+      selectItem('blue', true);
+    } else {
+      selectItem('promenade', true);
     }
   });
 

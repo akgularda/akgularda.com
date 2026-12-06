@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SummitTED Kariyer ve İnovasyon Zirvesi 2026 | TED Üniversitesi</title>
-  <meta name="description" content="SummitTED Kariyer ve İnovasyon Zirvesi 2026 — TED Üniversitesi İncesu ve Aksu yerleşkelerinde Mavi Zon, Kırmızı Zon Genç Liderler Sertifikası, ERU × EFS ortak oturumu ve 5 dakikalık bire bir eşleşme sistemi.">
-  <meta property="og:title" content="SummitTED Kariyer ve İnovasyon Zirvesi 2026 | TED Üniversitesi">
-  <meta property="og:description" content="Mavi & Kırmızı Zon mimarisi, Genç Liderler eğitim ve sertifika programı, 3D kampüs haritası ve Fuaye Meeting Point eşleşmeleri.">
-  <meta property="og:image" content="./assets/hero-summit-bg.jpg">
+  <title>SummitTED Kariyer ve İnovasyon Zirvesi 2027 | TED Üniversitesi</title>
+  <meta name="description" content="SummitTED Kariyer ve İnovasyon Zirvesi 2027 — 24–25 Mart 2027'de TED Üniversitesi İncesu ve Aksu yerleşkelerinde 50–60 stant, 6 sektörel deneyim alanı, Senaryo A/B teknik master plan, Kırmızı Zon Genç Liderler Sertifikası ve ERU × EFS ortak oturumu.">
+  <meta property="og:title" content="SummitTED Kariyer ve İnovasyon Zirvesi 2027 | TED Üniversitesi">
+  <meta property="og:description" content="24–25 Mart 2027 · 6 sektörel deneyim alanı, mimari konsept çizimleri, 3D/2D Senaryo A/B kampüs planı ve online akreditasyon.">
+  <meta property="og:image" content="./assets/concepts/concept-01-incesu-tent.jpg">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#E31E24">
   <link rel="icon" type="image/svg+xml" href="./assets/submitted-mark.svg">
@@ -15,8 +15,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter+Tight:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=10">
-  <link rel="stylesheet" href="./campus3d.css?v=10">
+  <link rel="stylesheet" href="./styles.css?v=11">
+  <link rel="stylesheet" href="./campus3d.css?v=11">
 </head>
 <body>
 
@@ -28,12 +28,12 @@
       </a>
 
       <nav class="topbar-nav" aria-label="Ana Bölümler">
-        <a href="#portfolio" class="topbar-link" data-i18n="nav_vision">Vizyon &amp; Zonlar</a>
-        <a href="./egitim/" class="topbar-link" data-i18n="nav_academy">Eğitim &amp; Sertifika</a>
-        <a href="#konusmacilar-pozisyonlar" class="topbar-link" data-i18n="nav_speakers">Konuşmacılar &amp; Pozisyonlar</a>
-        <a href="#campus-map" class="topbar-link" data-i18n="nav_map">3D Kampüs Planı</a>
+        <a href="#mimari-cizimler" class="topbar-link" data-i18n="nav_concepts">Çizimler</a>
+        <a href="#mekansal-mimari" class="topbar-link" data-i18n="nav_zones">Sektörel Zonlar</a>
+        <a href="#campus-map" class="topbar-link" data-i18n="nav_map">3D Plan</a>
+        <a href="#konusmacilar-pozisyonlar" class="topbar-link" data-i18n="nav_speakers">Program</a>
+        <a href="./egitim/" class="topbar-link" data-i18n="nav_academy">Eğitim</a>
         <a href="#sponsorluk" class="topbar-link" data-i18n="nav_sponsors">Sponsorluk</a>
-        <a href="#sss" class="topbar-link" data-i18n="nav_faq">SSS</a>
       </nav>
 
       <div class="topbar-actions">
@@ -41,20 +41,21 @@
           <button type="button" class="lang-toggle-btn is-active" data-lang="tr">TR</button>
           <button type="button" class="lang-toggle-btn" data-lang="en">EN</button>
         </div>
-        <a href="../app/" class="btn-kinetic-ghost hide-mob" data-i18n="nav_app">Katılımcı Uygulaması</a>
-        <a href="#register" class="btn-kinetic-red" data-i18n="nav_reg">Ön Kayıt Ol &rarr;</a>
+        <button type="button" class="btn-topbar-sponsor" id="btn-open-sponsor-modal" data-i18n="nav_become_sponsor">Etkinlik Sponsoru Ol</button>
+        <a href="./kayit/" class="btn-kinetic-red" data-i18n="nav_reg">Kayıt &amp; Akreditasyon &rarr;</a>
         <button type="button" class="mobile-menu-toggle" id="mobile-toggle" aria-label="Menüyü Aç" aria-expanded="false">&#9776;</button>
       </div>
     </div>
 
     <div class="mobile-nav-drawer" id="mobile-drawer" hidden>
       <div class="container mobile-drawer-inner">
-        <a href="#portfolio" class="mobile-drawer-link">Vizyon &amp; Mavi/Kırmızı Zon</a>
-        <a href="./egitim/" class="mobile-drawer-link">Eğitimler &amp; Örnek Kırmızı Zon Sertifikası</a>
-        <a href="#konusmacilar-pozisyonlar" class="mobile-drawer-link">Konuşmacılar, Açık Pozisyonlar &amp; Takvim (.ics)</a>
-        <a href="#campus-map" class="mobile-drawer-link">3D / 2D Kampüs Master Planı</a>
+        <a href="./kayit/" class="mobile-drawer-link">Kayıt &amp; Akreditasyon Sihirbazı (/summit/kayit/) &rarr;</a>
+        <a href="#mimari-cizimler" class="mobile-drawer-link">Mimari Konsept Çizimleri (TEDU360)</a>
+        <a href="#mekansal-mimari" class="mobile-drawer-link">6 Sektörel Deneyim Alanı &amp; 6 Özel Odak Alanı</a>
+        <a href="#campus-map" class="mobile-drawer-link">3D / 2D Senaryo A &amp; B Kampüs Master Planı</a>
+        <a href="#konusmacilar-pozisyonlar" class="mobile-drawer-link">24–25 Mart 2027 Programı &amp; Konuşmacılar (.ics)</a>
+        <a href="./egitim/" class="mobile-drawer-link">Eğitimler &amp; Kırmızı Zon Sertifikası</a>
         <a href="#sponsorluk" class="mobile-drawer-link">Sponsorluk Katmanları &amp; SSS</a>
-        <a href="#register" class="mobile-drawer-link">Öğrenci &amp; Şirket Ön Kaydı</a>
         <a href="../app/" class="mobile-drawer-link">Katılımcı Uygulamasını Aç &rarr;</a>
       </div>
     </div>
@@ -69,46 +70,85 @@
     <div class="hero-vignette" aria-hidden="true"></div>
 
     <div class="container hero-content-wrap">
-      <h1 class="hero-display-title reveal is-visible delay-1" id="hero-heading" data-i18n="hero_title">
-        TED Üniversitesi<br>
-        <span class="hero-gradient-word">Kariyer ve İnovasyon Zirvesi</span>
-      </h1>
+      <div class="hero-top-grid">
+        <div>
+          <h1 class="hero-display-title reveal is-visible delay-1" id="hero-heading" data-i18n="hero_title">
+            TED Üniversitesi<br>
+            <span class="hero-gradient-word">Kariyer ve İnovasyon Zirvesi</span>
+          </h1>
 
-      <p class="hero-sublead reveal is-visible delay-2" data-i18n="hero_sub">
-        <strong>SummitTED 2026</strong>; kurumları, girişimleri, öğrenci topluluklarını ve Fuaye <strong>Meeting Point</strong> bire bir görüşmelerini TED Üniversitesi kampüsünde bir araya getirir.
-      </p>
+          <p class="hero-sublead reveal is-visible delay-2" data-i18n="hero_sub">
+            <strong>24–25 Mart 2027</strong> tarihlerinde TED Üniversitesi İncesu ve Aksu yerleşkelerinde; <strong>50–60 kurumsal stant</strong>, 6 renk kodlu sektörel deneyim alanı, Çok Amaçlı Salon yuvarlak masaları ve Fuaye <strong>Meeting Point</strong> bire bir görüşmeleriyle buluşuyoruz.
+          </p>
 
-      <div class="hero-cta-cluster reveal is-visible delay-3">
-        <a href="#register" class="btn-kinetic-red hero-cta-lg" data-i18n="cta_reg">
-          <span>ERKEN KAYIT &amp; KURUMSAL BAŞVURU</span>
-          <span aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="./egitim/" class="btn-kinetic-ghost hero-cta-lg" data-i18n="cta_edu">
-          <span>EĞİTİMLER &amp; ÖRNEK SERTİFİKA</span>
-          <span aria-hidden="true">&rarr;</span>
-        </a>
-        <a href="../app/" class="btn-kinetic-ghost hero-cta-lg" data-i18n="cta_app">
-          <span>KATILIMCI UYGULAMASINA GİR</span>
-          <span aria-hidden="true">&#8599;</span>
-        </a>
+          <div class="hero-cta-cluster reveal is-visible delay-3" style="margin-bottom:0;">
+            <a href="./kayit/" class="btn-kinetic-red hero-cta-lg" data-i18n="cta_reg">
+              <span>KAYIT &amp; AKREDİTASYON</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="./egitim/" class="btn-kinetic-ghost hero-cta-lg" data-i18n="cta_edu">
+              <span>EĞİTİMLER &amp; SERTİFİKA</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#mimari-cizimler" class="btn-kinetic-ghost hero-cta-lg" data-i18n="cta_concepts">
+              <span>MİMARİ KONSEPT ÇİZİMLERİ</span>
+              <span aria-hidden="true">&darr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Live Countdown + Video Manifesto Card -->
+        <aside class="hero-countdown-panel reveal is-visible delay-2" aria-label="24–25 Mart 2027 Geri Sayım">
+          <div class="countdown-head">
+            <span class="countdown-date-badge" data-i18n="countdown_dates">24–25 MART 2027 · ANKARA</span>
+            <span class="countdown-status-chip" data-i18n="countdown_label">GERİ SAYIM</span>
+          </div>
+
+          <div class="countdown-clock-grid" id="clock" role="timer" aria-live="off">
+            <div class="clock-unit">
+              <strong id="cd-days">--</strong>
+              <span data-i18n="cd_days">GÜN</span>
+            </div>
+            <div class="clock-unit">
+              <strong id="cd-hours">--</strong>
+              <span data-i18n="cd_hours">SAAT</span>
+            </div>
+            <div class="clock-unit">
+              <strong id="cd-mins">--</strong>
+              <span data-i18n="cd_mins">DAKİKA</span>
+            </div>
+            <div class="clock-unit">
+              <strong id="cd-secs">--</strong>
+              <span data-i18n="cd_secs">SANİYE</span>
+            </div>
+          </div>
+
+          <button type="button" class="video-manifesto-card" id="btn-open-video">
+            <span class="video-play-orb" aria-hidden="true">&#9654;</span>
+            <span>
+              <strong data-i18n="video_title">SummitTED 2027 Tanıtım Filmini İzle</strong>
+              <small data-i18n="video_sub">İncesu &amp; Aksu yerleşkesi vizyon manifestosu · Tam ekran oynatıcı</small>
+            </span>
+          </button>
+        </aside>
       </div>
 
-      <div class="hero-metrics-ribbon reveal is-visible delay-3">
+      <div class="hero-metrics-ribbon reveal is-visible delay-3" style="margin-top:40px;">
         <div class="ribbon-stat">
-          <strong><span data-count="40">40</span><em>+</em></strong>
-          <span>Öncü Kurumsal İşveren &amp; Teknoloji Lideri</span>
+          <strong>50–60<em>+</em></strong>
+          <span>6 m&sup2; Standart &amp; 10–12 m&sup2; Özel Stant</span>
         </div>
         <div class="ribbon-stat">
-          <strong><span data-count="10">10</span><em> Zone</em></strong>
-          <span>İncesu &amp; Aksu Yerleşkelerinde Uzmanlaşmış Alan</span>
+          <strong><span data-count="6">6</span><em> Sektör</em></strong>
+          <span>Renk Kodlu Deneyim Alanı &amp; 6 Özel Odak Mekânı</span>
+        </div>
+        <div class="ribbon-stat">
+          <strong>2<em> Gün</em></strong>
+          <span>24–25 Mart 2027 · Çok Amaçlı Salon Yuvarlak Masa</span>
         </div>
         <div class="ribbon-stat">
           <strong><span data-count="24">24</span><em> MP</em></strong>
           <span>Numaralı 5 Dk Eşleşme &amp; 1:1 Mülakat Masası</span>
-        </div>
-        <div class="ribbon-stat">
-          <strong><span data-count="100">100</span><em>%</em></strong>
-          <span>İngilizce Akademik Ekosistem &amp; 5 Fakülte Havuzu</span>
         </div>
       </div>
     </div>
@@ -152,7 +192,7 @@
     <div class="container">
       <div class="sec-head-split reveal">
         <div>
-          <span class="eyebrow-tag">NEDEN SUMMITTED 2026? &middot; KURUMSAL PORTFOLYO</span>
+          <span class="eyebrow-tag">NEDEN SUMMITTED 2027? &middot; KURUMSAL PORTFOLYO</span>
           <h2 class="sec-heading">Ankara'nın Kalbinde Üst Düzey<br>Yetenek ve İnovasyon Sahnesi</h2>
         </div>
         <p class="sec-lead">
@@ -257,6 +297,76 @@
             <span class="glass-pill">1 Saatlik Ortak Oturum</span>
           </div>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architectural Concept Drawings Gallery (TEDU360 Grounded) -->
+  <section class="sec-space sec-deep-gradient" id="mimari-cizimler">
+    <div class="container">
+      <div class="sec-head-split reveal">
+        <div>
+          <span class="eyebrow-tag" data-i18n="concepts_kicker">TEDU360 REFERANSLI MİMARİ VİZYON</span>
+          <h2 class="sec-heading" data-i18n="concepts_title">Kampüs Mimari Konsept Çizimleri (6 Bölge)</h2>
+        </div>
+        <p class="sec-lead" data-i18n="concepts_lead">
+          TED Üniversitesi’nin 360° kampüs açıları referans alınarak hazırlanan; Senaryo A (Açık Alan Çadırı), Alt Geçit Dijital Tüneli, Canlı Yayın &amp; YouTube Cebi, Ziya Gökalp Sosyalleşme Aksı, Senaryo B (E Blok Spor Salonu) ve Çok Amaçlı Salon Yuvarlak Masa tasarımları.
+        </p>
+      </div>
+
+      <div class="concept-filter-bar" role="group" aria-label="Konsept Çizimi Filtresi">
+        <button type="button" class="concept-filter-btn is-active" data-concept-filter="all">Tümü (6 Çizim)</button>
+        <button type="button" class="concept-filter-btn" data-concept-filter="scenarioA">Senaryo A · Açık Alan</button>
+        <button type="button" class="concept-filter-btn" data-concept-filter="scenarioB">Senaryo B · Kapalı Alan</button>
+        <button type="button" class="concept-filter-btn" data-concept-filter="shared">Ortak · Tünel, Yayın &amp; Yuvarlak Masa</button>
+      </div>
+
+      <div class="concept-gallery-grid" id="concept-gallery-grid"></div>
+    </div>
+  </section>
+
+  <!-- 6 Sectoral Experience Zones & 6 Special Focus Areas + Stand Capacity Table -->
+  <section class="sec-space sec-editorial-light" id="mekansal-mimari">
+    <div class="container">
+      <div class="sec-head-split reveal">
+        <div>
+          <span class="eyebrow-tag" style="color:#E31E24;" data-i18n="zones_kicker">RENK KODLU TEMATİK KONUMLANDIRMA</span>
+          <h2 class="sec-heading" style="color:#0D152E;" data-i18n="zones_title">6 Sektörel Deneyim Alanı</h2>
+        </div>
+        <p class="sec-lead">
+          Katılımcıların kampüs içi akışını sezgisel kılmak için 50–60 kurumsal stant 6 ayrı sektörel deneyim zonuna ayrılır; her zon kendi renk kodu ve yönlendirme kimliğiyle ayrıştırılır.
+        </p>
+      </div>
+
+      <div class="sectoral-grid" id="sectoral-zones-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec-space sec-obsidian" id="ozel-odak-alanlari">
+    <div class="container">
+      <div class="sec-head-split reveal">
+        <div>
+          <span class="eyebrow-tag">MEKÂNSAL DENEYİM &amp; TEKNİK KAPASİTE</span>
+          <h2 class="sec-heading">6 Özel Odak Alanı ve Stant Altyapı Ölçeği</h2>
+        </div>
+        <p class="sec-lead">
+          Alt Geçit Dijital Tüneli’nden YouTube Cebi’ne, İncesu Çim Alan çadırından hava muhalefeti yedeği Spor Salonu’na kadar tam entegre yerleşim ve teknik altyapı mimarisi.
+        </p>
+      </div>
+
+      <div class="focus-areas-grid" id="special-focus-grid"></div>
+
+      <div class="specs-table-wrap reveal" aria-label="Stant Kapasite ve Teknik Altyapı Tablosu">
+        <table class="specs-table">
+          <thead>
+            <tr>
+              <th>Teknik Başlık</th>
+              <th>Hedef Ölçek / Standart</th>
+              <th>Mimari ve Operasyonel Kapsam</th>
+            </tr>
+          </thead>
+          <tbody id="stand-specs-tbody"></tbody>
+        </table>
       </div>
     </div>
   </section>
@@ -383,6 +493,17 @@
       </div>
 
       <div class="campus-master-wrap reveal">
+        <!-- Senaryo A / Senaryo B Interactive Switcher -->
+        <div class="scenario-banner-bar">
+          <div class="scenario-switch-group" role="tablist" aria-label="Kampüs Yerleşim Senaryosu">
+            <button type="button" class="scenario-switch-btn is-active" data-scenario="scenarioA">Senaryo A · Açık Alan (Çim Alan Çadırı)</button>
+            <button type="button" class="scenario-switch-btn" data-scenario="scenarioB">Senaryo B · Hava Muhalefeti (Spor Salonu &amp; DB)</button>
+          </div>
+          <div class="scenario-brief-text" id="scenario-brief-text">
+            <strong>Senaryo A · Açık Alan Ağırlıklı Kurgu:</strong> İncesu Çim Alan fuar çadırı merkezli, 50–60 stantlık açık hava ve Aksu yerleşimi.
+          </div>
+        </div>
+
         <div class="campus-toolbar">
           <div class="campus-mode-switch" role="tablist" aria-label="Harita Görünüm Modu">
             <button type="button" class="campus-mode-btn is-active" data-map-mode="3d">3D Kampüs Modeli</button>
@@ -464,7 +585,7 @@
             </div>
 
             <div class="inspector-actions">
-              <a href="#register" class="btn-kinetic-red" style="justify-content:center; padding:11px 12px; font-size:11.5px;">Ön Kayıt / Stant Talebi</a>
+              <a href="./kayit/" class="btn-kinetic-red" style="justify-content:center; padding:11px 12px; font-size:11.5px;">Kayıt &amp; Stant Talebi</a>
               <a href="../app/" class="btn-kinetic-ghost" style="justify-content:center; padding:11px 12px; font-size:11.5px; color:#0B1330; border-color:#0B1330;">Uygulamada Aç</a>
             </div>
           </aside>
@@ -484,19 +605,25 @@
     </div>
   </section>
 
-  <!-- Speakers & One-Click ICS Calendar Sessions -->
+  <!-- HBR-Style 2-Day Integrated Agenda & Embedded Speakers (.ics) -->
   <section class="sec-space sec-editorial-light" id="konusmacilar-pozisyonlar">
     <div class="container">
       <div class="sec-header-row reveal">
         <div>
-          <span class="eyebrow-tag" style="color:#E31E24;" data-i18n="spk_kicker">KONUŞMACILAR VE TAKVİM ENTEGRASYONU</span>
-          <h2 class="sec-heading" style="color:#0D152E; margin:4px 0 0;" data-i18n="spk_title">Öne Çıkan Konuşmacılar &amp; Oturumlar (.ics)</h2>
+          <span class="eyebrow-tag" style="color:#E31E24;" data-i18n="spk_kicker">24–25 MART 2027 · ENTEGRE PROGRAM VE KONUŞMACILAR</span>
+          <h2 class="sec-heading" style="color:#0D152E; margin:4px 0 0;" data-i18n="spk_title">2 Günlük Zirve Ajandası &amp; Konuşmacılar (.ics)</h2>
         </div>
         <p style="margin:0; color:#4B5878; max-width:440px; font-size:14px;">
-          Katılmak istediğiniz oturumları tek tıkla <strong>.ics takvim dosyası</strong> olarak telefon veya bilgisayar takviminize ekleyin.
+          ERU × EFS 1 saatlik ortak oturumu, Çok Amaçlı Salon Yuvarlak Masaları ve tüm sahne panellerini tek tıkla <strong>.ics takvim dosyası</strong> olarak kaydedin.
         </p>
       </div>
-      <div class="speakers-grid" id="speakers-grid"></div>
+
+      <div class="agenda-day-tabs" role="tablist" aria-label="Zirve Gün Seçimi">
+        <button type="button" class="agenda-day-btn is-active" data-agenda-day="day-1">1. Gün · 24 Mart 2027</button>
+        <button type="button" class="agenda-day-btn" data-agenda-day="day-2">2. Gün · 25 Mart 2027</button>
+      </div>
+      <div id="agenda-day-theme" style="margin:-10px 0 18px; font-size:13.5px; font-weight:700; color:#191F4F;"></div>
+      <div class="agenda-timeline-list" id="agenda-timeline-list"></div>
     </div>
   </section>
 
@@ -534,18 +661,21 @@
     </div>
   </section>
 
-  <!-- Sponsorship Tiers Showcase -->
+  <!-- Tiered Proportional Sponsor Showcase & Sponsorship Packages -->
   <section class="sec-space sec-editorial-light" id="sponsorluk">
     <div class="container">
       <div class="sec-header-row reveal">
         <div>
           <span class="eyebrow-tag" style="color:#E31E24;" data-i18n="spon_kicker">KURUMSAL ORTAKLIK &amp; MARKA KONUMLANDIRMA</span>
-          <h2 class="sec-heading" style="color:#0D152E; margin:4px 0 0;" data-i18n="spon_title">Sponsorluk Katmanları</h2>
+          <h2 class="sec-heading" style="color:#0D152E; margin:4px 0 0;" data-i18n="spon_title">Sponsorluk Hiyerarşisi &amp; Katılım Katmanları</h2>
         </div>
-        <p style="margin:0; color:#4B5878; max-width:440px; font-size:14px;">
-          Paketi seçtiğinizde kurumsal başvuru formu otomatik olarak ilgili alan ve stant katmanıyla doldurulur.
-        </p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="btn-kinetic-red" id="btn-sponsor-section-cta">Etkinlik Sponsoru Ol &rarr;</button>
+          <a href="./kayit/?tip=kurumsal" class="btn-kinetic-ghost" style="color:#0D152E; border-color:#191F4F; background:#FFFFFF;">Kurumsal Stant Başvurusu</a>
+        </div>
       </div>
+
+      <div class="sponsor-hierarchy-wrap" id="sponsor-hierarchy-wrap"></div>
       <div class="tiers-grid" id="sponsorship-tiers-grid"></div>
     </div>
   </section>
@@ -678,12 +808,12 @@
         <div>
           <strong style="display:block; margin-bottom:10px; font-size:12px; letter-spacing:0.9px; color:#FF6E6C;">ZİRVE EKOSİSTEMİ</strong>
           <ul class="footer-links">
-            <li><a href="#portfolio">Vizyon &amp; Kurumsal Portfolyo</a></li>
-            <li><a href="./egitim/">Eğitimler &amp; Örnek Kırmızı Zon Sertifikası</a></li>
-            <li><a href="#konusmacilar-pozisyonlar">Konuşmacılar, Pozisyonlar &amp; Sponsorluk</a></li>
-            <li><a href="#campus-map">3D / 2D TEDÜ Kampüs Master Planı</a></li>
+            <li><a href="./kayit/">Kayıt &amp; Akreditasyon (/summit/kayit/)</a></li>
+            <li><a href="#mimari-cizimler">Mimari Konsept Çizimleri (TEDU360)</a></li>
+            <li><a href="#mekansal-mimari">6 Sektörel Deneyim Alanı &amp; 6 Odak Mekânı</a></li>
+            <li><a href="./egitim/">Eğitimler &amp; Kırmızı Zon Sertifikası</a></li>
+            <li><a href="#campus-map">3D / 2D Senaryo A &amp; B Master Planı</a></li>
             <li><a href="../app/">SummitTED Katılımcı Uygulaması</a></li>
-            <li><a href="../dashboard/">Canlı Kampüs Yönlendirme Ekranı</a></li>
           </ul>
         </div>
         <div>
@@ -694,7 +824,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; 2026 TED Üniversitesi &middot; SummitTED Kariyer ve İnovasyon Zirvesi</span>
+        <span>&copy; 2027 TED Üniversitesi &middot; SummitTED Kariyer ve İnovasyon Zirvesi (24–25 Mart 2027)</span>
         <span style="display:inline-flex; align-items:center; gap:8px;">
           <span>Tasarım &amp; İnteraktif Sistem:</span>
           <img src="./assets/radiotedu-white.png" alt="RadioTEDU" style="height:18px; width:auto;">
@@ -704,10 +834,102 @@
     </div>
   </footer>
 
-  <script src="./vendor/qrcode.min.js?v=10"></script>
-  <script src="./summitted-core.js?v=10"></script>
-  <script src="./app.js?v=10"></script>
-  <script type="module" src="./hero3d.js"></script>
-  <script type="module" src="./campus3d.js"></script>
+  <!-- Video Manifesto Modal -->
+  <div class="summit-modal-backdrop" id="video-modal" hidden role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="summit-modal-dialog is-wide">
+      <div class="modal-header-row">
+        <div>
+          <span class="eyebrow-tag" style="margin-bottom:4px;">SUMMITTED 2027 · TANITIM FİLMİ</span>
+          <h3 id="video-modal-title" style="margin:0; font-family:var(--font-display); font-size:22px;">TED Üniversitesi İncesu &amp; Aksu Vizyon Manifestosu</h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="video-modal" aria-label="Kapat">&times;</button>
+      </div>
+      <video id="manifesto-player" controls playsinline poster="./assets/hero-summit-bg.jpg" style="width:100%; aspect-ratio:16/9; background:#000; display:block;">
+        <source src="./assets/video/submitted-intro.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+
+  <!-- Executive Corporate Sponsorship Modal (HBR-Inspired Quick Inquiry) -->
+  <div class="summit-modal-backdrop" id="sponsor-modal" hidden role="dialog" aria-modal="true" aria-labelledby="sponsor-modal-title">
+    <div class="summit-modal-dialog">
+      <div class="modal-header-row">
+        <div>
+          <span class="eyebrow-tag" style="margin-bottom:4px;">24–25 MART 2027 · KURUMSAL İŞ BİRLİĞİ</span>
+          <h3 id="sponsor-modal-title" style="margin:0; font-family:var(--font-display); font-size:24px;">Etkinlik Sponsoru Ol &amp; Stant Talep Et</h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="sponsor-modal" aria-label="Kapat">&times;</button>
+      </div>
+      <p style="margin:0 0 18px; font-size:13.5px; color:#B8C7E8;">
+        50–60 stant ölçeğindeki 6 sektörel deneyim alanı, Alt Geçit Dijital Deneyim Tüneli ve Çok Amaçlı Salon Yuvarlak Masa ev sahipliği için kurumsal iş birliği talebinizi iletin.
+      </p>
+      <form id="sponsor-modal-form" class="dark-form-grid">
+        <div class="dark-field">
+          <label for="sm-company">Kurum / Marka Adı</label>
+          <input type="text" id="sm-company" required placeholder="Örn: ASELSAN / Akfen Holding">
+        </div>
+        <div class="dark-field">
+          <label for="sm-person">Yetkili Ad Soyad</label>
+          <input type="text" id="sm-person" required placeholder="Ad Soyad">
+        </div>
+        <div class="dark-field">
+          <label for="sm-email">Kurumsal E-Posta</label>
+          <input type="email" id="sm-email" required placeholder="yetkili@kurum.com">
+        </div>
+        <div class="dark-field">
+          <label for="sm-tier">Tercih Edilen Katman / Alan</label>
+          <select id="sm-tier">
+            <option value="ana-sponsor">Ana Sponsorluk &amp; 10–12 m² Özel Pavilyon</option>
+            <option value="elmas-sektor">Elmas Sponsor · Sektörel Deneyim Alanı</option>
+            <option value="alt-gecit">Alt Geçit Dijital Deneyim Tüneli &amp; LED Duvar</option>
+            <option value="stant-6m2">Standart 6 m² Kurumsal Stant</option>
+            <option value="yuvarlak-masa">Çok Amaçlı Salon Yuvarlak Masa Ev Sahipliği</option>
+          </select>
+        </div>
+        <div class="dark-field full">
+          <label for="sm-note">Not / Stant &amp; Aktivasyon Beklentisi</label>
+          <textarea id="sm-note" rows="3" placeholder="Hedeflenen sektörel zon, oturum veya staj/MT programı notunuz..."></textarea>
+        </div>
+        <div class="dark-field full">
+          <button type="submit" class="btn-kinetic-red hero-cta-lg" style="width:100%; justify-content:center;">
+            KURUMSAL SPONSORLUK TALEBİNİ GÖNDER &rarr;
+          </button>
+        </div>
+      </form>
+      <div id="sponsor-modal-feedback" hidden style="margin-top:14px; padding:14px 16px; background:rgba(16,185,129,0.16); border-left:3px solid #10B981; font-size:13.5px; color:#D1FAE5;"></div>
+    </div>
+  </div>
+
+  <!-- Architectural Concept Lightbox Modal -->
+  <div class="summit-modal-backdrop" id="concept-lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="summit-modal-dialog is-wide">
+      <div class="modal-header-row">
+        <div>
+          <span class="eyebrow-tag" id="lb-code" style="margin-bottom:4px;">ÇİZİM 01</span>
+          <h3 id="lb-title" style="margin:0; font-family:var(--font-display); font-size:22px;"></h3>
+          <div id="lb-loc" style="font-size:12.5px; color:#9FB0D4; margin-top:2px;"></div>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="concept-lightbox" aria-label="Kapat">&times;</button>
+      </div>
+      <div class="lightbox-img-stage">
+        <img id="lb-img" src="" alt="">
+      </div>
+      <p id="lb-summary" style="margin:0 0 12px; font-size:14px; color:#DCE5F8; line-height:1.55;"></p>
+      <div class="lightbox-footer-row">
+        <div id="lb-specs" class="pill-cluster" style="margin-top:0;"></div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="btn-kinetic-ghost" id="lb-prev">&larr; Önceki</button>
+          <button type="button" class="btn-kinetic-ghost" id="lb-next">Sonraki &rarr;</button>
+          <a id="lb-download" href="#" download class="btn-kinetic-red" style="padding:9px 14px;">Görseli İndir &darr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./vendor/qrcode.min.js?v=11"></script>
+  <script src="./summitted-core.js?v=11"></script>
+  <script src="./app.js?v=11"></script>
+  <script type="module" src="./hero3d.js?v=11"></script>
+  <script type="module" src="./campus3d.js?v=11"></script>
 </body>
 </html>
