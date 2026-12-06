@@ -974,24 +974,25 @@
     const ops = Core.loadOpsState();
 
     if (activeHubTab === 'tables4qr') {
+      const cornerNames = ['1. Köşe QR Okut', '2. Köşe QR Okut', '3. Köşe QR Okut', '4. Köşe QR Okut'];
       stage.innerHTML = `
         <div class="hub-two-col">
           <div>
-            <span class="eyebrow-tag" style="margin-bottom:6px;">GÖREVLİDEN BAĞIMSIZ 4'LÜ MASA QR SİSTEMİ</span>
-            <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:21px;">Çok Amaçlı Salon Yuvarlak Masaları (4 × 4 = 16 QR)</h3>
+            <span class="eyebrow-tag" style="margin-bottom:6px;">MASA BAŞI HIZLI GİRİŞ (QR CHECK-İN)</span>
+            <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:21px;">Çok Amaçlı Salon Yuvarlak Masaları</h3>
             <p style="margin:0 0 14px; font-size:13.5px; color:#B8C7E8;">
-              Her masanın 4 kenarında bağımsız fiziksel QR etiketi bulunur. Katılımcı görevli beklemeden önündeki QR'ı okutur; onaylı slot açılır, <strong>T-5 dk</strong> no-show koltuğu yedek listeye otomatik devredilir.
+              Her masanın dört kenarında kolayca okutabileceğiniz QR etiketleri yer alır. Görevli beklemeden önünüzdeki kodu telefonunuzla okutarak yerinizi anında onaylayın; oturumdan <strong>5 dakika önce</strong> gelmeyen katılımcıların koltuğu yedek sıraya otomatik açılır.
             </p>
             <div style="display:flex; flex-direction:column; gap:10px;">
               ${ops.roundtables.map((rt) => `
                 <div class="hub-subcard">
                   <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
                     <strong style="font-size:15px;">${rt.name}</strong>
-                    <span class="glass-pill">${rt.seated}/${rt.capacity} Masada · ${rt.waitlist} Yedek</span>
+                    <span class="glass-pill">${rt.seated}/${rt.capacity} Masada · ${rt.waitlist} Yedek Sıra</span>
                   </div>
                   <div style="font-size:12px; color:#9FB0D4; margin-top:2px;">${rt.day} · ${rt.host}</div>
                   <div class="qr-4-grid">
-                    ${rt.qrs.map((q, qi) => `<button type="button" class="qr-4-chip" data-scan-rt="${rt.id}|${q}">QR-${qi + 1}: ${q} &rarr;</button>`).join('')}
+                    ${rt.qrs.map((q, qi) => `<button type="button" class="qr-4-chip" data-scan-rt="${rt.id}|${qi + 1}">${cornerNames[qi] || `${qi + 1}. Köşe QR Okut`} &rarr;</button>`).join('')}
                   </div>
                 </div>
               `).join('')}
@@ -999,16 +1000,16 @@
           </div>
           <div style="display:flex; flex-direction:column; gap:14px;">
             <div class="hub-subcard" style="border-left:4px solid #10B981;">
-              <span class="eyebrow-tag" style="color:#34D399; margin-bottom:4px;">ANLIK TARAMA &amp; OFFLINE ED25519 SONUCU</span>
+              <span class="eyebrow-tag" style="color:#34D399; margin-bottom:4px;">MASA GİRİŞ DURUMUNUZ</span>
               <div id="rt-scan-result" style="font-size:13.5px; color:#E2E9FA; line-height:1.55;">
-                ${lastScannedTableMsg || 'Soldaki 4lü masa QR butonlarından herhangi birine tıklayarak görevliden bağımsız masa check-in ve yedek liste akışını test edin.'}
+                ${lastScannedTableMsg || 'Soldaki yuvarlak masalardan birinde önünüzdeki köşe QR butonuna dokunarak beklemeden masa girişini deneyin.'}
               </div>
             </div>
             <div class="hub-subcard">
-              <span class="eyebrow-tag" style="margin-bottom:4px;">FUAYE MEETING POINT (MP-01..24 · 96 QR)</span>
-              <h4 style="margin:0 0 6px; font-family:var(--font-display); font-size:17px;">Çift Taraflı Otomatik Kronometre &amp; No-Show</h4>
+              <span class="eyebrow-tag" style="margin-bottom:4px;">FUAYE BİRE BİR GÖRÜŞME MASALARI (MEETING POINT)</span>
+              <h4 style="margin:0 0 6px; font-family:var(--font-display); font-size:17px;">Otomatik Görüşme Sayacı ve Sıra Yönetimi</h4>
               <p style="margin:0 0 10px; font-size:13px; color:#B8C7E8;">
-                Her Meeting Point masasında 4 köşe QR bulunur. Eşleşen iki katılımcı okuttuğunda <strong>05:00 / 15:00</strong> sayaç her iki telefonda senkron başlar; 2 dk içinde tarama olmazsa masa boşa düşer.
+                Fuayedeki tüm bire bir görüşme masalarında dört kenarda QR bulunur. Eşleşen iki kişi kodu okuttuğunda <strong>5 veya 15 dakikalık</strong> görüşme süresi iki telefonda aynı anda başlar; 2 dakika içinde başlanmayan masa bekleyen adaylara açılır.
               </p>
               <a href="../app/?tab=meetings" class="btn-kinetic-red" style="padding:9px 14px; font-size:11.5px;">Meeting Point Masalarını Aç &rarr;</a>
             </div>
@@ -1018,14 +1019,14 @@
 
       stage.querySelectorAll('[data-scan-rt]').forEach((btn) => {
         btn.addEventListener('click', () => {
-          const [rtId, qrCode] = btn.dataset.scanRt.split('|');
+          const [rtId, cornerNo] = btn.dataset.scanRt.split('|');
           const rt = ops.roundtables.find((x) => x.id === rtId);
           lastScannedTableMsg = `
             <div style="padding:12px; background:rgba(16,185,129,0.18); border:1px solid #10B981; margin-bottom:8px;">
-              <strong style="color:#34D399; display:block; font-size:15px;">GEÇİŞ ONAYLI · MASADA CHECK-IN YAPILDI</strong>
-              <span>Okutulan Kod: <code>${qrCode}</code> &middot; ${rt ? rt.name : rtId} (${rt ? rt.day : ''})</span>
+              <strong style="color:#34D399; display:block; font-size:15px;">KATILIMINIZ ONAYLANDI · MASADASINIZ</strong>
+              <span>${rt ? rt.name : rtId} (${rt ? rt.day : ''}) &middot; ${cornerNo}. Köşe QR ile girişiniz kaydedildi.</span>
             </div>
-            <div style="font-size:12px; color:#9FB0D4;">Moderatör ekranına anlık iletildi. İnternet kesilirse cihazdaki Ed25519 yerel imzalı bilet üzerinden <strong>Çevrimdışı Onaylı</strong> moduna geçer.</div>
+            <div style="font-size:12px; color:#9FB0D4;">Katılım bilginiz masa moderatörüne anlık iletildi. İnternet bağlantınız zayıflasa bile biletiniz çevrimdışı olarak güvenle onaylanır.</div>
           `;
           renderModHub();
         });
@@ -1036,7 +1037,7 @@
         <div class="hub-two-col">
           <div>
             <span class="eyebrow-tag" style="margin-bottom:6px;">SALON QR &amp; YOUTUBE CEBİ CANLI SORU-CEVAP</span>
-            <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:21px;">En Çok Oy Alan Sorular (Upvote)</h3>
+            <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:21px;">En Çok Desteklenen Sorular</h3>
             <div style="display:flex; flex-direction:column; gap:10px;">
               ${sorted.filter((q) => q.approved).map((q) => `
                 <div class="hub-subcard" style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
@@ -1157,7 +1158,7 @@
               <div style="padding:10px; background:rgba(228,21,19,0.16); border-left:3px solid #E41513;">
                 <strong>11:00–12:00 · ÇAKIŞMA UYARISI:</strong> ERU × EFS Ortak Oturumu (A/B Blok) ile Kırmızı Zon Paneli (10:30–11:15) çakışıyor — öncelikli tercihiniz <strong>ERU × EFS</strong> olarak işaretlendi.
               </div>
-              <div style="padding:10px; background:rgba(255,255,255,0.04); border-left:3px solid #7C3AED;"><strong>14:00–15:30</strong> · Çok Amaçlı Salon Yuvarlak Masa RT-01 (4lü QR Check-in)</div>
+              <div style="padding:10px; background:rgba(255,255,255,0.04); border-left:3px solid #7C3AED;"><strong>14:00–15:30</strong> · Çok Amaçlı Salon Yuvarlak Masa 01 (Masada QR Giriş)</div>
               <div style="padding:10px; background:rgba(2,132,199,0.14); border-left:3px solid #0284C7;"><strong>26 Mart – 8 Nisan 2027:</strong> Zirve Sonrası <strong>14 Günlük Devam Eden Eşleşme</strong> penceresi otomatik aktifleşir.</div>
             </div>
           </div>
@@ -1187,7 +1188,7 @@
       stage.innerHTML = `
         <div class="hub-two-col">
           <div class="hub-subcard">
-            <span class="eyebrow-tag" style="margin-bottom:4px;">KATILIMCILAR ARASI PEER QR KARTVİZİT</span>
+            <span class="eyebrow-tag" style="margin-bottom:4px;">DİJİTAL QR KARTVİZİT</span>
             <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:19px;">Bağlantılarım (${ops.peerCards.length})</h3>
             <div style="display:flex; flex-direction:column; gap:8px; margin-bottom:12px;">
               ${ops.peerCards.map((c) => `
@@ -1203,7 +1204,7 @@
             </form>
           </div>
           <div class="hub-subcard">
-            <span class="eyebrow-tag" style="margin-bottom:4px;">VİRAL YAYILIM · TEK TIK PAYLAŞIM KARTI</span>
+            <span class="eyebrow-tag" style="margin-bottom:4px;">SOSYAL MEDYA · TEK TIK PAYLAŞIM KARTI</span>
             <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:19px;">LinkedIn &amp; Instagram Kartı Oluştur</h3>
             <p style="margin:0 0 14px; font-size:13px; color:#B8C7E8; line-height:1.55;">
               Kayıt olan veya Kırmızı Zon sertifikasını alan her katılımcı, kendi adıyla markalı <strong>1200×627 LinkedIn</strong> ve <strong>1080×1350 Instagram</strong> görselini Eğitim &amp; Sertifika stüdyosundan tek tıkla PNG indirir.

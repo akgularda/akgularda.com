@@ -325,26 +325,26 @@
       });
     } else if (activeTab === 'qr_kit') {
       const items = [
-        { code: 'SM27:RT:01:Q1', title: 'Masa 01 · QR-1', sub: 'Çok Amaçlı Salon · Yuvarlak Masa' },
-        { code: 'SM27:RT:01:Q2', title: 'Masa 01 · QR-2', sub: 'Çok Amaçlı Salon · Yuvarlak Masa' },
-        { code: 'SM27:MP:04:Q1', title: 'MP-04 · Köşe QR', sub: 'Fuaye 5 Dk Meeting Point' },
-        { code: 'SM27:ST:01', title: 'ST-01 · ASELSAN', sub: 'Industry & Engineering Zone' },
-        { code: 'SM27:ROOM:ERU-EFS', title: 'A/B Blok · ERU × EFS', sub: 'Self Check-in & Canlı Q&A' },
-        { code: 'SM27:GATE:01', title: 'GATE-1 · Ana Giriş', sub: 'Ziya Gökalp Akreditasyon' },
-        { code: 'SM27:FOCUS:TUNNEL', title: 'Alt Geçit Tüneli', sub: '6 Zon Explorer Damga QR' },
-        { code: 'SM27:COUPON:K01', title: 'Kiosk-01 · Kahve', sub: 'Ziya Gökalp Tek Kullanımlık QR' }
+        { code: 'SM27:RT:01:Q1', label: 'Masa 01 · 1. Köşe', title: 'Yuvarlak Masa 01', sub: 'Çok Amaçlı Salon · Masa Giriş QR' },
+        { code: 'SM27:RT:01:Q2', label: 'Masa 01 · 2. Köşe', title: 'Yuvarlak Masa 01', sub: 'Çok Amaçlı Salon · Masa Giriş QR' },
+        { code: 'SM27:MP:04:Q1', label: 'Görüşme Masası 04 · 1. Köşe', title: 'Meeting Point 04', sub: 'Fuaye Bire Bir Görüşme Masası' },
+        { code: 'SM27:ST:01', label: 'Stant 01 · ASELSAN', title: 'ASELSAN Stant', sub: 'Industry & Engineering Zone' },
+        { code: 'SM27:ROOM:ERU-EFS', label: 'A/B Blok · ERU × EFS', title: 'ERU × EFS Oturumu', sub: 'Salon Giriş ve Canlı Soru-Cevap' },
+        { code: 'SM27:GATE:01', label: 'Ana Giriş · Kapı 1', title: 'Ziya Gökalp Girişi', sub: 'Hızlı Akreditasyon ve Yönlendirme' },
+        { code: 'SM27:FOCUS:TUNNEL', label: 'Alt Geçit Tüneli', title: 'Dijital Deneyim Tüneli', sub: 'Keşif Pasaportu Damga Noktası' },
+        { code: 'SM27:COUPON:K01', label: 'İkram Noktası 01', title: 'Kahve & İkram Kiosku', sub: 'Ziya Gökalp Tek Kullanımlık Kupon' }
       ];
       host.innerHTML = `
         <div class="admin-card">
-          <h3 style="margin:0 0 6px; font-family:var(--font-display); font-size:20px;">Baskıya Hazır 4'lü Masa, Oda &amp; Stant QR Kiti</h3>
-          <p style="margin:0 0 12px; font-size:13px; color:#B8C7E8;">Senaryo A ve B arasında fiziksel QR kodları değişmez; yalnızca arka plandaki harita konumu anında güncellenir.</p>
+          <h3 style="margin:0 0 6px; font-family:var(--font-display); font-size:20px;">Baskıya Hazır Masa, Salon &amp; Stant QR Kiti</h3>
+          <p style="margin:0 0 12px; font-size:13px; color:#B8C7E8;">Senaryo A ve B arasında fiziksel QR etiketleri değişmez; yalnızca harita konumu anında güncellenir.</p>
           <div class="qr-kit-grid" id="adm-qr-kit-grid">
             ${items.map((it, i) => `
               <div class="qr-kit-card">
                 <div style="font-family:var(--font-condensed); font-size:12px; font-weight:700; color:#E41513;">SUMMITTED 2027</div>
                 <strong style="display:block; font-size:15px;">${it.title}</strong>
                 <div id="qrkit-slot-${i}"></div>
-                <div style="font-size:11px; font-weight:700;"><code>${it.code}</code></div>
+                <div style="font-size:11px; font-weight:700; color:#0B1224;">${it.label}</div>
                 <div style="font-size:10.5px; color:#4B5878; margin-top:2px;">${it.sub}</div>
               </div>
             `).join('')}
