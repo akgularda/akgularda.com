@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>SummitTED App — Mobil Eşleşme, Meeting Point &amp; QR | TED Üniversitesi</title>
-  <meta name="description" content="SummitTED Kariyer ve İnovasyon Zirvesi 2026 resmi mobil uygulaması: 5 dakikalık eşleşmeler, numaralı Meeting Point tahsisi, dijital yaka kartı ve QR okuyucu.">
+  <title>SummitTED 2027 App — Mobil Eşleşme, Meeting Point &amp; QR | TED Üniversitesi</title>
+  <meta name="description" content="SummitTED Kariyer ve İnovasyon Zirvesi 2027 resmi mobil uygulaması: 5 dakikalık eşleşmeler, K Blok Fuaye Meeting Point, 6 modüllü Kırmızı Zon eğitimi, masa başı QR ve canlı soru-cevap.">
   <link rel="icon" type="image/svg+xml" href="../summit/assets/submitted-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter+Tight:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./app.css">
+  <link rel="stylesheet" href="./app.css?v=20">
 </head>
 <body>
 
@@ -19,13 +19,18 @@
 
     <!-- Left Architectural Context Rail on PC -->
     <aside class="pc-side-rail" aria-label="Masaüstü Hızlı Geçiş">
-      <img src="../summit/assets/submitted-logo-ted-white.svg?v=4" alt="SummitTED 2026">
-      <span class="pc-side-kicker">TED ÜNİVERSİTESİ &middot; 20–21 EKİM 2026</span>
-      <p class="pc-side-desc">Fuaye Meeting Point (MP-01..24) üzerinden 5 dakikalık bire bir eşleşmeler, dijital QR yaka kartı ve kampüs geçiş yönetimi.</p>
+      <img src="../summit/assets/submitted-logo-ted-white.svg?v=5" alt="SummitTED 2027">
+      <span class="pc-side-kicker">TED ÜNİVERSİTESİ &middot; 24–25 MART 2027</span>
+      <p class="pc-side-desc">K Blok Fuaye Meeting Point (MP-01..24), Çok Amaçlı Salon Yuvarlak Masalar, 6 modüllü Kırmızı Zon eğitimi ve dijital QR yaka kartı tek uygulamada.</p>
       <div class="pc-side-links">
-        <a href="../summit/" class="pc-side-link"><span>&larr; Ana Tanıtım Sitesi</span></a>
-        <a href="./qr-kit.html" class="pc-side-link"><span>Saha QR Etiket Paketi</span><span>&rarr;</span></a>
-        <a href="../dashboard/" class="pc-side-link"><span>Canlı Kampüs Ekranı</span><span>&rarr;</span></a>
+        <a href="../summit/" class="pc-side-link"><span>&larr; Ana Zirve Sitesi</span></a>
+        <a href="../summit/kayit/" class="pc-side-link"><span>Ücretsiz Kayıt &amp; QR Kart</span><span>&rarr;</span></a>
+        <a href="../summit/egitim/" class="pc-side-link"><span>Eğitim &amp; Sertifika (TR/EN)</span><span>&rarr;</span></a>
+        <a href="../summit/kurumsal/" class="pc-side-link"><span>Davetli Şirket &amp; İK Paneli</span><span>&rarr;</span></a>
+        <a href="../summit/admin/" class="pc-side-link"><span>Zirve Yönetim Paneli</span><span>&rarr;</span></a>
+        <a href="../summit/staff/" class="pc-side-link"><span>Saha &amp; Teknik Ekip Paneli</span><span>&rarr;</span></a>
+        <a href="../summit/led/" class="pc-side-link"><span>Alt Geçit Bilgi Ekranı</span><span>&rarr;</span></a>
+        <a href="./qr-kit.html" class="pc-side-link"><span>Baskı QR Etiket Paketi</span><span>&rarr;</span></a>
       </div>
     </aside>
 
@@ -35,12 +40,12 @@
       <!-- App Header -->
       <header class="mob-topbar">
         <a href="../summit/" aria-label="SummitTED Ana Sayfa">
-          <img src="../summit/assets/submitted-logo-ted-white.svg?v=4" alt="SummitTED 2026" class="mob-topbar-logo">
+          <img src="../summit/assets/submitted-logo-ted-white.svg?v=5" alt="SummitTED 2027" class="mob-topbar-logo">
         </a>
         <div class="mob-topbar-actions">
           <button type="button" class="academy-top-pill" id="btn-top-academy" data-goto-tab="academy" aria-label="Genç Liderler Eğitim ve Sertifika Programı">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-            <span id="top-academy-label">SERTİFİKA 0/4</span>
+            <span id="top-academy-label">EĞİTİM 0/6</span>
           </button>
           <button type="button" class="icon-sq-btn" id="btn-bell-inbox" aria-label="Gelen Eşleşme İstekleri">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
@@ -54,8 +59,14 @@
 
       <!-- Static Executive Summit Status Strip -->
       <div class="mob-meta-bar">
-        <span>20–21 EKİM 2026 &middot; TED ÜNİVERSİTESİ</span>
-        <span class="meta-mp-pill"><i></i>FUAYE &middot; MEETING POINT</span>
+        <span>24–25 MART 2027 &middot; KAPALI KAMPÜS</span>
+        <span class="meta-mp-pill"><i></i>K BLOK FUAYE &middot; MP</span>
+      </div>
+
+      <!-- Live Broadcast Announcement Bar (Synced with /summit/admin/) -->
+      <div id="mob-live-announce-bar" style="background:#0B1433; color:#DCE7FF; border-bottom:1px solid rgba(255,255,255,0.12); padding:6px 12px; font-size:10.5px; line-height:1.35; display:flex; align-items:center; gap:7px;">
+        <span style="background:#E41513; color:#FFF; font-family:var(--font-condensed); font-size:9.5px; font-weight:700; letter-spacing:0.7px; padding:1px 5px; flex-shrink:0;">CANLI</span>
+        <span id="mob-live-announce-text" style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">24–25 Mart 2027 · Tüm giriş kapıları açık · Kolej Metrosu (2. Kapı) üzerinden beklemeden geçiş yapabilirsiniz.</span>
       </div>
 
       <!-- Active 05:00 Meeting Countdown Strip -->
@@ -93,7 +104,7 @@
             <div class="featured-day-scrim"></div>
 
             <div class="featured-rel" style="display:flex; justify-content:space-between; align-items:center;">
-              <span style="font-family:var(--font-condensed); font-size:11.5px; font-weight:700; letter-spacing:1px; background:var(--ted-red); padding:2px 8px;" id="thematic-badge">GÜN 01 &middot; 20 EKİM</span>
+              <span style="font-family:var(--font-condensed); font-size:11.5px; font-weight:700; letter-spacing:1px; background:var(--ted-red); padding:2px 8px;" id="thematic-badge">GÜN 01 &middot; 24 MART</span>
               <div class="day-seg">
                 <button type="button" class="day-seg-btn is-active" data-day-switch="1">1. GÜN</button>
                 <button type="button" class="day-seg-btn" data-day-switch="2">2. GÜN</button>
@@ -102,10 +113,10 @@
 
             <div class="featured-rel" style="margin-top:48px;">
               <h1 style="margin:0 0 6px; font-family:var(--font-display); font-size:20px; font-weight:800; line-height:1.15;" id="thematic-title">
-                Liderlik Vizyonu, Teacher+ &amp; Açık İnovasyon Sahneleri
+                Liderlik Vizyonu, ERU &times; EFS &amp; E Blok Ana Fuar
               </h1>
               <p style="margin:0 0 12px; font-size:12px; color:#D5DFEE; line-height:1.4;" id="thematic-desc">
-                Ahmet Ersan Salonu liderlik panelleri, İstasyon TEDÜ 5 dk girişim sunumları ve Çim Amfi topluluk köyü.
+                E Blok Spor Salonu 50–60 kurumsal stant, Ahmet Ersan Salonu açılış panelleri ve Çok Amaçlı Salon yuvarlak masaları.
               </p>
               <button type="button" class="btn-sq-red" data-goto-tab="synergy" style="height:36px; padding:0 14px; font-size:11px; width:auto;">
                 <span>MEETING POINT EŞLEŞMELERİNİ AÇ</span>
@@ -148,6 +159,22 @@
             </button>
           </div>
 
+          <!-- 2027 Quick Summit Tools Strip: Yuvarlak Masa QR, Canlı Soru-Cevap, Yol Haritası -->
+          <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; margin-bottom:12px;">
+            <button type="button" class="btn-sq-navy" data-open-tool="roundtable" style="height:auto; padding:10px 6px; flex-direction:column; gap:3px; text-align:center;">
+              <span style="font-family:var(--font-condensed); font-size:10px; color:#FF8A88; letter-spacing:0.6px;">ÇOK AMAÇLI SALON</span>
+              <strong style="font-size:11.5px; color:#FFF;">Masa Başı QR</strong>
+            </button>
+            <button type="button" class="btn-sq-navy" data-open-tool="qa" style="height:auto; padding:10px 6px; flex-direction:column; gap:3px; text-align:center;">
+              <span style="font-family:var(--font-condensed); font-size:10px; color:#7DD3FC; letter-spacing:0.6px;">SALON &amp; YAYIN</span>
+              <strong style="font-size:11.5px; color:#FFF;">Canlı Soru-Cevap</strong>
+            </button>
+            <button type="button" class="btn-sq-navy" data-open-tool="roadmap" style="height:auto; padding:10px 6px; flex-direction:column; gap:3px; text-align:center;">
+              <span style="font-family:var(--font-condensed); font-size:10px; color:#6EE7B7; letter-spacing:0.6px;">KİM NEREYE GİDER?</span>
+              <strong style="font-size:11.5px; color:#FFF;">Yol Haritası</strong>
+            </button>
+          </div>
+
           <!-- Kırmızı Zon Ön Eleme & Genç Liderler Programı Kartı -->
           <div class="academy-home-banner" id="home-academy-card">
             <div>
@@ -155,9 +182,9 @@
                 <span class="sec-kicker" style="color:#FF8A88;">GENÇ LİDERLER PROGRAMI &middot; KIRMIZI ZON ÖN ELEME</span>
                 <span class="zone-tier-pill" id="home-zone-tier-pill">MAVİ ZON</span>
               </div>
-              <strong style="display:block; font-family:var(--font-display); font-size:15.5px; color:#FFFFFF; margin-bottom:4px;">Eğitimleri Tamamla, Kırmızı Zon Sertifikanı Al</strong>
+              <strong style="display:block; font-family:var(--font-display); font-size:15.5px; color:#FFFFFF; margin-bottom:4px;">6 Modülü Tamamla, Kırmızı Zon Sertifikanı Al</strong>
               <p style="margin:0 0 10px; font-size:11.5px; color:#CBD6EE; line-height:1.45;" id="home-academy-desc">
-                Mavi Zon herkese açık; Kırmızı Zon kurumsal görüşmeleri için 4 hazırlık modülünü ve somut yetkinlik beyanını tamamlayın.
+                Mavi Zon herkese açık; Kırmızı Zon (K Blok Fuaye &amp; Yuvarlak Masalar) yalnızca 6 eğitim modülünü ve %80 değerlendirmeyi geçenler içindir.
               </p>
             </div>
             <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
@@ -204,59 +231,105 @@
         </section>
 
         <!-- =================================================================
-             TAB EXTRA: EĞİTİMLER & KIRMIZI ZON SERTİFİKA AKADEMİSİ
+             TAB EXTRA: EĞİTİMLER & KIRMIZI ZON SERTİFİKA AKADEMİSİ (GİRİŞ KAPILI · 6 MODÜL)
              ================================================================= -->
         <section class="mob-screen" data-view="academy" hidden>
           <div class="sec-label-row">
-            <span class="sec-kicker">GENÇ LİDERLER AKADEMİSİ</span>
+            <span class="sec-kicker">GENÇ LİDERLER AKADEMİSİ (TR/EN)</span>
             <button type="button" class="btn-sq-neutral" data-goto-tab="home" style="height:26px; padding:0 8px; font-size:10px;">&larr; AKIŞA DÖN</button>
           </div>
 
-          <div class="academy-status-hero" id="academy-status-hero">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
-              <span style="font-family:var(--font-condensed); font-size:11.5px; font-weight:700; letter-spacing:1px; color:#FF8A88;">İKİ BÖLGELİ ERİŞİM SİSTEMİ</span>
-              <span class="zone-tier-pill" id="academy-tier-pill">MAVİ ZON</span>
-            </div>
-            <h2 style="margin:0 0 6px; font-family:var(--font-display); font-size:18px; line-height:1.2;">Kırmızı Zon Akreditasyon &amp; Ön Eleme Programı</h2>
-            <p style="margin:0 0 10px; font-size:12px; color:#CBD6EE; line-height:1.45;">
-              Mavi Zon tüm katılımcılara açıktır. Kırmızı Zon'daki yönetici görüşmeleri ve seçkin kurumsal alanlar için aşağıdaki 4 eğitim modülünü tamamlayıp somut birikiminizi beyan edin.
+          <!-- Mandatory Login / Sign-Up Gate (Synced with /summit/egitim/) -->
+          <div id="mob-academy-auth-gate" style="background:#0B1433; color:#FFFFFF; border-top:4px solid var(--ted-red); padding:16px; margin-bottom:12px;">
+            <span class="sec-kicker" style="color:#FF8A88;">ZORUNLU ÜYELİK GİRİŞİ</span>
+            <h2 style="margin:4px 0 6px; font-family:var(--font-display); font-size:18px; line-height:1.2;">Eğitim &amp; Sertifika Girişi</h2>
+            <p style="margin:0 0 12px; font-size:11.5px; color:#CBD6EE; line-height:1.45;">
+              Kırmızı Zon hazırlık derslerine ve sertifika ekranına erişmek için hesabınızla giriş yapın veya ücretsiz yeni kayıt oluşturun.
             </p>
-            <div style="display:flex; justify-content:space-between; font-size:11.5px; font-weight:700;">
-              <span>İlerleme Durumu</span>
-              <span id="academy-progress-text">0 / 4 Modül Tamamlandı</span>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-bottom:10px;">
+              <button type="button" class="btn-sq-red" data-mob-auth="login" style="height:32px; font-size:10.5px;">GİRİŞ YAP</button>
+              <button type="button" class="btn-sq-navy" data-mob-auth="signup" style="height:32px; font-size:10.5px; border:1px solid rgba(255,255,255,0.2);">YENİ KAYIT</button>
             </div>
-          </div>
-
-          <div id="academy-modules-list"></div>
-
-          <!-- Somut Yetkinlik & Birikim Beyanı Formu -->
-          <div class="academy-portfolio-card" id="academy-portfolio-wrap">
-            <span class="sec-kicker">2. ADIM &middot; YETKİNLİK &amp; BİRİKİM BEYANI</span>
-            <h3 style="margin:3px 0 4px; font-family:var(--font-display); font-size:16px;">Somut Çalışma &amp; Kariyer Odağı</h3>
-            <p style="margin:0 0 12px; font-size:12px; color:var(--ink-muted); line-height:1.4;">
-              Rastgele başvurular yerine ne yaptığını bilen, aktif iş veya staj arayışındaki adayların Kırmızı Zon'a kabulü için somut birikiminizi paylaşın.
-            </p>
-            <form id="academy-cert-form">
-              <label style="font-size:10.5px; font-weight:800; color:var(--tedu-navy); display:block; margin-bottom:4px;">TAMAMLANAN PROJE, STAJ VEYA SOMUT ÇIKTI</label>
-              <textarea class="sharp-input" id="ac-project" rows="2" required placeholder="Örn: TÜBİTAK destekli veri analizi projesi geliştirdim / Yaz stajında bütçe raporu otomatikleştirdim..."></textarea>
-
-              <label style="font-size:10.5px; font-weight:800; color:var(--tedu-navy); display:block; margin-bottom:4px;">TOPLULUK / VAKA YARIŞMASI / LİDERLİK ROLÜ</label>
-              <input type="text" class="sharp-input" id="ac-role" placeholder="Örn: ERU / EFS / IEEE Komite Koordinatörü, Vaka Finalisti">
-
-              <label style="font-size:10.5px; font-weight:800; color:var(--tedu-navy); display:block; margin-bottom:4px;">KARİYER VE İŞ ARAMA DURUMU</label>
-              <select class="sharp-input" id="ac-status">
-                <option value="active_internship">Aktif Zorunlu / Gönüllü Staj Arayışı</option>
-                <option value="active_parttime">Part-Time / Uzun Dönem Aday Mühendis &amp; Analist</option>
-                <option value="active_fulltime">Yeni Mezun / Tam Zamanlı MT Başvurusu</option>
-                <option value="startup_builder">Girişim Kurucusu / Ürün Geliştirici</option>
-              </select>
-
-              <button type="submit" class="btn-sq-red" style="width:100%; height:42px;">ÖN ELEMEYİ TAMAMLA &amp; SERTİFİKA OLUŞTUR &rarr;</button>
+            <div id="mob-auth-err" hidden style="background:rgba(228,21,19,0.2); border:1px solid #E41513; color:#FFD3D2; padding:7px 9px; font-size:11px; margin-bottom:8px;"></div>
+            <form id="mob-edu-login-form">
+              <input type="email" class="sharp-input" id="mob-edu-email" required placeholder="E-posta (ör. elif.yilmaz@tedu.edu.tr)" style="background:#060C22; color:#FFF; border-color:rgba(255,255,255,0.2);">
+              <input type="password" class="sharp-input" id="mob-edu-pass" required placeholder="Şifre (ör. summit2027)" style="background:#060C22; color:#FFF; border-color:rgba(255,255,255,0.2);">
+              <button type="submit" class="btn-sq-red" style="width:100%; height:38px;">GİRİŞ YAP VE EĞİTİME GEÇ &rarr;</button>
+            </form>
+            <form id="mob-edu-signup-form" hidden>
+              <input type="text" class="sharp-input" id="mob-su-name" required placeholder="Ad Soyad" style="background:#060C22; color:#FFF; border-color:rgba(255,255,255,0.2);">
+              <input type="email" class="sharp-input" id="mob-su-email" required placeholder="Üniversite veya kişisel e-posta" style="background:#060C22; color:#FFF; border-color:rgba(255,255,255,0.2);">
+              <input type="text" class="sharp-input" id="mob-su-dept" required placeholder="Üniversite · Bölüm" style="background:#060C22; color:#FFF; border-color:rgba(255,255,255,0.2);">
+              <input type="password" class="sharp-input" id="mob-su-pass" required minlength="6" placeholder="Şifre belirleyin (en az 6 karakter)" style="background:#060C22; color:#FFF; border-color:rgba(255,255,255,0.2);">
+              <button type="submit" class="btn-sq-red" style="width:100%; height:38px;">ÜCRETSİZ KAYIT OL &rarr;</button>
             </form>
           </div>
 
-          <!-- Kazanılan Kırmızı Zon Sertifikası -->
-          <div id="academy-certificate-card" hidden></div>
+          <div id="mob-academy-workspace" hidden>
+            <div class="academy-status-hero" id="academy-status-hero">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; gap:6px;">
+                <span style="font-family:var(--font-condensed); font-size:11px; font-weight:700; letter-spacing:0.8px; color:#FF8A88;" id="mob-edu-user-pill">OTURUM AÇIK</span>
+                <div style="display:flex; gap:6px; align-items:center;">
+                  <span class="zone-tier-pill" id="academy-tier-pill">MAVİ ZON</span>
+                  <button type="button" id="mob-edu-logout" style="background:rgba(255,255,255,0.12); border:none; color:#FFF; font-size:10px; font-weight:700; padding:3px 7px; cursor:pointer;">ÇIKIŞ</button>
+                </div>
+              </div>
+              <h2 style="margin:0 0 6px; font-family:var(--font-display); font-size:17.5px; line-height:1.2;">Kırmızı Zon 6 Modüllü Eğitim &amp; Simülatör</h2>
+              <p style="margin:0 0 10px; font-size:11.5px; color:#CBD6EE; line-height:1.45;">
+                Mavi Zon herkese açıktır; Kırmızı Zon (K Blok Fuaye &amp; Yuvarlak Masalar) yalnızca eğitimi ve %80 değerlendirmeyi geçen adaylar içindir.
+              </p>
+              <div style="display:flex; justify-content:space-between; font-size:11.5px; font-weight:700; margin-bottom:8px;">
+                <span>İlerleme Durumu</span>
+                <span id="academy-progress-text">0 / 6 Modül Tamamlandı</span>
+              </div>
+              <a href="../summit/egitim/" class="btn-sq-red" style="width:100%; height:34px; font-size:10.5px; text-decoration:none;">TAM EKRAN GRAFİKLİ EĞİTİM &amp; %80 SINAV &rarr;</a>
+            </div>
+
+            <!-- Live Mobile Churn / LTV Financial Simulator -->
+            <div style="background:#0B1433; color:#FFF; border:1px solid rgba(56,189,248,0.35); padding:12px; margin-bottom:10px;">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:6px;">
+                <span style="font-family:var(--font-condensed); font-size:11px; font-weight:700; color:#7DD3FC; letter-spacing:0.7px;">MODÜL 3 · CANLI CHURN / LTV SİMÜLATÖRÜ</span>
+                <strong id="mob-churn-label" style="font-size:11px; color:#34D399;">%5 · 5.0x Sağlıklı</strong>
+              </div>
+              <input type="range" id="mob-churn-slider" min="3" max="15" value="5" style="width:100%; accent-color:#E41513;">
+              <div id="mob-churn-out" style="display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:6px; font-size:11px; color:#DCE7FF;">
+                <div>Ömür: <strong>20 ay</strong></div>
+                <div>LTV: <strong>6.000 TL</strong></div>
+                <div>LTV/CAC: <strong style="color:#34D399;">5.0x</strong></div>
+              </div>
+            </div>
+
+            <div id="academy-modules-list"></div>
+
+            <!-- Somut Yetkinlik & Birikim Beyanı Formu -->
+            <div class="academy-portfolio-card" id="academy-portfolio-wrap">
+              <span class="sec-kicker">2. ADIM &middot; YETKİNLİK &amp; BİRİKİM BEYANI</span>
+              <h3 style="margin:3px 0 4px; font-family:var(--font-display); font-size:16px;">Somut Çalışma &amp; Kariyer Odağı</h3>
+              <p style="margin:0 0 12px; font-size:12px; color:var(--ink-muted); line-height:1.4;">
+                Kırmızı Zon görüşmelerine kabul için tamamladığınız somut projeyi, staj veya topluluk çıktınızı paylaşın.
+              </p>
+              <form id="academy-cert-form">
+                <label style="font-size:10.5px; font-weight:800; color:var(--tedu-navy); display:block; margin-bottom:4px;">TAMAMLANAN PROJE, STAJ VEYA SOMUT ÇIKTI</label>
+                <textarea class="sharp-input" id="ac-project" rows="2" required placeholder="Örn: TÜBİTAK destekli veri analizi projesi geliştirdim / Yaz stajında bütçe raporu otomatikleştirdim..."></textarea>
+
+                <label style="font-size:10.5px; font-weight:800; color:var(--tedu-navy); display:block; margin-bottom:4px;">TOPLULUK / VAKA YARIŞMASI / LİDERLİK ROLÜ</label>
+                <input type="text" class="sharp-input" id="ac-role" placeholder="Örn: ERU / EFS / IEEE Komite Koordinatörü, Vaka Finalisti">
+
+                <label style="font-size:10.5px; font-weight:800; color:var(--tedu-navy); display:block; margin-bottom:4px;">KARİYER VE İŞ ARAMA DURUMU</label>
+                <select class="sharp-input" id="ac-status">
+                  <option value="active_internship">Aktif Zorunlu / Gönüllü Staj Arayışı</option>
+                  <option value="active_parttime">Part-Time / Uzun Dönem Aday Mühendis &amp; Analist</option>
+                  <option value="active_fulltime">Yeni Mezun / Tam Zamanlı MT Başvurusu</option>
+                  <option value="startup_builder">Girişim Kurucusu / Ürün Geliştirici</option>
+                </select>
+
+                <button type="submit" class="btn-sq-red" style="width:100%; height:42px;">ÖN ELEMEYİ TAMAMLA &amp; SERTİFİKA OLUŞTUR &rarr;</button>
+              </form>
+            </div>
+
+            <!-- Kazanılan Kırmızı Zon Sertifikası -->
+            <div id="academy-certificate-card" hidden></div>
+          </div>
         </section>
 
         <!-- =================================================================
@@ -347,12 +420,12 @@
           </form>
 
           <div class="qr-preset-grid">
-            <button type="button" class="qr-preset-tile" data-quick-qr="GATE-1"><code>GATE-1</code>İncesu Ana Giriş Çadırı</button>
-            <button type="button" class="qr-preset-tile" data-quick-qr="GATE-2"><code>GATE-2</code>Aksu Giriş Çadırı</button>
-            <button type="button" class="qr-preset-tile" data-quick-qr="B-01"><code>B-01 &middot; ASELSAN</code>Stant Check-in &amp; CV</button>
-            <button type="button" class="qr-preset-tile" data-quick-qr="R-02"><code>R-02 &middot; DENİZBANK</code>Stant Check-in &amp; CV</button>
-            <button type="button" class="qr-preset-tile" data-quick-qr="Z-COMM"><code>Z-COMM</code>Çim Amfi Topluluk Köyü</button>
-            <button type="button" class="qr-preset-tile" data-quick-qr="MP-04"><code>MP-04</code>Masa 04 &middot; 05:00 Başlat</button>
+            <button type="button" class="qr-preset-tile" data-quick-qr="GATE-1"><code>1. KAPI</code>Ziya Gökalp Ana Girişi</button>
+            <button type="button" class="qr-preset-tile" data-quick-qr="GATE-2"><code>2. KAPI</code>Kolej Metrosu (2 Dk Hızlı)</button>
+            <button type="button" class="qr-preset-tile" data-quick-qr="B-01"><code>ASELSAN</code>E Blok Spor Salonu Stant</button>
+            <button type="button" class="qr-preset-tile" data-quick-qr="R-02"><code>DENİZBANK</code>K Blok Fuaye (Kırmızı Zon)</button>
+            <button type="button" class="qr-preset-tile" data-quick-qr="RT-01"><code>MASA 01</code>Çok Amaçlı Salon Yuvarlak Masa</button>
+            <button type="button" class="qr-preset-tile" data-quick-qr="MP-04"><code>MP-04</code>K Blok Fuaye &middot; 05:00 Başlat</button>
           </div>
 
           <div class="sec-label-row" style="margin-top:8px;">
@@ -374,8 +447,8 @@
                 <div>
                   <div class="pass-lanyard-hole"></div>
                   <div style="padding:6px 16px 12px; display:flex; justify-content:space-between; align-items:center;">
-                    <img src="../summit/assets/submitted-logo-ted-white.svg?v=4" alt="SummitTED" style="height:31px;">
-                    <span style="font-family:var(--font-condensed); font-size:11.5px; color:#9FB0D4; letter-spacing:1px;">20–21 EKİM</span>
+                    <img src="../summit/assets/submitted-logo-ted-white.svg?v=5" alt="SummitTED 2027" style="height:31px;">
+                    <span style="font-family:var(--font-condensed); font-size:11.5px; color:#9FB0D4; letter-spacing:1px;">24–25 MART 2027</span>
                   </div>
                   <div class="pass-red-band" id="pass-zone-band">
                     <span id="pass-role-ribbon">ÖĞRENCİ / YETENEK</span>
@@ -506,15 +579,22 @@
         </div>
       </div>
 
+      <!-- In-Frame Summit Tools Sheet (Roundtable QR, Live Q&A, Yol Haritası) -->
+      <div class="inframe-overlay" id="tools-modal" hidden>
+        <div class="inframe-sheet" role="dialog" aria-modal="true" style="max-height:82%; overflow-y:auto;">
+          <div id="tools-modal-body"></div>
+        </div>
+      </div>
+
       <!-- In-Frame Toast -->
       <div class="inframe-toast" id="app-toast" hidden role="status" aria-live="polite"></div>
 
     </div>
   </div>
 
-  <script src="../summit/vendor/qrcode.min.js"></script>
-  <script src="../summit/summitted-core.js"></script>
-  <script src="./app.js"></script>
-  <script type="module" src="./app3d.js"></script>
+  <script src="../summit/vendor/qrcode.min.js?v=20"></script>
+  <script src="../summit/summitted-core.js?v=20"></script>
+  <script src="./app.js?v=20"></script>
+  <script type="module" src="./app3d.js?v=20"></script>
 </body>
 </html>

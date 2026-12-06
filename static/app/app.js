@@ -35,25 +35,25 @@
   ];
 
   const STORIES = [
-    { id: 'st-mp', code: 'MP-24', label: 'Fuaye MP', featured: true, title: 'Fuaye · Meeting Point (MP-01..24)', desc: 'Ziya Gökalp ana giriş atriyumu ve K Blok Fuaye galerisinde kabul edilen her eşleşmeye özel numaralı Meeting Point masası otomatik tahsis edilir.', tab: 'meetings', q: '' },
-    { id: 'st-aselsan', code: 'B-01', label: 'ASELSAN', featured: false, title: 'ASELSAN · Blue Zone & D Blok', desc: 'E Blok Spor Merkezi standında aviyonik ve gömülü sistem mühendisleriyle bire bir görüşme ve 12:00 D Blok söyleşisi.', tab: 'synergy', q: 'ASELSAN' },
-    { id: 'st-tusas', code: 'B-02', label: 'TUSAŞ', featured: false, title: 'TUSAŞ · Havacılık & Uzay', desc: 'Uçuş bilimleri ve yapısal tasarım ekipleriyle Fuaye Meeting Point\'te 5 dakikalık görüşme saatleri açık.', tab: 'synergy', q: 'TUSAŞ' },
-    { id: 'st-deniz', code: 'R-02', label: 'DenizBank', featured: true, title: 'DenizBank · FinTech & MT', desc: 'K Blok Fuaye Red Zone alanında ürün yönetimi ve dijital bankacılık ekipleriyle tanışın.', tab: 'synergy', q: 'DenizBank' },
-    { id: 'st-istasyon', code: 'I-02', label: 'İstasyon', featured: false, title: 'İstasyon TEDÜ · 5 Dk Pitch', desc: 'Öğrenci girişimleri ve AR-GE takımları yatırımcı masası karşısında sahneye çıkıyor.', tab: 'synergy', q: 'GridPulse' },
-    { id: 'st-comm', code: 'T-01', label: 'Çim Amfi', featured: true, title: 'Öğrenci Toplulukları Köyü', desc: 'Kademeli Çim Amfi çevresinde 8 modüler topluluk çadırı ve RadioTEDU canlı yayın stüdyosu.', tab: 'synergy', q: 'RadioTEDU' }
+    { id: 'st-mp', code: 'MP-24', label: 'Fuaye MP', featured: true, title: 'K Blok Fuaye · Meeting Point (MP-01..24)', desc: 'K Blok Fuaye galerisinde kabul edilen her bire bir eşleşmeye numaralı Meeting Point masası otomatik tahsis edilir.', tab: 'meetings', q: '' },
+    { id: 'st-aselsan', code: 'B-01', label: 'ASELSAN', featured: false, title: 'ASELSAN · E Blok Spor Salonu & D Blok', desc: 'E Blok Spor Salonu ana fuar standında aviyonik ve gömülü sistem mühendisleriyle bire bir görüşme ve D Blok söyleşisi.', tab: 'synergy', q: 'ASELSAN' },
+    { id: 'st-tusas', code: 'B-02', label: 'TUSAŞ', featured: false, title: 'TUSAŞ · Havacılık & Uzay', desc: 'Uçuş bilimleri ve yapısal tasarım ekipleriyle K Blok Fuaye Meeting Point\'te 5 dakikalık görüşme saatleri açık.', tab: 'synergy', q: 'TUSAŞ' },
+    { id: 'st-deniz', code: 'R-02', label: 'DenizBank', featured: true, title: 'DenizBank · Kırmızı Zon & FinTech', desc: 'K Blok Fuaye Kırmızı Zon alanında (eğitimini tamamlayan adaylara özel) ürün yönetimi ve dijital bankacılık mülakatları.', tab: 'synergy', q: 'DenizBank' },
+    { id: 'st-istasyon', code: 'I-02', label: 'İstasyon', featured: false, title: 'İstasyon TEDÜ · 5 Dk Pitch', desc: 'Öğrenci girişimleri ve AR-GE takımları kapalı sahnede yatırımcı masası karşısına çıkıyor.', tab: 'synergy', q: 'GridPulse' },
+    { id: 'st-comm', code: 'T-01', label: 'DB Koridor', featured: true, title: 'DB Koridor & RadioTEDU Yayın Köşesi', desc: 'DB Koridor kapalı topluluk galerisi ve K Blok Fuaye RadioTEDU / YouTube canlı söyleşi köşesi.', tab: 'synergy', q: 'RadioTEDU' }
   ];
 
   const THEMATIC_DAYS = {
     '1': {
-      badge: 'GÜN 01 · 20 EKİM SALI',
-      title: 'Liderlik Vizyonu, Teacher+ & Açık İnovasyon Sahneleri',
-      desc: 'Ahmet Ersan Salonu liderlik panelleri, İstasyon TEDÜ 5 dk girişim sunumları ve Çim Amfi topluluk köyü.',
+      badge: 'GÜN 01 · 24 MART ÇARŞAMBA',
+      title: 'Liderlik Vizyonu, ERU × EFS & E Blok Ana Fuar',
+      desc: 'E Blok Spor Salonu 50–60 kurumsal stant, Ahmet Ersan Salonu açılış panelleri ve Çok Amaçlı Salon yuvarlak masaları.',
       img: '../summit/assets/wanted/wanted-keynote.jpg'
     },
     '2': {
-      badge: 'GÜN 02 · 21 EKİM ÇARŞAMBA',
-      title: 'Red & Blue Zone Fuarı + Fuaye Meeting Point Günü',
-      desc: 'K Blok Fuaye, E Blok Spor Merkezi stantları ve Fuaye MP-01..24 masalarında 5 dakikalık bire bir eşleşmeler.',
+      badge: 'GÜN 02 · 25 MART PERŞEMBE',
+      title: 'Kırmızı Zon 1:1 Mülakat & Çok Amaçlı Salon Masaları',
+      desc: 'Eğitimi geçen adaylara özel K Blok Fuaye MP-01..24 görüşmeleri, kapalı mülakat odaları ve sektör liderleriyle yuvarlak masalar.',
       img: '../summit/assets/wanted/wanted-foyer.jpg'
     }
   };
@@ -654,18 +654,27 @@
 
   toggleCamBtn?.addEventListener('click', () => (cameraStream ? stopCamera() : startCamera()));
 
+  function handleAnyQr(rawCode) {
+    const up = String(rawCode || '').trim().toUpperCase();
+    if (up.startsWith('RT-') || up.startsWith('SM27:RT:')) {
+      showToast('Çok Amaçlı Salon · Yuvarlak Masa 01 girişiniz onaylandı! Katılımınız masa moderatörüne iletildi.');
+      return { ok: true };
+    }
+    const res = Core.processQRCode(rawCode);
+    showToast(res.ok ? res.label : res.message);
+    return res;
+  }
+
   document.getElementById('manual-qr-form')?.addEventListener('submit', (ev) => {
     ev.preventDefault();
     const inp = document.getElementById('manual-qr-input');
-    const res = Core.processQRCode(inp.value);
-    showToast(res.ok ? res.label : res.message);
+    const res = handleAnyQr(inp.value);
     if (res.ok) inp.value = '';
   });
 
   document.querySelectorAll('[data-quick-qr]').forEach((b) => {
     b.addEventListener('click', () => {
-      const res = Core.processQRCode(b.dataset.quickQr);
-      showToast(res.ok ? res.label : res.message);
+      handleAnyQr(b.dataset.quickQr);
     });
   });
 
@@ -893,7 +902,7 @@
     // Update top pill & home card
     const topBtn = document.getElementById('btn-top-academy');
     const topLbl = document.getElementById('top-academy-label');
-    if (topLbl) topLbl.textContent = isRed ? 'KIRMIZI ZON' : `SERTİFİKA ${doneCount}/${mods.length}`;
+    if (topLbl) topLbl.textContent = isRed ? 'KIRMIZI ZON' : `EĞİTİM ${doneCount}/${mods.length}`;
     if (topBtn) topBtn.classList.toggle('is-certified', isRed);
 
     const homeTier = document.getElementById('home-zone-tier-pill');
@@ -906,8 +915,15 @@
     if (homeBar) homeBar.style.width = `${isRed ? 100 : pct}%`;
     if (homeDesc) {
       homeDesc.textContent = isRed
-        ? `Genç Liderler Sertifikanız (${ac.certificateId}) onaylandı. Kırmızı Zon fuayesi ve 1:1 görüşmeler erişime açık.`
-        : `Mavi Zon herkese açık; Kırmızı Zon kurumsal görüşmeleri için 4 eğitim modülünü ve somut yetkinlik beyanını tamamlayın (${doneCount}/${mods.length}).`;
+        ? `Genç Liderler Sertifikanız (${ac.certificateId}) onaylandı. K Blok Fuaye Kırmızı Zon ve Yuvarlak Masalar erişime açık.`
+        : `Mavi Zon herkese açık; Kırmızı Zon (K Blok Fuaye & Yuvarlak Masalar) için ${mods.length} modülü ve %80 değerlendirmeyi tamamlayın (${doneCount}/${mods.length}).`;
+    }
+
+    // Live announcement banner synced from /summit/admin/
+    const ops = Core.loadOpsState ? Core.loadOpsState() : null;
+    const annEl = document.getElementById('mob-live-announce-text');
+    if (annEl && ops?.activeAnnouncement) {
+      annEl.textContent = ops.activeAnnouncement;
     }
 
     // Featured Sessions (ERU × EFS 1h joint + live/next)
@@ -967,8 +983,8 @@
             <p style="margin:0; font-size:12px; color:var(--ink-muted); line-height:1.4;">${m.summary}</p>
             <div class="academy-video-slot">
               <div style="min-width:0;">
-                <strong style="display:block; font-size:11.5px; color:#FFFFFF;">Video Dersi Alanı (Yakında)</strong>
-                <span style="font-size:10.5px; color:#9FB0D4;">${m.videoNote}</span>
+                <strong style="display:block; font-size:11.5px; color:#FFFFFF;">Metin + Grafik Dersi &amp; Vaka Kontrolü</strong>
+                <span style="font-size:10.5px; color:#9FB0D4;">Modül özetini inceleyip kısa vaka sorusunu yanıtlayın.</span>
               </div>
               <button type="button" class="btn-sq-red" data-open-mod-quiz="${m.id}" style="height:30px; padding:0 10px; font-size:10.5px; flex-shrink:0;">
                 ${done ? 'TEKRARLA' : 'SINAVI AÇ'}
@@ -1043,7 +1059,7 @@
           qBox.innerHTML = qr.createSvgTag({ cellSize: 3, margin: 1, scalable: true });
         }
         document.getElementById('btn-download-cert')?.addEventListener('click', () => {
-          const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560"><rect width="900" height="560" fill="#080F26"/><rect width="900" height="16" fill="#E41513"/><rect x="28" y="36" width="844" height="496" fill="none" stroke="#292E6F" stroke-width="3"/><text x="64" y="105" fill="#FF8A88" font-family="Arial" font-size="18" font-weight="bold">SUMMITTED KARİYER VE İNOVASYON ZİRVESİ 2026 · TED ÜNİVERSİTESİ</text><text x="64" y="165" fill="#FFFFFF" font-family="Arial" font-size="38" font-weight="bold">GENÇ LİDERLER AKREDİTASYON SERTİFİKASI</text><text x="64" y="210" fill="#CBD6EE" font-family="Arial" font-size="20">KIRMIZI ZON ÖN ELEME VE YETKİNLİK PROGRAMI ONAYI</text><text x="64" y="305" fill="#FFFFFF" font-family="Arial" font-size="34" font-weight="bold">${snap.badge.name}</text><text x="64" y="345" fill="#9FB0D4" font-family="Arial" font-size="18">${snap.badge.org}</text><rect x="64" y="420" width="260" height="52" fill="#E41513"/><text x="194" y="453" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="22" font-weight="bold">${ac.certificateId}</text></svg>`;
+          const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560"><rect width="900" height="560" fill="#080F26"/><rect width="900" height="16" fill="#E41513"/><rect x="28" y="36" width="844" height="496" fill="none" stroke="#292E6F" stroke-width="3"/><text x="64" y="105" fill="#FF8A88" font-family="Arial" font-size="18" font-weight="bold">SUMMITTED KARİYER VE İNOVASYON ZİRVESİ 2027 · TED ÜNİVERSİTESİ</text><text x="64" y="165" fill="#FFFFFF" font-family="Arial" font-size="38" font-weight="bold">GENÇ LİDERLER AKREDİTASYON SERTİFİKASI</text><text x="64" y="210" fill="#CBD6EE" font-family="Arial" font-size="20">KIRMIZI ZON ÖN ELEME VE YETKİNLİK PROGRAMI ONAYI</text><text x="64" y="305" fill="#FFFFFF" font-family="Arial" font-size="34" font-weight="bold">${snap.badge.name}</text><text x="64" y="345" fill="#9FB0D4" font-family="Arial" font-size="18">${snap.badge.org}</text><rect x="64" y="420" width="260" height="52" fill="#E41513"/><text x="194" y="453" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="22" font-weight="bold">${ac.certificateId}</text></svg>`;
           const blob = new Blob([svg], { type: 'image/svg+xml' });
           const a = document.createElement('a');
           a.href = URL.createObjectURL(blob);
@@ -1071,7 +1087,243 @@
     }
   });
 
+  // 2027 Academy Mandatory Login Gate (Synced with /summit/egitim/)
+  const MOB_LEARNERS_KEY = 'summitted_2027_learners_v1';
+  const MOB_SESSION_KEY = 'summitted_2027_learner_session_v1';
+  const SEED_MOB_LEARNERS = [
+    { name: 'Elif Yılmaz', email: 'elif.yilmaz@tedu.edu.tr', dept: 'TED Üniversitesi · Endüstri & Yazılım Müh.', pass: 'summit2027' },
+    { name: 'Arda Akgül', email: 'arda.akgul@tedu.edu.tr', dept: 'TED Üniversitesi · RadioTEDU Teknolojileri', pass: 'summit2027' },
+    { name: 'Kerem Demir', email: 'kerem.demir@metu.edu.tr', dept: 'ODTÜ · Elektrik-Elektronik Müh.', pass: 'summit2027' }
+  ];
+
+  function loadMobLearners() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(MOB_LEARNERS_KEY) || '[]');
+      const map = new Map();
+      SEED_MOB_LEARNERS.forEach((u) => map.set(u.email.toLowerCase(), u));
+      if (Array.isArray(raw)) raw.forEach((u) => { if (u?.email) map.set(u.email.toLowerCase(), u); });
+      return Array.from(map.values());
+    } catch { return SEED_MOB_LEARNERS.slice(); }
+  }
+
+  function getMobLearnerSession() {
+    try { return JSON.parse(localStorage.getItem(MOB_SESSION_KEY) || 'null'); } catch { return null; }
+  }
+
+  function syncMobAcademyGate() {
+    const sess = getMobLearnerSession();
+    const gate = document.getElementById('mob-academy-auth-gate');
+    const ws = document.getElementById('mob-academy-workspace');
+    const pill = document.getElementById('mob-edu-user-pill');
+    if (gate) gate.hidden = Boolean(sess);
+    if (ws) ws.hidden = !sess;
+    if (pill && sess) pill.textContent = `${sess.name} · OTURUM AÇIK`;
+  }
+
+  document.querySelectorAll('[data-mob-auth]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const isLogin = btn.dataset.mobAuth === 'login';
+      const lf = document.getElementById('mob-edu-login-form');
+      const sf = document.getElementById('mob-edu-signup-form');
+      const err = document.getElementById('mob-auth-err');
+      if (lf) lf.hidden = !isLogin;
+      if (sf) sf.hidden = isLogin;
+      if (err) err.hidden = true;
+      document.querySelectorAll('[data-mob-auth]').forEach((b) => {
+        b.className = b === btn ? 'btn-sq-red' : 'btn-sq-navy';
+      });
+    });
+  });
+
+  document.getElementById('mob-edu-login-form')?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const email = (document.getElementById('mob-edu-email')?.value || '').trim().toLowerCase();
+    const pass = (document.getElementById('mob-edu-pass')?.value || '').trim();
+    const err = document.getElementById('mob-auth-err');
+    const match = loadMobLearners().find((u) => u.email.toLowerCase() === email && u.pass === pass);
+    if (!match) {
+      if (err) { err.hidden = false; err.textContent = 'E-posta veya şifre hatalı. Yeni Kayıt sekmesinden 10 saniyede hesap açabilirsiniz.'; }
+      return;
+    }
+    if (err) err.hidden = true;
+    localStorage.setItem(MOB_SESSION_KEY, JSON.stringify({ name: match.name, email: match.email, dept: match.dept }));
+    syncMobAcademyGate();
+    showToast(`Hoş geldiniz, ${match.name}! 6 eğitim modülü açıldı.`);
+  });
+
+  document.getElementById('mob-edu-signup-form')?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const name = (document.getElementById('mob-su-name')?.value || '').trim();
+    const email = (document.getElementById('mob-su-email')?.value || '').trim().toLowerCase();
+    const dept = (document.getElementById('mob-su-dept')?.value || '').trim();
+    const pass = (document.getElementById('mob-su-pass')?.value || '').trim();
+    const err = document.getElementById('mob-auth-err');
+    if (!name || !email.includes('@') || pass.length < 6) {
+      if (err) { err.hidden = false; err.textContent = 'Lütfen ad soyad, geçerli e-posta ve en az 6 karakter şifre girin.'; }
+      return;
+    }
+    const list = loadMobLearners().filter((u) => u.email.toLowerCase() !== email);
+    list.push({ name, email, dept: dept || 'Üniversite Öğrencisi', pass });
+    localStorage.setItem(MOB_LEARNERS_KEY, JSON.stringify(list));
+    localStorage.setItem(MOB_SESSION_KEY, JSON.stringify({ name, email, dept: dept || 'Üniversite Öğrencisi' }));
+    if (err) err.hidden = true;
+    syncMobAcademyGate();
+    showToast(`Kaydınız tamamlandı, ${name}! Eğitimler açıldı.`);
+  });
+
+  document.getElementById('mob-edu-logout')?.addEventListener('click', () => {
+    localStorage.removeItem(MOB_SESSION_KEY);
+    syncMobAcademyGate();
+    showToast('Eğitim oturumundan çıkış yapıldı.');
+  });
+
+  // Live Mobile Churn / LTV Financial Simulator
+  document.getElementById('mob-churn-slider')?.addEventListener('input', (ev) => {
+    const ch = parseFloat(ev.target.value) || 5;
+    const months = Math.round(100 / ch);
+    const ltv = months * 300;
+    const ratio = (ltv / 1200).toFixed(1);
+    const healthy = parseFloat(ratio) >= 3.0;
+    const lbl = document.getElementById('mob-churn-label');
+    const out = document.getElementById('mob-churn-out');
+    if (lbl) {
+      lbl.textContent = `%${ch} · ${ratio}x ${healthy ? 'Sağlıklı' : 'Riskli (<3x)'}`;
+      lbl.style.color = healthy ? '#34D399' : '#FCA5A5';
+    }
+    if (out) {
+      out.innerHTML = `<div>Ömür: <strong>${months} ay</strong></div><div>LTV: <strong>${ltv.toLocaleString('tr-TR')} TL</strong></div><div>LTV/CAC: <strong style="color:${healthy ? '#34D399' : '#F87171'};">${ratio}x</strong></div>`;
+    }
+  });
+
+  // 2027 Quick Summit Tools Sheet (Roundtable QR, Live Q&A, Yol Haritası)
+  const toolsModal = document.getElementById('tools-modal');
+  const toolsBody = document.getElementById('tools-modal-body');
+
+  function openToolsSheet(kind) {
+    if (!toolsModal || !toolsBody) return;
+    const ops = Core.loadOpsState ? Core.loadOpsState() : { qaItems: [] };
+    if (kind === 'roundtable') {
+      const tables = [
+        { id: 'RT-01', title: 'Masa 01 · Business & Finance', sub: '24 Mart · 14:00–15:30 · EY & KPMG · 9/12 Masada' },
+        { id: 'RT-02', title: 'Masa 02 · Industry & Defense', sub: '24 Mart · 14:00–15:30 · ASELSAN & TUSAŞ · 11/12 Masada' },
+        { id: 'RT-03', title: 'Masa 03 · Tech & AI Product', sub: '25 Mart · 15:00–16:30 · MİLSOFT & Turkcell AI · 8/12 Masada' },
+        { id: 'RT-04', title: 'Masa 04 · Mobility & Energy', sub: '25 Mart · 15:00–16:30 · Akfen & TUSAŞ · 10/12 Masada' }
+      ];
+      toolsBody.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <div>
+            <span class="sec-kicker">ÇOK AMAÇLI SALON · 4 KÖŞE QR</span>
+            <h3 style="margin:2px 0 0; font-family:var(--font-display); font-size:17px;">Yuvarlak Masa Hızlı Giriş</h3>
+          </div>
+          <button type="button" class="btn-sq-neutral" id="close-tools-btn" style="height:28px; padding:0 10px; font-size:11px;">KAPAT</button>
+        </div>
+        <p style="margin:0 0 10px; font-size:11.5px; color:var(--ink-muted); line-height:1.4;">Görevli beklemeden masanızın herhangi bir köşesindeki QR ile yerinizi onaylayın. 5 dk kala gelmeyenin koltuğu yedek sıraya açılır.</p>
+        ${tables.map((t) => `
+          <div style="border:1px solid var(--line-light); background:#F8FAFC; padding:10px; margin-bottom:8px;">
+            <strong style="display:block; font-size:12.5px; color:var(--ink-navy);">${t.title}</strong>
+            <small style="display:block; font-size:11px; color:var(--ink-muted); margin-bottom:7px;">${t.sub}</small>
+            <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:4px;">
+              ${[1, 2, 3, 4].map((c) => `<button type="button" class="btn-sq-navy" data-mob-rt="${t.id}:${c}" style="height:28px; font-size:10px; padding:0;">${c}. Köşe QR</button>`).join('')}
+            </div>
+          </div>
+        `).join('')}
+      `;
+      toolsBody.querySelectorAll('[data-mob-rt]').forEach((b) => {
+        b.onclick = () => {
+          const [tid, corner] = b.dataset.mobRt.split(':');
+          showToast(`${tid} · ${corner}. Köşe QR girişiniz onaylandı ve masa moderatörüne iletildi.`);
+          toolsModal.hidden = true;
+        };
+      });
+    } else if (kind === 'qa') {
+      const approved = (ops.qaItems || []).filter((q) => q.approved !== false);
+      toolsBody.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <div>
+            <span class="sec-kicker">SALON &amp; RADIOTEDU CANLI</span>
+            <h3 style="margin:2px 0 0; font-family:var(--font-display); font-size:17px;">Canlı Soru-Cevap</h3>
+          </div>
+          <button type="button" class="btn-sq-neutral" id="close-tools-btn" style="height:28px; padding:0 10px; font-size:11px;">KAPAT</button>
+        </div>
+        <form id="mob-qa-form" style="margin-bottom:12px;">
+          <select class="sharp-input" id="mob-qa-room" style="margin-bottom:6px;">
+            <option>A/B Blok · ERU × EFS Ortak Oturumu</option>
+            <option>Ahmet Ersan · Ana Sahne</option>
+            <option>K Blok Fuaye · RadioTEDU Canlı</option>
+          </select>
+          <input type="text" class="sharp-input" id="mob-qa-text" required placeholder="Konuşmacıya sorunuzu yazın..." style="margin-bottom:6px;">
+          <button type="submit" class="btn-sq-red" style="width:100%; height:36px;">SORUYU GÖNDER &rarr;</button>
+        </form>
+        <div style="display:flex; flex-direction:column; gap:6px;">
+          ${approved.map((q) => `
+            <div style="border:1px solid var(--line-light); padding:8px 10px; display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <div>
+                <small style="display:block; font-size:10px; font-weight:700; color:var(--ted-red);">${q.room} · ${q.author}</small>
+                <span style="font-size:11.5px; color:var(--ink-navy);">${q.text}</span>
+              </div>
+              <button type="button" class="btn-sq-navy" data-mob-upvote="${q.id}" style="height:28px; padding:0 9px; font-size:10.5px; flex-shrink:0;">&#9650; ${q.votes}</button>
+            </div>
+          `).join('')}
+        </div>
+      `;
+      toolsBody.querySelector('#mob-qa-form')?.addEventListener('submit', (ev) => {
+        ev.preventDefault();
+        const text = (toolsBody.querySelector('#mob-qa-text')?.value || '').trim();
+        const room = toolsBody.querySelector('#mob-qa-room')?.value || 'Ana Sahne';
+        if (!text) return;
+        const badgeName = Core.getSnapshot().badge?.name || 'Katılımcı';
+        if (Core.submitQaQuestion) Core.submitQaQuestion({ room, author: badgeName, text });
+        showToast('Sorunuz canlı listeye eklendi!');
+        openToolsSheet('qa');
+      });
+      toolsBody.querySelectorAll('[data-mob-upvote]').forEach((b) => {
+        b.onclick = () => {
+          if (Core.upvoteQaQuestion) Core.upvoteQaQuestion(b.dataset.mobUpvote);
+          openToolsSheet('qa');
+        };
+      });
+    } else if (kind === 'roadmap') {
+      toolsBody.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <div>
+            <span class="sec-kicker">24–25 MART 2027 · REHBER</span>
+            <h3 style="margin:2px 0 0; font-family:var(--font-display); font-size:17px;">Kim Nereye Gider? Yol Haritası</h3>
+          </div>
+          <button type="button" class="btn-sq-neutral" id="close-tools-btn" style="height:28px; padding:0 10px; font-size:11px;">KAPAT</button>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:8px; font-size:11.5px; line-height:1.4;">
+          <div style="border-left:4px solid #1E3A8A; background:#F4F7FC; padding:8px 10px;">
+            <strong style="color:#1E3A8A; display:block;">A · Mavi Zon (Herkese Açık)</strong>
+            <code>/summit/kayit/</code> ile ücretsiz QR kart → 1./2. Kapı → E Blok Spor Salonu (50–60 Stant), DB Koridor, Ahmet Ersan &amp; ERU×EFS.
+          </div>
+          <div style="border-left:4px solid #E41513; background:#FFF6F6; padding:8px 10px;">
+            <strong style="color:#E41513; display:block;">B · Kırmızı Zon (Sadece Eğitimi Geçenler · ≥%80)</strong>
+            <code>/summit/egitim/</code> (6 modül + sınav) → <code>SMTED-KZ</code> kodu → K Blok Fuaye 1:1 Mülakat, Çok Amaçlı Salon Yuvarlak Masalar.
+          </div>
+          <div style="border-left:4px solid #0F766E; background:#F0FDFA; padding:8px 10px;">
+            <strong style="color:#0F766E; display:block;">C · Davetli Şirket &amp; İK Ekibi</strong>
+            <code>/summit/kurumsal/</code> → Stant/Masa saat takvimi, aday QR notlama, Excel indirme, tek tıkla stant destek çağrısı.
+          </div>
+          <div style="border-left:4px solid #1F2937; background:#F8FAFC; padding:8px 10px;">
+            <strong style="color:#111827; display:block;">D · Yönetim &amp; Saha Teknik Ekibi</strong>
+            <code>/summit/admin/</code> (Davut Can Aslan &amp; Bilgi İşlem) · <code>/summit/staff/</code> (Teknik Destek &amp; Görevliler) · <code>/summit/led/</code> (Alt Geçit TV).
+          </div>
+        </div>
+      `;
+    }
+    toolsModal.hidden = false;
+    toolsBody.querySelector('#close-tools-btn')?.addEventListener('click', () => { toolsModal.hidden = true; });
+  }
+
+  document.querySelectorAll('[data-open-tool]').forEach((b) => {
+    b.addEventListener('click', () => openToolsSheet(b.dataset.openTool));
+  });
+  toolsModal?.addEventListener('click', (ev) => {
+    if (ev.target === toolsModal) toolsModal.hidden = true;
+  });
+
   function renderAll(snap) {
+    syncMobAcademyGate();
     renderAcademyAndSessions(snap);
     renderZoneOccupancy(snap);
     renderSynergy(snap);

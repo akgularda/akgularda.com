@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SummitTED 2026 — Basılabilir Kapı, Zone, Şirket &amp; Meeting Point QR Kiti</title>
+  <title>SummitTED 2027 — Basılabilir Kapı, Masa, Şirket &amp; Meeting Point QR Kiti</title>
   <link rel="icon" type="image/svg+xml" href="../summit/assets/submitted-mark.svg">
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Inter+Tight:wght@500;700&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
   <style>
@@ -25,8 +25,8 @@
 <body>
   <header class="kit-bar">
     <div style="display:flex; align-items:center; gap:14px;">
-      <img src="../summit/assets/submitted-logo-ted-white.svg?v=3" alt="SummitTED 2026" style="height:38px;">
-      <strong>SAHA QR ETİKET PAKETİ (GİRİŞ ÇADIRLARI · ZONE · ŞİRKET MASASI · MEETING POINTS)</strong>
+      <img src="../summit/assets/submitted-logo-ted-white.svg?v=5" alt="SummitTED 2027" style="height:38px;">
+      <strong>SAHA QR ETİKET PAKETİ (KAPILAR · YUVARLAK MASALAR · ŞİRKET STANTLARI · MEETING POINTS)</strong>
     </div>
     <div style="display:flex; gap:10px;">
       <a href="./" style="color:#FFF; text-decoration:none; border:1px solid rgba(255,255,255,0.3); padding:9px 14px; font-size:12px; font-weight:700;">&larr; UYGULAMAYA DÖN</a>
@@ -38,8 +38,8 @@
     <div class="kit-grid" id="qr-kit-grid"></div>
   </main>
 
-  <script src="../summit/vendor/qrcode.min.js"></script>
-  <script src="../summit/summitted-core.js"></script>
+  <script src="../summit/vendor/qrcode.min.js?v=20"></script>
+  <script src="../summit/summitted-core.js?v=20"></script>
   <script>
     (function () {
       const Core = window.SummitTEDCore;
@@ -47,8 +47,12 @@
       if (!Core || !host) return;
       const base = new URL('./', window.location.href).href;
       const cards = [];
-      Core.GATES.forEach((g) => cards.push({ type: 'GİRİŞ ÇADIRI', code: g.code, title: g.shortName }));
-      Core.ZONES.forEach((z) => cards.push({ type: 'KAMPÜS ZONE', code: z.code, title: z.shortName }));
+      Core.GATES.forEach((g) => cards.push({ type: 'GİRİŞ KAPISI', code: g.code, title: g.shortName }));
+      ['RT-01|Yuvarlak Masa 01 · 1. Köşe', 'RT-02|Yuvarlak Masa 02 · 1. Köşe', 'RT-03|Yuvarlak Masa 03 · 1. Köşe', 'RT-04|Yuvarlak Masa 04 · 1. Köşe'].forEach((r) => {
+        const [code, title] = r.split('|');
+        cards.push({ type: 'ÇOK AMAÇLI SALON', code, title });
+      });
+      Core.ZONES.forEach((z) => cards.push({ type: 'KAMPÜS ALANI', code: z.code, title: z.shortName }));
       ['B-01|ASELSAN Masası', 'B-02|TUSAŞ Masası', 'R-01|Akfen Holding', 'R-02|DenizBank'].forEach((s) => {
         const [code, title] = s.split('|');
         cards.push({ type: 'ŞİRKET MASASI', code, title });
