@@ -10,7 +10,7 @@
 
   offlineBtn?.addEventListener('click', () => {
     offlineMode = !offlineMode;
-    offlineBtn.textContent = offlineMode ? 'Çevrimdışı Mod: AKTİF (Ed25519 Yerel)' : 'Çevrimdışı Mod: KAPALI (Online)';
+    offlineBtn.textContent = offlineMode ? 'Çevrimdışı Mod: AKTİF (İnternetsiz Doğrulama)' : 'Çevrimdışı Mod: KAPALI (Online)';
     offlineBtn.style.borderColor = offlineMode ? '#F59E0B' : '';
     offlineBtn.style.color = offlineMode ? '#FDE68A' : '';
   });
@@ -21,7 +21,7 @@
     const ops = Core.loadOpsState();
     const post = postSel ? postSel.value : 'Kırmızı Zon';
     const isRedGate = post.includes('Kırmızı Zon');
-    const modeTag = offlineMode ? ' · OFFLINE ED25519 DOĞRULAMA (KUYRUĞA ALINDI)' : ' · ANLIK SUNUCU ONAYI';
+    const modeTag = offlineMode ? ' · ÇEVRİMDIŞI ONAYLANDI (SENKRON BEKLİYOR)' : ' · ANLIK SUNUCU ONAYI';
 
     if (q.toUpperCase() === 'SMTED-KZ-202601') {
       verdictEl.className = 'verdict-banner is-deny';

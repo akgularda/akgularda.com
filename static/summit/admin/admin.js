@@ -133,15 +133,15 @@
         </div>
         <div class="admin-kpi">
           <strong>G1 %${ops.gateLoad['gate-1']} · G2 %${ops.gateLoad['gate-2']}</strong>
-          <span>Kapı Yük Dengeleme · Gate-2 Öneriliyor</span>
+          <span>Giriş Yoğunluğu · 2. Kapı (Kolej) Daha Sakin</span>
         </div>
         <div class="admin-kpi">
           <strong>${openTickets} Destek · ${openSos} SOS</strong>
           <span>Açık Stant &amp; Saha Bildirimleri</span>
         </div>
         <div class="admin-kpi is-green">
-          <strong>p95: 34 ms · OK</strong>
-          <span>On-Prem API (3 Replica) · Redis · PgBouncer</span>
+          <strong>Sistem: Aktif</strong>
+          <span>TEDÜ Sunucusu &amp; QR Doğrulama Normal (34 ms)</span>
         </div>
       `;
     }

@@ -2661,7 +2661,7 @@
       version: 1,
       scenario: 'scenarioA',
       gateLoad: { 'gate-1': 84, 'gate-2': 38, 'gate-3': 45 },
-      announcement: '24–25 Mart 2027 · Tüm kapılar açık. Gate-2 (Kolej Metrosu) şu an 2 dk bekleme süresine sahip.',
+      announcement: '24–25 Mart 2027 · Tüm giriş kapıları açık · Kolej Metrosu (2. Kapı) üzerinden beklemeden geçiş yapabilirsiniz.',
       ledMode: 'landscape',
       participants: [
         { id: 'USR-1001', name: 'Elif Yılmaz', email: 'elif.yilmaz@tedu.edu.tr', uni: 'TED Üniversitesi', dept: 'Endüstri & Yazılım Müh. 4. Snf', tier: 'red', examPct: 93, certId: 'SMTED-KZ-558584', roundtable: 'RT-01', checkedIn: true },

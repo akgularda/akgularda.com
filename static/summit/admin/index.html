@@ -176,24 +176,24 @@
     <div class="container">
       <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:14px; margin-bottom:20px;">
         <div>
-          <span class="eyebrow-tag" style="margin-bottom:4px;">CANLI KOMUTA MERKEZİ · TEDÜ ON-PREMISE 50K MİMARİ</span>
+          <span class="eyebrow-tag" style="margin-bottom:4px;">CANLI KOMUTA MERKEZİ · TED ÜNİVERSİTESİ KARİYER MERKEZİ</span>
           <h1 style="margin:0; font-family:var(--font-display); font-size:clamp(24px,3vw,34px);" id="admin-welcome-title">Hoş Geldiniz</h1>
         </div>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
           <button type="button" class="btn-kinetic-red" id="btn-export-impact">Etki Raporu (CSV) &darr;</button>
-          <button type="button" class="btn-kinetic-ghost" id="btn-print-qrkit">4'lü QR Baskı Kiti Yazdır</button>
+          <button type="button" class="btn-kinetic-ghost" id="btn-print-qrkit">Baskı QR Kiti Yazdır</button>
         </div>
       </div>
 
-      <!-- Live KPIs & 50k System Health -->
+      <!-- Live KPIs & System Health -->
       <div class="admin-kpi-grid" id="admin-kpi-grid"></div>
 
       <!-- Senaryo A / B Live Switch + Broadcast Announcement -->
       <div class="admin-card" style="border-left:4px solid #E41513;">
         <div class="admin-two-col" style="align-items:center;">
           <div>
-            <span class="eyebrow-tag" style="margin-bottom:4px;">TEK TIK CANLI OPERASYON ANAHTARI (REBOOT GEREKTİRMEZ)</span>
-            <h2 style="margin:0 0 8px; font-family:var(--font-display); font-size:20px;">Kampüs Senaryo A ↔ Senaryo B &amp; Kapı Yük Dengeleme</h2>
+            <span class="eyebrow-tag" style="margin-bottom:4px;">ANLIK KAMPÜS YERLEŞİMİ &amp; CANLI DUYURU</span>
+            <h2 style="margin:0 0 8px; font-family:var(--font-display); font-size:20px;">Kampüs Yerleşimi (Senaryo A ↔ B) ve Canlı Duyuru</h2>
             <div style="display:flex; gap:8px; flex-wrap:wrap;">
               <button type="button" class="btn-kinetic-red" data-adm-scenario="scenarioA">Senaryo A · İncesu Çim Çadırı</button>
               <button type="button" class="btn-kinetic-ghost" data-adm-scenario="scenarioB">Senaryo B · Hava Muhalefeti (Spor Salonu &amp; DB)</button>
@@ -213,9 +213,9 @@
       <!-- Admin Navigation Tabs -->
       <div class="admin-tabs" role="tablist">
         <button type="button" class="admin-tab-btn is-active" data-adm-tab="participants">Katılımcılar &amp; Masa Atama</button>
-        <button type="button" class="admin-tab-btn" data-adm-tab="tables_stands">4'lü Yuvarlak Masalar &amp; Stantlar</button>
+        <button type="button" class="admin-tab-btn" data-adm-tab="tables_stands">Yuvarlak Masalar &amp; Stantlar</button>
         <button type="button" class="admin-tab-btn" data-adm-tab="ops_live">Q&amp;A, Stant Destek, SOS &amp; Kuponlar</button>
-        <button type="button" class="admin-tab-btn" data-adm-tab="qr_kit">4'lü QR Baskı Kiti</button>
+        <button type="button" class="admin-tab-btn" data-adm-tab="qr_kit">Baskı QR Kiti</button>
         <button type="button" class="admin-tab-btn" data-adm-tab="admins_audit">10+ Yetkili Admin &amp; Audit Log</button>
       </div>
 
@@ -224,7 +224,7 @@
   </main>
 
   <script src="../vendor/qrcode.min.js?v=13"></script>
-  <script src="../summitted-core.js?v=13"></script>
-  <script src="./admin.js?v=14"></script>
+  <script src="../summitted-core.js?v=15"></script>
+  <script src="./admin.js?v=15"></script>
 </body>
 </html>
