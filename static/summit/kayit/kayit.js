@@ -109,10 +109,10 @@
     if (mode === 'kurumsal') {
       perksCardEl.innerHTML = `
         <span class="kayit-step-num" style="color:#292E6F;">KURUMSAL YERLEŞİM GARANTİSİ</span>
-        <h3 style="margin:4px 0 10px; font-family:var(--font-display); font-size:18px;">Senaryo A &amp; B Tam Yedekli Altyapı</h3>
+        <h3 style="margin:4px 0 10px; font-family:var(--font-display); font-size:18px;">Kapalı Mart Kampüs Altyapısı</h3>
         <ul style="margin:0; padding-left:18px; font-size:13px; color:#334063; display:flex; flex-direction:column; gap:7px; line-height:1.45;">
-          <li><strong>50–60 Stant Ölçeği:</strong> 6 m² standart stantlar ve 3–4 adet 10–12 m² ana aks özel pavilyonu.</li>
-          <li><strong>Hava Muhalefeti Güvencesi:</strong> Yağışta İncesu Çim Alan çadırından E Blok Spor Salonu &amp; DB Koridor kapalı düzenine kesintisiz geçiş.</li>
+          <li><strong>50–60 Stant Ölçeği:</strong> 6 m² standart stantlar ve 3–4 adet 10–12 m² ana aks özel alanı.</li>
+          <li><strong>Tamamen Kapalı Mart Düzeni:</strong> Tüm stantlar ve görüşme masaları E Blok Spor Salonu, DB Koridor ve K Blok Fuaye kapalı alanlarındadır.</li>
           <li><strong>Alt Geçit LED Tüneli &amp; YouTube Cebi:</strong> İki yerleşke arasında yüksek görünürlük ve canlı yayın röportaj olanağı.</li>
           <li><strong>Çok Amaçlı Salon:</strong> 24–25 Mart boyunca 2 gün sabit Yuvarlak Masa moderasyonu.</li>
         </ul>

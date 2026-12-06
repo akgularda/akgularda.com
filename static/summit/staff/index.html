@@ -25,6 +25,22 @@
     .verdict-banner.is-allow { background: rgba(16,185,129,0.22); border-color: #10B981; color: #D1FAE5; }
     .verdict-banner.is-deny { background: rgba(228,21,19,0.24); border-color: #E41513; color: #FECACA; }
     .quick-qr-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .staff-login-wrap {
+      min-height: calc(100vh - 80px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+    .staff-login-card {
+      width: 100%;
+      max-width: 460px;
+      background: #0B1433;
+      border: 1px solid rgba(255,255,255,0.16);
+      border-top: 4px solid #E41513;
+      padding: 32px 28px;
+      box-shadow: 0 28px 64px rgba(2,6,20,0.55);
+    }
     @media (max-width: 960px) { .staff-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
@@ -40,15 +56,42 @@
         <a href="../kurumsal/" class="topbar-link">Davetli Şirket</a>
         <a href="../led/" class="topbar-link">Alt Geçit Ekranı</a>
       </nav>
-      <div class="topbar-actions">
-        <button type="button" id="btn-offline-sim" class="btn-kinetic-ghost" style="padding:8px 12px; font-size:11px;">
+      <div class="topbar-actions" style="display:flex; align-items:center; gap:8px;">
+        <span id="staff-user-pill" hidden style="font-size:12px; font-weight:700; color:#D1FAE5; padding:6px 10px; background:rgba(16,185,129,0.16); border:1px solid #10B981;"></span>
+        <button type="button" id="btn-offline-sim" hidden class="btn-kinetic-ghost" style="padding:8px 12px; font-size:11px;">
           Çevrimdışı Mod: KAPALI (Online)
         </button>
+        <button type="button" id="btn-staff-logout" hidden class="btn-kinetic-ghost" style="padding:8px 12px; font-size:11px;">Çıkış</button>
       </div>
     </div>
   </header>
 
-  <main class="staff-wrap">
+  <!-- Staff & Technical Team Authenticated Login Screen -->
+  <section class="staff-login-wrap" id="staff-login-view">
+    <div class="staff-login-card">
+      <span class="eyebrow-tag" style="margin-bottom:4px;">SUMMITTED 2027 · SAHA &amp; TEKNİK EKİP KAPISI</span>
+      <h1 style="margin:0 0 8px; font-family:var(--font-display); font-size:25px;">Saha Görevli &amp; Teknik Ekip Girişi</h1>
+      <p style="margin:0 0 18px; font-size:13.5px; color:#B8C7E8; line-height:1.5;">
+        Kapı QR doğrulama, Kırmızı Zon kontrolü, stant teknik destek talepleri ve acil saha müdahalesi için görevli veya teknik ekip hesabınızla giriş yapın.
+      </p>
+      <form id="staff-login-form" class="dark-form-grid" style="grid-template-columns:1fr;">
+        <div class="dark-field">
+          <label for="stf-email">Görevli / Teknik Ekip E-Postası</label>
+          <input type="email" id="stf-email" required placeholder="teknik@tedu.edu.tr veya gorevli@tedu.edu.tr" autocomplete="username">
+        </div>
+        <div class="dark-field">
+          <label for="stf-pass">Şifre</label>
+          <input type="password" id="stf-pass" required placeholder="••••••••" autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn-kinetic-red hero-cta-lg" style="width:100%; justify-content:center;">
+          Saha Paneline Giriş Yap &rarr;
+        </button>
+      </form>
+      <div id="staff-login-err" hidden style="margin-top:14px; padding:11px 13px; background:rgba(228,21,19,0.18); border-left:3px solid #E41513; font-size:13px; color:#FECACA;"></div>
+    </div>
+  </section>
+
+  <main class="staff-wrap" id="staff-workspace" hidden>
     <div class="container">
       <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:14px; margin-bottom:20px;">
         <div>
@@ -121,7 +164,7 @@
     </div>
   </main>
 
-  <script src="../summitted-core.js?v=16"></script>
-  <script src="./staff.js?v=16"></script>
+  <script src="../summitted-core.js?v=20"></script>
+  <script src="./staff.js?v=20"></script>
 </body>
 </html>

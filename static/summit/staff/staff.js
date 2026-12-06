@@ -3,6 +3,65 @@
   const Core = window.SummitTEDCore;
   if (!Core) return;
 
+  const STAFF_SESSION_KEY = 'summitted_2027_staff_sess_v1';
+  const STAFF_ACCOUNTS = [
+    { email: 'teknik@tedu.edu.tr', pass: 'sahatedu27', name: 'Teknik Destek Ekibi', role: 'Teknik Nöbet' },
+    { email: 'gorevli@tedu.edu.tr', pass: 'sahatedu27', name: 'Saha Görevli Ekibi', role: 'Kapı & Salon' },
+    { email: 'bim.nobet@tedu.edu.tr', pass: 'techtedu27', name: 'TEDÜ Bilgi İşlem', role: 'Sistem Nöbeti' },
+    { email: 'dcan.aslan@tedu.edu.tr', pass: 'careerted', name: 'Davut Can Aslan', role: 'Koordinatör' }
+  ];
+
+  function getStaffSess() {
+    try { return JSON.parse(localStorage.getItem(STAFF_SESSION_KEY) || 'null'); } catch (_) { return null; }
+  }
+  function setStaffSess(u) {
+    try {
+      if (u) localStorage.setItem(STAFF_SESSION_KEY, JSON.stringify(u));
+      else localStorage.removeItem(STAFF_SESSION_KEY);
+    } catch (_) {}
+  }
+
+  function syncStaffAuth() {
+    const sess = getStaffSess();
+    const loginView = document.getElementById('staff-login-view');
+    const ws = document.getElementById('staff-workspace');
+    const pill = document.getElementById('staff-user-pill');
+    const offBtn = document.getElementById('btn-offline-sim');
+    const outBtn = document.getElementById('btn-staff-logout');
+    if (loginView) loginView.hidden = Boolean(sess);
+    if (ws) ws.hidden = !sess;
+    if (pill) {
+      pill.hidden = !sess;
+      if (sess) pill.textContent = `${sess.name} · ${sess.role}`;
+    }
+    if (offBtn) offBtn.hidden = !sess;
+    if (outBtn) outBtn.hidden = !sess;
+    if (sess) renderQueues();
+  }
+
+  document.getElementById('staff-login-form')?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const em = (document.getElementById('stf-email')?.value || '').trim().toLowerCase();
+    const pw = (document.getElementById('stf-pass')?.value || '').trim();
+    const err = document.getElementById('staff-login-err');
+    const match = STAFF_ACCOUNTS.find((a) => a.email === em && a.pass === pw);
+    if (!match) {
+      if (err) {
+        err.hidden = false;
+        err.textContent = 'Yetkisiz görevli veya teknik ekip bilgisi. Lütfen kurumsal e-posta ve şifrenizi kontrol edin.';
+      }
+      return;
+    }
+    if (err) err.hidden = true;
+    setStaffSess({ name: match.name, email: match.email, role: match.role });
+    syncStaffAuth();
+  });
+
+  document.getElementById('btn-staff-logout')?.addEventListener('click', () => {
+    setStaffSess(null);
+    syncStaffAuth();
+  });
+
   let offlineMode = false;
   const offlineBtn = document.getElementById('btn-offline-sim');
   const postSel = document.getElementById('staff-post-sel');
@@ -125,5 +184,5 @@
     }
   }
 
-  renderQueues();
+  syncStaffAuth();
 })();

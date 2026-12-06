@@ -160,7 +160,27 @@
           <rect x="14" y="60" width="168" height="18" fill="#292E6F"/><text x="188" y="73" fill="#DCE6FF" font-size="10">Ders Notu + CV (46p)</text>
           <rect x="14" y="86" width="265" height="18" fill="#0284C7"/><text x="285" y="99" fill="#E0F2FE" font-size="10">Proje + Link (74p)</text>
           <rect x="14" y="108" width="286" height="16" fill="#E41513"/><text x="306" y="120" fill="#FFFFFF" font-size="10" font-weight="700">Sonuç + Kanıt (92p)</text>
-        </svg>`
+        </svg>`,
+      trExtra: `
+        <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); padding:10px 12px; font-size:11.5px; line-height:1.45;">
+          <strong style="color:#FF807E; display:block; margin-bottom:6px; font-family:var(--font-condensed); letter-spacing:0.8px;">ZAYIF İFADE vs. GÜÇLÜ METRİKLİ İFADE</strong>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; color:#CBD6EE;">
+            <div><span style="color:#94A3B8;">Zayıf:</span> "Stajda veri analizi yaptım."</div>
+            <div><span style="color:#34D399;">Güçlü:</span> "SQL sorgularını optimize edip rapor süresini 3 saatten 18 dakikaya indirdim."</div>
+            <div><span style="color:#94A3B8;">Zayıf:</span> "Toplulukta sponsorluk buldum."</div>
+            <div><span style="color:#34D399;">Güçlü:</span> "6 kurumsal partnerle görüşüp 450 kişilik zirve bütçesini %100 karşıladım."</div>
+          </div>
+        </div>`,
+      enExtra: `
+        <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); padding:10px 12px; font-size:11.5px; line-height:1.45;">
+          <strong style="color:#FF807E; display:block; margin-bottom:6px; font-family:var(--font-condensed); letter-spacing:0.8px;">WEAK CLAIM vs. QUANTIFIED PROOF</strong>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; color:#CBD6EE;">
+            <div><span style="color:#94A3B8;">Weak:</span> "Worked on data analysis."</div>
+            <div><span style="color:#34D399;">Strong:</span> "Optimized SQL pipeline, cutting weekly reporting from 3h to 18m."</div>
+            <div><span style="color:#94A3B8;">Weak:</span> "Helped with club sponsorships."</div>
+            <div><span style="color:#34D399;">Strong:</span> "Secured 6 corporate sponsors funding a 450-attendee student summit."</div>
+          </div>
+        </div>`
     },
     'mod-02': {
       trTitle: 'Grafik 2 · 5 Dakikalık Bire Bir Görüşme Akışı',
@@ -174,7 +194,21 @@
           <rect x="104" y="34" width="212" height="36" fill="#292E6F"/><text x="114" y="50" fill="#FFF" font-size="10" font-weight="700">60–240 sn · Temel Değer</text><text x="114" y="63" fill="#CBD6EE" font-size="9">Ölçülebilir Proje &amp; Kurum Uyumu</text>
           <rect x="322" y="34" width="84" height="36" fill="#059669"/><text x="330" y="50" fill="#FFF" font-size="10" font-weight="700">240–300 sn</text><text x="330" y="63" fill="#D1FAE5" font-size="9">Sonraki Adım</text>
           <text x="14" y="96" fill="#93B4FF" font-size="10">İpucu: Masadaki QR okutulduğunda görüşme sayacı iki telefonda aynı anda başlar.</text>
-        </svg>`
+        </svg>`,
+      trExtra: `
+        <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); padding:10px 12px; font-size:11.5px; line-height:1.48; color:#CBD6EE;">
+          <strong style="color:#7DD3FC; display:block; margin-bottom:4px; font-family:var(--font-condensed); letter-spacing:0.8px;">YUVARLAK MASADA SORULACAK 3 YÜKSEK ETKİ SORUSU</strong>
+          <div>1. "Önümüzdeki 12 ayda ekibinizin en çok zorlandığı teknik veya operasyonel darboğaz hangisi?"</div>
+          <div>2. "Yeni katılan bir stajyerin veya aday mühendisin ilk 90 günde hangi çıktıyı üretmesi fark yaratır?"</div>
+          <div>3. "Bu alandaki projemi incelemeniz için size hangi kanaldan kısa özet iletebilirim?"</div>
+        </div>`,
+      enExtra: `
+        <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); padding:10px 12px; font-size:11.5px; line-height:1.48; color:#CBD6EE;">
+          <strong style="color:#7DD3FC; display:block; margin-bottom:4px; font-family:var(--font-condensed); letter-spacing:0.8px;">3 HIGH-IMPACT ROUNDTABLE QUESTIONS</strong>
+          <div>1. "What is the biggest technical or business bottleneck your team aims to solve over the next 12 months?"</div>
+          <div>2. "What concrete output distinguishes a standout intern or graduate hire in their first 90 days?"</div>
+          <div>3. "Where can I send a concise summary of my related project after today's session?"</div>
+        </div>`
     },
     'mod-03': {
       trTitle: 'Grafik 3 · Şirket Büyüme Sağlığı ve Müşteri Tutma (ERU × EFS)',
@@ -185,12 +219,38 @@
         <svg viewBox="0 0 420 132" style="width:100%; height:auto; display:block; background:#050B1F; border:1px solid rgba(255,255,255,0.12);">
           <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">MÜŞTERİ KAYBINA GÖRE BÜYÜME ÇARPANI (HEDEF &ge; 3.0x)</text>
           <line x1="14" y1="54" x2="404" y2="54" stroke="#10B981" stroke-dasharray="4 3" stroke-width="1.2"/>
-          <text x="328" y="49" fill="#34D399" font-size="9.5" font-weight="700">Sağlıklı Eşik 3.0x</text>
+          <text x="18" y="48" fill="#34D399" font-size="9.5" font-weight="700">Sağlıklı Eşik &ge; 3.0x</text>
           <rect x="34" y="92" width="54" height="24" fill="#DC2626"/><text x="39" y="87" fill="#FCA5A5" font-size="10">1.5x</text><text x="38" y="127" fill="#9FB0D4" font-size="9">Kayıp %15</text>
           <rect x="134" y="76" width="54" height="40" fill="#F59E0B"/><text x="139" y="71" fill="#FDE68A" font-size="10">2.5x</text><text x="138" y="127" fill="#9FB0D4" font-size="9">Kayıp %10</text>
           <rect x="234" y="42" width="54" height="74" fill="#0284C7"/><text x="239" y="37" fill="#7DD3FC" font-size="10" font-weight="700">5.0x</text><text x="241" y="127" fill="#9FB0D4" font-size="9">Kayıp %5</text>
           <rect x="334" y="28" width="54" height="88" fill="#10B981"/><text x="339" y="24" fill="#6EE7B7" font-size="10" font-weight="700">8.3x</text><text x="341" y="127" fill="#9FB0D4" font-size="9">Kayıp %3</text>
-        </svg>`
+        </svg>`,
+      trExtra: `
+        <div style="background:rgba(2,132,199,0.12); border:1px solid rgba(56,189,248,0.3); padding:10px 12px; font-size:11.5px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
+            <strong style="color:#7DD3FC; font-family:var(--font-condensed); letter-spacing:0.8px;">CANLI SİMÜLATÖR · AYLIK MÜŞTERİ KAYBI (CHURN)</strong>
+            <strong id="sim-churn-label" style="color:#FFFFFF;">%5 · Sağlıklı Büyüme (5.0x)</strong>
+          </div>
+          <input type="range" id="sim-churn-slider" min="3" max="15" value="5" style="width:100%; accent-color:#E41513;">
+          <div id="sim-churn-out" style="display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:6px; color:#E2E9FA;">
+            <div>Ömür: <strong>20 ay</strong></div>
+            <div>LTV: <strong>6.000 TL</strong></div>
+            <div>LTV/CAC: <strong style="color:#34D399;">5.0x</strong></div>
+          </div>
+        </div>`,
+      enExtra: `
+        <div style="background:rgba(2,132,199,0.12); border:1px solid rgba(56,189,248,0.3); padding:10px 12px; font-size:11.5px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
+            <strong style="color:#7DD3FC; font-family:var(--font-condensed); letter-spacing:0.8px;">LIVE SIMULATOR · MONTHLY CHURN RATE</strong>
+            <strong id="sim-churn-label" style="color:#FFFFFF;">5% · Healthy Growth (5.0x)</strong>
+          </div>
+          <input type="range" id="sim-churn-slider" min="3" max="15" value="5" style="width:100%; accent-color:#E41513;">
+          <div id="sim-churn-out" style="display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:6px; color:#E2E9FA;">
+            <div>Lifespan: <strong>20 mo</strong></div>
+            <div>LTV: <strong>6,000 TL</strong></div>
+            <div>LTV/CAC: <strong style="color:#34D399;">5.0x</strong></div>
+          </div>
+        </div>`
     },
     'mod-04': {
       trTitle: 'Grafik 4 · Mühendislik Kalite Adımları ve Veri Gizliliği',
@@ -206,7 +266,69 @@
           <circle cx="210" cy="96" r="5" fill="#E41513"/><text x="184" y="84" fill="#FFB4B2" font-size="9" font-weight="700">Geliştirme</text>
           <circle cx="302" cy="86" r="5" fill="#0284C7"/><text x="276" y="104" fill="#E2E9FA" font-size="9">Sistem Testi</text>
           <circle cx="382" cy="38" r="5" fill="#10B981"/><text x="336" y="54" fill="#6EE7B7" font-size="9" font-weight="700">Kabul Onayı</text>
-        </svg>`
+        </svg>`,
+      trExtra: `
+        <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); padding:10px 12px; font-size:11.5px; line-height:1.45; color:#CBD6EE;">
+          <strong style="color:#34D399; display:block; margin-bottom:4px; font-family:var(--font-condensed); letter-spacing:0.8px;">KURUMSAL VERİ GİZLİLİĞİ 3 ALTIN KURAL</strong>
+          <div>• Gerçek müşteri/kimlik verisi asla test ortamına veya herkese açık yapay zeka sohbetine kopyalanmaz.</div>
+          <div>• Gizlilik sözleşmesi (NDA) kapsamındaki staj kodları anonim mimari özet olarak anlatılır.</div>
+        </div>`,
+      enExtra: `
+        <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); padding:10px 12px; font-size:11.5px; line-height:1.45; color:#CBD6EE;">
+          <strong style="color:#34D399; display:block; margin-bottom:4px; font-family:var(--font-condensed); letter-spacing:0.8px;">3 GOLDEN RULES OF DATA PRIVACY</strong>
+          <div>• Never paste personal or corporate datasets into public AI tools or public repositories.</div>
+          <div>• Discuss NDA-protected internship work using anonymized architecture and relative metrics.</div>
+        </div>`
+    },
+    'mod-05': {
+      trTitle: 'Grafik 5 · Yapay Zeka Modellerinde %99 Doğruluk Tuzağı',
+      enTitle: 'Chart 5 · The 99% Accuracy Trap in AI & Imbalanced Data',
+      trReading: 'Sahtekârlık (fraud) oranı %1 olan bir bankacılık verisinde her işleme "normal" diyen zayıf model %99 doğruluk (Accuracy) verir ama gerçek vakaların tamamını (%0 Recall) kaçırır. Doğru değerlendirme için Precision, Recall ve F1 birlikte okunur.',
+      enReading: 'With 1% fraud prevalence, a naive model predicting "normal" achieves 99% accuracy yet catches 0% of fraud (0% Recall). Real AI teams always inspect Precision, Recall, and PR-AUC together.',
+      svg: `
+        <svg viewBox="0 0 420 132" style="width:100%; height:auto; display:block; background:#050B1F; border:1px solid rgba(255,255,255,0.12);">
+          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">DENGESİZ VERİDE METRİK KIYASI (%1 FRAUD ORANI)</text>
+          <rect x="14" y="34" width="290" height="17" fill="#64748B"/><text x="310" y="47" fill="#CBD5E1" font-size="9.5">Accuracy %99.0 (Yanıltıcı)</text>
+          <rect x="14" y="60" width="102" height="17" fill="#F59E0B"/><text x="122" y="73" fill="#FDE68A" font-size="9.5">Zayıf Model Recall %35</text>
+          <rect x="14" y="86" width="246" height="17" fill="#0284C7"/><text x="266" y="99" fill="#E0F2FE" font-size="9.5">Precision %84</text>
+          <rect x="14" y="108" width="268" height="16" fill="#10B981"/><text x="288" y="120" fill="#D1FAE5" font-size="9.5" font-weight="700">Güçlü Recall %91</text>
+        </svg>`,
+      trExtra: `
+        <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); padding:10px 12px; font-size:11.5px; line-height:1.45; color:#CBD6EE;">
+          <strong style="color:#FBBF24; display:block; margin-bottom:4px; font-family:var(--font-condensed); letter-spacing:0.8px;">A/B TESTİ VE MODEL DEĞERLENDİRME KONTROLÜ</strong>
+          <div>• Temel referans (baseline) skorunu belirtmeden "modelim %88 çıktı" demek yetersizdir.</div>
+          <div>• p-değeri &lt; 0.05 ve yeterli örneklem olmadan ürün kararı alınmaz.</div>
+        </div>`,
+      enExtra: `
+        <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); padding:10px 12px; font-size:11.5px; line-height:1.45; color:#CBD6EE;">
+          <strong style="color:#FBBF24; display:block; margin-bottom:4px; font-family:var(--font-condensed); letter-spacing:0.8px;">A/B TEST &amp; MODEL EVALUATION CHECK</strong>
+          <div>• Always compare your ML result against a clear baseline and inspect error slices.</div>
+          <div>• Never ship an A/B test winner without statistical significance (p &lt; 0.05) and proper sample size.</div>
+        </div>`
+    },
+    'mod-06': {
+      trTitle: 'Grafik 6 · Zirve Sonrası 48 Saat Takip ve Teklif Dönüşümü',
+      enTitle: 'Chart 6 · Post-Summit 48h Follow-Up & Offer Conversion',
+      trReading: 'Zirve sonrası ilk 48 saat içinde görüşmeye özel kısa takip mesajı ve proje linki paylaşan adayların ikinci aşama mülakat daveti alma oranı, takip yapmayan adaylara göre 3.4 kat daha yüksektir.',
+      enReading: 'Candidates who send a tailored follow-up note with a relevant project link within 48 hours of the summit convert to second-round interviews at 3.4x the rate of silent attendees.',
+      svg: `
+        <svg viewBox="0 0 420 124" style="width:100%; height:auto; display:block; background:#050B1F; border:1px solid rgba(255,255,255,0.12);">
+          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">ZİRVE SONRASI 14 GÜNLÜK EŞLEŞME DÖNÜŞÜM HUNİSİ</text>
+          <rect x="24" y="34" width="372" height="17" fill="#292E6F"/><text x="36" y="46" fill="#FFF" font-size="9.5" font-weight="700">1. Fuaye / Stant QR Tanışması (100%)</text>
+          <rect x="64" y="57" width="292" height="17" fill="#0284C7"/><text x="76" y="69" fill="#FFF" font-size="9.5" font-weight="700">2. İlk 48 Saatte Proje Linkli Takip Mesajı</text>
+          <rect x="114" y="80" width="192" height="17" fill="#E41513"/><text x="126" y="92" fill="#FFF" font-size="9.5" font-weight="700">3. Teknik Vaka / İK Görüşmesi</text>
+          <rect x="154" y="102" width="112" height="15" fill="#10B981"/><text x="166" y="113" fill="#FFF" font-size="9" font-weight="700">4. Staj / İş Teklifi</text>
+        </svg>`,
+      trExtra: `
+        <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); padding:10px 12px; font-size:11.5px; line-height:1.45; color:#CBD6EE;">
+          <strong style="color:#FF807E; display:block; margin-bottom:4px; font-family:var(--font-condensed); letter-spacing:0.8px;">HAZIR 48 SAAT TAKİP ŞABLONU</strong>
+          <div>"Merhaba [İsim], SummitTED 2027 K Blok Fuaye'de [konu] üzerine sohbetimiz için teşekkür ederim. Bahsettiğim [proje] özetini aşağıda paylaşıyorum; [pozisyon] süreci için uygun vaktinizde görüşmek isterim."</div>
+        </div>`,
+      enExtra: `
+        <div style="background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); padding:10px 12px; font-size:11.5px; line-height:1.45; color:#CBD6EE;">
+          <strong style="color:#FF807E; display:block; margin-bottom:4px; font-family:var(--font-condensed); letter-spacing:0.8px;">48-HOUR FOLLOW-UP TEMPLATE</strong>
+          <div>"Hi [Name], thank you for our conversation at SummitTED 2027 K-Block Foyer regarding [topic]. As promised, here is my concise [project] link — I would love to continue for [role]."</div>
+        </div>`
     }
   };
 
@@ -307,7 +429,7 @@
         examLockNote.textContent = `Final vaka sınavı %${ac.examScore.pct} (${ac.examScore.correct}/${ac.examScore.total}) ile onaylandı.`;
       }
     } else if (!allModsDone) {
-      kExam.textContent = 'KİLİTLİ · 4 Modül Gerekli';
+      kExam.textContent = 'Hazır Bekliyor · 6 Modül';
       gb2.classList.remove('is-cleared');
       if (startBtn) startBtn.disabled = true;
       if (examLockNote) {
@@ -326,7 +448,7 @@
       if (startBtn) startBtn.disabled = examActive;
       if (examLockNote) {
         examLockNote.style.color = '#93B4FF';
-        examLockNote.textContent = '4 modül tamamlandı. 8 dakikalık final sınavını başlatabilirsiniz.';
+        examLockNote.textContent = '6 modül tamamlandı. 8 dakikalık final değerlendirmesini başlatabilirsiniz.';
       }
     }
 
@@ -427,6 +549,7 @@
             </div>
             ${MODULE_CHARTS[m.id] ? MODULE_CHARTS[m.id].svg : ''}
             <p style="margin:0; font-size:12.5px; color:#DCE5F8; line-height:1.5;">${MODULE_CHARTS[m.id] ? (eduLang === 'en' ? MODULE_CHARTS[m.id].enReading : MODULE_CHARTS[m.id].trReading) : m.videoNote}</p>
+            ${MODULE_CHARTS[m.id] ? (eduLang === 'en' ? (MODULE_CHARTS[m.id].enExtra || '') : (MODULE_CHARTS[m.id].trExtra || '')) : ''}
             <div class="video-progress-bar">
               <div class="video-progress-fill" id="vbar-${m.id}" style="width:${watched ? '100%' : '0%'};"></div>
             </div>
@@ -453,7 +576,7 @@
 
             <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:4px; flex-wrap:wrap;">
               <span id="qmsg-${m.id}" style="font-size:12px; font-weight:700; color:${done ? '#34D399' : (lockSec > 0 ? '#FBBF24' : '#9FB0D4')};">
-                ${done ? 'Modül 3/3 onaylandı.' : (lockSec > 0 ? `Tekrar deneme kilidi: ${lockSec} sn` : (watched ? '3 vaka sorusunu da doğru yanıtlayın.' : 'Önce yukarıdaki dersi %100 izleyin.'))}
+                ${done ? 'Modül 3/3 onaylandı.' : (lockSec > 0 ? `Tekrar deneme kilidi: ${lockSec} sn` : (watched ? '3 vaka sorusunu da doğru yanıtlayın.' : 'Önce yukarıdaki grafik ve okuma notunu inceleyip onaylayın.'))}
               </span>
               <button type="button" class="btn-kinetic-red" data-check-mod="${m.id}" ${!watched || done || lockSec > 0 ? 'disabled' : ''} style="padding:9px 14px; font-size:11.5px;">
                 ${done ? 'ONAYLANDI ✓' : '3 VAKAYI ONAYLA'}
@@ -463,6 +586,32 @@
         </article>
       `;
     }).join('');
+
+    // Wire Interactive Churn / LTV Simulator inside Module 3
+    const churnSlider = host.querySelector('#sim-churn-slider');
+    if (churnSlider) {
+      const updateChurnSim = () => {
+        const ch = Number(churnSlider.value) || 5;
+        const life = +(100 / ch).toFixed(1);
+        const ltv = Math.round(300 * (100 / ch));
+        const ratio = +(ltv / 1200).toFixed(1);
+        const ok = ratio >= 3.0;
+        const lbl = host.querySelector('#sim-churn-label');
+        const out = host.querySelector('#sim-churn-out');
+        if (lbl) {
+          lbl.textContent = eduLang === 'en'
+            ? `${ch}% · ${ok ? 'Healthy Growth' : 'High Churn Risk'} (${ratio}x)`
+            : `%${ch} · ${ok ? 'Sağlıklı Büyüme' : 'Yüksek Kayıp Riski'} (${ratio}x)`;
+        }
+        if (out) {
+          out.innerHTML = eduLang === 'en'
+            ? `<div>Lifespan: <strong>${life} mo</strong></div><div>LTV: <strong>${ltv.toLocaleString('en-US')} TL</strong></div><div>LTV/CAC: <strong style="color:${ok ? '#34D399' : '#F87171'};">${ratio}x</strong></div>`
+            : `<div>Ömür: <strong>${life} ay</strong></div><div>LTV: <strong>${ltv.toLocaleString('tr-TR')} TL</strong></div><div>LTV/CAC: <strong style="color:${ok ? '#34D399' : '#F87171'};">${ratio}x</strong></div>`;
+        }
+      };
+      churnSlider.addEventListener('input', updateChurnSim);
+      updateChurnSim();
+    }
 
     host.querySelectorAll('[data-watch-video]').forEach((btn) => {
       btn.addEventListener('click', () => {

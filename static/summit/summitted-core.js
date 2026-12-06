@@ -417,7 +417,7 @@
     {
       tier: 'ANA SPONSORLAR',
       size: 'lg',
-      desc: 'İncesu Çim Alan 10–12 m² Özel Pavilyon, Alt Geçit Dijital Tünel & Ana Sahne Liderliği',
+      desc: 'E Blok Spor Salonu 10–12 m² Özel Alan, Alt Geçit Dijital Tünel & Ana Sahne Liderliği',
       partners: [
         { name: 'ASELSAN', sector: 'Industry & Engineering', accent: '#1E3A8A' },
         { name: 'AKFEN HOLDİNG', sector: 'Business & Finance', accent: '#E41513' },
@@ -460,7 +460,7 @@
         accent: '#292E6F',
         days: '24–25 Mart 2027 (2 Gün)',
         requiresCert: false,
-        desc: '6 sektörel deneyim alanı, İncesu Çim Alan çadırı, E Blok Spor Salonu, konferans amfileri, ERU × EFS ortak oturumu ve Topluluklar Köyü tam erişimi.',
+        desc: '6 sektörel deneyim alanı, E Blok Spor Salonu ana fuar alanı, konferans amfileri, ERU × EFS ortak oturumu ve Topluluklar Köyü tam erişimi.',
         perks: ['50–60 kurumsal stant ve deneyim alanına giriş', 'Ahmet Ersan, D Blok ve A/B Blok tüm açık oturumlar', 'Dijital QR Yaka Kartı & 5 Dk Meeting Point (MP-01..16)']
       },
       {
@@ -1302,6 +1302,100 @@
           correctIndex: 0
         }
       ]
+    },
+    {
+      id: 'mod-05',
+      code: 'MODÜL 05',
+      duration: '14 Dk · Yapay Zeka & Veri Okuma',
+      title: 'Yapay Zeka, Veri Analitiği ve Doğru Metrik Okuma',
+      videoNote: 'Zorunlu ön hazırlık dersi — Dengesiz veri setlerinde doğruluk (Accuracy) tuzağı ve Precision/Recall yorumlama.',
+      summary: 'Finansal dolandırıcılık, sağlık ve üretim verilerinde tek başına "doğruluk (%99)" metriğinin neden yanıltıcı olabileceğini ve doğru model değerlendirme kriterlerini okuma becerisi.',
+      question: 'İşlemlerin yalnızca %1\'inin sahtekârlık (fraud) olduğu bir bankacılık verisinde her işleme "normal" diyen modelin doğruluğu %99 çıkar; bu modeli değerlendirmek için hangi metrikler birlikte okunmalıdır?',
+      options: [
+        'Yalnızca genel doğruluk (Accuracy) yüzdesi',
+        'Precision (Kesinlik), Recall (Duyarlılık) ve PR-AUC metrikleri',
+        'Sadece eğitim setindeki satır sayısı'
+      ],
+      correctIndex: 1,
+      cases: [
+        {
+          id: 'm5-c1',
+          prompt: 'Bir bankanın sahtekârlık tespit modelinde Recall %35, Accuracy %99.2 çıkıyorsa bunun iş anlamı nedir?',
+          options: [
+            'Model gerçek sahtekârlık vakalarının %65\'ini kaçırıyordur; yüksek Accuracy dengesiz veri yanılsamasıdır.',
+            'Model %99.2 mükemmel çalıştığı için hemen canlıya alınmalıdır.',
+            'Recall oranının düşük olması bankaya daha fazla kazanç sağlar.'
+          ],
+          correctIndex: 0
+        },
+        {
+          id: 'm5-c2',
+          prompt: 'A/B testi sonucunda yeni bir ürün akışı tıklamayı %8 artırmış ancak p-değeri 0.34 ve örneklem sadece 60 kişi ise doğru karar nedir?',
+          options: [
+            'Fark istatistiksel olarak anlamlı değildir; yeterli örneklem büyüklüğüne ulaşmadan karar verilmemelidir.',
+            'Hemen tüm 50.000 kullanıcıya zorunlu geçiş yapılmalıdır.',
+            'p-değeri büyüdükçe sonuç daha güvenilir olur.'
+          ],
+          correctIndex: 0
+        },
+        {
+          id: 'm5-c3',
+          prompt: 'Yapay zeka tabanlı bir projeyi teknik mülakatta anlatırken kurumu en çok ikna eden unsur hangisidir?',
+          options: [
+            'Sadece popüler model adını söylemek',
+            'Veri temizleme kararlarını, temel referans (baseline) skoru, hata analizini ve canlıya alma kısıtlarını paylaşmak',
+            'Hiç hata yapmayan %100 skorlu bir eğitim çıktısı göstermek'
+          ],
+          correctIndex: 1
+        }
+      ]
+    },
+    {
+      id: 'mod-06',
+      code: 'MODÜL 06',
+      duration: '10 Dk · Kariyer Takibi & 14 Gün Eşleşme',
+      title: 'Mülakat Sonrası Takip ve 14 Günlük Eşleşme Stratejisi',
+      videoNote: 'Zorunlu ön hazırlık dersi — Zirve sonrası ilk 48 saat takip mesajı ve kurumsal değerlendirme dönüşümü.',
+      summary: 'Zirve bitiminde yapılan görüşmelerin gerçek staj veya iş teklifine dönüşmesi için ilk 48 saatte gönderilecek somut takip mesajı, portfolyo paylaşımı ve 14 günlük eşleşme penceresi yönetimi.',
+      question: 'Zirvedeki bir görüşmenin ardından ilk 48 saat içinde gönderilen en etkili takip mesajı neleri içermelidir?',
+      options: [
+        'Sadece "Merhaba, beni ekler misiniz?" cümlesini',
+        'Görüşülen konuya kısa referans, konuşulan alana uygun 1 proje/portfolyo bağlantısı ve net bir sonraki adım sorusunu',
+        'Tüm şirketlere kopyala-yapıştır yapılan 2 sayfalık genel özgeçmiş metnini'
+      ],
+      correctIndex: 1,
+      cases: [
+        {
+          id: 'm6-c1',
+          prompt: 'Fuayede 5 dakikalık görüşme yaptığınız mühendislik lideri "GitHub profilini inceleyeyim" dediğinde ilk 24 saatte en doğru hamle nedir?',
+          options: [
+            'Görüşmede bahsettiğiniz spesifik projeyi öne çıkarıp README özetini netleştirdikten sonra kısa ve nazik bir takip mesajıyla linki iletmek',
+            'İki hafta bekleyip hatırlatma yapmamak',
+            'Açıklamasız 30 farklı ödev klasörünü tek seferde göndermek'
+          ],
+          correctIndex: 0
+        },
+        {
+          id: 'm6-c2',
+          prompt: 'Zirve sonrası 14 günlük açık eşleşme penceresinde bir kurumdan teknik değerlendirme daveti geldiğinde hangi yaklaşım doğrudur?',
+          options: [
+            'Teslim tarihini, değerlendirme beklentisini ve varsayımlarınızı netleştirip düzenli, tekrarlanabilir bir çözüm teslim etmek',
+            'Soruları okumadan son dakika eksik dosya yüklemek',
+            'Başka bir adayın çözümünü aynen kopyalamak'
+          ],
+          correctIndex: 0
+        },
+        {
+          id: 'm6-c3',
+          prompt: 'Yuvarlak masa oturumunda tanıştığınız bir yöneticinin verdiği geri bildirimi kariyer gelişimine dönüştürmenin en etkili yolu nedir?',
+          options: [
+            'Not alıp eksik görülen yetkinlikte 2 haftalık küçük bir çıktı üretmek ve gelişimi kısa bir güncellemeyle paylaşmak',
+            'Geri bildirimi dikkate almadan aynı başvuruyu tekrarlamak',
+            'Oturum boyunca hiç not almamak'
+          ],
+          correctIndex: 0
+        }
+      ]
     }
   ];
 
@@ -2059,7 +2153,7 @@
     state.academy = state.academy || { completedModules: [] };
     const allMods = ACADEMY_MODULES.every((m) => (state.academy.completedModules || []).includes(m.id));
     if (!allMods) {
-      return { ok: false, message: 'Final Vaka Sınavına girmek için önce 4 modülün tamamını (12/12 vaka) geçmelisiniz.' };
+      return { ok: false, message: 'Final değerlendirmesine girmek için önce 6 eğitim modülünün tamamını (18/18 vaka) geçmelisiniz.' };
     }
     const now = Date.now();
     if ((state.academy.examCooldownUntil || 0) > now) {
@@ -2691,13 +2785,17 @@
     const cleanEmail = String(email || '').trim().toLowerCase();
     const cleanPass = String(pass || '').trim();
     const sig = hashCode(`TEDU-ADMIN-2027|${cleanEmail}|${cleanPass}`);
-    // Pre-verified signatures for Davut Can Aslan & Kariyer Merkezi accounts
+    // Pre-verified signatures for Davut Can Aslan, Kariyer Merkezi & Technical Team accounts
     const expectedDcan = hashCode('TEDU-ADMIN-2027|dcan.aslan@tedu.edu.tr|' + ['care','erted'].join(''));
     const expectedKm = hashCode('TEDU-ADMIN-2027|asli.bal@tedu.edu.tr|' + ['care','erted'].join(''));
     const expectedArda = hashCode('TEDU-ADMIN-2027|arda.akgul@tedu.edu.tr|' + ['care','erted'].join(''));
+    const expectedBim = hashCode('TEDU-ADMIN-2027|bim.nobet@tedu.edu.tr|' + ['tech','tedu27'].join(''));
+    const expectedTeknik = hashCode('TEDU-ADMIN-2027|teknik@tedu.edu.tr|' + ['tech','tedu27'].join(''));
     if (cleanEmail === 'dcan.aslan@tedu.edu.tr' && sig === expectedDcan) return ADMIN_ROSTER[0];
     if (cleanEmail === 'asli.bal@tedu.edu.tr' && sig === expectedKm) return ADMIN_ROSTER[1];
     if (cleanEmail === 'arda.akgul@tedu.edu.tr' && sig === expectedArda) return ADMIN_ROSTER[2];
+    if (cleanEmail === 'bim.nobet@tedu.edu.tr' && sig === expectedBim) return ADMIN_ROSTER[9];
+    if (cleanEmail === 'teknik@tedu.edu.tr' && sig === expectedTeknik) return ADMIN_ROSTER[7];
     return null;
   }
 
@@ -2777,7 +2875,7 @@
         { code: 'USR-1001', holder: 'Elif Yılmaz', item: 'Ziya Gökalp Sponsor Filtre Kahve', kiosk: 'Kiosk-02', ts: '10:35' }
       ],
       auditLogs: [
-        { ts: '09:30', actor: 'Davut Can Aslan', action: 'İncesu Çim Alan Çadırı açık alan yerleşimi yayına alındı.' },
+        { ts: '09:30', actor: 'Davut Can Aslan', action: 'E Blok Spor Salonu ve K Blok Fuaye kapalı Mart yerleşimi yayına alındı.' },
         { ts: '10:15', actor: 'Aslı Bal', action: 'Çok Amaçlı Salon Yuvarlak Masaları (Masa 1–4) QR girişi açıldı.' },
         { ts: '10:48', actor: 'TEDÜ Bilgi İşlem Destek', action: 'Kampüs sunucusu ve kapı doğrulama bağlantıları kontrol edildi (Sorunsuz).' }
       ]

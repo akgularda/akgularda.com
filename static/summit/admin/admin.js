@@ -337,7 +337,7 @@
       host.innerHTML = `
         <div class="admin-card">
           <h3 style="margin:0 0 6px; font-family:var(--font-display); font-size:20px;">Baskıya Hazır Masa, Salon &amp; Stant QR Kiti</h3>
-          <p style="margin:0 0 12px; font-size:13px; color:#B8C7E8;">Senaryo A ve B arasında fiziksel QR etiketleri değişmez; yalnızca harita konumu anında güncellenir.</p>
+          <p style="margin:0 0 12px; font-size:13px; color:#B8C7E8;">Tüm fiziksel masa, salon ve stant QR etiketleri anında baskıya hazırdır; konum güncellendiğinde yeni çıktı gerekmez.</p>
           <div class="qr-kit-grid" id="adm-qr-kit-grid">
             ${items.map((it, i) => `
               <div class="qr-kit-card">
