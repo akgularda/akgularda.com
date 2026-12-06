@@ -15,8 +15,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter+Tight:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=12">
-  <link rel="stylesheet" href="./campus3d.css?v=12">
+  <link rel="stylesheet" href="./styles.css?v=13">
+  <link rel="stylesheet" href="./campus3d.css?v=13">
 </head>
 <body>
 
@@ -50,6 +50,11 @@
     <div class="mobile-nav-drawer" id="mobile-drawer" hidden>
       <div class="container mobile-drawer-inner">
         <a href="./kayit/" class="mobile-drawer-link">Kayıt &amp; Akreditasyon Sihirbazı (/summit/kayit/) &rarr;</a>
+        <a href="#dijital-moduller" class="mobile-drawer-link">Dijital Saha Modülleri (4'lü QR, Q&amp;A, Pasaport, CV)</a>
+        <a href="./admin/" class="mobile-drawer-link">Admin Komuta Paneli (Davut Can Aslan &amp; 10+ Yetkili)</a>
+        <a href="./staff/" class="mobile-drawer-link">Saha Görevli Paneli (Offline QR)</a>
+        <a href="./kurumsal/" class="mobile-drawer-link">Davetli Şirket &amp; İK Paneli</a>
+        <a href="./led/" class="mobile-drawer-link">Alt Geçit LED &amp; Kampüs TV Ekranı</a>
         <a href="#mimari-cizimler" class="mobile-drawer-link">Mimari Konsept Çizimleri (TEDU360)</a>
         <a href="#mekansal-mimari" class="mobile-drawer-link">6 Sektörel Deneyim Alanı &amp; 6 Özel Odak Alanı</a>
         <a href="#campus-map" class="mobile-drawer-link">3D / 2D Senaryo A &amp; B Kampüs Master Planı</a>
@@ -680,6 +685,57 @@
     </div>
   </section>
 
+  <!-- Interactive SummitTED 2027 Digital Modules & Operations Hub (All 19 PLAN.md Modules) -->
+  <section class="sec-space sec-obsidian" id="dijital-moduller" style="border-top:1px solid rgba(255,255,255,0.1); border-bottom:1px solid rgba(255,255,255,0.1);">
+    <div class="container">
+      <div class="sec-head-split reveal">
+        <div>
+          <span class="eyebrow-tag">50.000 KULLANICI ÖLÇEĞİ &middot; TÜM DİJİTAL SAHA MODÜLLERİ</span>
+          <h2 class="sec-heading">İnteraktif Katılımcı &amp; Saha Deneyim Merkezi</h2>
+        </div>
+        <p class="sec-lead">
+          Görevliden bağımsız 4'lü masa QR check-in, salon canlı Q&amp;A, 6 sektörel zon keşif pasaportu, kişisel rota &amp; çakışma uyarıcısı, CV kliniği, engelsiz harita, QR kartvizit, ikram kuponu ve acil yardım akışlarını doğrudan deneyimleyin.
+        </p>
+      </div>
+
+      <!-- Operational Panels Launch Strip -->
+      <div class="ops-launch-grid reveal" style="margin-bottom:28px;">
+        <a href="./admin/" class="ops-launch-card is-red">
+          <span class="ops-tag">10+ YETKİLİ · 2FA / AUDIT LOG</span>
+          <strong>Admin Komuta Paneli &rarr;</strong>
+          <span>Davut Can Aslan, Kariyer Merkezi &amp; koordinatörler · Masa atama, Senaryo A↔B, tüm katılımcılar</span>
+        </a>
+        <a href="./staff/" class="ops-launch-card">
+          <span class="ops-tag">SAHA · OFFLINE ED25519 QR</span>
+          <strong>Saha Görevli Paneli &rarr;</strong>
+          <span>Hızlı kapı/Kırmızı Zon tarayıcı, stant destek görevleri, SOS/kayıp eşya &amp; kupon onayı</span>
+        </a>
+        <a href="./kurumsal/" class="ops-launch-card">
+          <span class="ops-tag">50–60 ŞİRKET · İK &amp; HEYET</span>
+          <strong>Davetli Şirket Paneli &rarr;</strong>
+          <span>"Saat kaçta hangi masadayım?", 1–5★ aday tarama, KVKK Excel export &amp; 14 gün devam eden eşleşme</span>
+        </a>
+        <a href="./led/" class="ops-launch-card">
+          <span class="ops-tag">ALT GEÇİT DİJİTAL TÜNEL · 16:9 / 9:16</span>
+          <strong>Alt Geçit LED &amp; TV Ekranı &rarr;</strong>
+          <span>Canlı yoğunluk, kapı yük dengeleme (Gate-2 · 2 dk), yaklaşan oturum &amp; sponsor akışı</span>
+        </a>
+      </div>
+
+      <!-- Tabbed Interactive Participant Modules -->
+      <div class="mod-hub-tabs" role="tablist" aria-label="Platform Modülleri">
+        <button type="button" class="mod-hub-tab is-active" data-hub-tab="tables4qr">4'lü Masa QR &amp; Yedek Liste</button>
+        <button type="button" class="mod-hub-tab" data-hub-tab="liveqa">Salon Canlı Q&amp;A</button>
+        <button type="button" class="mod-hub-tab" data-hub-tab="passport">6 Zon Pasaportu &amp; Kupon</button>
+        <button type="button" class="mod-hub-tab" data-hub-tab="planner">Kişisel Rota &amp; CV Kliniği</button>
+        <button type="button" class="mod-hub-tab" data-hub-tab="networking">QR Kartvizit &amp; Paylaşım</button>
+        <button type="button" class="mod-hub-tab" data-hub-tab="access_sos">Engelsiz Harita &amp; SOS</button>
+      </div>
+
+      <div class="mod-hub-stage spotlight-surface" id="mod-hub-stage" style="padding:26px;"></div>
+    </div>
+  </section>
+
   <!-- Frequently Asked Questions (FAQ) -->
   <section class="sec-space sec-obsidian" id="sss" style="border-bottom:1px solid rgba(255,255,255,0.1);">
     <div class="container">
@@ -809,11 +865,11 @@
           <strong style="display:block; margin-bottom:10px; font-size:12px; letter-spacing:0.9px; color:#FF6E6C;">ZİRVE EKOSİSTEMİ</strong>
           <ul class="footer-links">
             <li><a href="./kayit/">Kayıt &amp; Akreditasyon (/summit/kayit/)</a></li>
-            <li><a href="#mimari-cizimler">Mimari Konsept Çizimleri (TEDU360)</a></li>
-            <li><a href="#mekansal-mimari">6 Sektörel Deneyim Alanı &amp; 6 Odak Mekânı</a></li>
-            <li><a href="./egitim/">Eğitimler &amp; Kırmızı Zon Sertifikası</a></li>
-            <li><a href="#campus-map">3D / 2D Senaryo A &amp; B Master Planı</a></li>
-            <li><a href="../app/">SummitTED Katılımcı Uygulaması</a></li>
+            <li><a href="./egitim/">Çift Dilli Eğitim &amp; Sertifika (/summit/egitim/)</a></li>
+            <li><a href="./admin/">Admin Komuta Paneli (/summit/admin/)</a></li>
+            <li><a href="./staff/">Saha Görevli Paneli (/summit/staff/)</a></li>
+            <li><a href="./kurumsal/">Davetli Şirket &amp; İK Paneli (/summit/kurumsal/)</a></li>
+            <li><a href="./led/">Alt Geçit LED &amp; TV Ekranı (/summit/led/)</a></li>
           </ul>
         </div>
         <div>
@@ -926,10 +982,10 @@
     </div>
   </div>
 
-  <script src="./vendor/qrcode.min.js?v=11"></script>
-  <script src="./summitted-core.js?v=11"></script>
-  <script src="./app.js?v=11"></script>
-  <script type="module" src="./hero3d.js?v=11"></script>
-  <script type="module" src="./campus3d.js?v=11"></script>
+  <script src="./vendor/qrcode.min.js?v=13"></script>
+  <script src="./summitted-core.js?v=13"></script>
+  <script src="./app.js?v=13"></script>
+  <script type="module" src="./hero3d.js?v=13"></script>
+  <script type="module" src="./campus3d.js?v=13"></script>
 </body>
 </html>

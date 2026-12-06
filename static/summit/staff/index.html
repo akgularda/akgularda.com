@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saha Görevli Paneli | SummitTED 2027 · TED Üniversitesi</title>
+  <meta name="theme-color" content="#E41513">
+  <link rel="icon" type="image/svg+xml" href="../assets/submitted-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter+Tight:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=13">
+  <style>
+    body { background: #050917; color: #FFFFFF; }
+    .staff-wrap { padding: 28px 0 60px; }
+    .staff-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 20px; align-items: start; }
+    .staff-card { background: #0B1433; border: 1px solid rgba(255,255,255,0.14); padding: 22px; margin-bottom: 18px; }
+    .verdict-banner {
+      padding: 20px;
+      border: 2px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.04);
+      margin-top: 14px;
+      transition: all 0.2s ease;
+    }
+    .verdict-banner.is-allow { background: rgba(16,185,129,0.22); border-color: #10B981; color: #D1FAE5; }
+    .verdict-banner.is-deny { background: rgba(228,21,19,0.24); border-color: #E41513; color: #FECACA; }
+    .quick-qr-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    @media (max-width: 960px) { .staff-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-topbar">
+    <div class="container topbar-inner">
+      <a href="../" class="brand-lockup">
+        <img src="../assets/submitted-logo-ted-white.svg?v=4" alt="SummitTED 2027" class="topbar-logo-img">
+      </a>
+      <nav class="topbar-nav">
+        <a href="../" class="topbar-link">&larr; Ana Site</a>
+        <a href="../admin/" class="topbar-link">Admin Paneli</a>
+        <a href="../kurumsal/" class="topbar-link">Davetli Şirket</a>
+        <a href="../led/" class="topbar-link">Alt Geçit LED</a>
+      </nav>
+      <div class="topbar-actions">
+        <button type="button" id="btn-offline-sim" class="btn-kinetic-ghost" style="padding:8px 12px; font-size:11px;">
+          Çevrimdışı Mod: KAPALI (Online)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="staff-wrap">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:14px; margin-bottom:20px;">
+        <div>
+          <span class="eyebrow-tag" style="margin-bottom:4px;">SAHA GÖREVLİ PANELİ · OFFLINE ED25519 QR DOĞRULAMA</span>
+          <h1 style="margin:0; font-family:var(--font-display); font-size:clamp(24px,3vw,34px);">Hızlı Kapı, Kırmızı Zon &amp; Stant Destek Ekranı</h1>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <label for="staff-post-sel" style="font-size:12px; font-weight:700; color:#9FB0D4;">GÖREV NOKTASI:</label>
+          <select id="staff-post-sel" style="padding:9px 12px; background:#0B1433; border:1px solid rgba(255,255,255,0.24); color:#FFF; font-weight:700;">
+            <option value="Kırmızı Zon · K Blok Fuaye Kapısı">Kırmızı Zon · K Blok Kapı</option>
+            <option value="Gate-1 · Ziya Gökalp Ana Giriş">Gate-1 · Ziya Gökalp Ana Giriş</option>
+            <option value="Gate-2 · Yeni Kısım / Kolej Metrosu">Gate-2 · Yeni Kısım / Metro</option>
+            <option value="Çok Amaçlı Salon · Yuvarlak Masalar">Çok Amaçlı Salon · Yuvarlak Masa</option>
+            <option value="Ziya Gökalp · İkram & Kahve Kiosk">Ziya Gökalp · Kahve Kiosk</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="staff-grid">
+        <div>
+          <!-- 0.3s QR Verifier (ALLOW / DENY + Offline Ed25519) -->
+          <section class="staff-card" style="border-top:4px solid #E41513;">
+            <span class="eyebrow-tag" style="margin-bottom:4px;">0.3 SN HIZLI QR &amp; MANUEL YEDEK DOĞRULAYICI</span>
+            <h2 style="margin:0 0 10px; font-family:var(--font-display); font-size:21px;">Katılımcı QR / İsim / Sertifika Kodu Kontrolü</h2>
+            <form id="staff-scan-form" style="display:flex; gap:8px; flex-wrap:wrap;">
+              <input type="text" id="staff-scan-inp" placeholder="QR kodu, sertifika (SMTED-KZ-...) veya ad soyad..." style="flex:1; min-width:220px; padding:12px 14px; background:#050B1F; border:1px solid rgba(255,255,255,0.24); color:#FFF; font-size:14px;">
+              <button type="submit" class="btn-kinetic-red" style="padding:12px 20px;">DOĞRULA</button>
+            </form>
+
+            <div class="quick-qr-row">
+              <button type="button" class="btn-kinetic-ghost" data-quick-scan="SMTED-KZ-558584" style="padding:6px 10px; font-size:11px;">Geçerli Kırmızı Zon (Elif Yılmaz)</button>
+              <button type="button" class="btn-kinetic-ghost" data-quick-scan="Mert Kaya" style="padding:6px 10px; font-size:11px;">Mavi Zon Adayı (Kırmızı Kapıda Ret)</button>
+              <button type="button" class="btn-kinetic-ghost" data-quick-scan="SMTED-KZ-202601" style="padding:6px 10px; font-size:11px;">Örnek Şablon (Sahte Ret)</button>
+            </div>
+
+            <div class="verdict-banner" id="staff-verdict">
+              <strong style="display:block; font-family:var(--font-display); font-size:19px;">Tarama Hazır</strong>
+              <span style="font-size:13px; color:#B8C7E8;">Katılımcının dönen QR kodunu okutun veya yedek isim/kod girin. İnternet kesilirse cihazdaki Ed25519 açık anahtarıyla doğrulama sürer.</span>
+            </div>
+          </section>
+
+          <!-- Ziya Gökalp Single-Use Coupon Validator -->
+          <section class="staff-card">
+            <span class="eyebrow-tag" style="margin-bottom:4px;">ZİYA GÖKALP SOSYAL ALANI · TEK KULLANIMLIK KUPON</span>
+            <h2 style="margin:0 0 10px; font-family:var(--font-display); font-size:19px;">Sponsor Kahve &amp; İkram QR Onayı</h2>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <input type="text" id="staff-coupon-inp" value="USR-1002" style="flex:1; padding:10px 12px; background:#050B1F; border:1px solid rgba(255,255,255,0.22); color:#FFF;">
+              <button type="button" id="staff-coupon-btn" class="btn-kinetic-red" style="padding:10px 16px;">Kuponu Düş</button>
+            </div>
+            <div id="staff-coupon-res" style="margin-top:10px; font-size:13px; color:#93B4FF;">Aynı katılımcı QR'ının mükerrer kullanımı engellenir.</div>
+          </section>
+        </div>
+
+        <div>
+          <!-- Live Stand Support Tickets Queue -->
+          <section class="staff-card" style="border-left:4px solid #0284C7;">
+            <span class="eyebrow-tag" style="margin-bottom:4px;">KURUMSAL STANT DESTEK KUYRUĞU</span>
+            <h2 style="margin:0 0 12px; font-family:var(--font-display); font-size:19px;">Açık Stant Teknik Talepleri</h2>
+            <div id="staff-tickets-list" style="display:flex; flex-direction:column; gap:10px;"></div>
+          </section>
+
+          <!-- SOS & Lost-and-Found Queue -->
+          <section class="staff-card" style="border-left:4px solid #E41513;">
+            <span class="eyebrow-tag" style="margin-bottom:4px;">ACİL SAĞLIK &amp; KAYIP EŞYA (SOS)</span>
+            <h2 style="margin:0 0 12px; font-family:var(--font-display); font-size:19px;">Saha Müdahale Bildirimleri</h2>
+            <div id="staff-sos-list" style="display:flex; flex-direction:column; gap:10px;"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="../summitted-core.js?v=13"></script>
+  <script src="./staff.js?v=13"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'summitted-2027-v12';
+const CACHE_NAME = 'summitted-2027-v13';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -12,6 +12,17 @@ const CORE_ASSETS = [
   './kayit/',
   './kayit/index.html',
   './kayit/kayit.js',
+  './admin/',
+  './admin/index.html',
+  './admin/admin.js',
+  './staff/',
+  './staff/index.html',
+  './staff/staff.js',
+  './kurumsal/',
+  './kurumsal/index.html',
+  './kurumsal/kurumsal.js',
+  './led/',
+  './led/index.html',
   './assets/submitted-mark.svg',
   './assets/submitted-logo-ted-white.svg'
 ];

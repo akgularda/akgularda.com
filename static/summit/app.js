@@ -845,28 +845,46 @@
     `).join('');
   }
 
-  // 10. Open Positions Pool
+  // 10. Open Positions Pool (with 1-Click Digital Job Board Apply -> flows to /summit/kurumsal/)
   const posGrid = document.getElementById('open-positions-grid');
-  if (posGrid && Array.isArray(Core.OPEN_POSITIONS)) {
-    posGrid.innerHTML = Core.OPEN_POSITIONS.map((p) => `
-      <article class="position-card">
-        <div>
-          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
-            <span style="font-family:var(--font-condensed); font-size:12px; font-weight:700; color:#FF6E6C; letter-spacing:0.9px;">${p.company}</span>
-            <span style="font-size:10.5px; font-weight:700; padding:3px 7px; background:rgba(255,255,255,0.08); color:#DCE6FA;">${p.type}</span>
+  function renderOpenPositions() {
+    if (!posGrid || !Array.isArray(Core.OPEN_POSITIONS)) return;
+    const ops = Core.loadOpsState ? Core.loadOpsState() : { jobApplications: [] };
+    const appliedSet = new Set((ops.jobApplications || []).map((a) => a.posId));
+    posGrid.innerHTML = Core.OPEN_POSITIONS.map((p) => {
+      const done = appliedSet.has(p.id);
+      return `
+        <article class="position-card">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
+              <span style="font-family:var(--font-condensed); font-size:12px; font-weight:700; color:#FF6E6C; letter-spacing:0.9px;">${p.company}</span>
+              <span style="font-size:10.5px; font-weight:700; padding:3px 7px; background:rgba(255,255,255,0.08); color:#DCE6FA;">${p.type}</span>
+            </div>
+            <h3 style="margin:0 0 6px; font-family:var(--font-display); font-size:17px; color:#FFFFFF;">${p.title}</h3>
+            <div style="font-size:12px; color:#A9B8D9; margin-bottom:10px;">${p.zone} &middot; 14 Günlük Devam Eden Eşleşme</div>
+            <div style="display:flex; flex-wrap:wrap; gap:5px;">
+              ${p.tags.map((t) => `<span class="glass-pill" style="font-size:10.5px; padding:3px 8px;">${t}</span>`).join('')}
+            </div>
           </div>
-          <h3 style="margin:0 0 6px; font-family:var(--font-display); font-size:17px; color:#FFFFFF;">${p.title}</h3>
-          <div style="font-size:12px; color:#A9B8D9; margin-bottom:10px;">${p.zone}</div>
-          <div style="display:flex; flex-wrap:wrap; gap:5px;">
-            ${p.tags.map((t) => `<span class="glass-pill" style="font-size:10.5px; padding:3px 8px;">${t}</span>`).join('')}
+          <div style="display:flex; gap:8px; margin-top:10px;">
+            <button type="button" class="${done ? 'btn-kinetic-ghost' : 'btn-kinetic-red'}" data-apply-job="${p.id}" style="flex:1; padding:8px 10px; font-size:11px; justify-content:center;" ${done ? 'disabled' : ''}>
+              ${done ? 'Başvuruldu ✓ (Şirket Panelinde)' : 'Tek Tıkla Profil & CV Başvur'}
+            </button>
           </div>
-        </div>
-        <a href="../app/?tab=synergy" class="btn-kinetic-ghost" style="margin-top:10px; padding:8px 12px; font-size:11px; justify-content:center;">
-          Fuaye MP'de 5 Dk Görüşme İste &rarr;
-        </a>
-      </article>
-    `).join('');
+        </article>
+      `;
+    }).join('');
+
+    posGrid.querySelectorAll('[data-apply-job]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (Core.applyJobPost) {
+          Core.applyJobPost(btn.dataset.applyJob);
+          renderOpenPositions();
+        }
+      });
+    });
   }
+  renderOpenPositions();
 
   // 11. RadioTEDU Live Studio Schedule & Interactive Ambient Audio Check
   const radioGrid = document.getElementById('radio-schedule-grid');
@@ -945,6 +963,333 @@
       </details>
     `).join('');
   }
+
+  // 13B. Interactive 19-Module Platform Hub Controller
+  let activeHubTab = 'tables4qr';
+  let lastScannedTableMsg = '';
+
+  function renderModHub() {
+    const stage = document.getElementById('mod-hub-stage');
+    if (!stage || !Core.loadOpsState) return;
+    const ops = Core.loadOpsState();
+
+    if (activeHubTab === 'tables4qr') {
+      stage.innerHTML = `
+        <div class="hub-two-col">
+          <div>
+            <span class="eyebrow-tag" style="margin-bottom:6px;">GÖREVLİDEN BAĞIMSIZ 4'LÜ MASA QR SİSTEMİ</span>
+            <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:21px;">Çok Amaçlı Salon Yuvarlak Masaları (4 × 4 = 16 QR)</h3>
+            <p style="margin:0 0 14px; font-size:13.5px; color:#B8C7E8;">
+              Her masanın 4 kenarında bağımsız fiziksel QR etiketi bulunur. Katılımcı görevli beklemeden önündeki QR'ı okutur; onaylı slot açılır, <strong>T-5 dk</strong> no-show koltuğu yedek listeye otomatik devredilir.
+            </p>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              ${ops.roundtables.map((rt) => `
+                <div class="hub-subcard">
+                  <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+                    <strong style="font-size:15px;">${rt.name}</strong>
+                    <span class="glass-pill">${rt.seated}/${rt.capacity} Masada · ${rt.waitlist} Yedek</span>
+                  </div>
+                  <div style="font-size:12px; color:#9FB0D4; margin-top:2px;">${rt.day} · ${rt.host}</div>
+                  <div class="qr-4-grid">
+                    ${rt.qrs.map((q, qi) => `<button type="button" class="qr-4-chip" data-scan-rt="${rt.id}|${q}">QR-${qi + 1}: ${q} &rarr;</button>`).join('')}
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <div class="hub-subcard" style="border-left:4px solid #10B981;">
+              <span class="eyebrow-tag" style="color:#34D399; margin-bottom:4px;">ANLIK TARAMA &amp; OFFLINE ED25519 SONUCU</span>
+              <div id="rt-scan-result" style="font-size:13.5px; color:#E2E9FA; line-height:1.55;">
+                ${lastScannedTableMsg || 'Soldaki 4lü masa QR butonlarından herhangi birine tıklayarak görevliden bağımsız masa check-in ve yedek liste akışını test edin.'}
+              </div>
+            </div>
+            <div class="hub-subcard">
+              <span class="eyebrow-tag" style="margin-bottom:4px;">FUAYE MEETING POINT (MP-01..24 · 96 QR)</span>
+              <h4 style="margin:0 0 6px; font-family:var(--font-display); font-size:17px;">Çift Taraflı Otomatik Kronometre &amp; No-Show</h4>
+              <p style="margin:0 0 10px; font-size:13px; color:#B8C7E8;">
+                Her Meeting Point masasında 4 köşe QR bulunur. Eşleşen iki katılımcı okuttuğunda <strong>05:00 / 15:00</strong> sayaç her iki telefonda senkron başlar; 2 dk içinde tarama olmazsa masa boşa düşer.
+              </p>
+              <a href="../app/?tab=meetings" class="btn-kinetic-red" style="padding:9px 14px; font-size:11.5px;">Meeting Point Masalarını Aç &rarr;</a>
+            </div>
+          </div>
+        </div>
+      `;
+
+      stage.querySelectorAll('[data-scan-rt]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const [rtId, qrCode] = btn.dataset.scanRt.split('|');
+          const rt = ops.roundtables.find((x) => x.id === rtId);
+          lastScannedTableMsg = `
+            <div style="padding:12px; background:rgba(16,185,129,0.18); border:1px solid #10B981; margin-bottom:8px;">
+              <strong style="color:#34D399; display:block; font-size:15px;">GEÇİŞ ONAYLI · MASADA CHECK-IN YAPILDI</strong>
+              <span>Okutulan Kod: <code>${qrCode}</code> &middot; ${rt ? rt.name : rtId} (${rt ? rt.day : ''})</span>
+            </div>
+            <div style="font-size:12px; color:#9FB0D4;">Moderatör ekranına anlık iletildi. İnternet kesilirse cihazdaki Ed25519 yerel imzalı bilet üzerinden <strong>Çevrimdışı Onaylı</strong> moduna geçer.</div>
+          `;
+          renderModHub();
+        });
+      });
+    } else if (activeHubTab === 'liveqa') {
+      const sorted = [...ops.qaItems].sort((a, b) => b.votes - a.votes);
+      stage.innerHTML = `
+        <div class="hub-two-col">
+          <div>
+            <span class="eyebrow-tag" style="margin-bottom:6px;">SALON QR &amp; YOUTUBE CEBİ CANLI SORU-CEVAP</span>
+            <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:21px;">En Çok Oy Alan Sorular (Upvote)</h3>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              ${sorted.filter((q) => q.approved).map((q) => `
+                <div class="hub-subcard" style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
+                  <div>
+                    <div style="font-family:var(--font-condensed); font-size:11.5px; font-weight:700; color:#FF807E;">${q.room} &middot; ${q.author}</div>
+                    <div style="font-size:13.5px; color:#FFFFFF; margin-top:4px;">${q.text}</div>
+                  </div>
+                  <button type="button" class="btn-kinetic-ghost" data-upvote-qa="${q.id}" style="padding:8px 12px; font-size:12px; flex-shrink:0;">
+                    &#9650; ${q.votes}
+                  </button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+          <div class="hub-subcard">
+            <span class="eyebrow-tag" style="margin-bottom:6px;">KONUŞMACIYA VEYA RADIOTEDU KONUĞUNA SORU GÖNDER</span>
+            <h4 style="margin:0 0 12px; font-family:var(--font-display); font-size:18px;">Yeni Canlı Soru Gönder</h4>
+            <form id="hub-qa-form" class="dark-form-grid" style="grid-template-columns:1fr;">
+              <div class="dark-field">
+                <label for="qa-room-sel">Salon / Yayın Noktası</label>
+                <select id="qa-room-sel">
+                  <option>A/B Blok · ERU × EFS Ortak Oturumu</option>
+                  <option>Ahmet Ersan · Ana Sahne</option>
+                  <option>YouTube Cebi · RadioTEDU Canlı</option>
+                  <option>D Blok · Tech &amp; Innovation</option>
+                </select>
+              </div>
+              <div class="dark-field">
+                <label for="qa-author-inp">Ad Soyad / Üniversite</label>
+                <input type="text" id="qa-author-inp" required placeholder="Örn: Arda Akgül (TEDÜ)">
+              </div>
+              <div class="dark-field">
+                <label for="qa-text-inp">Sorunuz</label>
+                <textarea id="qa-text-inp" rows="3" required placeholder="Konuşmacıya yöneltmek istediğiniz soru..."></textarea>
+              </div>
+              <button type="submit" class="btn-kinetic-red" style="justify-content:center;">SORUYU CANLI AKIŞA GÖNDER &rarr;</button>
+            </form>
+          </div>
+        </div>
+      `;
+      stage.querySelectorAll('[data-upvote-qa]').forEach((b) => {
+        b.addEventListener('click', () => { Core.upvoteQaQuestion(b.dataset.upvoteQa); renderModHub(); });
+      });
+      stage.querySelector('#hub-qa-form')?.addEventListener('submit', (ev) => {
+        ev.preventDefault();
+        Core.submitQaQuestion({
+          room: stage.querySelector('#qa-room-sel').value,
+          author: stage.querySelector('#qa-author-inp').value,
+          text: stage.querySelector('#qa-text-inp').value
+        });
+        renderModHub();
+      });
+    } else if (activeHubTab === 'passport') {
+      const stamps = new Set(ops.passportStamps || []);
+      const targets = [
+        ...Core.SECTORAL_ZONES.map((z) => ({ id: z.id, label: z.name, sub: z.code })),
+        { id: 'focus-tunnel', label: 'Alt Geçit Dijital Tüneli', sub: 'ÖZEL ODAK' },
+        { id: 'focus-broadcast', label: 'Canlı Yayın & YouTube Cebi', sub: 'MEDYA' }
+      ];
+      const earned = stamps.size >= 4;
+      stage.innerHTML = `
+        <div class="hub-two-col">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+              <div>
+                <span class="eyebrow-tag" style="margin-bottom:4px;">6 SEKTÖREL ZON KEŞİF PASAPORTU</span>
+                <h3 style="margin:0; font-family:var(--font-display); font-size:20px;">SummitTED Explorer (${stamps.size} / 8 Damga)</h3>
+              </div>
+              <span class="glass-pill" style="${earned ? 'background:rgba(16,185,129,0.22); border-color:#10B981; color:#D1FAE5;' : ''}">
+                ${earned ? 'EXPLORER ROZETİ AÇILDI ✓' : '4+ Damgada Rozet Açılır'}
+              </span>
+            </div>
+            <div class="passport-grid">
+              ${targets.map((t) => {
+                const on = stamps.has(t.id);
+                return `<button type="button" class="passport-stamp-btn ${on ? 'is-stamped' : ''}" data-stamp-id="${t.id}">
+                  <strong style="display:block;">${on ? '✓ ' : '+ '}${t.label}</strong>
+                  <span style="font-size:10.5px; opacity:0.8;">${t.sub}</span>
+                </button>`;
+              }).join('')}
+            </div>
+          </div>
+          <div class="hub-subcard">
+            <span class="eyebrow-tag" style="margin-bottom:4px;">ZİYA GÖKALP SOSYAL ALANI · TEK KULLANIMLIK QR KUPON</span>
+            <h4 style="margin:0 0 8px; font-family:var(--font-display); font-size:18px;">Sponsor Kahve &amp; İkram Aktivasyonu</h4>
+            <p style="margin:0 0 12px; font-size:13px; color:#B8C7E8;">
+              Katılımcı QR'ı kioskta okutulduğunda tek kullanımlık hak düşer; aynı QR'ın mükerrer kullanımı engellenir.
+            </p>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+              <input type="text" id="coupon-code-inp" value="USR-1004" style="flex:1; padding:10px 12px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.2); color:#FFF;">
+              <button type="button" class="btn-kinetic-red" id="btn-test-coupon" style="padding:10px 14px;">Kuponu Onayla</button>
+            </div>
+            <div id="coupon-msg" style="font-size:12.5px; color:#93B4FF; margin-bottom:10px;">Test etmek için farklı veya aynı kodla (ör. USR-1001) deneyin.</div>
+            <div style="font-size:12px; color:#9FB0D4;">Kullanılan Kupon Sayısı: <strong style="color:#FFF;">${ops.couponsRedeemed.length}</strong></div>
+          </div>
+        </div>
+      `;
+      stage.querySelectorAll('[data-stamp-id]').forEach((b) => {
+        b.addEventListener('click', () => { Core.stampPassport(b.dataset.stampId); renderModHub(); });
+      });
+      stage.querySelector('#btn-test-coupon')?.addEventListener('click', () => {
+        const c = stage.querySelector('#coupon-code-inp').value;
+        const r = Core.redeemCoupon(c, c, 'Ziya Gökalp Sponsor Filtre Kahve', 'Kiosk-01');
+        const msg = stage.querySelector('#coupon-msg');
+        if (msg) {
+          msg.style.color = r.ok ? '#34D399' : '#FF6E6C';
+          msg.textContent = r.ok ? `${c} için kahve kuponu onaylandı ✓ (Kiosk-01)` : r.message;
+        }
+      });
+    } else if (activeHubTab === 'planner') {
+      stage.innerHTML = `
+        <div class="hub-two-col">
+          <div class="hub-subcard">
+            <span class="eyebrow-tag" style="margin-bottom:4px;">KİŞİSEL ZİRVE ROTASI &amp; ÇAKIŞMA UYARICISI</span>
+            <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:19px;">24 Mart 2027 · Kişisel Program Akışı</h3>
+            <div style="display:flex; flex-direction:column; gap:8px; font-size:13px;">
+              <div style="padding:10px; background:rgba(255,255,255,0.04); border-left:3px solid #10B981;"><strong>09:30–10:15</strong> · Açılış Konuşmaları (Ahmet Ersan) · <em>15 Dk Bildirim Açık</em></div>
+              <div style="padding:10px; background:rgba(228,21,19,0.16); border-left:3px solid #E41513;">
+                <strong>11:00–12:00 · ÇAKIŞMA UYARISI:</strong> ERU × EFS Ortak Oturumu (A/B Blok) ile Kırmızı Zon Paneli (10:30–11:15) çakışıyor — öncelikli tercihiniz <strong>ERU × EFS</strong> olarak işaretlendi.
+              </div>
+              <div style="padding:10px; background:rgba(255,255,255,0.04); border-left:3px solid #7C3AED;"><strong>14:00–15:30</strong> · Çok Amaçlı Salon Yuvarlak Masa RT-01 (4lü QR Check-in)</div>
+              <div style="padding:10px; background:rgba(2,132,199,0.14); border-left:3px solid #0284C7;"><strong>26 Mart – 8 Nisan 2027:</strong> Zirve Sonrası <strong>14 Günlük Devam Eden Eşleşme</strong> penceresi otomatik aktifleşir.</div>
+            </div>
+          </div>
+          <div class="hub-subcard">
+            <span class="eyebrow-tag" style="margin-bottom:4px;">EDUCATION &amp; GLOBAL CAREERS · 10 DK SLOT</span>
+            <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:19px;">CV &amp; Portfolyo Kliniği Randevusu</h3>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              ${ops.cvSlots.map((s) => `
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; padding:9px 12px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12);">
+                  <div>
+                    <strong style="display:block; font-size:13px;">${s.time} · ${s.mentor}</strong>
+                    <span style="font-size:11.5px; color:#9FB0D4;">${s.focus}</span>
+                  </div>
+                  <button type="button" class="${s.bookedBy ? 'btn-kinetic-ghost' : 'btn-kinetic-red'}" data-book-cv="${s.id}" ${s.bookedBy ? 'disabled' : ''} style="padding:7px 11px; font-size:11px; flex-shrink:0;">
+                    ${s.bookedBy ? `Dolu (${s.bookedBy})` : '10 Dk Ayırt'}
+                  </button>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+      stage.querySelectorAll('[data-book-cv]').forEach((b) => {
+        b.addEventListener('click', () => { Core.bookCvClinicSlot(b.dataset.bookCv); renderModHub(); });
+      });
+    } else if (activeHubTab === 'networking') {
+      stage.innerHTML = `
+        <div class="hub-two-col">
+          <div class="hub-subcard">
+            <span class="eyebrow-tag" style="margin-bottom:4px;">KATILIMCILAR ARASI PEER QR KARTVİZİT</span>
+            <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:19px;">Bağlantılarım (${ops.peerCards.length})</h3>
+            <div style="display:flex; flex-direction:column; gap:8px; margin-bottom:12px;">
+              ${ops.peerCards.map((c) => `
+                <div style="padding:10px 12px; background:rgba(255,255,255,0.04); border-left:3px solid #0284C7;">
+                  <strong style="display:block; font-size:13.5px;">${c.name} <small style="color:#93B4FF;">· ${c.org}</small></strong>
+                  <span style="font-size:12px; color:#B8C7E8;">${c.tags} — ${c.note}</span>
+                </div>
+              `).join('')}
+            </div>
+            <form id="hub-peer-form" style="display:flex; gap:8px; flex-wrap:wrap;">
+              <input type="text" id="peer-name-inp" required placeholder="Yeni Bağlantı Adı (QR El Sıkışma)" style="flex:1; padding:9px 11px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.2); color:#FFF;">
+              <button type="submit" class="btn-kinetic-red" style="padding:9px 14px; font-size:11.5px;">QR Kartvizit Ekle +</button>
+            </form>
+          </div>
+          <div class="hub-subcard">
+            <span class="eyebrow-tag" style="margin-bottom:4px;">VİRAL YAYILIM · TEK TIK PAYLAŞIM KARTI</span>
+            <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:19px;">LinkedIn &amp; Instagram Kartı Oluştur</h3>
+            <p style="margin:0 0 14px; font-size:13px; color:#B8C7E8; line-height:1.55;">
+              Kayıt olan veya Kırmızı Zon sertifikasını alan her katılımcı, kendi adıyla markalı <strong>1200×627 LinkedIn</strong> ve <strong>1080×1350 Instagram</strong> görselini Eğitim &amp; Sertifika stüdyosundan tek tıkla PNG indirir.
+            </p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="./egitim/#ornek-sertifika" class="btn-kinetic-red" style="padding:10px 16px; font-size:11.5px;">Paylaşım Kartı Stüdyosunu Aç &rarr;</a>
+              <a href="./kayit/" class="btn-kinetic-ghost" style="padding:10px 14px; font-size:11.5px;">Akreditasyon Kartımı Al</a>
+            </div>
+          </div>
+        </div>
+      `;
+      stage.querySelector('#hub-peer-form')?.addEventListener('submit', (ev) => {
+        ev.preventDefault();
+        const nm = stage.querySelector('#peer-name-inp').value.trim();
+        if (nm) {
+          Core.addPeerCard({ name: nm, org: 'TEDÜ Zirve Katılımcısı', tags: 'FinTech, AI', note: 'QR Kartvizit el sıkışması' });
+          renderModHub();
+        }
+      });
+    } else if (activeHubTab === 'access_sos') {
+      stage.innerHTML = `
+        <div class="hub-two-col">
+          <div class="hub-subcard">
+            <span class="eyebrow-tag" style="margin-bottom:4px;">ENGELSİZ KAMPÜS &amp; İHTİYAÇ NOKTALARI</span>
+            <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:19px;">Erişilebilirlik &amp; Temel Hizmetler</h3>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              ${(Core.ACCESSIBILITY_POIS || []).map((poi) => `
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; padding:9px 11px; background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12);">
+                  <div>
+                    <strong style="display:block; font-size:13px;">${poi.label}</strong>
+                    <span style="font-size:11.5px; color:#9FB0D4;">${poi.location}</span>
+                  </div>
+                  <span class="glass-pill" style="font-size:10.5px; flex-shrink:0;">${poi.status}</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+          <div class="hub-subcard" style="border-left:4px solid #E41513;">
+            <span class="eyebrow-tag" style="margin-bottom:4px;">SAHA YARDIM · ACİL SAĞLIK &amp; KAYIP EŞYA (SOS)</span>
+            <h3 style="margin:0 0 10px; font-family:var(--font-display); font-size:19px;">Admin &amp; Görevli Paneline Anlık Bildir</h3>
+            <form id="hub-sos-form" class="dark-form-grid" style="grid-template-columns:1fr;">
+              <div class="dark-field">
+                <label for="sos-kind">Bildirim Türü</label>
+                <select id="sos-kind">
+                  <option>Kayıp Eşya / Kimlik</option>
+                  <option>Acil Sağlık / İlk Yardım</option>
+                  <option>Kalabalık / Kapı Yoğunluğu</option>
+                  <option>Engelsiz Erişim Desteği</option>
+                </select>
+              </div>
+              <div class="dark-field">
+                <label for="sos-loc">Kampüs Konumu</label>
+                <input type="text" id="sos-loc" required placeholder="Örn: İncesu Çadır Doğu Girişi / Alt Geçit">
+              </div>
+              <div class="dark-field">
+                <label for="sos-det">Kısa Açıklama</label>
+                <input type="text" id="sos-det" required placeholder="Örn: Siyah sırt çantası danışma önüne bırakıldı">
+              </div>
+              <button type="submit" class="btn-kinetic-red" style="justify-content:center;">KOMUTA MERKEZİNE İLET &rarr;</button>
+            </form>
+            <div id="sos-ok-msg" style="margin-top:10px; font-size:12.5px; color:#34D399; font-weight:700;"></div>
+          </div>
+        </div>
+      `;
+      stage.querySelector('#hub-sos-form')?.addEventListener('submit', (ev) => {
+        ev.preventDefault();
+        const rec = Core.addSosReport({
+          kind: stage.querySelector('#sos-kind').value,
+          location: stage.querySelector('#sos-loc').value,
+          detail: stage.querySelector('#sos-det').value
+        });
+        const msg = stage.querySelector('#sos-ok-msg');
+        if (msg) msg.textContent = `${rec.id} numaralı bildirim Admin & Görevli Paneli ekranına iletildi ✓`;
+        ev.target.reset();
+      });
+    }
+  }
+
+  document.querySelectorAll('[data-hub-tab]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeHubTab = btn.dataset.hubTab;
+      document.querySelectorAll('[data-hub-tab]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      renderModHub();
+    });
+  });
+  renderModHub();
 
   // 14. TR / EN Language Switcher
   const SITE_I18N = {

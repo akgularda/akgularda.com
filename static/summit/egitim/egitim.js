@@ -17,6 +17,71 @@
   let examDeadline = 0;
   let examActive = false;
   let lastModulesSig = '';
+  let eduLang = 'tr';
+
+  // Publication-grade Text + Interactive SVG Charts per Module (TR & EN)
+  const MODULE_CHARTS = {
+    'mod-01': {
+      trTitle: 'İnteraktif Grafik 01 · STAR Çıktı & Yetkinlik Ölçüm Matrisi',
+      enTitle: 'Interactive Chart 01 · STAR Quantified Output Matrix',
+      trReading: 'Kırmızı Zon değerlendirmesinde "çok çalıştım" gibi genel ifadeler 18/100 bandında kalırken; ölçülebilir metrik (ör. MAE hatası -%18, süre 4 saatten 45 dkya) ve doğrulanabilir repo/rapor kanıtı 92/100 bandına çıkar.',
+      enReading: 'In Red Zone screening, vague claims score around 18/100, whereas quantified impact (e.g., -18% MAE error, 4h to 45m cycle reduction) backed by verifiable repos reaches 92/100.',
+      svg: `
+        <svg viewBox="0 0 420 132" style="width:100%; height:auto; display:block; background:#050B1F; border:1px solid rgba(255,255,255,0.12);">
+          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">KIRMIZI ZON RUBRİK ETKİ SKORU (0-100)</text>
+          <rect x="14" y="34" width="68" height="18" fill="#475569"/><text x="88" y="47" fill="#CBD5E1" font-size="10">Genel Özet (18p)</text>
+          <rect x="14" y="60" width="168" height="18" fill="#292E6F"/><text x="188" y="73" fill="#DCE6FF" font-size="10">Ders Notu + CV (46p)</text>
+          <rect x="14" y="86" width="265" height="18" fill="#0284C7"/><text x="285" y="99" fill="#E0F2FE" font-size="10">Proje + Link (74p)</text>
+          <rect x="14" y="108" width="286" height="16" fill="#E41513"/><text x="306" y="120" fill="#FFFFFF" font-size="10" font-weight="700">Metrik + Kanıt (92p)</text>
+        </svg>`
+    },
+    'mod-02': {
+      trTitle: 'İnteraktif Grafik 02 · 300 Saniye Meeting Point Zaman Bloku',
+      enTitle: 'Interactive Chart 02 · 300-Second Meeting Point Timeline',
+      trReading: '5 dakikalık Fuaye Meeting Point görüşmesi 3 disiplinli faza ayrılır: 0–60 sn net konumlanma, 60–240 sn hedef ekibin problemine yönelik somut katkı, 240–300 sn teknik vaka / sonraki adım netleştirmesi.',
+      enReading: 'A 5-minute Fuaye Meeting Point follows 3 strict phases: 0–60s positioning, 60–240s domain-matched impact proof, and 240–300s concrete next-step alignment.',
+      svg: `
+        <svg viewBox="0 0 420 116" style="width:100%; height:auto; display:block; background:#050B1F; border:1px solid rgba(255,255,255,0.12);">
+          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">300 SANİYE GÖRÜŞME MİMARİSİ (MP-01..24)</text>
+          <rect x="14" y="34" width="84" height="36" fill="#E41513"/><text x="22" y="50" fill="#FFF" font-size="10" font-weight="700">0–60 sn</text><text x="22" y="63" fill="#FFE4E4" font-size="9">Net Konum</text>
+          <rect x="104" y="34" width="212" height="36" fill="#292E6F"/><text x="114" y="50" fill="#FFF" font-size="10" font-weight="700">60–240 sn · Çekirdek Değer</text><text x="114" y="63" fill="#CBD6EE" font-size="9">Ölçülebilir Proje &amp; Kurum Uyumu</text>
+          <rect x="322" y="34" width="84" height="36" fill="#059669"/><text x="330" y="50" fill="#FFF" font-size="10" font-weight="700">240–300 sn</text><text x="330" y="63" fill="#D1FAE5" font-size="9">Sonraki Adım</text>
+          <text x="14" y="96" fill="#93B4FF" font-size="10">Kural: 4lü Masa QR okutulduğunda kronometre her iki cihazda otomatik başlar.</text>
+        </svg>`
+    },
+    'mod-03': {
+      trTitle: 'İnteraktif Grafik 03 · LTV / CAC & Churn Duyarlılık Eğrisi (ERU × EFS)',
+      enTitle: 'Interactive Chart 03 · LTV / CAC & Churn Sensitivity (ERU × EFS)',
+      trReading: 'Birim ekonomide ARPU = 500 TL, Brüt Marj = %60 iken aylık net katkı 300 TLdir. Aylık Churn %10da LTV = 3.000 TL (2.5x CAC); Churn %5e indiğinde LTV = 6.000 TL (5.0x CAC) ile sağlıklı büyüme eşiği (>= 3x) aşılır.',
+      enReading: 'With ARPU=500 and 60% gross margin (300/mo contribution), 10% monthly churn yields LTV=3,000 (2.5x CAC); cutting churn to 5% doubles LTV to 6,000 (5.0x CAC), clearing the >=3x benchmark.',
+      svg: `
+        <svg viewBox="0 0 420 132" style="width:100%; height:auto; display:block; background:#050B1F; border:1px solid rgba(255,255,255,0.12);">
+          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">CHURN ORANINA GÖRE LTV / CAC ÇARPANI (HEDEF &ge; 3.0x)</text>
+          <line x1="14" y1="54" x2="404" y2="54" stroke="#10B981" stroke-dasharray="4 3" stroke-width="1.2"/>
+          <text x="328" y="49" fill="#34D399" font-size="9.5" font-weight="700">Sağlıklı Eşik 3.0x</text>
+          <rect x="34" y="92" width="54" height="24" fill="#DC2626"/><text x="39" y="87" fill="#FCA5A5" font-size="10">1.5x</text><text x="38" y="127" fill="#9FB0D4" font-size="9">Churn %15</text>
+          <rect x="134" y="76" width="54" height="40" fill="#F59E0B"/><text x="139" y="71" fill="#FDE68A" font-size="10">2.5x</text><text x="138" y="127" fill="#9FB0D4" font-size="9">Churn %10</text>
+          <rect x="234" y="42" width="54" height="74" fill="#0284C7"/><text x="239" y="37" fill="#7DD3FC" font-size="10" font-weight="700">5.0x</text><text x="241" y="127" fill="#9FB0D4" font-size="9">Churn %5</text>
+          <rect x="334" y="28" width="54" height="88" fill="#10B981"/><text x="339" y="24" fill="#6EE7B7" font-size="10" font-weight="700">8.3x</text><text x="341" y="127" fill="#9FB0D4" font-size="9">Churn %3</text>
+        </svg>`
+    },
+    'mod-04': {
+      trTitle: 'İnteraktif Grafik 04 · Sistem Doğrulama (V-Model) & KVKK Karar Akışı',
+      enTitle: 'Interactive Chart 04 · V-Model Verification & Privacy Decision Flow',
+      trReading: 'Savunma ve FinTech projelerinde her gereksinim tasarım→birim→entegrasyon→kabul testleriyle izlenir; kişisel/kurumsal veriler anonimleştirilmeden asla harici araçlara veya açık repolara yüklenmez.',
+      enReading: 'In defense and FinTech engineering, every requirement traces through unit, integration, and acceptance tests; PII/corporate datasets must never leave authorized boundaries un-anonymized.',
+      svg: `
+        <svg viewBox="0 0 420 116" style="width:100%; height:auto; display:block; background:#050B1F; border:1px solid rgba(255,255,255,0.12);">
+          <text x="14" y="20" fill="#9FB0D4" font-family="Barlow Condensed,sans-serif" font-size="11" font-weight="700">V-MODEL İZLENEBİLİRLİK &amp; ETİK/KVKK KAPILARI</text>
+          <polyline points="38,38 118,86 210,96 302,86 382,38" fill="none" stroke="#E41513" stroke-width="2.5"/>
+          <circle cx="38" cy="38" r="5" fill="#0284C7"/><text x="14" y="54" fill="#E2E9FA" font-size="9">Gereksinim</text>
+          <circle cx="118" cy="86" r="5" fill="#292E6F"/><text x="84" y="104" fill="#E2E9FA" font-size="9">Mimari &amp; KVKK</text>
+          <circle cx="210" cy="96" r="5" fill="#E41513"/><text x="184" y="84" fill="#FFB4B2" font-size="9" font-weight="700">Uygulama</text>
+          <circle cx="302" cy="86" r="5" fill="#0284C7"/><text x="272" y="104" fill="#E2E9FA" font-size="9">Entegrasyon/HIL</text>
+          <circle cx="382" cy="38" r="5" fill="#10B981"/><text x="336" y="54" fill="#6EE7B7" font-size="9" font-weight="700">Kabul Onayı</text>
+        </svg>`
+    }
+  };
 
   function seededShuffle(items, key) {
     if (shuffleCache[key]) return shuffleCache[key];
@@ -221,7 +286,7 @@
               ${m.code} &middot; ${m.duration.toUpperCase()}
             </span>
             <span style="padding:4px 9px; font-size:10.5px; font-weight:800; background:${done ? '#065F46' : 'rgba(255,255,255,0.08)'}; color:#FFFFFF;">
-              ${done ? '3/3 VAKA GEÇİLDİ' : (watched ? 'TEST AÇIK' : 'VİDEO KİLİTLİ')}
+              ${done ? '3/3 VAKA GEÇİLDİ' : (watched ? 'TEST AÇIK' : 'GRAFİK KİLİTLİ')}
             </span>
           </div>
 
@@ -229,16 +294,17 @@
           <p style="margin:0; font-size:13.5px; color:#B4C3E3; line-height:1.55;">${m.summary}</p>
 
           <div class="video-slot-frame">
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
-              <strong style="font-size:12px; color:#FFFFFF;">ZORUNLU DERS VİDEOSU (0${idx + 1})</strong>
-              <span style="font-size:11px; color:#9FB0D4;" id="vstatus-${m.id}">${watched ? '%100 İzlendi · Test Açık' : 'İzlenmeden Test Açılmaz'}</span>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+              <strong style="font-size:12px; color:#FFFFFF;">${(MODULE_CHARTS[m.id] && (eduLang === 'en' ? MODULE_CHARTS[m.id].enTitle : MODULE_CHARTS[m.id].trTitle)) || 'METİN & GRAFİK DERSİ'}</strong>
+              <span style="font-size:11px; color:${watched ? '#34D399' : '#9FB0D4'}; font-weight:700;" id="vstatus-${m.id}">${watched ? (eduLang === 'en' ? 'Reviewed · Cases Open' : 'İncelendi · 3 Vaka Açık') : (eduLang === 'en' ? 'Read & review chart first' : 'Grafiği inceleyip testi açın')}</span>
             </div>
-            <p style="margin:0; font-size:12px; color:#9FB0D4;">${m.videoNote}</p>
+            ${MODULE_CHARTS[m.id] ? MODULE_CHARTS[m.id].svg : ''}
+            <p style="margin:0; font-size:12.5px; color:#DCE5F8; line-height:1.5;">${MODULE_CHARTS[m.id] ? (eduLang === 'en' ? MODULE_CHARTS[m.id].enReading : MODULE_CHARTS[m.id].trReading) : m.videoNote}</p>
             <div class="video-progress-bar">
               <div class="video-progress-fill" id="vbar-${m.id}" style="width:${watched ? '100%' : '0%'};"></div>
             </div>
             <button type="button" class="btn-kinetic-ghost" data-watch-video="${m.id}" ${watched ? 'disabled' : ''} style="padding:8px 12px; font-size:11px; align-self:flex-start;">
-              ${watched ? 'Video Tamamlandı ✓' : 'Video Dersini Başlat (Zorunlu İzleme) →'}
+              ${watched ? (eduLang === 'en' ? 'Reading & Chart Completed ✓' : 'Metin & Grafik Tamamlandı ✓') : (eduLang === 'en' ? 'Confirm Reading & Unlock 3 Cases →' : 'Metin & Grafiği İnceledim · 3 Vakayı Aç →')}
             </button>
           </div>
 
@@ -508,6 +574,102 @@
   });
 
   document.getElementById('btn-print-cert')?.addEventListener('click', () => window.print());
+
+  // Bilingual TR / EN Switcher for Academy
+  const EDU_COPY = {
+    tr: {
+      kicker: 'GENÇ LİDERLER AKADEMİSİ (TR / EN) · METİN + İNTERAKTİF GRAFİK TABANLI ÖN ELEME',
+      title: 'Çift Dilli Metin & Grafik Eğitimleri, %80 Sınav & Kırmızı Zon Akreditasyonu',
+      desc: '<strong>Herkese açık</strong> SummitTED 2027 akademisinde yüzeysel içerikler yerine <strong>4 ciddi metin + interaktif grafik/diyagram modülü</strong>, grafik yorumlamalı 12 vaka (%100), süreli final sınavı (<strong>&ge; %80</strong>) ve somut portfolyo denetimi uygulanır.',
+      s1Kicker: 'AŞAMA 1 · ÇİFT DİLLİ METİN + İNTERAKTİF GRAFİK DERSLERİ & 12 VAKA',
+      s1Title: 'Grafik Okuma, Veri Analitiği & Yetkinlik Müfredatı'
+    },
+    en: {
+      kicker: 'YOUNG LEADERS ACADEMY (TR / EN) · TEXT + INTERACTIVE CHART PRE-SCREENING',
+      title: 'Bilingual Text & Chart Modules, 80% Exam & Red Zone Accreditation',
+      desc: '<strong>Open to all</strong> candidates: <strong>4 rigorous text + interactive chart modules</strong>, 12 chart-based cases (100%), timed final assessment (<strong>&ge; 80%</strong>), and quantified portfolio audit unlocking signed Red Zone credentials.',
+      s1Kicker: 'STAGE 1 · BILINGUAL TEXT + INTERACTIVE CHART MODULES & 12 CASES',
+      s1Title: 'Chart Reading, Unit Economics & Engineering Curriculum'
+    }
+  };
+
+  document.querySelectorAll('[data-edu-lang]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      eduLang = btn.dataset.eduLang === 'en' ? 'en' : 'tr';
+      document.querySelectorAll('[data-edu-lang]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      const c = EDU_COPY[eduLang];
+      const setT = (id, html) => { const el = document.getElementById(id); if (el) el.innerHTML = html; };
+      setT('edu-hero-kicker', c.kicker);
+      setT('edu-hero-title', c.title);
+      setT('edu-hero-desc', c.desc);
+      setT('edu-s1-kicker', c.s1Kicker);
+      setT('edu-s1-title', c.s1Title);
+      lastModulesSig = '';
+      renderModules(Core.getSnapshot(), true);
+    });
+  });
+
+  // One-Click LinkedIn (1200x627) & Instagram (1080x1350) Share Card Generator
+  function exportShareCard(format) {
+    const isIg = format === 'instagram';
+    const w = isIg ? 1080 : 1200;
+    const h = isIg ? 1350 : 627;
+    const canvas = document.createElement('canvas');
+    canvas.width = w;
+    canvas.height = h;
+    const ctx = canvas.getContext('2d');
+    const grad = ctx.createLinearGradient(0, 0, w, h);
+    grad.addColorStop(0, '#050917');
+    grad.addColorStop(0.6, '#141E4E');
+    grad.addColorStop(1, '#292E6F');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, w, h);
+
+    // TED Red top bar & accent frame
+    ctx.fillStyle = '#E41513';
+    ctx.fillRect(0, 0, w, 18);
+    ctx.strokeStyle = 'rgba(255,255,255,0.18)';
+    ctx.lineWidth = 3;
+    ctx.strokeRect(42, 48, w - 84, h - 96);
+
+    const holder = (document.getElementById('share-card-name')?.value || Core.loadBadge().name || 'SummitTED Katılımcısı').trim();
+    const isRed = Core.loadBadge().zoneTier === 'red';
+
+    ctx.fillStyle = '#FF6E6C';
+    ctx.font = '700 28px "Barlow Condensed", Arial, sans-serif';
+    ctx.fillText('TED ÜNİVERSİTESİ · 24–25 MART 2027 · ANKARA', 84, isIg ? 180 : 130);
+
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = '800 68px Outfit, Arial, sans-serif';
+    ctx.fillText('SummitTED 2027', 84, isIg ? 290 : 225);
+
+    ctx.fillStyle = '#E41513';
+    ctx.fillRect(84, isIg ? 330 : 256, 460, 54);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = '700 26px "Barlow Condensed", Arial, sans-serif';
+    ctx.fillText(isRed ? 'KIRMIZI ZON · GENÇ LİDER AKREDİTE' : 'RESMİ ZİRVE KATILIMCISI · MAVİ ZON', 104, isIg ? 366 : 292);
+
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = '800 54px Outfit, Arial, sans-serif';
+    ctx.fillText(holder, 84, isIg ? 540 : 405);
+
+    ctx.fillStyle = '#C2CFE9';
+    ctx.font = '500 28px "Inter Tight", Arial, sans-serif';
+    ctx.fillText('50–60 Kurumsal Stant · 6 Sektörel Deneyim Alanı · ERU × EFS', 84, isIg ? 610 : 465);
+    ctx.fillText('arda-akgul.com/summit/', 84, isIg ? h - 110 : h - 85);
+
+    const a = document.createElement('a');
+    a.href = canvas.toDataURL('image/png');
+    a.download = `SummitTED-2027-${format}.png`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    const st = document.getElementById('share-card-status');
+    if (st) st.textContent = `${isIg ? 'Instagram (1080×1350)' : 'LinkedIn (1200×627)'} paylaşım kartı PNG olarak indirildi ✓`;
+  }
+
+  document.getElementById('btn-share-linkedin')?.addEventListener('click', () => exportShareCard('linkedin'));
+  document.getElementById('btn-share-instagram')?.addEventListener('click', () => exportShareCard('instagram'));
 
   const qVerify = new URLSearchParams(window.location.search).get('verify');
   if (qVerify) {

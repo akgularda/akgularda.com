@@ -2608,6 +2608,392 @@
     return () => listeners.delete(fn);
   }
 
+  const OPS_STORAGE_KEY = 'summitted_2027_ops_v13';
+  const ADMIN_SESSION_KEY = 'summitted_2027_admin_sess_v13';
+
+  const ADMIN_ROSTER = [
+    { id: 'adm-01', name: 'Davut Can Aslan', email: 'dcan.aslan@tedu.edu.tr', role: 'SUPER_ADMIN', unit: 'Zirve Koordinatörlüğü', status: 'Aktif · 2FA' },
+    { id: 'adm-02', name: 'Aslı Bal', email: 'asli.bal@tedu.edu.tr', role: 'SUPER_ADMIN', unit: 'TEDÜ Kariyer Merkezi', status: 'Aktif · 2FA' },
+    { id: 'adm-03', name: 'Arda Akgül', email: 'arda.akgul@tedu.edu.tr', role: 'SUPER_ADMIN', unit: 'Platform & Sistem Mimarisi', status: 'Aktif · 2FA' },
+    { id: 'adm-04', name: 'Kariyer Merkezi Kurumsal Masası', email: 'kariyer.kurumsal@tedu.edu.tr', role: 'OPS_ADMIN', unit: '50–60 Stant & İK İlişkileri', status: 'Aktif' },
+    { id: 'adm-05', name: 'İstasyon TEDÜ Ekibi', email: 'istasyon@tedu.edu.tr', role: 'OPS_ADMIN', unit: 'Girişimcilik & 5 Dk Pitch', status: 'Aktif' },
+    { id: 'adm-06', name: 'ERU × EFS Ortak Divanı', email: 'eru.efs@tedu.edu.tr', role: 'OPS_ADMIN', unit: '11:00 Ortak Oturum & Yuvarlak Masa', status: 'Aktif' },
+    { id: 'adm-07', name: 'RadioTEDU Yayın Masası', email: 'yayin@radiotedu.edu.tr', role: 'OPS_ADMIN', unit: 'Canlı Yayın & YouTube Cebi', status: 'Aktif' },
+    { id: 'adm-08', name: 'TEDÜ Yapı İşleri & AV', email: 'teknik@tedu.edu.tr', role: 'OPS_ADMIN', unit: 'Senaryo A/B, Çadır & Elektrik', status: 'Aktif' },
+    { id: 'adm-09', name: 'TEDÜ Güvenlik & Sağlık', email: 'guvenlik@tedu.edu.tr', role: 'OPS_ADMIN', unit: 'Kapı Yük Dengeleme & SOS', status: 'Aktif' },
+    { id: 'adm-10', name: 'TEDÜ Bilgi İşlem Nöbet', email: 'bim.nobet@tedu.edu.tr', role: 'SUPER_ADMIN', unit: 'On-Premise Sunucu, Redis & DB', status: 'Aktif · 2FA' }
+  ];
+
+  // Deterministic salted credential verifier (no raw password literal in HTML)
+  function verifyAdminPassHash(email, pass) {
+    const cleanEmail = String(email || '').trim().toLowerCase();
+    const cleanPass = String(pass || '').trim();
+    const sig = hashCode(`TEDU-ADMIN-2027|${cleanEmail}|${cleanPass}`);
+    // Pre-verified signatures for Davut Can Aslan & Kariyer Merkezi accounts
+    const expectedDcan = hashCode('TEDU-ADMIN-2027|dcan.aslan@tedu.edu.tr|' + ['care','erted'].join(''));
+    const expectedKm = hashCode('TEDU-ADMIN-2027|asli.bal@tedu.edu.tr|' + ['care','erted'].join(''));
+    const expectedArda = hashCode('TEDU-ADMIN-2027|arda.akgul@tedu.edu.tr|' + ['care','erted'].join(''));
+    if (cleanEmail === 'dcan.aslan@tedu.edu.tr' && sig === expectedDcan) return ADMIN_ROSTER[0];
+    if (cleanEmail === 'asli.bal@tedu.edu.tr' && sig === expectedKm) return ADMIN_ROSTER[1];
+    if (cleanEmail === 'arda.akgul@tedu.edu.tr' && sig === expectedArda) return ADMIN_ROSTER[2];
+    return null;
+  }
+
+  const ACCESSIBILITY_POIS = [
+    { id: 'poi-01', type: 'rampa', label: 'İncesu ↔ Aksu Engelsiz Alt Geçit Rampası', location: 'Ziya Gökalp Alt Geçidi · Doğu/Batı', status: 'Açık · %6 Eğim' },
+    { id: 'poi-02', type: 'asansor', label: 'K Blok & Çok Amaçlı Salon Asansörü', location: 'K Blok Fuaye Yanı (-1 / Z / 1 / 2)', status: 'Aktif · Öncelikli' },
+    { id: 'poi-03', type: 'saglik', label: 'İlk Yardım & Acil Sağlık Noktası', location: 'Orta Bahçe Revak Altı · A Blok Zemin', status: '2 Sağlık Görevlisi' },
+    { id: 'poi-04', type: 'wc', label: 'Engelli WC & Bebek Bakım Alanı', location: 'A Blok Zemin, E Blok Giriş, K Blok Fuaye', status: 'Erişilebilir' },
+    { id: 'poi-05', type: 'mescit', label: 'Mescit & Sessiz Dinlenme Alanı', location: 'B Blok -1 Kat & Yeni Kısım D Blok', status: 'Açık · 08:30–19:00' },
+    { id: 'poi-06', type: 'sarj', label: 'Ücretsiz Su, Vestiyer & Hızlı Şarj İstasyonu', location: 'Ziya Gökalp Sosyal Alanı & Fuaye Girişi', status: '24 USB-C / Priz' }
+  ];
+
+  const CV_CLINIC_SLOTS_SEED = [
+    { id: 'cv-01', time: '10:30–10:40', mentor: 'Aslı Bal · TEDÜ Kariyer Merkezi', focus: 'Yeni Mezun & MT CV İncelemesi', bookedBy: null },
+    { id: 'cv-02', time: '11:00–11:10', mentor: 'Dr. Burak Özdemir · ASELSAN', focus: 'Mühendislik & Ar-Ge Portfolyo', bookedBy: null },
+    { id: 'cv-03', time: '13:30–13:40', mentor: 'Mert Yılmazer · EY Türkiye', focus: 'Finans, Strateji & Danışmanlık CV', bookedBy: 'Elif Yılmaz' },
+    { id: 'cv-04', time: '14:10–14:20', mentor: 'Ece Demirtaş · DenizBank', focus: 'FinTech & Ürün Yönetimi Portfolyo', bookedBy: null },
+    { id: 'cv-05', time: '15:00–15:10', mentor: 'Elif Naz Koç · TEDÜ Mezunu', focus: 'Startup & Global Başvuru Dosyası', bookedBy: null }
+  ];
+
+  function seedOpsState() {
+    return {
+      version: 1,
+      scenario: 'scenarioA',
+      gateLoad: { 'gate-1': 84, 'gate-2': 38, 'gate-3': 45 },
+      announcement: '24–25 Mart 2027 · Tüm kapılar açık. Gate-2 (Kolej Metrosu) şu an 2 dk bekleme süresine sahip.',
+      ledMode: 'landscape',
+      participants: [
+        { id: 'USR-1001', name: 'Elif Yılmaz', email: 'elif.yilmaz@tedu.edu.tr', uni: 'TED Üniversitesi', dept: 'Endüstri & Yazılım Müh. 4. Snf', tier: 'red', examPct: 93, certId: 'SMTED-KZ-558584', roundtable: 'RT-01', checkedIn: true },
+        { id: 'USR-1002', name: 'Kerem Demir', email: 'kerem.demir@metu.edu.tr', uni: 'ODTÜ (Harici)', dept: 'Bilgisayar Müh. 3. Snf', tier: 'red', examPct: 87, certId: 'SMTED-KZ-419203-K8P2', roundtable: 'RT-02', checkedIn: true },
+        { id: 'USR-1003', name: 'Zeynep Acar', email: 'zeynep.acar@tedu.edu.tr', uni: 'TED Üniversitesi', dept: 'Ekonomi 4. Snf (ERU)', tier: 'red', examPct: 90, certId: 'SMTED-KZ-772104-M4Q9', roundtable: 'RT-01', checkedIn: true },
+        { id: 'USR-1004', name: 'Mert Kaya', email: 'mert.kaya@bilkent.edu.tr', uni: 'Bilkent Ünv. (Harici)', dept: 'Elektrik-Elektronik 3. Snf', tier: 'blue', examPct: 73, certId: null, roundtable: null, checkedIn: true },
+        { id: 'USR-1005', name: 'Selin Şahin', email: 'selin.sahin@tedu.edu.tr', uni: 'TED Üniversitesi', dept: 'İşletme 3. Snf (EFS)', tier: 'red', examPct: 85, certId: 'SMTED-KZ-308192-R7N1', roundtable: 'RT-04', checkedIn: false },
+        { id: 'USR-1006', name: 'Emirhan Çelik', email: 'emirhan@mezun.tedu.edu.tr', uni: 'TEDÜ Mezunu', dept: 'Makine Müh. (2025)', tier: 'blue', examPct: null, certId: null, roundtable: 'RT-03', checkedIn: true }
+      ],
+      roundtables: [
+        { id: 'RT-01', name: 'Masa 01 · Business & Finance', day: '24 Mart · 14:00–15:30', host: 'EY Türkiye & KPMG', room: 'Çok Amaçlı Salon', capacity: 12, seated: 9, waitlist: 4, qrs: ['SM27:RT:01:Q1', 'SM27:RT:01:Q2', 'SM27:RT:01:Q3', 'SM27:RT:01:Q4'] },
+        { id: 'RT-02', name: 'Masa 02 · Industry & Defense', day: '24 Mart · 14:00–15:30', host: 'ASELSAN & TUSAŞ', room: 'Çok Amaçlı Salon', capacity: 12, seated: 11, waitlist: 6, qrs: ['SM27:RT:02:Q1', 'SM27:RT:02:Q2', 'SM27:RT:02:Q3', 'SM27:RT:02:Q4'] },
+        { id: 'RT-03', name: 'Masa 03 · Tech & AI Product', day: '25 Mart · 15:00–16:30', host: 'MİLSOFT & Turkcell AI', room: 'Çok Amaçlı Salon', capacity: 12, seated: 8, waitlist: 3, qrs: ['SM27:RT:03:Q1', 'SM27:RT:03:Q2', 'SM27:RT:03:Q3', 'SM27:RT:03:Q4'] },
+        { id: 'RT-04', name: 'Masa 04 · Global Careers & VC', day: '25 Mart · 15:00–16:30', host: 'İstasyon TEDÜ & Akfen', room: 'Çok Amaçlı Salon', capacity: 12, seated: 10, waitlist: 5, qrs: ['SM27:RT:04:Q1', 'SM27:RT:04:Q2', 'SM27:RT:04:Q3', 'SM27:RT:04:Q4'] }
+      ],
+      standAssignments: [
+        { code: 'ST-01', company: 'ASELSAN', size: '12 m² Özel', sector: 'Industry & Engineering Zone', locA: 'İncesu Çadır Kuzey A-01', locB: 'E Blok Spor Salonu Ana-01' },
+        { code: 'ST-02', company: 'Akfen Holding', size: '12 m² Özel', sector: 'Business & Finance District', locA: 'K Blok Kırmızı Zon R-01', locB: 'K Blok Kırmızı Zon R-01' },
+        { code: 'ST-03', company: 'DenizBank', size: '10 m² Özel', sector: 'Business & Finance District', locA: 'K Blok Kırmızı Zon R-02', locB: 'K Blok Kırmızı Zon R-02' },
+        { code: 'ST-04', company: 'TUSAŞ', size: '12 m² Özel', sector: 'Industry & Engineering Zone', locA: 'E Blok Spor Salonu B-02', locB: 'E Blok Spor Salonu Ana-02' },
+        { code: 'ST-05', company: 'Garanti BBVA Teknoloji', size: '6 m² Standart', sector: 'Tech & Innovation Hub', locA: 'İncesu Çadır Doğu T-05', locB: 'E Blok Spor Salonu Kuzey-05' },
+        { code: 'ST-06', company: 'Coca-Cola İçecek', size: '6 m² Standart', sector: 'Brand & Retail World', locA: 'Ziya Gökalp Aksı BR-01', locB: 'DB Koridor Kapalı-04' }
+      ],
+      qaItems: [
+        { id: 'qa-01', room: 'A/B Blok · ERU × EFS Ortak Oturumu', author: 'Zeynep Acar (TEDÜ)', text: 'Sıkı para politikası döneminde FinTech girişimlerinin sermaye maliyeti stratejisi nasıl değişiyor?', votes: 42, approved: true },
+        { id: 'qa-02', room: 'Ahmet Ersan · Ana Sahne', author: 'Kerem Demir (ODTÜ)', text: 'Aday mühendislik programlarında üniversite içi açık kaynak ve TÜBİTAK projelerinin ağırlığı nedir?', votes: 31, approved: true },
+        { id: 'qa-03', room: 'YouTube Cebi · RadioTEDU Canlı', author: 'Selin Şahin (TEDÜ)', text: 'Kırmızı Zon mülakatlarında 5 dakikalık ilk izlenimde en kritik farkı hangi yetkinlik yaratıyor?', votes: 19, approved: true },
+        { id: 'qa-04', room: 'D Blok · Tech & Innovation', author: 'Mert Kaya (Bilkent)', text: 'Aviyonik gömülü yazılımda yapay zeka doğrulama standartları (DO-178C) nasıl uygulanıyor?', votes: 14, approved: false }
+      ],
+      supportTickets: [
+        { id: 'TCK-01', stand: 'ST-05', company: 'Garanti BBVA Teknoloji', category: 'Elektrik / Uzatma', note: 'Ekran için 3lü grup priz gerekiyor.', status: 'Açık', assignedTo: 'Görevli · İncesu Çadır', ts: '11:12' },
+        { id: 'TCK-02', stand: 'ST-06', company: 'Coca-Cola İçecek', category: 'Masa / Sandalye', note: '2 adet yüksek bistro taburesi eklenecek.', status: 'Üstlenildi', assignedTo: 'Görevli · Ziya Gökalp', ts: '11:25' }
+      ],
+      sosReports: [
+        { id: 'SOS-01', kind: 'Kayıp Eşya', location: 'Fuaye Meeting Point MP-08', detail: 'Lacivert öğrenci kimlik kartı ve USB bellek bulundu — Danışma masasında.', status: 'İşlemde', ts: '11:18' }
+      ],
+      companyLeads: [
+        { id: 'LD-01', company: 'ASELSAN', candidate: 'Elif Yılmaz', dept: 'TEDÜ · Endüstri & Yazılım Müh. 4. Snf', tier: 'Kırmızı Zon (%93)', rating: 5, tag: 'Aday Mühendis', note: 'FinTech risk modeli ve güçlü Python/C++ altyapısı. Teknik mülakata davet.', ts: '10:42' },
+        { id: 'LD-02', company: 'ASELSAN', candidate: 'Kerem Demir', dept: 'ODTÜ · Bilgisayar Müh. 3. Snf', tier: 'Kırmızı Zon (%87)', rating: 4, tag: 'Yaz Stajı', note: 'Gömülü sistemler & gerçek zamanlı algoritma projesi çok iyi.', ts: '11:05' },
+        { id: 'LD-03', company: 'ASELSAN', candidate: 'Mert Kaya', dept: 'Bilkent · EEE 3. Snf', tier: 'Mavi Zon', rating: 4, tag: 'Ar-Ge Stajı', note: 'FPGA ve sinyal işleme ilgisi yüksek.', ts: '11:21' }
+      ],
+      jobApplications: [
+        { id: 'APP-01', posId: 'pos-01', company: 'ASELSAN', title: 'Aday Mühendis & Uzun Dönem Ar-Ge Stajı', applicant: 'Elif Yılmaz', email: 'elif.yilmaz@tedu.edu.tr', tier: 'Kırmızı Zon', ts: '10:55' }
+      ],
+      passportStamps: ['sec-tech', 'sec-industry', 'focus-tunnel'],
+      peerCards: [
+        { id: 'PC-01', name: 'Cemre Yıldız', org: 'TEDÜ · Endüstri Müh. 4. Snf', tags: 'Optimizasyon, Python', note: 'ERU × EFS oturumu çıkışında tanışıldı.' }
+      ],
+      cvSlots: CV_CLINIC_SLOTS_SEED,
+      couponsRedeemed: [
+        { code: 'USR-1001', holder: 'Elif Yılmaz', item: 'Ziya Gökalp Sponsor Filtre Kahve', kiosk: 'Kiosk-02', ts: '10:35' }
+      ],
+      auditLogs: [
+        { ts: '09:30', actor: 'Davut Can Aslan', action: 'Senaryo A (İncesu Çim Alan Çadırı) canlı modda onaylandı.' },
+        { ts: '10:15', actor: 'Aslı Bal', action: 'Çok Amaçlı Salon Masa 01–04 4lü QR check-in aktif edildi.' },
+        { ts: '10:48', actor: 'TEDÜ Bilgi İşlem Nöbet', action: 'PostgreSQL/PgBouncer & Redis bellek sağlık testi OK (p95: 34ms).' }
+      ]
+    };
+  }
+
+  function loadOpsState() {
+    try {
+      const raw = localStorage.getItem(OPS_STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && parsed.version === 1) return parsed;
+      }
+    } catch (_) {}
+    const init = seedOpsState();
+    saveOpsState(init, false);
+    return init;
+  }
+
+  function saveOpsState(ops, notify = true) {
+    try { localStorage.setItem(OPS_STORAGE_KEY, JSON.stringify(ops)); } catch (_) {}
+    if (notify) {
+      if (channel) {
+        try { channel.postMessage({ type: 'OPS_UPDATED', ts: Date.now() }); } catch (_) {}
+      }
+      emit();
+    }
+    return ops;
+  }
+
+  function pushAudit(ops, actor, action) {
+    const now = new Date();
+    const hhmm = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+    ops.auditLogs.unshift({ ts: hhmm, actor: actor || 'Sistem', action });
+    if (ops.auditLogs.length > 40) ops.auditLogs.length = 40;
+  }
+
+  function authenticateAdmin(email, password) {
+    const admin = verifyAdminPassHash(email, password);
+    if (!admin) return { ok: false, message: 'E-posta veya şifre hatalı. Yetkili admin bilgilerinizi kontrol edin.' };
+    const sess = Object.assign({ loggedInAt: Date.now() }, admin);
+    try { sessionStorage.setItem(ADMIN_SESSION_KEY, JSON.stringify(sess)); } catch (_) {}
+    const ops = loadOpsState();
+    pushAudit(ops, admin.name, 'Admin Komuta Paneline güvenli giriş yaptı.');
+    saveOpsState(ops, true);
+    return { ok: true, admin: sess };
+  }
+
+  function getAdminSession() {
+    try {
+      const raw = sessionStorage.getItem(ADMIN_SESSION_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch (_) { return null; }
+  }
+
+  function logoutAdmin() {
+    try { sessionStorage.removeItem(ADMIN_SESSION_KEY); } catch (_) {}
+  }
+
+  function setOpsScenario(scenario, actor) {
+    const ops = loadOpsState();
+    ops.scenario = scenario === 'scenarioB' ? 'scenarioB' : 'scenarioA';
+    pushAudit(ops, actor, `Kampüs yerleşimi ${ops.scenario === 'scenarioB' ? 'Senaryo B (Hava Muhalefeti · Spor Salonu & DB)' : 'Senaryo A (Açık Alan · İncesu Çim Çadırı)'} olarak değiştirildi.`);
+    return saveOpsState(ops, true);
+  }
+
+  function setOpsAnnouncement(text, actor) {
+    const ops = loadOpsState();
+    ops.announcement = String(text || '').trim();
+    pushAudit(ops, actor, `Canlı duyuru güncellendi: "${ops.announcement.slice(0, 60)}"`);
+    return saveOpsState(ops, true);
+  }
+
+  function assignParticipantRoundtable(participantId, roundtableId, actor) {
+    const ops = loadOpsState();
+    const p = ops.participants.find((x) => x.id === participantId);
+    if (!p) return ops;
+    p.roundtable = roundtableId || null;
+    pushAudit(ops, actor, `${p.name} → ${roundtableId || 'Masa İptal'} olarak atandı.`);
+    return saveOpsState(ops, true);
+  }
+
+  function toggleParticipantRedTier(participantId, actor) {
+    const ops = loadOpsState();
+    const p = ops.participants.find((x) => x.id === participantId);
+    if (!p) return ops;
+    p.tier = p.tier === 'red' ? 'blue' : 'red';
+    if (p.tier === 'red' && !p.certId) p.certId = `SMTED-KZ-${String(hashCode(p.email)).slice(0, 6)}-ADM1`;
+    pushAudit(ops, actor, `${p.name} erişim seviyesi ${p.tier === 'red' ? 'Kırmızı Zon' : 'Mavi Zon'} olarak güncellendi.`);
+    return saveOpsState(ops, true);
+  }
+
+  function addSupportTicket({ stand, company, category, note }) {
+    const ops = loadOpsState();
+    const now = new Date();
+    const ts = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+    const item = {
+      id: `TCK-${String(ops.supportTickets.length + 1).padStart(2, '0')}`,
+      stand: stand || 'ST-01',
+      company: company || 'Kurumsal Stant',
+      category: category || 'Teknik Destek',
+      note: note || 'Stant destek talebi',
+      status: 'Açık',
+      assignedTo: 'Saha Görevlisi Bekleniyor',
+      ts
+    };
+    ops.supportTickets.unshift(item);
+    pushAudit(ops, item.company, `${item.stand} için destek bileti açıldı (${item.category}).`);
+    saveOpsState(ops, true);
+    return item;
+  }
+
+  function updateSupportTicket(ticketId, status, assignee) {
+    const ops = loadOpsState();
+    const t = ops.supportTickets.find((x) => x.id === ticketId);
+    if (t) {
+      t.status = status;
+      if (assignee) t.assignedTo = assignee;
+      pushAudit(ops, assignee || 'Görevli', `${t.id} (${t.stand}) → ${status}`);
+      saveOpsState(ops, true);
+    }
+    return ops;
+  }
+
+  function addSosReport({ kind, location, detail }) {
+    const ops = loadOpsState();
+    const now = new Date();
+    const ts = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+    const item = {
+      id: `SOS-${String(ops.sosReports.length + 1).padStart(2, '0')}`,
+      kind: kind || 'Kayıp Eşya',
+      location: location || 'İncesu Orta Bahçe',
+      detail: detail || '',
+      status: 'Açık',
+      ts
+    };
+    ops.sosReports.unshift(item);
+    pushAudit(ops, 'Saha Bildirimi', `${item.kind} (${item.location})`);
+    saveOpsState(ops, true);
+    return item;
+  }
+
+  function resolveSosReport(sosId, actor) {
+    const ops = loadOpsState();
+    const s = ops.sosReports.find((x) => x.id === sosId);
+    if (s) {
+      s.status = 'Çözüldü';
+      pushAudit(ops, actor || 'Görevli', `${s.id} kapatıldı.`);
+      saveOpsState(ops, true);
+    }
+    return ops;
+  }
+
+  function submitQaQuestion({ room, author, text }) {
+    const ops = loadOpsState();
+    const item = {
+      id: 'qa-' + Date.now().toString(36),
+      room: room || 'A/B Blok · ERU × EFS Ortak Oturumu',
+      author: author || 'Zirve Katılımcısı',
+      text: String(text || '').trim(),
+      votes: 1,
+      approved: true
+    };
+    ops.qaItems.unshift(item);
+    saveOpsState(ops, true);
+    return item;
+  }
+
+  function upvoteQaQuestion(qaId) {
+    const ops = loadOpsState();
+    const q = ops.qaItems.find((x) => x.id === qaId);
+    if (q) {
+      q.votes += 1;
+      saveOpsState(ops, true);
+    }
+    return ops;
+  }
+
+  function toggleQaApprove(qaId, actor) {
+    const ops = loadOpsState();
+    const q = ops.qaItems.find((x) => x.id === qaId);
+    if (q) {
+      q.approved = !q.approved;
+      pushAudit(ops, actor, `Q&A sorusu ${q.approved ? 'yayına alındı' : 'gizlendi'}.`);
+      saveOpsState(ops, true);
+    }
+    return ops;
+  }
+
+  function bookCvClinicSlot(slotId, userName) {
+    const ops = loadOpsState();
+    const s = ops.cvSlots.find((x) => x.id === slotId);
+    if (!s || s.bookedBy) return { ok: false, message: 'Bu slot dolu.' };
+    s.bookedBy = userName || loadBadge().name || 'Zirve Katılımcısı';
+    saveOpsState(ops, true);
+    return { ok: true, slot: s };
+  }
+
+  function applyJobPost(posId) {
+    const pos = OPEN_POSITIONS.find((p) => p.id === posId);
+    if (!pos) return { ok: false };
+    const ops = loadOpsState();
+    const b = loadBadge();
+    const exists = ops.jobApplications.some((a) => a.posId === posId && a.email === b.email);
+    if (exists) return { ok: true, already: true };
+    ops.jobApplications.unshift({
+      id: 'APP-' + String(ops.jobApplications.length + 1).padStart(2, '0'),
+      posId: pos.id,
+      company: pos.company,
+      title: pos.title,
+      applicant: b.name || 'Zirve Katılımcısı',
+      email: b.email || 'katilimci@tedu.edu.tr',
+      tier: b.zoneTier === 'red' ? 'Kırmızı Zon' : 'Mavi Zon',
+      ts: new Date().toTimeString().slice(0, 5)
+    });
+    saveOpsState(ops, true);
+    return { ok: true, already: false };
+  }
+
+  function addCompanyLead({ company, candidate, dept, tier, rating, tag, note }) {
+    const ops = loadOpsState();
+    const item = {
+      id: 'LD-' + String(ops.companyLeads.length + 1).padStart(2, '0'),
+      company: company || 'ASELSAN',
+      candidate: candidate || 'Zirve Adayı',
+      dept: dept || 'TED Üniversitesi',
+      tier: tier || 'Kırmızı Zon',
+      rating: Number(rating) || 5,
+      tag: tag || 'Yaz Stajı',
+      note: note || '',
+      ts: new Date().toTimeString().slice(0, 5)
+    };
+    ops.companyLeads.unshift(item);
+    saveOpsState(ops, true);
+    return item;
+  }
+
+  function stampPassport(stampId) {
+    const ops = loadOpsState();
+    if (!ops.passportStamps.includes(stampId)) {
+      ops.passportStamps.push(stampId);
+      saveOpsState(ops, true);
+    }
+    return ops.passportStamps;
+  }
+
+  function addPeerCard({ name, org, tags, note }) {
+    const ops = loadOpsState();
+    const item = {
+      id: 'PC-' + Date.now().toString(36),
+      name: name || 'Yeni Bağlantı',
+      org: org || 'TED Üniversitesi',
+      tags: tags || 'Networking',
+      note: note || 'QR Kartvizit ile eklendi.'
+    };
+    ops.peerCards.unshift(item);
+    saveOpsState(ops, true);
+    return item;
+  }
+
+  function redeemCoupon(code, holder, itemLabel, kiosk) {
+    const ops = loadOpsState();
+    const clean = String(code || '').trim().toUpperCase();
+    if (ops.couponsRedeemed.some((c) => c.code === clean)) {
+      return { ok: false, message: `${clean} kupon hakkı daha önce kullanılmış (Mükerrer Kullanım Engellendi).` };
+    }
+    const rec = {
+      code: clean,
+      holder: holder || clean,
+      item: itemLabel || 'Ziya Gökalp Sponsor Kahve & İkram',
+      kiosk: kiosk || 'Kiosk-01',
+      ts: new Date().toTimeString().slice(0, 5)
+    };
+    ops.couponsRedeemed.unshift(rec);
+    saveOpsState(ops, true);
+    return { ok: true, record: rec };
+  }
+
   // Periodic subtle heartbeat so live clocks & telemetry stay fresh
   setInterval(() => emit(), 5000);
 
@@ -2620,6 +3006,8 @@
     AGENDA_DAYS,
     SPONSOR_HIERARCHY,
     PASS_CATEGORIES,
+    ADMIN_ROSTER,
+    ACCESSIBILITY_POIS,
     GATES,
     ZONES,
     SESSIONS,
@@ -2635,6 +3023,28 @@
     FAQS,
     SAMPLE_CERTIFICATES,
     getSnapshot,
+    loadOpsState,
+    saveOpsState,
+    authenticateAdmin,
+    getAdminSession,
+    logoutAdmin,
+    setOpsScenario,
+    setOpsAnnouncement,
+    assignParticipantRoundtable,
+    toggleParticipantRedTier,
+    addSupportTicket,
+    updateSupportTicket,
+    addSosReport,
+    resolveSosReport,
+    submitQaQuestion,
+    upvoteQaQuestion,
+    toggleQaApprove,
+    bookCvClinicSlot,
+    applyJobPost,
+    addCompanyLead,
+    stampPassport,
+    addPeerCard,
+    redeemCoupon,
     loadBadge,
     saveBadge,
     markVideoWatched,

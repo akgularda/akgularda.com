@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Eğitimler &amp; Kırmızı Zon Ön Elemesi | SummitTED 2026 · TED Üniversitesi</title>
-  <meta name="description" content="SummitTED 2026 Genç Liderler Programı Kırmızı Zon akreditasyonu: Video kilitli 12 modül vakası, 10 sorulu süreli final sınavı (%80 baraj), 100 puanlık somut birikim değerlendirmesi ve imzalı sertifika doğrulaması.">
-  <meta property="og:title" content="SummitTED 2026 — Genç Liderler Kırmızı Zon Ön Elemesi">
-  <meta property="og:description" content="3 aşamalı yeterlilik değerlendirmesini geçen adaylar Kırmızı Zon akreditasyon sertifikası almaya hak kazanır.">
+  <title>Çift Dilli (TR/EN) Metin &amp; Grafik Eğitim Akademisi | SummitTED 2027</title>
+  <meta name="description" content="SummitTED 2027 Genç Liderler Programı: TR & EN metin + interaktif grafik modülleri, %80 barajlı süreli final sınavı, 100 puanlık somut birikim değerlendirmesi ve imzalı sertifika.">
+  <meta property="og:title" content="SummitTED 2027 — Genç Liderler Kırmızı Zon Akademisi (TR/EN)">
+  <meta property="og:description" content="Metin & grafik tabanlı 4 yetkinlik modülü, %80 barajlı sınav ve imzalı Kırmızı Zon sertifikası.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="../assets/submitted-mark.svg">
   <link rel="manifest" href="../manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter+Tight:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="../styles.css?v=13">
   <style>
     html, body { overflow-x: clip; max-width: 100%; }
     .cert-showcase-grid > *, .modules-grid > * { min-width: 0; }
@@ -289,33 +289,38 @@
       </nav>
 
       <div class="topbar-actions">
-        <a href="../../app/?tab=academy" class="btn-kinetic-red">Mobil Uygulama &rarr;</a>
+        <div class="lang-toggle-pill" role="group" aria-label="Eğitim Dili">
+          <button type="button" class="lang-toggle-btn is-active" data-edu-lang="tr">TR</button>
+          <button type="button" class="lang-toggle-btn" data-edu-lang="en">EN</button>
+        </div>
+        <a href="../kayit/" class="btn-kinetic-ghost hide-mob">Kayıt / Akreditasyon</a>
+        <a href="../admin/" class="btn-kinetic-red">Admin Paneli &rarr;</a>
       </div>
     </div>
   </header>
 
   <section class="academy-hero">
     <div class="container">
-      <span class="eyebrow-tag">GENÇ LİDERLER KULÜBÜ &middot; SIKI KIRMIZI ZON ÖN ELEMESİ</span>
-      <h1 class="sec-heading" style="margin:8px 0 14px; max-width:860px;">
-        3 Aşamalı Yetkinlik Değerlendirmesi &amp; Kırmızı Zon Akreditasyonu
+      <span class="eyebrow-tag" id="edu-hero-kicker">GENÇ LİDERLER AKADEMİSİ (TR / EN) &middot; METİN + İNTERAKTİF GRAFİK TABANLI ÖN ELEME</span>
+      <h1 class="sec-heading" id="edu-hero-title" style="margin:8px 0 14px; max-width:900px;">
+        Çift Dilli Metin &amp; Grafik Eğitimleri, %80 Sınav &amp; Kırmızı Zon Akreditasyonu
       </h1>
-      <p class="sec-lead" style="max-width:780px;">
-        <strong>Mavi Zon</strong> mühendislik fuayesi, topluluklar köyü ve amfiler herkese açıktır. <strong>Kırmızı Zon</strong> kurumsal görüşme masalarına ise yalnızca video kilitli 12 modül vakasını (%100), 10 sorulu süreli final sınavını (%80 baraj) ve anti-spam/metrik denetimli portfolyo eşiğini (<strong>&ge; 78/100</strong>) geçen adaylar kabul edilir.
+      <p class="sec-lead" id="edu-hero-desc" style="max-width:820px;">
+        <strong>Herkese açık</strong> SummitTED 2027 akademisinde yüzeysel içerikler yerine <strong>4 ciddi metin + interaktif grafik/diyagram modülü</strong>, grafik yorumlamalı 12 vaka (%100), süreli final sınavı (<strong>&ge; %80</strong>) ve somut portfolyo denetimi uygulanır. Başarılı adaylar imzalı <strong>Kırmızı Zon</strong> sertifikası ve LinkedIn/Instagram paylaşım kartını anında alır.
       </p>
 
       <div class="gate-pipeline">
         <div class="gate-step-box" id="gate-box-1">
           <strong id="kpi-modules">0 / 4 Modül</strong>
-          <span>Aşama 1 · Video Kilidi + 12 Vaka (%100)</span>
+          <span id="edu-kpi1-sub">Aşama 1 · Metin + Grafik &amp; 12 Vaka</span>
         </div>
         <div class="gate-step-box" id="gate-box-2">
           <strong id="kpi-exam">KİLİTLİ · %80 Baraj</strong>
-          <span>Aşama 2 · 8 Dk / 10 Vaka Final Sınavı</span>
+          <span id="edu-kpi2-sub">Aşama 2 · Süreli Final Sınavı (&ge; %80)</span>
         </div>
         <div class="gate-step-box" id="gate-box-3">
           <strong id="kpi-rubric">0 / 100 Puan</strong>
-          <span>Aşama 3 · Portfolyo &amp; Kanıt (Min 78)</span>
+          <span id="edu-kpi3-sub">Aşama 3 · Portfolyo &amp; Kanıt (Min 78)</span>
         </div>
         <div class="gate-step-box" id="gate-box-4">
           <strong id="kpi-tier">MAVİ ZON</strong>
@@ -325,16 +330,16 @@
     </div>
   </section>
 
-  <!-- STAGE 1: 4 Modules x 3 Scenario Cases with Video Watch Lock & Wrong-Answer Cooldown -->
+  <!-- STAGE 1: 4 Modules x Text + Interactive SVG Charts + 3 Scenario Cases -->
   <section class="sec-space sec-obsidian" id="egitim-modulleri">
     <div class="container">
       <div class="sec-header-row">
         <div>
-          <span class="eyebrow-tag">AŞAMA 1 · ZORUNLU VİDEO DERSİ VE 12 VAKA SORUSU (%100 BAŞARI + ŞIK KARIŞTIRMA)</span>
-          <h2 class="sec-heading">Eğitim Müfredatı &amp; Vaka Değerlendirmeleri</h2>
+          <span class="eyebrow-tag" id="edu-s1-kicker">AŞAMA 1 · ÇİFT DİLLİ METİN + İNTERAKTİF GRAFİK DERSLERİ &amp; 12 VAKA</span>
+          <h2 class="sec-heading" id="edu-s1-title">Grafik Okuma, Veri Analitiği &amp; Yetkinlik Müfredatı</h2>
         </div>
-        <p class="sec-lead" style="margin:0; max-width:460px;">
-          Her modüldeki 3 vaka sorusu yalnızca video %100 izlendikten sonra açılır. Yanlış cevapta ilgili modül <strong>20 saniye</strong> tekrar okuma kilidine girer ve şıklar yeniden karıştırılır.
+        <p class="sec-lead" id="edu-s1-desc" style="margin:0; max-width:460px;">
+          Her modülde veri grafiğini ve okuma özetini inceledikten sonra 3 vaka sorusu açılır. Yanlış cevapta ilgili modül <strong>20 saniye</strong> tekrar inceleme kilidine girer ve şıklar yeniden karıştırılır.
         </p>
       </div>
 
@@ -588,6 +593,20 @@
               YAZDIR / PDF KAYDET
             </button>
           </div>
+
+          <!-- One-Click LinkedIn / Instagram Share Card Studio -->
+          <div style="margin-top:18px; padding-top:16px; border-top:1px dashed #B8C3DD;">
+            <span class="eyebrow-tag" style="color:#E31E24; margin-bottom:4px;">SOSYAL MEDYA PAYLAŞIM KARTI</span>
+            <p style="margin:0 0 10px; font-size:12.5px; color:#4B5878;">
+              Kendi adınızla otomatik <strong>SummitTED 2027</strong> LinkedIn (1200&times;627) veya Instagram (1080&times;1350) paylaşım kartı oluşturup PNG indirin.
+            </p>
+            <input type="text" id="share-card-name" class="light-input" placeholder="Ad Soyad (Örn: Arda Akgül)" style="margin-bottom:8px;">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+              <button type="button" id="btn-share-linkedin" class="btn-kinetic-red" style="justify-content:center; padding:9px 10px; font-size:11px;">LinkedIn PNG &darr;</button>
+              <button type="button" id="btn-share-instagram" class="btn-kinetic-ghost" style="justify-content:center; padding:9px 10px; font-size:11px; color:#0D152E; border-color:#191F4F; background:#F1F5FF;">Instagram PNG &darr;</button>
+            </div>
+            <div id="share-card-status" style="margin-top:8px; font-size:12px; color:#059669; font-weight:700;"></div>
+          </div>
         </aside>
       </div>
     </div>
@@ -596,17 +615,18 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom" style="padding-top:0;">
-        <span>&copy; 2026 TED Üniversitesi &middot; SummitTED Genç Liderler Programı</span>
+        <span>&copy; 2027 TED Üniversitesi &middot; SummitTED Genç Liderler Akademisi (TR / EN)</span>
         <span style="display:inline-flex; gap:16px;">
           <a href="../" style="color:#E2E9FA; text-decoration:none;">Ana Tanıtım Sitesi</a>
-          <a href="../../app/?tab=academy" style="color:#FF6E6C; text-decoration:none; font-weight:700;">Katılımcı Uygulaması &rarr;</a>
+          <a href="../kayit/" style="color:#E2E9FA; text-decoration:none;">Kayıt &amp; Akreditasyon</a>
+          <a href="../admin/" style="color:#FF6E6C; text-decoration:none; font-weight:700;">Admin Paneli &rarr;</a>
         </span>
       </div>
     </div>
   </footer>
 
-  <script src="../vendor/qrcode.min.js?v=10"></script>
-  <script src="../summitted-core.js?v=10"></script>
-  <script src="./egitim.js?v=10"></script>
+  <script src="../vendor/qrcode.min.js?v=13"></script>
+  <script src="../summitted-core.js?v=13"></script>
+  <script src="./egitim.js?v=13"></script>
 </body>
 </html>
