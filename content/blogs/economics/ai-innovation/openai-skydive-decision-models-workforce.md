@@ -14,8 +14,6 @@ skydive_visuals: true
 draft: false
 ---
 
-{{< skydive-visual kind="paper-bar" >}}
-
 ## 1. Introduction
 
 Large language models (LLMs) entered knowledge work faster than almost any software tool in history. Eloundou et al. (2024) found that LLMs behave like a general purpose technology, affecting a large share of tasks in cognitively demanding jobs. Inside most companies, though, the first three years kept them stuck in copilot mode. Employees typed prompts into a chat window, checked drafts, pasted results into coding IDEs, documents, or spreadsheets, and handled the handoff between systems themselves.

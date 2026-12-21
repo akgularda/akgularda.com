@@ -1,298 +1,289 @@
 {{ $kind := .Get "kind" | default "" }}
-{{ if eq $kind "paper-bar" }}
-<div class="skv-paper-bar">
-  <div><strong>Working Paper (December 2026)</strong> &middot; Includes interactive figures and the compiled classical LaTeX PDF (8 pages).</div>
-  <div class="skv-paper-actions">
-    <a class="skv-btn skv-btn--primary" href="/papers/openai-skydive-decision-models-workforce.pdf" download>Download LaTeX PDF</a>
-    <a class="skv-btn" href="#references">References</a>
-  </div>
-</div>
-{{ else if eq $kind "arch" }}
-<div class="skv-card" data-skv="arch">
-  <div class="skv-head">
-    <div class="skv-head-text">
-      <p class="skv-kicker"><span class="skv-dot" aria-hidden="true"></span> Interactive architecture</p>
-      <h3 class="skv-title">How the three execution layers actually run</h3>
+{{ if eq $kind "arch" }}
+<figure class="oai-fig" data-oai="arch">
+  <div class="oai-bar">
+    <div class="oai-bar-meta">
+      <span class="oai-index">FIG. 01</span>
+      <span class="oai-title">Execution timing &amp; transport architecture</span>
     </div>
-    <div style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
-      <div class="skv-seg" role="tablist" aria-label="Architecture mode">
-        <span class="skv-seg-pill" aria-hidden="true"></span>
+    <div class="oai-controls">
+      <div class="oai-tabs" role="tablist" aria-label="Architecture mode">
+        <span class="oai-tab-ink" aria-hidden="true"></span>
         <button type="button" role="tab" aria-selected="true" data-value="copilot">Copilot</button>
         <button type="button" role="tab" aria-selected="false" data-value="decisions">Decisions API</button>
         <button type="button" role="tab" aria-selected="false" data-value="skydive">Skydive</button>
       </div>
-      <button type="button" class="skv-btn" data-skv-arch-replay>Replay</button>
+      <button type="button" class="oai-action" data-oai-replay>Run</button>
     </div>
   </div>
-  <div class="skv-body skv-arch-stage">
-    <div class="skv-arch-pane is-active" data-pane="copilot">
-      <div class="skv-arch-meta">
-        <span>Sequential token generation, brittle parsing, and manual handoff between apps.</span>
-        <span class="skv-badge skv-badge--amber" data-lat>0 ms</span>
+
+  <div class="oai-stage">
+    <!-- TAB 1: Sequential Waterfall (Copilot) -->
+    <div class="oai-pane is-active" data-pane="copilot">
+      <div class="oai-subrow">
+        <span>Sequential token generation, JSON parse, retry, and manual handoff.</span>
+        <span class="oai-readout" data-cop-ms>0 ms</span>
       </div>
-      <div class="skv-copilot-flow">
-        <div class="skv-node">
-          <div class="skv-node-lbl">1. Generate</div>
-          <div class="skv-node-val" data-tok></div>
+      <div class="oai-waterfall">
+        <div class="oai-ruler">
+          <span>0</span><span>600</span><span>1200</span><span>1800</span><span>2400</span><span>3000 ms</span>
         </div>
-        <div class="skv-node">
-          <div class="skv-node-lbl">2. Parse</div>
-          <div class="skv-node-val" data-parse>waiting...</div>
+        <div class="oai-wf-row">
+          <div class="oai-wf-lbl">01 &nbsp;Decode</div>
+          <div class="oai-wf-track"><div class="oai-wf-span" data-wf="0" style="left:0%;--w:34%;background:#111111;"></div></div>
+          <div class="oai-wf-val" data-wfv="0">1,020 ms</div>
         </div>
-        <div class="skv-node">
-          <div class="skv-node-lbl">3. Schema</div>
-          <div class="skv-node-val" data-schema>waiting...</div>
+        <div class="oai-wf-row">
+          <div class="oai-wf-lbl">02 &nbsp;Parse</div>
+          <div class="oai-wf-track"><div class="oai-wf-span" data-wf="1" style="left:34%;--w:9%;background:#b45309;"></div></div>
+          <div class="oai-wf-val" data-wfv="1">err: EOF</div>
         </div>
-        <div class="skv-node">
-          <div class="skv-node-lbl">4. Retry</div>
-          <div class="skv-node-val" data-retry>idle</div>
+        <div class="oai-wf-row">
+          <div class="oai-wf-lbl">03 &nbsp;Retry</div>
+          <div class="oai-wf-track"><div class="oai-wf-span" data-wf="2" style="left:43%;--w:30%;background:#111111;"></div></div>
+          <div class="oai-wf-val" data-wfv="2">900 ms</div>
         </div>
-        <div class="skv-node">
-          <div class="skv-node-lbl">5. Dispatch</div>
-          <div class="skv-node-val" data-act>blocked</div>
+        <div class="oai-wf-row">
+          <div class="oai-wf-lbl">04 &nbsp;Schema</div>
+          <div class="oai-wf-track"><div class="oai-wf-span" data-wf="3" style="left:73%;--w:8%;background:#525252;"></div></div>
+          <div class="oai-wf-val" data-wfv="3">240 ms</div>
         </div>
+        <div class="oai-wf-row">
+          <div class="oai-wf-lbl">05 &nbsp;Handoff</div>
+          <div class="oai-wf-track"><div class="oai-wf-span oai-wf-hatch" data-wf="4" style="left:81%;--w:13%;"></div></div>
+          <div class="oai-wf-val" data-wfv="4">no conf.</div>
+        </div>
+        <div class="oai-playhead" data-cop-head></div>
       </div>
-      <div class="skv-copilot-track">
-        <span>Illustrative pipeline flow</span>
-        <div class="skv-track-bar"><div class="skv-track-fill"></div></div>
-        <span>no calibrated confidence</span>
+      <div class="oai-token-strip">
+        <span class="oai-tok-lbl">STREAM</span>
+        <code data-cop-tok>{}</code>
       </div>
     </div>
 
-    <div class="skv-arch-pane" data-pane="decisions">
-      <div class="skv-arch-meta">
-        <span>Single-pass probability distributions over fixed spaces (up to 400 parallel queries per context).</span>
-        <span class="skv-badge skv-badge--teal" data-dec-lat>0 ms</span>
+    <!-- TAB 2: Orthogonal Bus + 400-cell Micro-Matrix (Decisions API) -->
+    <div class="oai-pane" data-pane="decisions">
+      <div class="oai-subrow">
+        <span>Single-pass calibrated probabilities over fixed output spaces (up to 400 queries / call).</span>
+        <span class="oai-readout oai-readout--ok" data-dec-ms>0 ms</span>
       </div>
-      <div class="skv-dec-grid">
-        <div class="skv-context-box">
-          <div class="skv-node-lbl">Shared Multimodal Context</div>
-          <div class="skv-context-chips">
-            <span class="skv-chip">Raw text</span>
-            <span class="skv-chip">JSON payload</span>
-            <span class="skv-chip">Screenshot</span>
-            <span class="skv-chip">Tool history</span>
+      <div class="oai-dec">
+        <div class="oai-dec-left">
+          <div class="oai-micro-hdr">
+            <span>SHARED CONTEXT &times; 400 QUERIES</span>
+            <span data-dec-cnt>0 / 400</span>
           </div>
-          <div class="skv-node-lbl" style="margin-bottom:0.2rem;">Parallel query batch (illustrative grid)</div>
-          <div class="skv-matrix-dots" aria-hidden="true"></div>
+          <div class="oai-tags">
+            <span>text</span><span>json</span><span>image</span><span>history</span>
+          </div>
+          <div class="oai-matrix" aria-hidden="true"></div>
         </div>
-        <svg class="skv-fan-svg" viewBox="0 0 68 196" aria-hidden="true">
-          <path class="skv-fan-path" d="M 0,98 C 30,98 34,32 68,32"/>
-          <path class="skv-fan-path" d="M 0,98 L 68,98"/>
-          <path class="skv-fan-path" d="M 0,98 C 30,98 34,164 68,164"/>
-          <path class="skv-fan-pulse" d="M 0,98 C 30,98 34,32 68,32"/>
-          <path class="skv-fan-pulse" d="M 0,98 L 68,98"/>
-          <path class="skv-fan-pulse" d="M 0,98 C 30,98 34,164 68,164"/>
-        </svg>
-        <div class="skv-prim-list">
-          <div class="skv-prim">
-            <div class="skv-prim-top"><span><code>predicate</code> Rule holds?</span><span class="skv-prob">0.00</span></div>
-            <div class="skv-bar-bg"><div class="skv-bar-fg"></div></div>
+        <div class="oai-bus" aria-hidden="true">
+          <svg viewBox="0 0 48 164" preserveAspectRatio="none">
+            <line x1="0" y1="82" x2="24" y2="82" stroke="#d4d4d4" stroke-width="1"/>
+            <line x1="24" y1="24" x2="24" y2="140" stroke="#d4d4d4" stroke-width="1"/>
+            <line x1="24" y1="24" x2="48" y2="24" stroke="#d4d4d4" stroke-width="1"/>
+            <line x1="24" y1="82" x2="48" y2="82" stroke="#d4d4d4" stroke-width="1"/>
+            <line x1="24" y1="140" x2="48" y2="140" stroke="#d4d4d4" stroke-width="1"/>
+            <polyline class="oai-bus-hot" points="0,82 24,82 24,24 48,24"/>
+            <polyline class="oai-bus-hot" points="0,82 48,82"/>
+            <polyline class="oai-bus-hot" points="0,82 24,82 24,140 48,140"/>
+          </svg>
+        </div>
+        <div class="oai-prims">
+          <div class="oai-prim">
+            <div class="oai-prim-row"><span><code>predicate</code> rule_holds</span><strong data-p="0">0.00</strong></div>
+            <div class="oai-meter"><div class="oai-meter-fill" data-b="0"></div></div>
           </div>
-          <div class="skv-prim">
-            <div class="skv-prim-top"><span><code>choice</code> Route queue</span><span class="skv-prob">0.00</span></div>
-            <div class="skv-bar-bg"><div class="skv-bar-fg"></div></div>
+          <div class="oai-prim">
+            <div class="oai-prim-row"><span><code>choice</code> billing_tier_2</span><strong data-p="1">0.00</strong></div>
+            <div class="oai-meter"><div class="oai-meter-fill" data-b="1"></div></div>
           </div>
-          <div class="skv-prim">
-            <div class="skv-prim-top"><span><code>score</code> Policy risk</span><span class="skv-prob">0.00</span></div>
-            <div class="skv-bar-bg"><div class="skv-bar-fg"></div></div>
+          <div class="oai-prim">
+            <div class="oai-prim-row"><span><code>score</code> policy_risk</span><strong data-p="2">0.00</strong></div>
+            <div class="oai-meter"><div class="oai-meter-fill" data-b="2"></div></div>
           </div>
         </div>
       </div>
     </div>
 
-    <div class="skv-arch-pane" data-pane="skydive">
-      <div class="skv-arch-meta">
-        <span>Continuous WebRTC video avoids blind gaps between static screenshots when a UI spinner stalls.</span>
-        <span class="skv-badge skv-badge--navy">GPT-6.1 Terra</span>
+    <!-- TAB 3: Frame-Timeline Playhead (Skydive vs Screenshot Loop) -->
+    <div class="oai-pane" data-pane="skydive">
+      <div class="oai-subrow">
+        <span>Frame sampling over a 2.0 s loading spinner: sparse snapshots vs. live WebRTC stream.</span>
+        <span class="oai-readout" data-sky-t>0.0 s</span>
       </div>
-      <div class="skv-sky-grid">
-        <div class="skv-sky-panel">
-          <div class="skv-sky-bar">
-            <span>Screenshot loop</span>
-            <span class="skv-badge skv-badge--crimson">~11 min avg</span>
-          </div>
-          <div class="skv-sky-screen">
-            <div class="skv-mock-win">
-              <div class="skv-mock-row med"></div>
-              <div class="skv-mock-row short"></div>
-              <div class="skv-mock-row med"></div>
-              <div class="skv-mock-target" data-tgt-loop>
-                <span data-st-loop>Loading...</span>
-                <span class="skv-spinner" data-spin-loop></span>
-              </div>
-              <svg class="skv-pointer skv-pointer-choppy" data-ptr-loop viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M3 2 L17 10 L10 11 L7 18 Z" fill="#a33232" stroke="#fff" stroke-width="1.4"/>
-              </svg>
-              <div class="skv-blind-veil">BLIND BETWEEN FRAMES</div>
-            </div>
+      <div class="oai-timeline-wrap">
+        <div class="oai-ruler">
+          <span>0.0s</span><span>0.8s</span><span>1.6s</span><span>2.4s</span><span>3.2s</span><span>4.0s</span>
+        </div>
+
+        <div class="oai-tl-row">
+          <div class="oai-tl-lbl">UI state<small>ground truth</small></div>
+          <div class="oai-tl-track">
+            <div class="oai-seg-block oai-seg-wait" style="left:0%;width:52%;">SPINNER ACTIVE (0.0&ndash;2.1s)</div>
+            <div class="oai-seg-block oai-seg-ready" style="left:52%;width:48%;">READY FOR INPUT</div>
           </div>
         </div>
-        <div class="skv-sky-panel">
-          <div class="skv-sky-bar">
-            <span style="display:inline-flex;align-items:center;gap:0.45rem;">Skydive live WebRTC <span class="skv-wave" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span></span>
-            <span class="skv-badge skv-badge--teal">~2 min avg</span>
-          </div>
-          <div class="skv-sky-screen">
-            <div class="skv-mock-win">
-              <div class="skv-mock-row med"></div>
-              <div class="skv-mock-row short"></div>
-              <div class="skv-mock-row med"></div>
-              <div class="skv-mock-target" data-tgt-live>
-                <span data-st-live>Waiting for spinner...</span>
-                <span class="skv-spinner" data-spin-live></span>
-              </div>
-              <svg class="skv-pointer" data-ptr-live viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M3 2 L17 10 L10 11 L7 18 Z" fill="#1d7a74" stroke="#fff" stroke-width="1.4"/>
-              </svg>
-            </div>
+
+        <div class="oai-tl-row">
+          <div class="oai-tl-lbl">Screenshot loop<small>~11 min avg</small></div>
+          <div class="oai-tl-track oai-tl-hatch">
+            <span class="oai-snap" style="left:4%;"></span>
+            <span class="oai-snap" style="left:36%;"></span>
+            <span class="oai-snap" style="left:68%;"></span>
+            <span class="oai-snap" style="left:96%;"></span>
+            <span class="oai-ev oai-ev--err" data-ev-err style="left:36%;">MISCLICK @ 1.4s</span>
           </div>
         </div>
+
+        <div class="oai-tl-row">
+          <div class="oai-tl-lbl">Skydive WebRTC<small>~2 min avg</small></div>
+          <div class="oai-tl-track oai-tl-dense" data-dense>
+            <span class="oai-ev oai-ev--ok" data-ev-ok style="left:54%;">CLICK @ 2.2s</span>
+          </div>
+        </div>
+
+        <div class="oai-playhead" data-sky-head></div>
+      </div>
+      <div class="oai-tl-foot">
+        <span><i class="oai-key oai-key--blk"></i>Captured frame</span>
+        <span><i class="oai-key oai-key--hatch"></i>Blind interval</span>
+        <span><i class="oai-key oai-key--err"></i>Stale click</span>
+        <span><i class="oai-key oai-key--ok"></i>Verified click</span>
       </div>
     </div>
   </div>
-  <div class="skv-caption">
-    <strong>Figure 1.</strong> Mechanism comparison across the three architectures discussed in Sections 2 and 3. Animations illustrate execution flow; latency figures (~150 ms Decisions API, ~11 min screenshot loop, ~2 min Skydive on OSWorld 2.1) reflect OpenAI (2026a, 2026e).
-  </div>
-</div>
+
+  <figcaption class="oai-cap">
+    <strong>Figure 1.</strong> Execution timing across the three layers in Sections 2 and 3. Diagrams are schematic; reported benchmarks (~150 ms Decisions API, ~11 min screenshot loop, ~2 min Skydive on OSWorld 2.1) come from OpenAI (2026a, 2026e).
+  </figcaption>
+</figure>
 {{ else if eq $kind "osworld" }}
-<div class="skv-card" data-skv="osworld">
-  <div class="skv-head">
-    <div class="skv-head-text">
-      <p class="skv-kicker"><span class="skv-dot" aria-hidden="true"></span> Interactive benchmark data</p>
-      <h3 class="skv-title">OSWorld computer use trajectory (2024 to late 2026)</h3>
+<figure class="oai-fig" data-oai="osworld">
+  <div class="oai-bar">
+    <div class="oai-bar-meta">
+      <span class="oai-index">FIG. 02</span>
+      <span class="oai-title">OSWorld computer use trajectory (2024 to late 2026)</span>
     </div>
-    <div class="skv-osw-controls">
-      <div class="skv-seg" role="tablist" aria-label="OSWorld suite view">
-        <span class="skv-seg-pill" aria-hidden="true"></span>
+    <div class="oai-controls">
+      <div class="oai-tabs" role="tablist" aria-label="OSWorld suite view">
+        <span class="oai-tab-ink" aria-hidden="true"></span>
         <button type="button" role="tab" aria-selected="true" data-value="both">Both</button>
         <button type="button" role="tab" aria-selected="false" data-value="a">1.0 / Verified</button>
         <button type="button" role="tab" aria-selected="false" data-value="b">2.0 / 2.1</button>
       </div>
-      <label class="skv-toggle">
-        <input type="checkbox" data-skv-gap-toggle checked>
-        Show Opus 5 strict gap
+      <label class="oai-check">
+        <input type="checkbox" data-oai-gap checked>
+        Opus 5 strict gap
       </label>
     </div>
   </div>
-  <div class="skv-body">
-    <div class="skv-osw-grid">
-      <div class="skv-osw-panel skv-osw-panel-a">
-        <h4><span>A. OSWorld 1.0 / Verified</span><span class="skv-badge skv-badge--navy">369 tasks</span></h4>
-        <svg viewBox="0 0 440 265" role="img" aria-label="OSWorld 1.0 and Verified time series from 12.24% to 86.0%"></svg>
-        <div class="skv-tooltip" role="status"></div>
-      </div>
-      <div class="skv-osw-panel skv-osw-panel-b">
-        <h4><span>B. OSWorld 2.0 / 2.1</span><span class="skv-badge skv-badge--teal">108 workflows</span></h4>
-        <svg viewBox="0 0 410 265" role="img" aria-label="OSWorld 2.0 and 2.1 partial credit scores and Opus 5 strict gap"></svg>
-        <div class="skv-tooltip" role="status"></div>
-      </div>
+  <div class="oai-osw-grid">
+    <div class="oai-osw-panel oai-osw-a">
+      <div class="oai-osw-hdr"><span>A. OSWorld 1.0 / Verified</span><code>n = 369</code></div>
+      <svg viewBox="0 0 440 258" role="img" aria-label="OSWorld 1.0 and Verified time series from 12.24% to 86.0%"></svg>
+      <div class="oai-tip" role="status"></div>
+    </div>
+    <div class="oai-osw-panel oai-osw-b">
+      <div class="oai-osw-hdr"><span>B. OSWorld 2.0 / 2.1</span><code>n = 108</code></div>
+      <svg viewBox="0 0 410 258" role="img" aria-label="OSWorld 2.0 and 2.1 partial credit scores and Opus 5 strict gap"></svg>
+      <div class="oai-tip" role="status"></div>
     </div>
   </div>
-  <div class="skv-caption">
-    <strong>Figure 2.</strong> Move across either chart to inspect exact reported scores. The two suites are shown separately because OSWorld 2.0/2.1 introduces harder multi-app workflows (human median 96 min). Hollow circles denote approximate periods (<strong>*</strong>) or model release-month anchors (<strong>&dagger;</strong>) where an exact benchmark month was not specified in the source record.
-  </div>
-</div>
+  <figcaption class="oai-cap">
+    <strong>Figure 2.</strong> Move across either plot to read exact reported scores. Suites are separated because OSWorld 2.0/2.1 introduces harder cross-app workflows (human median 96 min). Open markers indicate approximate periods (<strong>*</strong>) or model release months (<strong>&dagger;</strong>).
+  </figcaption>
+</figure>
 {{ else if eq $kind "race" }}
-<div class="skv-card" data-skv="race">
-  <div class="skv-head">
-    <div class="skv-head-text">
-      <p class="skv-kicker"><span class="skv-dot" aria-hidden="true"></span> Proportional time compression</p>
-      <h3 class="skv-title">OSWorld 2.0 / 2.1 task runtime race</h3>
+<figure class="oai-fig" data-oai="race">
+  <div class="oai-bar">
+    <div class="oai-bar-meta">
+      <span class="oai-index">FIG. 03</span>
+      <span class="oai-title">OSWorld 2.0 / 2.1 average task runtime</span>
     </div>
-    <div style="display:flex;align-items:center;gap:0.9rem;">
-      <div><span class="skv-clock" data-race-clock>00:00</span><span class="skv-clock-unit">sim min</span></div>
-      <button type="button" class="skv-btn skv-btn--primary" data-race-play>Play race</button>
+    <div class="oai-controls">
+      <span class="oai-readout" data-race-clock>00:00</span>
+      <button type="button" class="oai-action oai-action--dark" data-race-play>Play</button>
     </div>
   </div>
-  <div class="skv-body">
-    <div class="skv-lanes">
-      <div class="skv-lane" data-minutes="2">
-        <div class="skv-lane-name">OpenAI Skydive<span class="skv-lane-sub">GPT-6.1 Terra, live WebRTC (~48&times; vs. human)</span></div>
-        <div class="skv-lane-track">
-          <div class="skv-lane-limit" style="left:2.08%;"></div>
-          <div class="skv-lane-bar" style="background:linear-gradient(90deg,#1d7a74,#2ca59d);"></div>
+  <div class="oai-stage">
+    <div class="oai-race-grid">
+      <div class="oai-race-ruler-row">
+        <div></div>
+        <div class="oai-ruler">
+          <span>0m</span><span>20m</span><span>40m</span><span>60m</span><span>80m</span><span>96m</span>
         </div>
-        <div class="skv-lane-status">0.0m</div>
+        <div></div>
       </div>
-      <div class="skv-lane" data-minutes="11">
-        <div class="skv-lane-name">GPT-6.1 Terra (loop)<span class="skv-lane-sub">Static screenshot turns (74.2% score)</span></div>
-        <div class="skv-lane-track">
-          <div class="skv-lane-limit" style="left:11.46%;"></div>
-          <div class="skv-lane-bar" style="background:linear-gradient(90deg,#183a61,#2b6cb0);"></div>
-        </div>
-        <div class="skv-lane-status">0.0m</div>
+      <div class="oai-lane" data-minutes="2">
+        <div class="oai-lane-lbl">Skydive (GPT-6.1 Terra)<small>live WebRTC · ~48&times; vs. human</small></div>
+        <div class="oai-lane-track"><div class="oai-lane-fill" style="background:#0f766e;"></div><span class="oai-lane-mark" style="left:2.08%;"></span></div>
+        <div class="oai-lane-val">0.0m</div>
       </div>
-      <div class="skv-lane" data-minutes="40">
-        <div class="skv-lane-name">GPT-6 Astra<span class="skv-lane-sub">72.6% on 2.0; 79.5% on 2.1 offline</span></div>
-        <div class="skv-lane-track">
-          <div class="skv-lane-limit" style="left:41.67%;"></div>
-          <div class="skv-lane-bar" style="background:linear-gradient(90deg,#52606e,#7b8996);"></div>
-        </div>
-        <div class="skv-lane-status">0.0m</div>
+      <div class="oai-lane" data-minutes="11">
+        <div class="oai-lane-lbl">GPT-6.1 Terra (loop)<small>static screenshots · 74.2%</small></div>
+        <div class="oai-lane-track"><div class="oai-lane-fill" style="background:#111111;"></div><span class="oai-lane-mark" style="left:11.46%;"></span></div>
+        <div class="oai-lane-val">0.0m</div>
       </div>
-      <div class="skv-lane" data-minutes="96">
-        <div class="skv-lane-name">Human baseline<span class="skv-lane-sub">Median workflow duration (108 tasks)</span></div>
-        <div class="skv-lane-track">
-          <div class="skv-lane-limit" style="left:100%;"></div>
-          <div class="skv-lane-bar" style="background:linear-gradient(90deg,#a33232,#c24d4d);"></div>
-        </div>
-        <div class="skv-lane-status">0.0m</div>
+      <div class="oai-lane" data-minutes="40">
+        <div class="oai-lane-lbl">GPT-6 Astra<small>72.6% (2.0) · 79.5% (2.1 offline)</small></div>
+        <div class="oai-lane-track"><div class="oai-lane-fill" style="background:#525252;"></div><span class="oai-lane-mark" style="left:41.67%;"></span></div>
+        <div class="oai-lane-val">0.0m</div>
+      </div>
+      <div class="oai-lane" data-minutes="96">
+        <div class="oai-lane-lbl">Human median<small>108 cross-app workflows</small></div>
+        <div class="oai-lane-track"><div class="oai-lane-fill" style="background:#991b1b;"></div><span class="oai-lane-mark" style="left:100%;"></span></div>
+        <div class="oai-lane-val">0.0m</div>
       </div>
     </div>
-    <div class="skv-scrubber">
-      <span>0 min</span>
+    <div class="oai-scrub">
+      <span>SCRUB</span>
       <input type="range" min="0" max="96" step="0.25" value="0" data-race-scrub aria-label="Scrub elapsed task time">
-      <span>96 min</span>
+      <span data-race-pct>0%</span>
     </div>
   </div>
-  <div class="skv-caption">
-    <strong>Figure 3.</strong> Average model runtimes versus the 96-minute human median on OSWorld 2.0/2.1 (OpenAI, 2026c, 2026d, 2026e). Scrub the slider to compare progress at any point.
-  </div>
-</div>
+  <figcaption class="oai-cap">
+    <strong>Figure 3.</strong> Average model runtimes against the 96-minute human median on OSWorld 2.0/2.1 (OpenAI, 2026c, 2026d, 2026e).
+  </figcaption>
+</figure>
 {{ else if eq $kind "thresholds" }}
-<div class="skv-card" data-skv="thresholds">
-  <div class="skv-head">
-    <div class="skv-head-text">
-      <p class="skv-kicker"><span class="skv-dot" aria-hidden="true"></span> Illustrative simulation (not empirical data)</p>
-      <h3 class="skv-title">Confidence band &amp; human review queue explorer</h3>
+<figure class="oai-fig" data-oai="thresholds">
+  <div class="oai-bar">
+    <div class="oai-bar-meta">
+      <span class="oai-index">FIG. 04</span>
+      <span class="oai-title">Confidence bands &amp; review queue <span class="oai-note-tag">ILLUSTRATIVE</span></span>
     </div>
-    <button type="button" class="skv-btn" data-thresh-reset>Reset to paper defaults</button>
+    <button type="button" class="oai-action" data-thresh-reset>Reset</button>
   </div>
-  <div class="skv-body">
-    <div class="skv-thresh-kpis">
-      <div class="skv-kpi"><div class="skv-kpi-num" style="color:#a33232;" data-k-rej>0%</div><div class="skv-kpi-lbl">Auto-close (&lt; reject)</div></div>
-      <div class="skv-kpi"><div class="skv-kpi-num" style="color:#52606e;" data-k-mid>0%</div><div class="skv-kpi-lbl">Policy-dependent gap</div></div>
-      <div class="skv-kpi"><div class="skv-kpi-num" style="color:#b56a1e;" data-k-rev>0%</div><div class="skv-kpi-lbl">Human review queue</div></div>
-      <div class="skv-kpi"><div class="skv-kpi-num" style="color:#1d7a74;" data-k-auto>0%</div><div class="skv-kpi-lbl">Auto-run (&ge; approve)</div></div>
+  <div class="oai-stage">
+    <div class="oai-kpis">
+      <div class="oai-kpi"><span class="oai-kpi-k">AUTO-CLOSE</span><strong data-k-rej style="color:#991b1b;">0%</strong></div>
+      <div class="oai-kpi"><span class="oai-kpi-k">POLICY GAP</span><strong data-k-mid style="color:#525252;">0%</strong></div>
+      <div class="oai-kpi"><span class="oai-kpi-k">HUMAN QUEUE</span><strong data-k-rev style="color:#b45309;">0%</strong></div>
+      <div class="oai-kpi"><span class="oai-kpi-k">AUTO-RUN</span><strong data-k-auto style="color:#0f766e;">0%</strong></div>
     </div>
-    <div class="skv-band-stage" role="img" aria-label="Interactive probability distribution of 60 illustrative cases across threshold bands">
-      <div class="skv-zone" data-zone="rej"></div>
-      <div class="skv-zone" data-zone="mid"></div>
-      <div class="skv-zone" data-zone="rev"></div>
-      <div class="skv-zone" data-zone="app"></div>
-      <div class="skv-zone-lbl" data-zlbl="rej">Auto-close</div>
-      <div class="skv-zone-lbl" data-zlbl="mid">Unassigned</div>
-      <div class="skv-zone-lbl" data-zlbl="rev">Human review</div>
-      <div class="skv-zone-lbl" data-zlbl="app">Auto</div>
+    <div class="oai-dist" role="img" aria-label="60 illustrative probability scores grouped into threshold bands">
+      <div class="oai-zone" data-zone="rej"></div>
+      <div class="oai-zone" data-zone="mid"></div>
+      <div class="oai-zone" data-zone="rev"></div>
+      <div class="oai-zone" data-zone="app"></div>
+      <div class="oai-cut" data-cut="rej"><span data-cl="rej">0.05</span></div>
+      <div class="oai-cut" data-cut="rev"><span data-cl="rev">0.40</span></div>
+      <div class="oai-cut" data-cut="app"><span data-cl="app">0.95</span></div>
+      <div class="oai-zlbl" data-zlbl="rej"></div>
+      <div class="oai-zlbl" data-zlbl="mid"></div>
+      <div class="oai-zlbl" data-zlbl="rev"></div>
+      <div class="oai-zlbl" data-zlbl="app"></div>
     </div>
-    <div class="skv-sliders">
-      <div class="skv-slider-row">
-        <label>Auto-close below <code data-v-rej>0.05</code></label>
-        <input type="range" min="0.01" max="0.35" step="0.01" value="0.05" data-s-rej style="accent-color:#a33232;">
-      </div>
-      <div class="skv-slider-row">
-        <label>Human review starts <code data-v-rev>0.40</code></label>
-        <input type="range" min="0.10" max="0.80" step="0.01" value="0.40" data-s-rev style="accent-color:#b56a1e;">
-      </div>
-      <div class="skv-slider-row">
-        <label>Auto-run at or above <code data-v-app>0.95</code></label>
-        <input type="range" min="0.55" max="0.99" step="0.01" value="0.95" data-s-app style="accent-color:#1d7a74;">
-      </div>
+    <div class="oai-sliders">
+      <label><span>Auto-close &lt; <code data-v-rej>0.05</code></span><input type="range" min="0.01" max="0.35" step="0.01" value="0.05" data-s-rej style="accent-color:#991b1b;"></label>
+      <label><span>Review starts <code data-v-rev>0.40</code></span><input type="range" min="0.10" max="0.80" step="0.01" value="0.40" data-s-rev style="accent-color:#b45309;"></label>
+      <label><span>Auto-run &ge; <code data-v-app>0.95</code></span><input type="range" min="0.55" max="0.99" step="0.01" value="0.95" data-s-app style="accent-color:#0f766e;"></label>
     </div>
   </div>
-  <div class="skv-caption">
-    <strong>Figure 4.</strong> Sixty synthetic case scores illustrate how moving confidence cutoffs shifts load between automated execution and human reviewers (prediction vs. judgment in Agrawal et al., 2022). Default markers mirror the example thresholds in Section 2: reject below <strong>0.05</strong>, review between <strong>0.40</strong> and <strong>0.95</strong>, and auto-run at or above <strong>0.95</strong>.
-  </div>
-</div>
+  <figcaption class="oai-cap">
+    <strong>Figure 4.</strong> Sixty synthetic scores (not empirical data) showing how moving confidence cutoffs reallocates cases between automation and human review (Agrawal et al., 2022). Defaults match Section 2: reject &lt; 0.05, review 0.40 to 0.95, auto-run &ge; 0.95.
+  </figcaption>
+</figure>
 {{ end }}
