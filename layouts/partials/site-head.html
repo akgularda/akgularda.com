@@ -108,6 +108,10 @@
 {{ with $js }}
 <script type="module" src="{{ $js.RelPermalink }}"></script>
 {{ end }}
+{{ if .Params.skydive_visuals }}
+<link rel="stylesheet" href="{{ "styles/skydive-visuals.css" | relURL }}?v=20261221b">
+<script defer src="{{ "js/skydive-visuals.js" | relURL }}?v=20261221b"></script>
+{{ end }}
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $description | plainify }}">
 <meta property="og:type" content="{{ $ogType }}">

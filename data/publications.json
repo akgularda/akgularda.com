@@ -1,5 +1,23 @@
 [
   {
+    "title": "The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce",
+    "publisher": "Working paper (arda-akgul.com)",
+    "date": "December 2026",
+    "year": "2026",
+    "type": "Working paper",
+    "notes": "Interactive web version with OSWorld time series, runtime race, architecture comparison, and compiled classical LaTeX PDF.",
+    "links": [
+      {
+        "label": "Interactive essay",
+        "url": "https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arda-akgul.com/papers/openai-skydive-decision-models-workforce.pdf"
+      }
+    ]
+  },
+  {
     "title": "sTAM Sustainability Agenda Q3 2026",
     "publisher": "TED University Sustainable Trade Research Center (sTAM bulletin)",
     "date": "Q3 2026",
