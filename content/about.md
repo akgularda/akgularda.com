@@ -13,14 +13,14 @@ keywords:
 home_intro: |
   I study Economics and Business Administration at TED University. I enjoy mathematics and working with data, alongside my interests in trade, sustainability, energy policy, and institutions.
 
-  I serve as an Undergraduate Research Assistant at TEDUsTRC and as a Researcher at DASAM, lead the TEDU Economics Research Union as Vice President, and build data-driven ventures alongside research, editorial work, and student media initiatives.
+  I serve as an Undergraduate Research Assistant at TEDUsTRC and as a Researcher at DASAM, lead the TEDU Economics Research Union as President, and build data-driven ventures alongside research, editorial work, and student media initiatives.
 home_profile_items:
   - label: "Study"
     value: "Economics and Business Administration at TED University"
   - label: "Research"
     value: "Undergraduate Research Assistant at TEDUsTRC; Researcher at DASAM"
   - label: "Leadership"
-    value: "Vice President of the TEDU Economics Research Union"
+    value: "President of the TEDU Economics Research Union"
   - label: "Current focus"
     value: "Trade, sustainability, and energy policy"
 home_interest_items:
@@ -50,7 +50,7 @@ faq:
   - q: "How can I contact Arda Akgül?"
     a: "You can reach Arda Akgül by email at ardakgul4@gmail.com or via LinkedIn at linkedin.com/in/ardakgul."
 date: 2026-03-17
-lastmod: 2026-11-07
+lastmod: 2026-12-26
 type: docs
 bookHidden: true
 ---
@@ -93,7 +93,7 @@ Arda Akgül is an Economics and Business Administration student and researcher a
   Contributing author on European politics, international relations, and foreign policy.
 
 - **TEDU Economics Research Union**  
-  Vice President (February 2026 - Present); formerly Board Member and member of the Supervisory Board and Academic Committee; contributor to ERUMAG.
+  President (September 2026 - Present); formerly Vice President (February 2026 - September 2026), Board Member, and member of the Supervisory Board and Academic Committee; contributor to ERUMAG.
 
 - **SDCofA (Strategic Data Company of Ankara)**  
   Co-Founder and Geopolitical Data Strategist working on data-driven geopolitical risk assessment.
@@ -151,10 +151,10 @@ Cryptography, blockchain, urban mobility, battery technology, electric vehicles,
 
 ### TEDU Economics Research Union
 
-**Vice President** | February 2026 - Present | Ankara, Türkiye
+**President** | September 2026 - Present | Ankara, Türkiye
 
-- Leading media and communications strategy for ERUMAG and the union’s digital channels, connecting economic research with a student audience.
-- Previously served as Board Member (September 2025 - February 2026) and on the Supervisory Board (March 2025 - October 2025) while contributing to the Academic Committee.
+- Leading the TEDU Economics Research Union and overseeing its student-led economic research, publication, and digital channel initiatives, including ERUMAG.
+- Previously served as Vice President (February 2026 - September 2026), leading media and communications strategy for ERUMAG and the union’s digital channels, as Board Member (September 2025 - February 2026), and on the Supervisory Board (March 2025 - October 2025) while contributing to the Academic Committee.
 - Serves in student publication and academic work connected to the Economic Research Union, where Prof. Dr. Erdem Başçı is the advisor.
 - Authored and edited articles on economics, sustainability, and policy topics for ERUMAG.
 - Ensured academic compliance through careful sourcing and citation standards.

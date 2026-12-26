@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-11-07
+lastmod: 2026-12-26
 title: "Arda Akgül"
 type: docs
 description: "Economics and business student at TED University. Research and writing on trade, sustainability, energy policy, and technology."
@@ -19,7 +19,7 @@ keywords:
 image: "/images/og-default.jpg"
 faq:
   - q: "Who is Arda Akgul?"
-    a: "Arda Akgul is an Economics and Business Administration student at TED University in Ankara, Undergraduate Research Assistant at TEDUsTRC, Vice President of the TEDU Economics Research Union, Researcher at DASAM, and founder of Monarch Castle Technologies."
+    a: "Arda Akgul is an Economics and Business Administration student at TED University in Ankara, Undergraduate Research Assistant at TEDUsTRC, President of the TEDU Economics Research Union, Researcher at DASAM, and founder of Monarch Castle Technologies."
   - q: "What does Arda Akgul research and write about?"
     a: "His research and writing focus on international trade, sustainability, energy policy, institutions, and technology in public life, including work on ESG data and CBAM in the aluminum sector."
   - q: "How can I contact or cite Arda Akgul?"
@@ -57,7 +57,7 @@ params:
       summary: "I am interested in how digital systems, data, and AI affect economic life, governance, and everyday institutions."
   service_highlights:
     - title: "TEDU Economics Research Union"
-      role: "Member of Supervisory Board and Academic Committee"
+      role: "President and former Vice President"
       summary: "I contribute to student-led economic discussion through editorial work, academic review, and publication support for ERUMAG."
       url: "/experience/"
     - title: "UnlimiTED Student Society"

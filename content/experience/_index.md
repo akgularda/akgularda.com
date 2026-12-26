@@ -9,10 +9,10 @@ faq:
   - q: "What does Arda Akgul do at Monarch Castle Technologies?"
     a: "He is the Founder and Lead Architect, building macro-financial intelligence, market sentiment analysis, and trade network modeling products."
   - q: "Which student organizations does Arda Akgul lead?"
-    a: "He is Vice President of the TEDU Economics Research Union and contributes to RadioTEDU as broadcast coordinator and technical lead."
+    a: "He is President of the TEDU Economics Research Union and contributes to RadioTEDU as broadcast coordinator and technical lead."
 seo_description: "Research, service, media, and selected work experience by Arda Akgül, including TEDUsTRC, RadioTEDU, and student organizations."
 date: 2026-03-20
-lastmod: 2026-11-07
+lastmod: 2026-12-26
 weight: 40
 bookCollapseSection: true
 ---
@@ -40,8 +40,9 @@ This page brings together the parts of my work that most clearly reflect researc
 ## Service and Leadership
 
 - **TEDU Economics Research Union**  
-  Vice President, February 2026 - Present  
-  Leads media and communications strategy for ERUMAG; previously Board Member and Supervisory Board member. Contributes to student-led economic discussion through editorial work, academic review, and publication support.
+  President, September 2026 - Present  
+  Former Vice President, February 2026 - September 2026  
+  Leads the union and oversees student-led economic discussion, ERUMAG editorial and publication work, and media and communications strategy; previously Board Member and Supervisory Board member.
 
 - **UnlimiTED Student Society**  
   Board Member, October 2024 - June 2025  

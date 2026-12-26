@@ -5,7 +5,7 @@
   "seo_title": "FAQ | Arda Akgül",
   "contentlang": "en",
   "date": "2026-03-20",
-  "lastmod": "2026-11-07",
+  "lastmod": "2026-12-26",
   "type": "docs",
   "faq": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "q": "What organizations is Arda Akgül affiliated with?",
-      "a": "Arda is an Undergraduate Research Assistant at TEDUsTRC, a Researcher at DASAM, Vice President of the TEDU Economics Research Union, and an Editor and Broadcast Coordinator at RadioTEDU. His earlier roles include Assistant Researcher at UDİAD (2024–2025) and author at EUROPolitika (2023–2024). See the dated experience record for current and former roles."
+      "a": "Arda is an Undergraduate Research Assistant at TEDUsTRC, a Researcher at DASAM, President of the TEDU Economics Research Union, and an Editor and Broadcast Coordinator at RadioTEDU. His earlier roles include Assistant Researcher at UDİAD (2024–2025) and author at EUROPolitika (2023–2024). See the dated experience record for current and former roles."
     },
     {
       "q": "How can I contact Arda Akgül?",
