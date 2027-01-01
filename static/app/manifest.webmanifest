@@ -1,0 +1,22 @@
+{
+  "name": "WanTED Kariyer Zirvesi 2027",
+  "short_name": "WanTED App",
+  "description": "TED Üniversitesi WanTED Kariyer Zirvesi 2027 — QR Kartım, Program, Firmalar, Görüşmelerim ve Sanal TEDÜ MEET.",
+  "start_url": "/app",
+  "display": "standalone",
+  "background_color": "#0D152E",
+  "theme_color": "#203287",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/summit-assets/wanted-kariyer-zirvesi-color.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
