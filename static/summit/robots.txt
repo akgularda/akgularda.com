@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /firma/
+Disallow: /profil
+Disallow: /takvim
+Disallow: /basvurularim
+Disallow: /sifre-yenile
+Disallow: /sifremi-unuttum
+Disallow: /dogrula
+
+Sitemap: https://wantedkariyergunleri.com/sitemap.xml
