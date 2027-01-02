@@ -1,60 +1,69 @@
 # arda-akgul.com
 
-Arda Akgül'ün kişisel sitesi. Hugo ile üretilen statik site, **GitHub Pages** üzerinde yayınlanır.
+Personal research site and engineering log of **Arda Akgül**, built as pure static **HTML / CSS / JavaScript** with zero build step and deployed directly to **GitHub Pages**.
 
-- Canlı: https://arda-akgul.com
-- Kaynak: bu repo (`master` dalı)
+- Live: https://arda-akgul.com
+- Source: `master` branch (previous Hugo version preserved on `hugo-backup`)
 
-## Yayınlama
-
-`master` dalına her push, `.github/workflows/hugo.yaml` ile otomatik build + deploy eder:
-
-```
-git add .; git commit -m "..."; git push origin master
-```
-
-`Actions` sekmesinden deploy durumunu izleyebilirsiniz. Custom domain (`static/CNAME`) ve HTTPS, repo `Settings > Pages` üzerinden yönetilir.
-
-## Yerel önizleme
-
-Hugo Extended gerekir: https://gohugo.io/installation/
+## Local preview
 
 ```powershell
-hugo server -D
-# http://localhost:1313/
+python -m http.server 4173 --bind 127.0.0.1
+# http://127.0.0.1:4173/
 ```
 
-## Kontroller
+## Publishing
+
+Pushing to `master` runs `.github/workflows/pages.yaml`, executes the verification suite, and deploys the static files directly to GitHub Pages:
 
 ```powershell
-# SEO/kimlik doğrulaması (önce `hugo` ile build alınmış olmalı)
-powershell -ExecutionPolicy Bypass -File scripts\verify-identity-seo.ps1
-
-# Blog içe aktarma doğrulaması
-powershell -ExecutionPolicy Bypass -File scripts\verify-blog-import.ps1
-
-# IndexNow bildirimi (sitemap'teki son değişen URL'ler)
-powershell -ExecutionPolicy Bypass -File scripts\submit_indexnow.ps1
+git add .
+git commit -m "..."
+git push origin master
 ```
 
-## DNS ve yayın
+Custom domain (`CNAME`) and HTTPS are managed in repository **Settings → Pages**.
 
-DNS Cloudflare üzerinden yönetilir. Ana site ve `/econ/` arayüzü GitHub Pages üzerinde yayımlanır. Kök alan adı ve `www` için GitHub Pages hedefi `akgularda.github.io` kullanılır.
+## Adding a new essay
 
-`arda-edge` Worker’ı `/econ/api/` için DNS çözümlemesini `econ-origin.arda-akgul.com` tüneline yönlendirir ve özgün Host başlığını korur. Bu sayede Windows sunucusunun mevcut yerel tünel kuralları kullanılabilir. Worker kaynak kodu `infra/arda-edge.mjs` dosyasındadır. Sunucu çevrimdışıyken tek kişilik oyun ve ana site Pages’ten çalışır.
+You can edit any `.html` file directly by hand, or use the zero-dependency helper to scaffold a new English essay and register it in `blogs/index.html` and `sitemap.xml`:
 
-## Ekonomi Laboratuvarı
+```powershell
+python scripts/new-post.py `
+  --title "Your Essay Title" `
+  --slug "your-essay-slug" `
+  --topic "Economics" `
+  --description "Concise one-sentence summary."
+```
 
-`static/econ/`, [oyun kaynak deposunun](https://github.com/akgularda/ekonomi-laboratuvari) yayımlanabilir arayüzünü içerir. Kaynak commit `static/econ/version.json` içinde kayıtlıdır. Oyunu güncellerken deponun `public/` dosyalarını buraya eşitle ve kaynak commit’i güncelle. Sınıf veritabanı ayrı sunucuda kalır.
+## Structure & Design
 
-## Portfolio content
+- **Stylesheet**: `assets/css/main.css` — sharp `0–2px` architectural geometry, Light **Paper** default (`#FAF9F5`) with Dark **Ink** (`#141413`) toggle, subtle dot-grain texture, Thinking-Machines-style sticky Table of Contents rail on essays, and print styles for `/cv/`.
+- **Interactions**: `assets/js/main.js` — Paper/Ink theme switcher, sticky Table of Contents scrollspy on essays, mobile drawer, reading progress bar, 1-click topic pills & live search on `/blogs/` and `/projects/`, biography copy button, and cookie consent banner.
+- **Emerging Web Standards (progressive enhancement):**
+  - **Cross-Document View Transitions** (`@view-transition { navigation: auto; }`) with pinned `site-header` and reduced-motion respect
+  - **CSS Scroll-Driven Animations** (`animation-timeline: scroll(root block)`) running the reading progress hairline on the GPU compositor
+  - **Speculation Rules** (`prefetch` + conservative `prerender` document rules) for near-instant same-origin navigation
+  - **Native HTML `<dialog closedby="any">` + `@starting-style` Command Palette** (`⌘K` / `Ctrl+K`) indexing live `/index.json` + quick actions
+  - **WebMCP (`navigator.modelContext`)** structured tool registration (`search_writing`, `get_page_markdown`)
+  - **Essay Reader Tools**: one-click **Copy Markdown** (`index.md` via Clipboard API) and native **Web Speech Synthesis (`Listen`)** audio reader, plus `interpolate-size: allow-keywords` smooth `<details>` transitions
+- **Top navigation**: `Writing`, `Projects`, `Publications`, `Music`, `About`, `CV`, `Contact`, plus `⌘K` search and `Paper / Ink` theme toggle.
+- **Blog (`/blogs/`)**: English-only flat chronological feed (20 essays) with 1-click topic pills and live search. Legacy essay URLs and category/tag routes remain intact silently for SEO.
+- **Sub-apps (preserved verbatim)**: `econ/`, `app/`, `summit/`, `dashboard/`, `tedu/`, `tedu-app/`, `tedu-dashboard/`, `oauth/`.
+- **Machine-readable & SEO outputs**: `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `index.xml`, `index.json`, `*/index.md`, `.well-known/*`.
+- **CV PDF**: Edit `data/cv.json` and run `python scripts/build_cv.py` to regenerate `downloads/arda-akgul-cv.pdf`.
 
-- Homepage: `layouts/index.html`; navigation: `hugo.toml`.
-- Shared editorial styles: `assets/portfolio.css` (combined with the existing stylesheet).
-- Writing filters use title, description, and tags; topic, language, and year are reflected in the URL. The archive remains readable without JavaScript. Set `contentlang: "tr"` on Turkish articles.
-- Project case studies: `content/projects/`. The economic simulation in `static/econ/` is preserved.
-- Publication records: `data/publications.json`. The publication page and Markdown/LLM content use this shared data.
-- CV and short biography: `data/cv.json`. Run `python scripts/build_cv.py` (requires ReportLab and Arial on Windows or DejaVu Sans on Linux) after changing the CV data, then commit the regenerated `static/downloads/arda-akgul-cv.pdf`.
-- The PR workflow runs Hugo 0.169.0 and both verification scripts before review.
+## Verification
 
-Search SEO validation after a production build: `python scripts/verify-search-seo.py`. The same check runs before deployment; maintain canonical/indexability policy in `layouts/partials/seo-indexable.html`. See `docs/seo/README.md` for Search Console maintenance.
+```powershell
+python scripts/verify-search-seo.py
+python scripts/verify-machine-content.py
+python scripts/verify-geo.py
+node scripts/verify-edge.mjs
+powershell -ExecutionPolicy Bypass -File scripts/verify-identity-seo.ps1
+powershell -ExecutionPolicy Bypass -File scripts/verify-blog-import.ps1
+```
+
+## DNS & Edge Worker
+
+DNS is managed via Cloudflare (`akgularda.github.io` for apex and `www`). The `arda-edge` Worker (`infra/arda-edge.mjs`) proxies `/econ/api/` to `econ-origin.arda-akgul.com` and serves Markdown when requested via `Accept: text/markdown`.

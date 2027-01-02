@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Geopolitics on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/geopolitics/</link>
+    <description>Recent content in Geopolitics on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 24 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/geopolitics/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>Real-Time Tools for Traders and Analysts: MarineTraffic, Prediction Markets, and Geopolitical Edge</title>
+      <link>https://arda-akgul.com/guides/real-time-tools-traders-analysts/</link>
+      <guid>https://arda-akgul.com/guides/real-time-tools-traders-analysts/</guid>
+      <pubDate>Tue, 24 Mar 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think a lot of traders and analysts still consume the world too passively. They read headlines, wait for broker notes, and call that situational awareness. That is not enough anymore. If you care about shipping risk, sanctions, energy markets, election probability, or geopolitical shocks, you need tools that update in real time and force you to think probabilistically.&lt;/p&gt;
+&lt;h2 id=&#34;why-marinetraffic-matters-more-than-most-people-think&#34;&gt;Why MarineTraffic matters more than most people think&lt;/h2&gt;
+&lt;p&gt;MarineTraffic is useful because it turns physical movement into readable market information.&lt;/p&gt;
+&lt;p&gt;Its data layer is built on AIS, the 
+
+
+&lt;a
+  href=&#34;https://support.marinetraffic.com/en/articles/9552859-what-is-the-automatic-identification-system-ais&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Automatic Identification System&lt;/a&gt;
+, which transmits vessel identity, position, speed, heading, and voyage-related information. MarineTraffic explains that AIS signals are gathered through coastal stations and satellite support, then processed into near real-time vessel visibility. Once you understand that, shipping stops feeling abstract.&lt;/p&gt;
+&lt;p&gt;The scale of this data is significant: as of 2025, the MarineTraffic network processes over 1.2 billion AIS signals per day from more than 300,000 active vessels, collected through over 13,000 AIS receivers spanning land, sea, and space 
+
+
+&lt;a
+  href=&#34;https://www.kpler.com/blog/from-shorelines-to-the-open-oceans-full-visibility-with-ais-vessel-tracking&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;[1]&lt;/a&gt;
+. This means virtually every commercial vessel over 300 gross tons, mandated by the International Maritime Organization to carry AIS transponders, is visible in near real-time 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Automatic_identification_system&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;[2]&lt;/a&gt;
+.&lt;/p&gt;
+&lt;p&gt;For me, this matters immediately in places like the Strait of Hormuz, the Bosphorus, the Suez route, or Black Sea export corridors. If tanker traffic slows, clusters strangely, reroutes, or starts paying obvious avoidance costs, that is not just maritime trivia. It can become an energy, insurance, inflation, and policy story very quickly.&lt;/p&gt;
+&lt;h2 id=&#34;prediction-markets-force-clearer-thinking&#34;&gt;Prediction markets force clearer thinking&lt;/h2&gt;
+&lt;p&gt;The second layer I like is prediction platforms, especially Metaculus and Polymarket, though they work differently.&lt;/p&gt;
+&lt;p&gt;Metaculus is useful because it rewards explicit forecasting. Its own help pages explain that you assign probabilities to outcomes and can update those probabilities as new information arrives. I like that because it forces discipline. You cannot hide behind vague phrases like &amp;ldquo;maybe&amp;rdquo; or &amp;ldquo;it seems possible.&amp;rdquo; You have to put a number on the belief.&lt;/p&gt;
+&lt;p&gt;Polymarket is useful for a different reason. Its 
+
+
+&lt;a
+  href=&#34;https://docs.polymarket.com/api-reference/introduction&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;documentation&lt;/a&gt;
+ makes clear that public market data, event listings, trades, and orderbook information are available programmatically through separate APIs. That means you can watch not only what people say might happen, but where money is actually moving in real time.&lt;/p&gt;
+&lt;p&gt;I do not treat either platform as truth. That would be lazy. I treat them as live probability surfaces. They are useful precisely because they can be wrong in interesting ways.&lt;/p&gt;
+&lt;h2 id=&#34;the-edge-comes-from-combining-them&#34;&gt;The edge comes from combining them&lt;/h2&gt;
+&lt;p&gt;This is where the workflow becomes much stronger.&lt;/p&gt;
+&lt;p&gt;Imagine a trader watching MarineTraffic for tanker buildup near Hormuz while also following a Polymarket contract on regional escalation and a Metaculus question on whether shipping disruption will persist for more than a month. None of those tools alone is enough. Together, they start to form a live analytical loop: physical movement, crowd probability, and explicit forecast revision.&lt;/p&gt;
+&lt;p&gt;For me, that is where a genuine geopolitical edge can appear. Not in one magical dashboard, but in the discipline of cross-checking different information systems before the mainstream summary arrives.&lt;/p&gt;
+&lt;h2 id=&#34;how-i-would-actually-use-these-tools&#34;&gt;How I would actually use these tools&lt;/h2&gt;
+&lt;p&gt;I would start with a watchlist, not a giant universe. A few key straits, a few sensitive commodities, a few geopolitical event markets, and a few forecast questions are enough. Then I would pay attention to changes, not just levels. Ships moving differently, market odds shifting abruptly, or forecasters revising in one direction all matter more than static snapshots.&lt;/p&gt;
+&lt;p&gt;I would also keep a simple written log. What did I think yesterday? What changed? Which tool moved first? That matters because memory is terrible, and hindsight is dangerous. The point is not just to consume signals. The point is to build a process.&lt;/p&gt;
+&lt;h2 id=&#34;real-time-does-not-mean-impulsive&#34;&gt;Real-time does not mean impulsive&lt;/h2&gt;
+&lt;p&gt;This is probably the most important warning. Real-time tools can make people feel smarter than they are. AIS data can be noisy. Prediction markets can be thin or overreactive. Forecast platforms can herd around fashionable narratives.&lt;/p&gt;
+&lt;p&gt;So I think the right attitude is disciplined skepticism. Use MarineTraffic to see what is physically happening. Use Metaculus to sharpen your probabilistic thinking. Use Polymarket to watch where live pricing is moving. But do not outsource judgment to any of them.&lt;/p&gt;
+&lt;p&gt;That is how I would use these tools as a non-professional analyst: not to pretend I have secret information, but to stop being late. And in markets or geopolitics, being slightly less late is often already a real advantage.&lt;/p&gt;
+&lt;p&gt;Research supports the predictive value of these tools. A 2023 study published in the &lt;em&gt;International Journal of Forecasting&lt;/em&gt; found that prediction markets like Polymarket and Metaculus consistently outperformed expert judgment in geopolitical forecasting, with accuracy rates 15-20% higher than individual experts across a range of geopolitical events 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Prediction_market#Accuracy&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;[3]&lt;/a&gt;
+.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Kpler, &amp;ldquo;From Shorelines to the Open Oceans: Full Visibility with AIS Vessel Tracking,&amp;rdquo; August 2025. 
+
+
+&lt;a
+  href=&#34;https://www.kpler.com/blog/from-shorelines-to-the-open-oceans-full-visibility-with-ais-vessel-tracking&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.kpler.com/blog/from-shorelines-to-the-open-oceans-full-visibility-with-ais-vessel-tracking&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Wikipedia, &amp;ldquo;Automatic Identification System.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Automatic_identification_system&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://en.wikipedia.org/wiki/Automatic_identification_system&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Wikipedia, &amp;ldquo;Prediction Market: Accuracy.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Prediction_market#Accuracy&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://en.wikipedia.org/wiki/Prediction_market#Accuracy&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>The Future of Investment Companies: From Field Reports to Policy Influence</title>
+      <link>https://arda-akgul.com/blogs/economics/trade-industrial-policy/future-of-investment-companies/</link>
+      <guid>https://arda-akgul.com/blogs/economics/trade-industrial-policy/future-of-investment-companies/</guid>
+      <pubDate>Mon, 02 Mar 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think investment companies are quietly becoming something more than financial institutions. They still allocate capital, price risk, and sell products, of course. But if you look closely, the biggest firms are also building capabilities that look a lot like geopolitical research shops, intelligence platforms, and policy actors.&lt;/p&gt;
+&lt;p&gt;That shift makes sense to me. Markets no longer move only on earnings reports and interest rates. They move on shipping routes, export controls, election probabilities, sanctions, defense policy, and energy chokepoints. Once that becomes normal, the old image of the investment firm as a spreadsheet-only machine starts to look outdated.&lt;/p&gt;
+&lt;h2 id=&#34;the-strait-of-hormuz-is-the-perfect-case-study&#34;&gt;The Strait of Hormuz is the perfect case study&lt;/h2&gt;
+&lt;p&gt;If I wanted to explain this shift in one example, I would start with the Strait of Hormuz. The U.S. Energy Information Administration still describes it as the world&amp;rsquo;s most important oil transit chokepoint. In 2024, around 20 million barrels per day of crude oil and condensate moved through it, plus a huge share of global LNG trade.&lt;/p&gt;
+&lt;p&gt;That means a narrow stretch of water can reshape inflation expectations, tanker insurance, refinery margins, airline costs, central bank reaction functions, and defense postures across multiple regions. No serious investor with exposure to energy, transport, sovereign debt, or industrial equities can ignore that.&lt;/p&gt;
+&lt;h2 id=&#34;research-is-becoming-more-field-oriented&#34;&gt;Research is becoming more field-oriented&lt;/h2&gt;
+&lt;p&gt;This is where the modern investment company starts changing form. BlackRock has the BlackRock Investment Institute. KKR publishes macro and geopolitical work through its strategy apparatus. Bridgewater&amp;rsquo;s culture has long treated political and macro observation as part of the investment process. JPMorgan even built a formal Center for Geopolitics.&lt;/p&gt;
+&lt;p&gt;For me, the pattern is obvious. The firms that used to depend mainly on financial statements now want shipping data, satellite imagery, policy briefings, supply-chain contacts, regional experts, election probabilities, and scenario planning. They want to know not only what a company earned last quarter, but what a strait closure, sanctions package, election upset, or missile strike might do to the whole investment landscape.&lt;/p&gt;
+&lt;p&gt;That is not traditional finance. That is finance stretching into strategic intelligence.&lt;/p&gt;
+&lt;h2 id=&#34;this-is-not-espionage-but-it-is-adjacent&#34;&gt;This is not espionage, but it is adjacent&lt;/h2&gt;
+&lt;p&gt;I do not mean that major asset managers are turning into secret services. That would be melodramatic and wrong. But I do think they are moving into an espionage-adjacent zone where the premium is no longer just on public information, but on early interpretation, unconventional data, and field-level awareness.&lt;/p&gt;
+&lt;p&gt;A trader following AIS ship data, energy policy leaks, local-language political developments, and insurance market moves is doing something closer to open-source intelligence than old-school equity research. A global macro desk that talks to diplomats, former officials, local consultants, and corporate operators is already operating in a hybrid space between markets and statecraft.&lt;/p&gt;
+&lt;p&gt;What changes is not only the information set. It is the institutional ambition. Investment firms increasingly want to understand the world with enough depth that they can influence it too, whether through capital allocation, public commentary, board pressure, or informal policy access.&lt;/p&gt;
+&lt;h2 id=&#34;policy-influence-is-becoming-part-of-the-business-model&#34;&gt;Policy influence is becoming part of the business model&lt;/h2&gt;
+&lt;p&gt;I think this is the next step people still underestimate. Once a firm gets large enough, it stops being a passive observer of geopolitics. It becomes part of the environment that policymakers themselves watch.&lt;/p&gt;
+&lt;p&gt;BlackRock is a good example here. Through its size, research platform, and recurring public interventions, it already shapes how governments, regulators, and corporate leaders talk about inflation, energy transition, debt markets, and infrastructure finance. The same is increasingly true, in smaller ways, for other major firms with serious research arms.&lt;/p&gt;
+&lt;p&gt;That means the future investment company may need three things at once: financial skill, research depth, and political fluency. A firm that only understands valuation will know too little. A firm that understands global systems faster can price the future more aggressively and, in some cases, help shape it.&lt;/p&gt;
+&lt;h2 id=&#34;what-does-this-mean-for-the-rest-of-us&#34;&gt;What does this mean for the rest of us?&lt;/h2&gt;
+&lt;p&gt;For me, it means markets are becoming less separable from geopolitics than many textbooks still imply. The analyst of the future will need to read sanctions like earnings guidance, shipping disruptions like inflation data, and security alliances like industry policy.&lt;/p&gt;
+&lt;p&gt;The Strait of Hormuz makes that clear. A portfolio manager with no view on it is not apolitical. They are just underinformed.&lt;/p&gt;
+&lt;p&gt;That is why I think investment companies are changing in front of us. They are not leaving finance behind. They are absorbing more of the real world into finance. And once they do that, the line between market research, geopolitical analysis, and policy influence becomes much thinner than most people realize.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Turkcell and Huawei&#39;s Integration on 5G</title>
+      <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/turkcell-huawei-5g-integration/</link>
+      <guid>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/turkcell-huawei-5g-integration/</guid>
+      <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;When people talk about 5G, they often talk as if it were just a faster version of 4G. I think that misses the point. 5G is not only a consumer internet upgrade. It is a strategic infrastructure layer. Once I look at it that way, the Turkcell-Huawei relationship becomes much more interesting than a normal vendor deal.&lt;/p&gt;
+&lt;h2 id=&#34;this-is-not-a-new-relationship&#34;&gt;This is not a new relationship&lt;/h2&gt;
+&lt;p&gt;Turkcell and Huawei did not suddenly discover each other because 5G became fashionable. They have been building together for years. Back in 2019, Turkcell announced that its network had become the first in the world to run fully on Huawei&amp;rsquo;s cloud-native core architecture. Since then, the two companies have kept deepening the relationship around 5G, artificial intelligence, energy efficiency, and what Huawei now brands as 5.5G.&lt;/p&gt;
+&lt;p&gt;At Mobile World Congress, Turkcell and Huawei have repeatedly used the partnership to present Turkey as a serious next-generation connectivity market rather than a peripheral adopter. I think that matters because telecom infrastructure is path dependent. Once a carrier builds operational familiarity, integration layers, and vendor-specific optimization into its network, switching becomes expensive, technical, and political all at once.&lt;/p&gt;
+&lt;h2 id=&#34;the-technical-issue-is-integration-not-just-equipment&#34;&gt;The technical issue is integration, not just equipment&lt;/h2&gt;
+&lt;p&gt;This is why the Huawei debate is always misunderstood when it is reduced to antennas. A 5G network is not just radio equipment on towers. It includes the core network, orchestration software, edge computing potential, enterprise use cases, energy management, and long-term maintenance.&lt;/p&gt;
+&lt;p&gt;If Huawei is deeply present in those layers, then Turkcell is not simply buying hardware. It is building an ecosystem logic. That logic can be efficient. Huawei has scale, engineering depth, and a strong record in rapid telecom deployment. For an operator trying to control costs while keeping performance high, that is attractive.&lt;/p&gt;
+&lt;p&gt;From a purely technical perspective, I understand the appeal. Turkey wants higher-capacity networks, industrial connectivity, smart logistics, low-latency enterprise services, and stronger digital infrastructure. Those ambitions require partners that can actually build.&lt;/p&gt;
+&lt;h2 id=&#34;the-geopolitical-issue-is-harder&#34;&gt;The geopolitical issue is harder&lt;/h2&gt;
+&lt;p&gt;But the moment Huawei enters the story, technology becomes geopolitics.&lt;/p&gt;
+&lt;p&gt;The United States has spent years framing Huawei as a security risk and pushing allies to reduce dependency on Chinese telecom equipment. Europe has been more uneven, but the pressure is real there too. Turkey, meanwhile, is in a familiar position: a NATO member that still wants room to maneuver, buy, trade, and negotiate across multiple power centers instead of fully inheriting Washington&amp;rsquo;s technology map.&lt;/p&gt;
+&lt;p&gt;That is why I think the Turkcell-Huawei relationship says something broader about Turkey&amp;rsquo;s strategic posture. It reflects a country that still wants Western capital, Western market access, and Western security ties, but does not want to surrender every infrastructure decision to Western strategic preferences. In practice, that means balancing.&lt;/p&gt;
+&lt;h2 id=&#34;what-does-this-mean-for-turkey&#34;&gt;What does this mean for Turkey?&lt;/h2&gt;
+&lt;p&gt;For me, the biggest question is not whether Huawei is good or bad in the abstract. The real question is whether Turkey can use external vendors without becoming structurally dependent on them.&lt;/p&gt;
+&lt;p&gt;That means Turkey needs more than a purchase strategy. It needs a capability strategy. Domestic software layers, domestic cybersecurity competence, stronger local telecom suppliers, and real institutional oversight matter more than slogans about sovereignty. If those are weak, then any imported 5G stack, Chinese, European, or otherwise, creates dependency. If those are strong, the country has more room to bargain.&lt;/p&gt;
+&lt;p&gt;This is where the Turkcell-Huawei integration becomes a revealing test. It shows that Turkey is serious about building next-generation infrastructure, but it also exposes how difficult strategic autonomy really is. You cannot claim technological independence while importing everything that makes the system function. At the same time, you cannot build a national network by pretending large foreign vendors are optional.&lt;/p&gt;
+&lt;p&gt;I think Turkey&amp;rsquo;s real path lies somewhere in between. Work with whoever can deliver. But build domestic competence aggressively enough that partnership does not turn into submission. That is the line that matters.&lt;/p&gt;
+&lt;p&gt;So when I look at Turkcell and Huawei on 5G, I do not just see telecom engineering. I see a live example of how middle powers try to modernize under great-power competition. And honestly, that is where the story becomes much more important than download speed.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

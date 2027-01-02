@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GDP on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/gdp/</link>
+    <description>Recent content in GDP on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 24 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/gdp/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>Data Looks Good, yet What&#39;s the Problem of World Economics?</title>
+      <link>https://arda-akgul.com/blogs/economics/macroeconomics/data-looks-good-world-economics/</link>
+      <guid>https://arda-akgul.com/blogs/economics/macroeconomics/data-looks-good-world-economics/</guid>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Growth is positive. Unemployment is low. Nasdaq is at a record. Corporate profits are rising. So why does the economy still feel wrong?&lt;/p&gt;
+&lt;h2 id=&#34;tldr&#34;&gt;TL;DR&lt;/h2&gt;
+&lt;p&gt;I do not think the data is lying. I think we keep asking it to answer questions it was never designed to answer. GDP measures production, not comfort. Inflation measures the speed of price changes, not whether prices went back down. Unemployment is a narrow labour-market category. A stock index is an asset-pricing machine, not a census. The world economy is still growing, but the gains are concentrated, the price level is permanently higher, good work is harder to reach, debt is expensive to carry, and war is redirecting money toward energy security, defence and reconstruction. The problem is not a clean global collapse. It is an economy that looks resilient in aggregate and feels expensive at the household level.&lt;/p&gt;
+&lt;p&gt;I keep seeing two versions of the same economy. On one screen, Nasdaq is at a record. U.S. corporate profits are near $4.8 trillion at an annual rate. Global unemployment is below 5 percent. On another screen, people are cutting rent with roommates, graduates are sending hundreds of applications, governments are refinancing debt at much higher rates, and oil is moving on every headline from the Gulf.&lt;/p&gt;
+&lt;p&gt;I do not think one screen is real and the other is propaganda. Both are real. They are simply measuring different layers of the system.&lt;/p&gt;
+&lt;p&gt;That distinction matters because the current debate often begins with the wrong question: if the data looks fine, why are people complaining? The more useful question is: what does each data point actually measure, and who does it describe?&lt;/p&gt;
+&lt;p&gt;The dashboard is not broken. We are reading the wrong gauges.&lt;/p&gt;
+&lt;h2 id=&#34;the-dashboard-is-not-broken&#34;&gt;The dashboard is not broken&lt;/h2&gt;
+&lt;p&gt;The headline dashboard for 2026 is surprisingly solid. The IMF expects the world economy to grow 3.0 percent this year and 3.4 percent next year. The ILO expects global unemployment to remain at 4.9 percent. The Federal Reserve is at 3.75-4.00 percent, the U.S. 10-year Treasury yield was 4.96 percent on September 22, and Nasdaq still managed to print another record high. [1][2][6][7][8]&lt;/p&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Latest reading&lt;/th&gt;
+          &lt;th&gt;What it actually tells us&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Global real GDP growth&lt;/td&gt;
+          &lt;td&gt;3.0% (2026)&lt;/td&gt;
+          &lt;td&gt;Total output is still expanding&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Global headline inflation&lt;/td&gt;
+          &lt;td&gt;4.7% (2026)&lt;/td&gt;
+          &lt;td&gt;The price level is still rising&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Global unemployment&lt;/td&gt;
+          &lt;td&gt;4.9% / 186m&lt;/td&gt;
+          &lt;td&gt;Strict unemployment remains low&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Nasdaq Composite&lt;/td&gt;
+          &lt;td&gt;27,212.68 intraday record&lt;/td&gt;
+          &lt;td&gt;Large listed tech-heavy firms are highly valued&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Fed funds target&lt;/td&gt;
+          &lt;td&gt;3.75-4.00%&lt;/td&gt;
+          &lt;td&gt;Short-term money is expensive again&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;U.S. 10-year Treasury&lt;/td&gt;
+          &lt;td&gt;4.96%&lt;/td&gt;
+          &lt;td&gt;Long-term capital has a high hurdle rate&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;U.S. corporate profits&lt;/td&gt;
+          &lt;td&gt;$4.83T annual rate&lt;/td&gt;
+          &lt;td&gt;Corporate America is still very profitable&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Latest available data as of September 23, 2026. Sources: IMF, ILO, Federal Reserve, U.S. Treasury, Reuters, BEA. See references.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://arda-akgul.com/images/blogs/data-looks-good/figure-1.png&#34; alt=&#34;Figure 1. IMF July 2026 projections. Source: IMF World Economic Outlook Update, July 2026.&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Figure 1. IMF July 2026 projections. Source: IMF World Economic Outlook Update, July 2026 [1].&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;This is why I would not describe the world economy as being in a normal recession. Output is growing. Firms are making money. Labour markets have not collapsed. The problem starts when we mistake resilience for broad comfort.&lt;/p&gt;
+&lt;h2 id=&#34;inflation-went-down-prices-did-not&#34;&gt;Inflation went down. Prices did not.&lt;/h2&gt;
+&lt;p&gt;This is probably the simplest reason people distrust the macro story. Economists say inflation is lower, and households hear that as prices should be lower. But inflation is a rate of change. A lower inflation rate means prices are rising more slowly. It does not rewind the price level.&lt;/p&gt;
+&lt;p&gt;The U.S. CPI averaged 258.8 in 2020. By August 2026 it was 335.0. On the same index, that is roughly a 29.4 percent increase in the price level. August inflation was 3.4 percent year over year, which sounds much calmer than 2022, but the household is still paying on top of the entire earlier jump. [4]&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://arda-akgul.com/images/blogs/data-looks-good/figure-2.png&#34; alt=&#34;Figure 2. U.S. CPI-U, indexed to 2020 = 100; 2026 point is August. The cumulative rise is about 29.4%. Source: U.S. Bureau of Labor Statistics.&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Figure 2. U.S. CPI-U, indexed to 2020 = 100; 2026 point is August. The cumulative rise is about 29.4%. Source: U.S. Bureau of Labor Statistics [4].&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;This is why a person can hear &amp;lsquo;inflation is under control&amp;rsquo; while the supermarket, rent, insurance and energy bill still feel expensive. The slope has changed. The altitude has not.&lt;/p&gt;
+&lt;p&gt;It also explains why wage recovery takes so long. A nominal raise can be real progress and still fail to restore the purchasing power lost during the earlier price shock. The memory of inflation lives in the level of prices, not in this month&amp;rsquo;s percentage change.&lt;/p&gt;
+&lt;h2 id=&#34;low-unemployment-is-not-the-same-thing-as-good-work&#34;&gt;Low unemployment is not the same thing as good work.&lt;/h2&gt;
+&lt;p&gt;The second misread is unemployment. The ILO projects global unemployment at 4.9 percent in 2026, about 186 million people. That is a genuinely resilient number. But the same report estimates a broader jobs gap of 408 million people — people who want paid work but cannot access it. It also estimates 2.1 billion workers in informal employment and nearly 300 million workers in extreme working poverty. [2]&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://arda-akgul.com/images/blogs/data-looks-good/figure-3.png&#34; alt=&#34;Figure 3. Different labour-market measures answer different questions; categories are not additive and informal workers are employed. Source: ILO Employment and Social Trends 2026.&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Figure 3. Different labour-market measures answer different questions; categories are not additive and informal workers are employed. Source: ILO Employment and Social Trends 2026 [2].&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;That is the labour-market version of the same problem. The headline statistic is not false. It is narrow.&lt;/p&gt;
+&lt;p&gt;A person can be employed and still have unstable hours, weak bargaining power, no social protection, no path to promotion, or wages that do not cover housing. A graduate can stop being counted as unemployed by taking a job far below the skill level they trained for. A delivery rider can be technically employed while carrying most of the risk of the business on their own balance sheet.&lt;/p&gt;
+&lt;p&gt;The OECD gives the same message from a richer-country angle. In the first quarter of 2026, real wages were still below their Q1 2021 level in 13 of the 37 countries it analysed. Average real-wage growth was positive, but the recovery was slowing. [3]&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

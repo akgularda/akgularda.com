@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Digital Infrastructure on Arda Akgül</title>
+    <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/</link>
+    <description>Recent content in Digital Infrastructure on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 03 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>With 5G Standalone, IoT Will Be in Its Peak</title>
+      <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/with-5g-standalone-iot-will-be-in-its-peak/</link>
+      <guid>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/with-5g-standalone-iot-will-be-in-its-peak/</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;When people hear 5G, they still hear download speed. I think that framing is already stale. The interesting branch of 5G is not the marketing brochure for phones; it is 5G Standalone — the architecture where the control plane and user plane no longer lean on legacy 4G core scaffolding. That is when IoT stops being a pilot project and starts looking like a peak.&lt;/p&gt;
+&lt;p&gt;I keep coming back to a simple distinction: Non-Standalone 5G was a radio upgrade glued to an old core; Standalone is a new contract between devices, network slices, and the applications that rent capacity on them. For sensors, meters, trackers, and factory arms, the contract matters more than the peak megabits.&lt;/p&gt;
+&lt;h2 id=&#34;what-changes-when-the-core-is-actually-5g&#34;&gt;What changes when the core is actually 5G&lt;/h2&gt;
+&lt;p&gt;In NSA, the network still inherits 4G assumptions about session handling and policy. In SA, operators can use a 5G core end to end: finer network slicing, lower and more predictable latency, massive device attachment without treating every endpoint like a miniature smartphone. That is the layer where private 5G for plants, dense sensor grids, and remote actuation stop requiring heroics.&lt;/p&gt;
+&lt;p&gt;The device economics matter just as much. Once module prices and power profiles align with multi-year battery expectations, IoT stops needing a special story for every deployment. The interesting question becomes placement and stewardship, not whether the radio can carry the payload.&lt;/p&gt;
+&lt;h2 id=&#34;the-peak-is-operational-not-cinematic&#34;&gt;The peak is operational, not cinematic&lt;/h2&gt;
+&lt;p&gt;I do not think the peak will announce itself as a consumer moment. No one will take a selfie with a network slice. The peak will look boring from the outside:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Utilities reading and balancing loads without truck rolls as the default.&lt;/li&gt;
+&lt;li&gt;Logistics chains where cold-chain and location events are continuous, not sampled.&lt;/li&gt;
+&lt;li&gt;Manufacturing cells where a stopped conveyor and a network policy change are in the same operational console.&lt;/li&gt;
+&lt;li&gt;Cities that treat parking, waste, and environmental sensors as utilities rather than experiments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Critics will say NB-IoT and LTE-M already cover a lot of this. Fair — coverage exists. But SA is where capacity planning, slicing, and core automation start compounding. For me, that is the difference between a connected device and a connected system: the network can reason about classes of traffic instead of treating every packet as interchangeable phone data.&lt;/p&gt;
+&lt;h2 id=&#34;why-peak-does-not-mean-finished&#34;&gt;Why &amp;ldquo;peak&amp;rdquo; does not mean &amp;ldquo;finished&amp;rdquo;&lt;/h2&gt;
+&lt;p&gt;Saying IoT will be in its peak with 5G SA is not the same as saying the hard problems disappear. Security models for fleets of dumb-ish devices remain ugly. Spectrum and regulation still move slower than product decks. Interoperability is still where pilots go to die. And operators will monetize slices unevenly, so some industries get real isolation while others get a branding exercise.&lt;/p&gt;
+&lt;p&gt;That is why I am careful with the word peak. I do not mean saturation. I mean the period when the architecture finally matches the use cases people have been pitching since before the last spectrum auction. Once that match is real, the interesting work shifts from &amp;ldquo;can we connect it?&amp;rdquo; to &amp;ldquo;who is accountable when it fails?&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;For me, the real lesson of Standalone is institutional, not technical: networks that can slice, meter, and automate policy become part of how factories and cities are governed. Infrastructure always was. 5G SA just makes the invoice — and the responsibility — harder to hide.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Blockchain Problem of Bitcoin</title>
+      <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/blockchain-problem-of-bitcoin/</link>
+      <guid>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/blockchain-problem-of-bitcoin/</guid>
+      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I already invest in Bitcoin, so this is not a hit piece. If anything, it is the opposite. I think the strongest way to stay bullish on Bitcoin is to be honest about what it does badly. And for me, the biggest weakness is still the same one it has had for years: the blockchain itself is not a very efficient place to scale global money.&lt;/p&gt;
+&lt;h2 id=&#34;bitcoin-solved-one-problem-brilliantly&#34;&gt;Bitcoin solved one problem brilliantly&lt;/h2&gt;
+&lt;p&gt;The original achievement still matters. In the 
+
+
+&lt;a
+  href=&#34;https://bitcoin.org/en/bitcoin-paper&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;white paper&lt;/a&gt;
+, Satoshi solved the double-spending problem without relying on a central authority. That is not a small thing. Bitcoin created digital scarcity and a settlement system that can survive without a state or a corporation sitting in the middle.&lt;/p&gt;
+&lt;p&gt;That is why I still take it seriously. Bitcoin is not just another fintech app. It is a monetary system with a different trust model.&lt;/p&gt;
+&lt;h2 id=&#34;but-the-base-layer-is-cramped-by-design&#34;&gt;But the base layer is cramped by design&lt;/h2&gt;
+&lt;p&gt;The problem begins the moment people try to confuse monetary importance with raw transaction efficiency.&lt;/p&gt;
+&lt;p&gt;Bitcoin&amp;rsquo;s base layer was never built to process the entire world&amp;rsquo;s daily retail activity directly. The 
+
+
+&lt;a
+  href=&#34;https://developer.bitcoin.org/reference/block_chain.html&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Bitcoin developer documentation&lt;/a&gt;
+ still reflects the basic constraint: block space is scarce, blocks arrive roughly every ten minutes, and under classic consensus rules a serialized block was limited to 1 MB. Even with later efficiency improvements like SegWit, the underlying design still forces competition for a finite settlement surface.&lt;/p&gt;
+&lt;p&gt;I actually think this scarcity is part of Bitcoin&amp;rsquo;s strength. It makes the chain expensive to attack and hard to bloat irresponsibly. But it also means the network becomes awkward the moment too many people want to use the base layer at once.&lt;/p&gt;
+&lt;h2 id=&#34;fees-are-not-a-bug-they-are-also-a-problem&#34;&gt;Fees are not a bug. They are also a problem&lt;/h2&gt;
+&lt;p&gt;Bitcoiners often say high fees are healthy because block space is valuable. I understand that argument. In a narrow security sense, it is true.&lt;/p&gt;
+&lt;p&gt;But if ordinary users cannot move funds cheaply during periods of congestion, then Bitcoin&amp;rsquo;s social usability weakens. In bull markets, mempools fill, fees spike, and small transactions become irrational. At exactly the moment interest rises, the user experience often gets worse. That is not fatal for Bitcoin as a settlement asset, but it is a real problem for Bitcoin as everyday money.&lt;/p&gt;
+&lt;h2 id=&#34;layer-2-helps-but-it-also-proves-the-point&#34;&gt;Layer 2 helps, but it also proves the point&lt;/h2&gt;
+&lt;p&gt;This is why the 
+
+
+&lt;a
+  href=&#34;https://lightning.network/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Lightning Network&lt;/a&gt;
+ matters so much. Lightning promises instant, low-cost payments by moving activity off-chain and using the base layer as a security anchor. I am not dismissing that. In fact, I think Lightning is one of the most important reasons to stay constructive on Bitcoin&amp;rsquo;s future.&lt;/p&gt;
+&lt;p&gt;But Lightning also proves the core point: the blockchain by itself is not enough.&lt;/p&gt;
+&lt;p&gt;Once a system needs payment channels, liquidity routing, wallet abstraction, and extra coordination layers to feel consumer-friendly, you are no longer defending the base chain as a universal transaction rail. You are defending it as a settlement layer beneath a stack. That is a much more realistic framing, and I think Bitcoin would benefit if more people admitted it openly.&lt;/p&gt;
+&lt;h2 id=&#34;there-is-also-an-efficiency-tradeoff&#34;&gt;There is also an efficiency tradeoff&lt;/h2&gt;
+&lt;p&gt;Bitcoin&amp;rsquo;s proof-of-work design gives it seriousness, neutrality, and costliness. I do not think those things are fake. But proof of work is still resource-intensive by nature. Even if you believe the energy criticism is often exaggerated or politically selective, the system undeniably converts real-world energy into monetary security.&lt;/p&gt;
+&lt;p&gt;I am not morally scandalized by that. Modern finance also has hidden physical costs everywhere. Still, if we are comparing architectures, Bitcoin is not an elegant high-throughput database. It is a deliberately expensive machine for producing irreversible monetary settlement. That is powerful, but it is not efficient in the everyday engineering sense.&lt;/p&gt;
+&lt;h2 id=&#34;why-am-i-still-bullish&#34;&gt;Why am I still bullish?&lt;/h2&gt;
+&lt;p&gt;Because I do not think Bitcoin needs to win every argument to remain important.&lt;/p&gt;
+&lt;p&gt;For me, Bitcoin&amp;rsquo;s strongest use case is not &amp;ldquo;Visa on-chain.&amp;rdquo; It is being the hardest, most credible, non-state monetary asset in the digital world. If that thesis holds, then the base layer only needs to do one thing exceptionally well: secure final settlement for a scarce asset people trust.&lt;/p&gt;
+&lt;p&gt;Everything else can be built around it, though not effortlessly. That is where I stay constructive. I do think Bitcoin can scale socially through layers, better wallet design, and more mature infrastructure. I just do not think the blockchain itself should be romanticized as if it has no tradeoffs.&lt;/p&gt;
+&lt;p&gt;That is the critical friend&amp;rsquo;s view I keep coming back to. Bitcoin is brilliant. Bitcoin is also clunky. The same design that makes it credible makes it hard to scale smoothly. I am still bullish because I think the monetary breakthrough is bigger than the engineering frustration. But the frustration is real, and pretending otherwise only makes the case weaker.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How Did Anna&#39;s Archive Scrape Spotify&#39;s Library?</title>
+      <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/</link>
+      <guid>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/</guid>
+      <pubDate>Sat, 31 Jan 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;When I first saw the claim that Anna&amp;rsquo;s Archive had effectively mirrored Spotify&amp;rsquo;s library, my reaction was not only amazement. It was recognition. This felt like one more episode in a very internet-native pattern: if a platform centralizes cultural access at global scale, somebody will eventually try to extract that access back out into an archive.&lt;/p&gt;
+&lt;h2 id=&#34;the-metadata-layer-was-the-easy-part&#34;&gt;The metadata layer was the easy part&lt;/h2&gt;
+&lt;p&gt;The least mysterious part of this story is the metadata. Spotify has long exposed huge amounts of track, album, artist, playlist, and identifier data through its developer ecosystem and platform structure. Even without downloading actual audio files, a determined scraper can map an enormous portion of the catalog by enumerating IDs, following artist-to-album links, tracking playlist relationships, and normalizing releases across regions and editions.&lt;/p&gt;
+&lt;p&gt;That is why I do not think the real technical trick was &amp;ldquo;finding the songs.&amp;rdquo; The real trick was scaling the crawl, cleaning the metadata, and linking it into a usable archive structure. Anyone who has worked with public web data knows this is less glamorous than hacking, but often more important. Classification is power.&lt;/p&gt;
+&lt;h2 id=&#34;the-harder-part-was-the-audio&#34;&gt;The harder part was the audio&lt;/h2&gt;
+&lt;p&gt;This is where the public evidence gets thinner, and I need to be careful. Spotify&amp;rsquo;s licensed audio is not openly downloadable through the normal developer API. So any claim that a full Spotify library was captured implies an additional acquisition layer beyond ordinary metadata crawling.&lt;/p&gt;
+&lt;p&gt;My reading of the available reporting is that the pipeline was probably hybrid. Public or semi-public Spotify metadata would have been used to build the map, while the underlying audio appears to have been obtained through other channels, likely a mix of capture, pre-existing scene sources, user-contributed files, or other unauthorized collection methods. The exact extraction workflow is not fully documented publicly, so that part is an inference, not a confirmed line-by-line description.&lt;/p&gt;
+&lt;h2 id=&#34;why-does-this-matter-technically&#34;&gt;Why does this matter technically?&lt;/h2&gt;
+&lt;p&gt;Because it shows the difference between access and ownership on the modern internet.&lt;/p&gt;
+&lt;p&gt;Spotify feels like an all-encompassing music library. But it is not a library in the archival sense. It is a licensed access platform. Songs appear, disappear, get region-locked, get reissued, or change in subtle ways users rarely notice. From an archivist&amp;rsquo;s perspective, that is unstable. From a platform perspective, it is normal business.&lt;/p&gt;
+&lt;p&gt;Anna&amp;rsquo;s Archive sits on the opposite side of that logic. Its whole worldview is that cultural material should be indexable, preservable, and portable even when commercial platforms prefer controlled access. I do not think you can understand the Spotify episode without understanding that philosophical clash. This was not just scraping for convenience. It was also a statement about who gets to preserve culture.&lt;/p&gt;
+&lt;h2 id=&#34;the-ethics-are-not-simple&#34;&gt;The ethics are not simple&lt;/h2&gt;
+&lt;p&gt;I am sympathetic to preservation arguments. I also think people become too lazy when they assume &amp;ldquo;open access&amp;rdquo; automatically settles every ethical question.&lt;/p&gt;
+&lt;p&gt;There is still a difference between preserving metadata, preserving access to out-of-print material, and redistributing a live commercial catalog that is built on ongoing licensing agreements. Musicians, labels, publishers, and platforms all sit somewhere inside that economic chain. Once a shadow archive appears, the moral story stops being clean.&lt;/p&gt;
+&lt;p&gt;That is why I see the Spotify scrape as both technically fascinating and politically messy. On one side, it exposes how much of the modern cultural record sits inside private platforms that are not designed for long-term public memory. On the other, it raises obvious questions about consent, compensation, and the limits of archive activism.&lt;/p&gt;
+&lt;h2 id=&#34;what-does-this-reveal-about-open-access-culture&#34;&gt;What does this reveal about open access culture?&lt;/h2&gt;
+&lt;p&gt;For me, it reveals that open access culture has matured beyond books and papers. It is now moving into subscription media ecosystems that were built on the assumption of permanent platform control.&lt;/p&gt;
+&lt;p&gt;Once that happens, scraping stops being only a technical act. It becomes an argument about whether the internet should preserve culture as a commons or rent it back to us through interfaces. I do not think this debate is going away. If anything, Spotify is exactly the kind of platform that makes it inevitable.&lt;/p&gt;
+&lt;p&gt;So how did Anna&amp;rsquo;s Archive probably do it? Not through one magic exploit. More likely through layered infrastructure: large-scale metadata crawling, aggressive normalization, cross-referencing, and some separate path to unauthorized file acquisition. The engineering story is real. But the bigger story, at least to me, is ideological. Archives are starting to challenge platforms on their own terrain.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Turkcell and Huawei&#39;s Integration on 5G</title>
+      <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/turkcell-huawei-5g-integration/</link>
+      <guid>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/turkcell-huawei-5g-integration/</guid>
+      <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;When people talk about 5G, they often talk as if it were just a faster version of 4G. I think that misses the point. 5G is not only a consumer internet upgrade. It is a strategic infrastructure layer. Once I look at it that way, the Turkcell-Huawei relationship becomes much more interesting than a normal vendor deal.&lt;/p&gt;
+&lt;h2 id=&#34;this-is-not-a-new-relationship&#34;&gt;This is not a new relationship&lt;/h2&gt;
+&lt;p&gt;Turkcell and Huawei did not suddenly discover each other because 5G became fashionable. They have been building together for years. Back in 2019, Turkcell announced that its network had become the first in the world to run fully on Huawei&amp;rsquo;s cloud-native core architecture. Since then, the two companies have kept deepening the relationship around 5G, artificial intelligence, energy efficiency, and what Huawei now brands as 5.5G.&lt;/p&gt;
+&lt;p&gt;At Mobile World Congress, Turkcell and Huawei have repeatedly used the partnership to present Turkey as a serious next-generation connectivity market rather than a peripheral adopter. I think that matters because telecom infrastructure is path dependent. Once a carrier builds operational familiarity, integration layers, and vendor-specific optimization into its network, switching becomes expensive, technical, and political all at once.&lt;/p&gt;
+&lt;h2 id=&#34;the-technical-issue-is-integration-not-just-equipment&#34;&gt;The technical issue is integration, not just equipment&lt;/h2&gt;
+&lt;p&gt;This is why the Huawei debate is always misunderstood when it is reduced to antennas. A 5G network is not just radio equipment on towers. It includes the core network, orchestration software, edge computing potential, enterprise use cases, energy management, and long-term maintenance.&lt;/p&gt;
+&lt;p&gt;If Huawei is deeply present in those layers, then Turkcell is not simply buying hardware. It is building an ecosystem logic. That logic can be efficient. Huawei has scale, engineering depth, and a strong record in rapid telecom deployment. For an operator trying to control costs while keeping performance high, that is attractive.&lt;/p&gt;
+&lt;p&gt;From a purely technical perspective, I understand the appeal. Turkey wants higher-capacity networks, industrial connectivity, smart logistics, low-latency enterprise services, and stronger digital infrastructure. Those ambitions require partners that can actually build.&lt;/p&gt;
+&lt;h2 id=&#34;the-geopolitical-issue-is-harder&#34;&gt;The geopolitical issue is harder&lt;/h2&gt;
+&lt;p&gt;But the moment Huawei enters the story, technology becomes geopolitics.&lt;/p&gt;
+&lt;p&gt;The United States has spent years framing Huawei as a security risk and pushing allies to reduce dependency on Chinese telecom equipment. Europe has been more uneven, but the pressure is real there too. Turkey, meanwhile, is in a familiar position: a NATO member that still wants room to maneuver, buy, trade, and negotiate across multiple power centers instead of fully inheriting Washington&amp;rsquo;s technology map.&lt;/p&gt;
+&lt;p&gt;That is why I think the Turkcell-Huawei relationship says something broader about Turkey&amp;rsquo;s strategic posture. It reflects a country that still wants Western capital, Western market access, and Western security ties, but does not want to surrender every infrastructure decision to Western strategic preferences. In practice, that means balancing.&lt;/p&gt;
+&lt;h2 id=&#34;what-does-this-mean-for-turkey&#34;&gt;What does this mean for Turkey?&lt;/h2&gt;
+&lt;p&gt;For me, the biggest question is not whether Huawei is good or bad in the abstract. The real question is whether Turkey can use external vendors without becoming structurally dependent on them.&lt;/p&gt;
+&lt;p&gt;That means Turkey needs more than a purchase strategy. It needs a capability strategy. Domestic software layers, domestic cybersecurity competence, stronger local telecom suppliers, and real institutional oversight matter more than slogans about sovereignty. If those are weak, then any imported 5G stack, Chinese, European, or otherwise, creates dependency. If those are strong, the country has more room to bargain.&lt;/p&gt;
+&lt;p&gt;This is where the Turkcell-Huawei integration becomes a revealing test. It shows that Turkey is serious about building next-generation infrastructure, but it also exposes how difficult strategic autonomy really is. You cannot claim technological independence while importing everything that makes the system function. At the same time, you cannot build a national network by pretending large foreign vendors are optional.&lt;/p&gt;
+&lt;p&gt;I think Turkey&amp;rsquo;s real path lies somewhere in between. Work with whoever can deliver. But build domestic competence aggressively enough that partnership does not turn into submission. That is the line that matters.&lt;/p&gt;
+&lt;p&gt;So when I look at Turkcell and Huawei on 5G, I do not just see telecom engineering. I see a live example of how middle powers try to modernize under great-power competition. And honestly, that is where the story becomes much more important than download speed.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

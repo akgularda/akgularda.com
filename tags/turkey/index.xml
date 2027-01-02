@@ -1,0 +1,800 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Turkey on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/turkey/</link>
+    <description>Recent content in Turkey on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 22 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/turkey/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>Data Partnerships in Turkish Public Services</title>
+      <link>https://arda-akgul.com/publications/data-partnerships-turkish-public-services/</link>
+      <guid>https://arda-akgul.com/publications/data-partnerships-turkish-public-services/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think the bottleneck in Turkish public services is rarely a shortage of statistics. It is a shortage of join keys. While working through trade and sustainability datasets for student research, the same friction keeps appearing: series exist, but joins do not. Customs figures sit apart from firm-level energy data. Transport statistics update on a different clock from municipal reporting. Each agency can defend its own warehouse. Nobody owns the seam.&lt;/p&gt;
+&lt;p&gt;That seam is where better services are stuck — not for lack of numbers, but for lack of partnerships that treat data as shared infrastructure.&lt;/p&gt;
+&lt;h2 id=&#34;what-a-partnership-would-actually-mean&#34;&gt;What a partnership would actually mean&lt;/h2&gt;
+&lt;p&gt;In practice: stable identifiers, published schemas, versioned endpoints, and rules for who may query what under which mandate. The European Union&amp;rsquo;s 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Data Act&lt;/a&gt;
+ and 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2022/868/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Data Governance Act&lt;/a&gt;
+ package those ideas into law — portability, sharing obligations, trusted intermediaries. Turkey does not need to import Brussels paperwork wholesale to steal the engineering discipline underneath it.&lt;/p&gt;
+&lt;p&gt;Critics warn about vendor lock-in and capture by whichever firm integrates first. I understand that reaction; it is not naive. But I think the answer is procurement that demands exportable schemas and open interfaces, not a retreat into disconnected folders. Once that becomes normal, the old image of inter-agency cooperation as informal spreadsheet favors starts to look exactly as fragile as it is.&lt;/p&gt;
+&lt;h2 id=&#34;stakeholder-value-said-plainly&#34;&gt;Stakeholder value, said plainly&lt;/h2&gt;
+&lt;p&gt;The World Economic Forum&amp;rsquo;s data-policy work and the sustainability-reporting language already common in Turkish finance circles both assume a similar stance: datasets create value when multiple parties can use them under clear rules, and governance is the product, not the preamble. ESG-style reporting has trained a generation of analysts to ask who is accountable for a number. For me, that question is the interesting import — more useful than any single portal redesign.&lt;/p&gt;
+&lt;p&gt;What changes on the ground:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;TÜİK, TCMB, and sector regulators publishing machine-readable series with changelogs firms can pin against.&lt;/li&gt;
+&lt;li&gt;Line-of-business systems (transit, energy, customs) exposing read APIs with documented stewardship instead of ad hoc spreadsheet favors.&lt;/li&gt;
+&lt;li&gt;University research centers acting as neutral consumers who stress-test definitions before they harden into policy claims.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;None of this is a dramatic new surveillance program. It is boring plumbing: schemas, stewardship, stakeholder value. The countries that treat it as plumbing get faster iteration on services people can feel — fewer forms, shorter queues, energy programs that target the households they claim to target.&lt;/p&gt;
+&lt;p&gt;That is why I keep coming back to data partnerships rather than another dashboard launch. Dashboards are visible. Joins are where the leverage is. For me, the real lesson of the last year of research is simple: argue about join keys before you argue about whether statistics should exist.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;European Union. (2023). &lt;em&gt;Regulation (EU) 2023/2854 (Data Act)&lt;/em&gt;. EUR-Lex. 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;European Union. (2022). &lt;em&gt;Regulation (EU) 2022/868 (Data Governance Act)&lt;/em&gt;. EUR-Lex. 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2022/868/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://eur-lex.europa.eu/eli/reg/2022/868/oj&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;Türkiye İstatistik Kurumu. (n.d.). &lt;em&gt;Data Portal&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://data.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://data.tuik.gov.tr/&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;World Economic Forum. (n.d.). &lt;em&gt;Data Policy&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.weforum.org/topics/data-policy/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.weforum.org/topics/data-policy/&lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Key Economic Indicators: Turkey 2026 in Numbers</title>
+      <link>https://arda-akgul.com/blogs/economics/turkey-economic-indicators-2026/</link>
+      <guid>https://arda-akgul.com/blogs/economics/turkey-economic-indicators-2026/</guid>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;This page compiles key economic statistics for Turkey from official sources, providing a data-driven snapshot of the country&amp;rsquo;s current economic conditions. It serves as a reference for understanding the Turkish economy in global context.&lt;/p&gt;
+&lt;h2 id=&#34;tldr&#34;&gt;TL;DR&lt;/h2&gt;
+&lt;p&gt;Turkey&amp;rsquo;s economy presents a complex picture in 2026: it remains the 19th largest economy globally by nominal GDP, with a population of 86 million and a strategic geographic position bridging Europe and Asia. However, persistent inflation, currency volatility, and structural challenges in employment and current account balance continue to shape policy debates.&lt;/p&gt;
+&lt;h2 id=&#34;growth-and-output&#34;&gt;Growth and Output&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Nominal GDP (2025)&lt;/td&gt;
+          &lt;td&gt;$1.44 trillion&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.worldbank.org/country/turkey&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;World Bank&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;GDP per capita (2025)&lt;/td&gt;
+          &lt;td&gt;$16,800 (nominal)&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.imf.org/en/Publications/WEO&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;IMF&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;GDP growth rate (2025)&lt;/td&gt;
+          &lt;td&gt;3.2%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Share of services in GDP&lt;/td&gt;
+          &lt;td&gt;59.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.oecd.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;OECD&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Share of industry in GDP&lt;/td&gt;
+          &lt;td&gt;29.2%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.oecd.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;OECD&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Share of agriculture in GDP&lt;/td&gt;
+          &lt;td&gt;6.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.worldbank.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;World Bank&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Global GDP ranking&lt;/td&gt;
+          &lt;td&gt;19th&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.worldbank.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;World Bank&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;trade-and-external-balance&#34;&gt;Trade and External Balance&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Total exports (2025)&lt;/td&gt;
+          &lt;td&gt;$262 billion&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Total imports (2025)&lt;/td&gt;
+          &lt;td&gt;$312 billion&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Trade deficit (2025)&lt;/td&gt;
+          &lt;td&gt;$50 billion&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Main export sector&lt;/td&gt;
+          &lt;td&gt;Automotive ($36B)&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tim.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Exporters&amp;rsquo; Assembly&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Main import sector&lt;/td&gt;
+          &lt;td&gt;Energy ($58B)&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;EU share of exports&lt;/td&gt;
+          &lt;td&gt;40.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;inflation-and-currency&#34;&gt;Inflation and Currency&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Annual CPI inflation (June 2026)&lt;/td&gt;
+          &lt;td&gt;38.2%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Central Bank policy rate&lt;/td&gt;
+          &lt;td&gt;43.00%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tcmb.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TCMB&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;USD/TRY exchange rate (July 2026)&lt;/td&gt;
+          &lt;td&gt;39.85&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tcmb.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TCMB&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Annual exchange rate depreciation&lt;/td&gt;
+          &lt;td&gt;18.3%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tcmb.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TCMB&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Producer price inflation&lt;/td&gt;
+          &lt;td&gt;24.7%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;employment-and-demographics&#34;&gt;Employment and Demographics&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Total population (2025)&lt;/td&gt;
+          &lt;td&gt;86.2 million&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Labor force participation&lt;/td&gt;
+          &lt;td&gt;53.7%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Unemployment rate&lt;/td&gt;
+          &lt;td&gt;8.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Youth unemployment (15-24)&lt;/td&gt;
+          &lt;td&gt;16.3%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Median age&lt;/td&gt;
+          &lt;td&gt;33.0 years&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://population.un.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;UN Population&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Urbanization rate&lt;/td&gt;
+          &lt;td&gt;77.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.worldbank.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;World Bank&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;energy-and-sustainability&#34;&gt;Energy and Sustainability&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Total energy imports&lt;/td&gt;
+          &lt;td&gt;$58 billion (2025)&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Renewable share of electricity&lt;/td&gt;
+          &lt;td&gt;54.4%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.teias.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TEIAS&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Natural gas consumption&lt;/td&gt;
+          &lt;td&gt;48.6 bcm&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.botas.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;BOTAS&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Installed solar capacity&lt;/td&gt;
+          &lt;td&gt;19.5 GW&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.teias.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TEIAS&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Installed wind capacity&lt;/td&gt;
+          &lt;td&gt;12.8 GW&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.teias.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TEIAS&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;CO2 emissions per capita&lt;/td&gt;
+          &lt;td&gt;5.2 tonnes&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.globalcarbonatlas.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Global Carbon Atlas&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;government-finance&#34;&gt;Government Finance&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Central government debt/GDP&lt;/td&gt;
+          &lt;td&gt;29.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.hazine.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Ministry of Treasury&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Budget deficit/GDP&lt;/td&gt;
+          &lt;td&gt;4.8%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.hazine.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Ministry of Treasury&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Tax revenue/GDP&lt;/td&gt;
+          &lt;td&gt;18.2%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.oecd.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;OECD&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;key-context&#34;&gt;Key Context&lt;/h2&gt;
+&lt;p&gt;As economist Daron Acemoglu of MIT notes in his work on institutions and economic performance, &amp;ldquo;the differences in economic institutions are the major source of differences in economic development&amp;rdquo; across countries. Turkey&amp;rsquo;s economic trajectory illustrates this: its strategic position, young population, and diversified industrial base provide strong fundamentals, while institutional frameworks around central bank independence, regulatory quality, and rule of law significantly influence its economic outcomes.&lt;/p&gt;
+&lt;p&gt;The data above reflects official statistics as of July 2026. Economic indicators are subject to revision, and readers should consult the primary sources cited for the most current figures. Turkey&amp;rsquo;s economy remains one of the most closely watched emerging markets, with its unique combination of G20 membership, EU customs union membership, and significant geopolitical positioning.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;World Bank, &amp;ldquo;Turkey Country Profile.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://data.worldbank.org/country/turkey&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://data.worldbank.org/country/turkey&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;International Monetary Fund, &amp;ldquo;World Economic Outlook Database, April 2026.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://www.imf.org/en/Publications/WEO&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.imf.org/en/Publications/WEO&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Turkish Statistical Institute (TurkStat). 
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.tuik.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Central Bank of the Republic of Turkey (TCMB). 
+
+
+&lt;a
+  href=&#34;https://www.tcmb.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.tcmb.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;OECD, &amp;ldquo;Turkey Economic Snapshot.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://data.oecd.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://data.oecd.org/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Turkish Exporters&amp;rsquo; Assembly (TIM). 
+
+
+&lt;a
+  href=&#34;https://www.tim.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.tim.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Turkish Electricity Transmission Corporation (TEIAS). 
+
+
+&lt;a
+  href=&#34;https://www.teias.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.teias.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;BOTAŞ Petroleum Pipeline Corporation. 
+
+
+&lt;a
+  href=&#34;https://www.botas.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.botas.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Ministry of Treasury and Finance. 
+
+
+&lt;a
+  href=&#34;https://www.hazine.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.hazine.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;United Nations Population Division. 
+
+
+&lt;a
+  href=&#34;https://population.un.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://population.un.org/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Global Carbon Atlas. 
+
+
+&lt;a
+  href=&#34;https://www.globalcarbonatlas.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.globalcarbonatlas.org/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Acemoglu, D. and Robinson, J. (2012), &amp;ldquo;Why Nations Fail,&amp;rdquo; Crown Business. 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Why_Nations_Fail&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://en.wikipedia.org/wiki/Why_Nations_Fail&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>BlackRock Meets Erdoğan in Dolmabahçe: Sustainable Finance, FDI, and Turkey&#39;s Energy Transition</title>
+      <link>https://arda-akgul.com/blogs/economics/trade-industrial-policy/blackrock-erdogan-dolmabahce/</link>
+      <guid>https://arda-akgul.com/blogs/economics/trade-industrial-policy/blackrock-erdogan-dolmabahce/</guid>
+      <pubDate>Sat, 04 Apr 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Some meetings matter less for what is said in the room than for what the room itself signals. That is how I read the Erdoğan-BlackRock meeting at Dolmabahçe. On 27 March 2026, President Erdoğan received BlackRock CEO Laurence D. Fink at the Presidential Office in Dolmabahçe, with Mehmet Şimşek and Alparslan Bayraktar also in the meeting. For me, that lineup said almost everything.&lt;/p&gt;
+&lt;h2 id=&#34;why-did-this-meeting-matter&#34;&gt;Why did this meeting matter?&lt;/h2&gt;
+&lt;p&gt;Because BlackRock does not waste senior time on symbolic courtesy when there is no investable theme underneath it.&lt;/p&gt;
+&lt;p&gt;Larry Fink runs the world&amp;rsquo;s largest asset manager, and Turkish reporting around the meeting put BlackRock&amp;rsquo;s assets under management above USD 14 trillion. If a firm like that is sitting down in Istanbul with Turkey&amp;rsquo;s president, treasury team, and energy leadership together, the topic is not just generic diplomacy. The topic is capital allocation.&lt;/p&gt;
+&lt;p&gt;I think Erdoğan deserves some credit here for plain pragmatism. Instead of framing the conversation as ideology, he framed it around finance, energy, and investment capacity. That is the right language if Turkey wants to attract long-duration global capital instead of only hot money.&lt;/p&gt;
+&lt;h2 id=&#34;sustainable-finance-is-the-real-bridge&#34;&gt;Sustainable finance is the real bridge&lt;/h2&gt;
+&lt;p&gt;The easiest way to misread BlackRock is to think of it as a pure stock-market machine. BlackRock is much bigger than that now. It thinks in infrastructure, fixed income, transition finance, private markets, and public policy. Turkey, meanwhile, is trying to present itself as a market where energy transition, industrial scale, and regional connectivity can all meet.&lt;/p&gt;
+&lt;p&gt;That overlap is real. 
+
+
+&lt;a
+  href=&#34;https://www.invest.gov.tr/en/sectors/pages/energy.aspx&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Invest in Türkiye&lt;/a&gt;
+ now highlights a 120 GW combined wind and solar capacity goal for 2035 and a target of 55 percent clean electricity generation by the same year. In February 2026, Turkey and Saudi Arabia&amp;rsquo;s ACWA Power also signed an agreement for up to 5,000 MW of renewable investment. That is exactly the kind of scale global capital pays attention to.&lt;/p&gt;
+&lt;p&gt;If Turkey can package renewable generation, grid upgrades, industrial electrification, green finance instruments, and credible macro stabilization into one coherent story, then BlackRock&amp;rsquo;s interest makes sense. Not because Turkey has become a finished success story. Because it has become a plausible platform.&lt;/p&gt;
+&lt;h2 id=&#34;fdi-needs-a-narrative-bigger-than-cheap-labor&#34;&gt;FDI needs a narrative bigger than cheap labor&lt;/h2&gt;
+&lt;p&gt;This is where I think the meeting becomes more important. Turkey cannot build a real financial future by marketing itself only as a low-cost production base. That model is too thin. The stronger narrative is different: Turkey as a regional platform where Europe, the Gulf, Central Asia, and energy corridors intersect.&lt;/p&gt;
+&lt;p&gt;There are already signs that this story is gaining traction. The 
+
+
+&lt;a
+  href=&#34;https://www.invest.gov.tr/en&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Investment Office&lt;/a&gt;
+ says Turkey attracted USD 13.1 billion in FDI in 2025. That is not enough by itself, but it shows the country is not being ignored. Add the Istanbul Financial Center to that, and the ambition becomes clearer. Erdoğan described the center in 2023 as a project meant to make Turkey a regional and global financial hub. I do not think that was empty rhetoric. I think it was an attempt to create a physical and regulatory anchor for a much broader capital strategy.&lt;/p&gt;
+&lt;h2 id=&#34;why-dubai-is-the-right-comparison&#34;&gt;Why Dubai is the right comparison&lt;/h2&gt;
+&lt;p&gt;When I say Turkey could become a regional hub, I do not mean London overnight. I mean something closer to Dubai&amp;rsquo;s logic.&lt;/p&gt;
+&lt;p&gt;Dubai understood that a financial hub is not built only with towers. It is built with regulatory packaging, global connectivity, dispute resolution confidence, tax clarity, and a narrative that international capital can actually trust. Turkey does not need to copy Dubai line by line. But it should learn from the model: make cross-border capital movement easier, create specialized financial ecosystems, and link big national projects to investable global vehicles.&lt;/p&gt;
+&lt;p&gt;This is where BlackRock becomes strategically useful. Firms like BlackRock do not only bring money. They bring validation. If they take Turkey seriously in energy transition, sustainable finance, and infrastructure, other pools of capital pay attention too.&lt;/p&gt;
+&lt;h2 id=&#34;why-blackrocks-strategy-also-makes-sense&#34;&gt;Why BlackRock&amp;rsquo;s strategy also makes sense&lt;/h2&gt;
+&lt;p&gt;I think BlackRock is acting rationally here. Turkey is volatile, yes. But volatility and irrelevance are not the same thing. A country with industrial scale, a large domestic market, a strategic geography, ambitious renewable targets, and ongoing financial normalization can be exactly the kind of place a global asset manager studies carefully.&lt;/p&gt;
+&lt;p&gt;BlackRock does not need Turkey to be risk-free. It needs Turkey to be legible and financeable.&lt;/p&gt;
+&lt;p&gt;That is why the Dolmabahçe meeting matters. It suggested that both sides are trying to make the same argument from different angles. Erdoğan is saying Turkey should be read as a strategic investment platform. BlackRock is testing whether that platform can be made investable in practice.&lt;/p&gt;
+&lt;p&gt;For me, that is the right conversation. Not flattery, not fantasy, and not denial of risk. Just a serious negotiation between a state that wants to rise in the financial hierarchy and a capital giant looking for scale, transition, and influence. If Turkey gets the institutional follow-through right, that conversation could matter a lot more than one photograph at Dolmabahçe.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Everyday Sustainability Guides: From Preparedness to Responsible Consumption in 2026 Turkey</title>
+      <link>https://arda-akgul.com/guides/everyday-sustainability-guides-turkey-2026/</link>
+      <guid>https://arda-akgul.com/guides/everyday-sustainability-guides-turkey-2026/</guid>
+      <pubDate>Wed, 18 Mar 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;In Turkey, sustainability can sound too abstract if you only hear it through climate panels, glossy brand campaigns, or corporate reports. I think it becomes much more real when it enters ordinary life: what you keep at home, what you buy every week, what you throw away, and how much energy your apartment quietly wastes. In 2026, with inflation still shaping household behavior and supply chains still capable of sudden stress, sustainable living also happens to be practical living.&lt;/p&gt;
+&lt;h2 id=&#34;start-with-preparedness-not-aesthetics&#34;&gt;Start with preparedness, not aesthetics&lt;/h2&gt;
+&lt;p&gt;I would start with preparedness before I start talking about reusable bottles or tote bags. In Turkey, that is just realism.&lt;/p&gt;
+&lt;p&gt;AFAD keeps repeating the same point for a reason: the first 72 hours after a disaster matter. Its guidance on the 
+
+
+&lt;a
+  href=&#34;https://www.afad.gov.tr/afet-ve-acil-durum-cantasi-nasil-hazirlanmali&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Afet ve Acil Durum Çantası&lt;/a&gt;
+ is basic but essential. A compact emergency bag with water, medicine, a flashlight, a power bank, copies of key documents, simple hygiene materials, and weather protection is not fear culture. It is household competence.&lt;/p&gt;
+&lt;p&gt;If I were setting up a student flat in Ankara today, I would treat this as part of normal home organization. Keep one bag near the exit. Keep spare water and basic canned food that you actually rotate and consume. Sustainability is not only about reducing waste. It is also about making the household less fragile.&lt;/p&gt;
+&lt;h2 id=&#34;responsible-consumption-starts-with-fewer-disposable-habits&#34;&gt;Responsible consumption starts with fewer disposable habits&lt;/h2&gt;
+&lt;p&gt;The easiest place to improve daily life is single-use consumption. I do not mean becoming morally obsessive about every plastic fork. I mean noticing how expensive disposable living has become.&lt;/p&gt;
+&lt;p&gt;Buying water repeatedly when you could keep a durable bottle, accepting another plastic bag when you already have cloth ones at home, replacing cheap storage containers again and again instead of buying one decent glass set, all of that adds up. In a Turkish context, this is not just a climate argument anymore. It is a budget argument.&lt;/p&gt;
+&lt;p&gt;I think the practical rule is simple: if you buy the same disposable thing every week, try to convert it into a reusable one once. A Paşabahçe jar, a proper thermos, a grocery tote left by the door, a lunch box for campus or office days, these are small changes, but they lower friction over time.&lt;/p&gt;
+&lt;h2 id=&#34;shop-like-prices-will-keep-moving&#34;&gt;Shop like prices will keep moving&lt;/h2&gt;
+&lt;p&gt;Because they probably will.&lt;/p&gt;
+&lt;p&gt;This is where inflation and sustainability actually align. Waste becomes more visible in inflationary environments. Throwing out food feels worse when groceries are materially more expensive every month. So I think responsible shopping in Turkey today means buying with turnover in mind. Buy what your household really consumes. Use the freezer well. Avoid buying &amp;ldquo;just in case&amp;rdquo; perishables that become garbage.&lt;/p&gt;
+&lt;p&gt;I also think local and seasonal shopping matters more than people admit. It is usually cheaper, fresher, and less resource-intensive than chasing imported or overpackaged prestige items. Markets still matter here. So do the better parts of large chains when they make local sourcing visible.&lt;/p&gt;
+&lt;h2 id=&#34;home-energy-habits-are-the-quiet-multiplier&#34;&gt;Home energy habits are the quiet multiplier&lt;/h2&gt;
+&lt;p&gt;Turkey&amp;rsquo;s Energy Ministry keeps emphasizing 
+
+
+&lt;a
+  href=&#34;https://www.enerji.gov.tr/enerji-verimliligi&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;energy efficiency&lt;/a&gt;
+ because it reduces costs, lowers import dependence, and supports the country&amp;rsquo;s climate goals at the same time. That is not just a policy slogan. It is a household truth.&lt;/p&gt;
+&lt;p&gt;For most people, the biggest wins are boring: sealing drafty windows, not overheating rooms, using LED lighting everywhere, running full laundry or dishwasher loads instead of half-load habits, and paying attention to old appliances that quietly burn electricity. If someone is furnishing a home from scratch, I would seriously look at efficiency labels before I looked at cosmetic features.&lt;/p&gt;
+&lt;p&gt;I also think timing matters. In Turkey, many homes still treat heating and cooling as if comfort only comes from intensity. But smarter thermostat habits, curtains that actually insulate, and basic maintenance can make a larger difference than people expect.&lt;/p&gt;
+&lt;h2 id=&#34;sustainability-in-turkey-should-feel-durable-not-performative&#34;&gt;Sustainability in Turkey should feel durable, not performative&lt;/h2&gt;
+&lt;p&gt;That is probably my main point. I do not think Turkish households need imported sustainability theatre. They need durable routines that lower cost, reduce fragility, and make ordinary life cleaner and more resilient.&lt;/p&gt;
+&lt;p&gt;Preparedness matters. Reuse matters. Smarter shopping matters. Energy efficiency matters. None of these habits will save the planet by themselves. But they do something more immediate and more believable: they make everyday life in Turkey more stable, less wasteful, and better organized.&lt;/p&gt;
+&lt;p&gt;For me, that is where sustainability becomes serious. Not in slogans, but in homes that function better.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

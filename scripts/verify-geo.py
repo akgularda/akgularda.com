@@ -13,7 +13,7 @@ from urllib.request import Request, urlopen
 from urllib.robotparser import RobotFileParser
 
 REPO = Path(__file__).resolve().parents[1]
-ROOT = REPO / 'public'
+ROOT = REPO
 ORIGIN = 'https://arda-akgul.com'
 BOTS = ('Googlebot', 'bingbot', 'OAI-SearchBot', 'ChatGPT-User',
         'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'DuckAssistBot')

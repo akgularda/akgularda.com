@@ -1,0 +1,965 @@
+{
+  "meta": {
+    "title": "The Corporate & Commercial Aesthetic Index",
+    "subtitle": "The Visual Layer of Modern Capitalism & Urban Systems",
+    "span": "1950–2027",
+    "archetype_count": 12,
+    "plate_count": 18,
+    "scope": "Urban, Retail, Digital & Industrial Systems"
+  },
+  "domains": [
+    "Urban & Suburban",
+    "Retail & Fast Food",
+    "Graphic & Digital",
+    "Infrastructure & Power",
+    "Night & Lighting"
+  ],
+  "eras": [
+    "1950s–80s",
+    "1990s–2000s",
+    "2010s–Present"
+  ],
+  "archetypes": [
+    {
+      "id": "sun-belt-suburbia",
+      "index": "01",
+      "title": "Sun Belt Suburbia, Stroads & Tech-Americana",
+      "period": "2010s–Present",
+      "domain": "Urban & Suburban",
+      "era": "2010s–Present",
+      "hero_image": "/images/aesthetic/walmart-neighborhood-market.jpg",
+      "hero_alt": "Walmart Neighborhood Market suburban grocery fascia with stone monument sign and sunlit asphalt parking lot",
+      "hero_caption": "Walmart Neighborhood Market pad-site architecture, stone monument sign, and wide sunlit parking apron.",
+      "tagline": "Wide sunlit asphalt, frictionless car-centric modernity, and predictable suburban abundance.",
+      "definition": "The built landscape of rapid Sun Belt growth corridors—where six-lane stroads (hybrid street-roads), pad-site retail, garden-style apartments, and big-box power centers operate as a high-throughput consumption machine under unobstructed sun.",
+      "concepts": [
+        "Stroads (street + road)",
+        "Pad-site strip malls",
+        "Big-box retail corridors",
+        "Garden-style apartments",
+        "Frictionless car-centric modernity",
+        "Suburban abundance"
+      ],
+      "visual_markers": [
+        "Wide sunlit asphalt and fresh thermoplastic lane striping",
+        "Monument signs in stacked stone anchoring Walmart Neighborhood Markets and Target plazas",
+        "Terracotta-roofed Dunkin' drive-thrus, Take 5 Oil Change bays, Circle K, and Cricket Wireless",
+        "New-gen EVs and Teslas cruising past overhead wooden/concrete utility lines",
+        "High-clarity midday sun, uniform parking-lot geometry, and zero social friction"
+      ],
+      "iconic_brands": [
+        "Walmart",
+        "Target",
+        "Costco",
+        "Tesla",
+        "Dunkin'",
+        "Take 5 Oil Change",
+        "Circle K",
+        "Cricket Wireless",
+        "McDonald's"
+      ],
+      "economic_logic": "Land is abundant relative to labor, parking is free at the point of use, and commercial real estate is standardized into REIT-financeable pad templates. Every visual element is engineered to be legible at 45 mph and convertible to another tenant with minimal capex.",
+      "palette": [
+        { "name": "Sun Belt Asphalt", "hex": "#4B4E53" },
+        { "name": "High-Clarity Sky", "hex": "#6BA3D6" },
+        { "name": "Walmart Retail Blue", "hex": "#0071CE" },
+        { "name": "Neighborhood Market Green", "hex": "#76C043" },
+        { "name": "Stucco Plaza Sand", "hex": "#E3D8C6" }
+      ]
+    },
+    {
+      "id": "highway-exit-americana",
+      "index": "02",
+      "title": "Highway Exit Americana & Interstate Strip Corridors",
+      "period": "1960s–Present",
+      "domain": "Urban & Suburban",
+      "era": "1990s–2000s",
+      "hero_image": "/images/aesthetic/breezewood-interstate-corridor.jpg",
+      "hero_alt": "Dense interstate exit corridor in Breezewood, Pennsylvania packed with Exxon, McDonald's, Shell, Sunoco, Pizza Hut, and Taco Bell pylon signs",
+      "hero_caption": "Interstate interchange density: layered 100-foot fuel and fast-food pylons compressing an entire commercial ecosystem into half a mile.",
+      "tagline": "Concentrated interstate fuel-and-food ecosystems stacked vertically into skylines of 100-foot pylons.",
+      "definition": "The iconic American off-ramp phenomenon epitomized by Breezewood, Pennsylvania—where federal highway gaps, freight logistics, and automobile travelers create hyper-dense strips of stacked logos, canopy roofs, motels, and drive-thrus.",
+      "concepts": [
+        "Interstate exit urbanism",
+        "Pylon forest signage",
+        "Travel-plaza density",
+        "Breezewood archetype",
+        "Drive-through economics"
+      ],
+      "visual_markers": [
+        "Vertical forest of 60–120ft Exxon, Shell, Sunoco, McDonald's, and Taco Bell pylon signs",
+        "Red-roof Pizza Hut and neon-trimmed diners wedged between concrete aprons",
+        "Freight semi-trailers (Walmart, Sam's Club) sharing asphalt lanes with family sedans",
+        "Overlapping corporate color systems competing for eye-line capture at highway deceleration speed",
+        "Layered green highway overhead gantries bisecting wooded Appalachian or Plains hillsides"
+      ],
+      "iconic_brands": [
+        "Exxon",
+        "Shell",
+        "Sunoco",
+        "McDonald's",
+        "Taco Bell",
+        "Pizza Hut",
+        "Subway",
+        "Quiznos",
+        "Perkins"
+      ],
+      "economic_logic": "Highway interchanges act as artificial scarcity nodes: travelers must exit, refuel, eat, and sleep inside a narrow two-minute radius. Because every tenant pays premium rent for visibility from the ramp, signage escalates upward in a classic spatial arms race.",
+      "palette": [
+        { "name": "Exxon Signal Red", "hex": "#E21836" },
+        { "name": "Shell Canopy Yellow", "hex": "#FBCE07" },
+        { "name": "Interstate Green Gantry", "hex": "#006B54" },
+        { "name": "Sunoco Blue Diamond", "hex": "#005596" },
+        { "name": "Asphalt Decel Gray", "hex": "#52555A" }
+      ]
+    },
+    {
+      "id": "pre-corporate-minimalism",
+      "index": "03",
+      "title": "Pre-Corporate Minimalism, 2000s Fast Food & Mallsoft",
+      "period": "1990s–2000s",
+      "domain": "Retail & Fast Food",
+      "era": "1990s–2000s",
+      "hero_image": "/images/aesthetic/mcdonalds-red-mansard-classic.jpg",
+      "hero_alt": "Classic red-mansard-roof McDonald's restaurant with yellow double-arch fascia under a crisp blue sky",
+      "hero_caption": "Textbook pre-minimalist McDonald's: saturated red mansard roof, golden fascia ribs, and unmistakable roadside silhouette.",
+      "tagline": "Warm wood, incandescent booths, red mansard roofs, glass solariums, and commercial interiors built as third places.",
+      "definition": "The pre-sanitization commercial era when chain restaurants, regional malls, and suburban retail leaned into saturation, tactile warmth, playful architecture, and lingering dwell time rather than austere throughput.",
+      "concepts": [
+        "Nostalgiacore",
+        "2000s Fast Food Aesthetic",
+        "Mallsoft (Golden Era Mall)",
+        "Global Village Coffeehouse (GVC)",
+        "Classic Roadside Americana / Dinercore"
+      ],
+      "visual_markers": [
+        "Classic red mansard-roof McDonald's with yellow ribs, PlayPlaces, and built-in Nintendo 64 kiosks",
+        "Yellow-era Wendy's glass solariums, newspaper-print tabletops, and deep red booths",
+        "Warm wood paneling, brass rails, and burgundy retail trim (Bath & Body Works, Kmart)",
+        "Enclosed regional mall skylight atriums, terrazzo floors, fountains, and hanging neon",
+        "Holiday-dressed shopping malls functioning as suburban civic 'third places'"
+      ],
+      "iconic_brands": [
+        "1990s McDonald's",
+        "Yellow-Era Wendy's",
+        "Pizza Hut (Red Roof)",
+        "Bath & Body Works",
+        "Kmart",
+        "Mall of America",
+        "Barnes & Noble"
+      ],
+      "economic_logic": "Before smartphones and delivery apps displaced in-person dining, chains competed on dwell time and family destination value. Distinctive roof silhouettes and warm interiors justified higher square-footage overhead because the dining room was the marketing channel.",
+      "palette": [
+        { "name": "McDonald's Classic Red", "hex": "#DA291C" },
+        { "name": "Wendy's Solarium Yellow", "hex": "#F4C430" },
+        { "name": "Diner Booth Burgundy", "hex": "#7A1F2B" },
+        { "name": "Mall Atrium Terrazzo", "hex": "#D8CFC0" },
+        { "name": "GVC Espresso Wood", "hex": "#4A3222" }
+      ]
+    },
+    {
+      "id": "sodium-vapor-night",
+      "index": "04",
+      "title": "Sodium Vapor Night & Roadside Liminality",
+      "period": "1980s–2010s",
+      "domain": "Night & Lighting",
+      "era": "1990s–2000s",
+      "hero_image": "/images/aesthetic/sodium-vapor-night-road.jpg",
+      "hero_alt": "Empty night roadway illuminated by warm orange-amber high-pressure sodium vapor street lamps",
+      "hero_caption": "Monochromatic 589nm amber wash from high-pressure sodium lamps stretching down an empty night corridor.",
+      "tagline": "589nm amber highway glow, rain-slicked parking lots, and 24-hour gas station canopies at midnight.",
+      "definition": "The nocturnal visual grammar of commercial corridors illuminated by high-pressure sodium lamps—now rapidly vanishing as municipalities and chains retrofit to harsh 5000K–6000K white LEDs.",
+      "concepts": [
+        "The Night Feeling",
+        "Sodium Vapor Nostalgia (589nm amber vs. harsh white LED)",
+        "Late-night commercial corridors",
+        "Roadside liminality"
+      ],
+      "visual_markers": [
+        "Rain-slicked Walmart and Kmart parking lots reflecting amber floodlights",
+        "Glowing 24-hour gas station canopies (Chevron, Shell, Circle K) acting as suburban lighthouses",
+        "Backlit neon and acrylic drive-thru menu boards glowing into empty lanes",
+        "Empty suburban intersections and humming transformer poles after midnight",
+        "Sharp contrast between warm 2100K sodium parking lots and cold 6000K convenience-store interiors"
+      ],
+      "iconic_brands": [
+        "Chevron",
+        "Shell",
+        "Circle K",
+        "7-Eleven",
+        "Waffle House",
+        "24-Hour Walmart",
+        "Denny's"
+      ],
+      "economic_logic": "High-pressure sodium lamps dominated North American and European logistics corridors for decades due to unmatched lumens-per-watt and fog penetration. The 2015+ shift to cool white LEDs cut municipal electricity bills by ~50% while fundamentally altering the emotional color temperature of night.",
+      "palette": [
+        { "name": "Sodium Vapor 589nm", "hex": "#FF9E2C" },
+        { "name": "Wet Asphalt Midnight", "hex": "#161922" },
+        { "name": "Fluorescent 2AM", "hex": "#DDF4F5" },
+        { "name": "Shell Canopy Yellow", "hex": "#FBCE07" },
+        { "name": "Cold 6000K LED", "hex": "#EDF5FF" }
+      ]
+    },
+    {
+      "id": "corporate-minimalism",
+      "index": "05",
+      "title": "Corporate Minimalism & The 'Gray Box' Redesign",
+      "period": "2015–Present",
+      "domain": "Retail & Fast Food",
+      "era": "2010s–Present",
+      "hero_image": "/images/aesthetic/apple-fifth-avenue-cube.jpg",
+      "hero_alt": "Apple Fifth Avenue structural glass cube glowing above the Manhattan plaza",
+      "hero_caption": "Apple Fifth Avenue: the distilled pinnacle of structural glass, brushed aluminum, and zero-ornament retail minimalism.",
+      "tagline": "Matte charcoal QSR shells, Apple glass-and-aluminum geometry, and retrofuturistic brand temples.",
+      "definition": "The convergence of fast food, coffee, consumer hardware, and mobility brands onto matte charcoal boxes, muted beige wood accents, glass-and-aluminum minimalism, and high-resale modular shells.",
+      "concepts": [
+        "The 'Gray Box' transition",
+        "Architectural sanitization",
+        "Luxury-utility minimalism",
+        "Retrofuturistic brand temples"
+      ],
+      "visual_markers": [
+        "Matte charcoal, taupe, and faux-cedar fast-food redesigns (modern McDonald's, Taco Bell, Wendy's)",
+        "Apple Store structural glass, brushed aluminum, and limestone minimalism",
+        "Starbucks Reserve dark-industrial roasteries and brass espresso bars",
+        "Tesla Supercharger lounges and the Tesla Diner's stainless-steel retrofuturism",
+        "Elimination of playful mascots, mansard roofs, and primary-color facades"
+      ],
+      "iconic_brands": [
+        "Apple Store",
+        "Modern McDonald's",
+        "Starbucks Reserve",
+        "Tesla Diner",
+        "Tesla Supercharger",
+        "Taco Bell",
+        "Chipotle",
+        "Sweetgreen"
+      ],
+      "economic_logic": "Real estate liquidity drives architecture. A matte-gray rectangular box can be sold or re-leased to a bank, urgent care clinic, or rival QSR overnight without demolition—unlike a 1990s Pizza Hut roof. Meanwhile, delivery apps shifted capital from dining rooms to kitchen throughput and mobile pickup shelves.",
+      "palette": [
+        { "name": "Corporate Matte Charcoal", "hex": "#2B2D30" },
+        { "name": "Sanitized Greige", "hex": "#A8A29A" },
+        { "name": "Apple Anodized Silver", "hex": "#D9DCE0" },
+        { "name": "Reserve Brass", "hex": "#B58D4C" },
+        { "name": "Supercharger Red", "hex": "#E31937" }
+      ]
+    },
+    {
+      "id": "unhidden-city",
+      "index": "06",
+      "title": "The Unhidden City: Billboards, Skyscraper Crowns & Ad-Architecture",
+      "period": "1960s–Present",
+      "domain": "Urban & Suburban",
+      "era": "1990s–2000s",
+      "hero_image": "/images/aesthetic/times-square-ad-architecture.jpg",
+      "hero_alt": "Times Square canyon of illuminated billboards, giant McDonald's golden arches, and blurred yellow taxis",
+      "hero_caption": "Midtown Manhattan ad-architecture: corporate signage scaling to become the primary facade of the street.",
+      "tagline": "Branded skylines, Times Square media canyons, and corporate territorial marking at urban scale.",
+      "definition": "The overt, unapologetic signage layer where corporations stamp logos onto skyscraper crowns, civic intersections, and transit corridors—turning architecture itself into a continuous broadcast medium.",
+      "concepts": [
+        "Branded skylines",
+        "Corporate territorial marking",
+        "Ad-architecture",
+        "Media facades"
+      ],
+      "visual_markers": [
+        "Oversized illuminated McDonald's arches and theater marquees stacked into Times Square facades",
+        "Giant illuminated corporate crests mounted atop financial-district glass towers",
+        "LED media canyons across Midtown Manhattan, Shibuya, and airport expressways",
+        "Yellow taxi fleets creating moving ribbons of commercial color along black asphalt",
+        "Roofline wordmarks legible from final approach to major metropolitan airports"
+      ],
+      "iconic_brands": [
+        "McDonald's",
+        "Chevron",
+        "Chase",
+        "Bank of America",
+        "Salesforce",
+        "Samsung",
+        "Coca-Cola"
+      ],
+      "economic_logic": "As Venturi and Scott Brown observed in Las Vegas, commercial density reverses classical architecture: the sign becomes larger and more legible than the structure behind it. On urban skylines, crown signage converts prime leaseholds into permanent brand equity.",
+      "palette": [
+        { "name": "Billboard Magenta", "hex": "#D81B60" },
+        { "name": "Taxi Cab Yellow", "hex": "#F7B500" },
+        { "name": "Chevron Signal Blue", "hex": "#0054A6" },
+        { "name": "Curtain-Wall Glass", "hex": "#3B5568" },
+        { "name": "Highway LED White", "hex": "#F7F9FC" }
+      ]
+    },
+    {
+      "id": "swiss-corporate-modernism",
+      "index": "07",
+      "title": "Mid-Century Swiss Corporate Modernism",
+      "period": "1950s–1980s",
+      "domain": "Graphic & Digital",
+      "era": "1950s–80s",
+      "hero_image": "/images/aesthetic/seagram-building-modernism.jpg",
+      "hero_alt": "Mies van der Rohe's bronze-and-glass Seagram Building grid on Park Avenue in New York",
+      "hero_caption": "Seagram Building, Park Avenue: structural bronze I-beam geometry translating International Style rigor into corporate prestige.",
+      "tagline": "Paul Rand, Massimo Vignelli, monolithic curtain walls, Helvetica grids, and pure post-war institutional authority.",
+      "definition": "The golden age of systematic corporate identity when mid-century conglomerates adopted International Style architecture and Swiss typographic grids to project permanence, precision, and scientific rationality.",
+      "concepts": [
+        "International Typographic Style",
+        "Corporate identity manuals",
+        "Glass curtain-wall modernism",
+        "Monolithic brand governance"
+      ],
+      "visual_markers": [
+        "Bronze-and-glass Park Avenue skyscrapers (Seagram Building, Lever House) recessed behind travertine plazas",
+        "Strict mathematical grids, Helvetica/Univers wordmarks, and geometric emblems",
+        "Ring-bound corporate graphics standards binders enforcing millimeter-exact logo clearances",
+        "Single-color airline liveries, uniform check-in counters, and stark sans-serif signage systems",
+        "IBM 8-bar stripes, Bell System blue globe, Chase octagon, and Lufthansa crane geometry"
+      ],
+      "iconic_brands": [
+        "IBM",
+        "Pan Am",
+        "AT&T Bell System",
+        "Chase",
+        "Exxon",
+        "Lufthansa",
+        "Seagram",
+        "Mobil"
+      ],
+      "economic_logic": "Post-war multinational expansion required visual systems that functioned flawlessly across languages, packaging, airplanes, and mainframe cabinets. The Swiss grid turned sprawling conglomerates into legible, trustworthy institutions.",
+      "palette": [
+        { "name": "IBM Grid Blue", "hex": "#0F62FE" },
+        { "name": "Seagram Bronze", "hex": "#4E4137" },
+        { "name": "Lufthansa Crane Yellow", "hex": "#FFB600" },
+        { "name": "Swiss Paper White", "hex": "#F4F2EC" },
+        { "name": "Helvetica Black", "hex": "#161616" }
+      ]
+    },
+    {
+      "id": "corporate-noir",
+      "index": "08",
+      "title": "Corporate Noir & 80s–90s Executive Power",
+      "period": "1980s–1995",
+      "domain": "Night & Lighting",
+      "era": "1950s–80s",
+      "hero_image": "/images/aesthetic/executive-corner-office-night.jpg",
+      "hero_alt": "1980s executive corner office at night featuring glass-block wall, black tufted leather chairs, mahogany desk, potted palms, and city skyline lights",
+      "hero_caption": "Late-night corner office: glass-block partition, tufted black leather, mahogany executive desk, and Midtown tower reflections.",
+      "tagline": "Glass-block partitions, black tufted leather, mahogany desks, indoor palms, and Wall Street night skylines.",
+      "definition": "The moody, high-finance interior aesthetic of late-1980s and early-1990s executive suites—where smoked glass, cool blue carpet, glass block, warm mahogany, and dark skyscraper silhouettes communicated discretionary power after hours.",
+      "concepts": [
+        "Corporate Noir",
+        "Executive corner office",
+        "Glass-block modernism",
+        "Late-capitalist evening atmosphere"
+      ],
+      "visual_markers": [
+        "Backlit translucent glass-block interior walls separating suites from corridors",
+        "Tufted black leather lounge chairs (Le Corbusier / Mies-inspired) on cool slate-blue carpet",
+        "Heavy mahogany desks holding multi-line ivory desk phones and leather blotters",
+        "Floor-to-ceiling mullioned windows framing glowing office towers at midnight",
+        "Architectural ficus and potted palms softened by recessed ceiling troffers"
+      ],
+      "iconic_brands": [
+        "Goldman Sachs (1980s)",
+        "Merrill Lynch",
+        "Salomon Brothers",
+        "IBM Executive Briefing Centers",
+        "Sony Tower",
+        "Knoll",
+        "Herman Miller"
+      ],
+      "economic_logic": "Before remote work and open-plan tech campuses, hierarchy was spatially encoded through corner square footage, acoustic isolation, and skyline elevation. Late-night lighting signaled deal-making velocity in global capital markets.",
+      "palette": [
+        { "name": "Corporate Noir Indigo", "hex": "#1E263D" },
+        { "name": "Executive Mahogany", "hex": "#5C2E1F" },
+        { "name": "Glass-Block Ice", "hex": "#BFCAD6" },
+        { "name": "Tufted Leather Black", "hex": "#18191B" },
+        { "name": "Skyline Tungsten", "hex": "#D4A359" }
+      ]
+    },
+    {
+      "id": "nineties-office-y2k",
+      "index": "09",
+      "title": "Nineties Office Core & Y2K Tech Expo Optimism",
+      "period": "1992–2003",
+      "domain": "Graphic & Digital",
+      "era": "1990s–2000s",
+      "hero_image": "/images/aesthetic/microsoft-windows-expo-y2k.jpg",
+      "hero_alt": "1990s Microsoft Windows convention booth with glowing electric-blue truss banner and rows of beige CRT desktop monitors",
+      "hero_caption": "Microsoft Windows expo hall: electric-cyan illuminated trusses suspended over rows of glowing beige CRT workstations.",
+      "tagline": "Glowing cyan expo halls, beige CRT rows, thermal fax machines, vending coffee, and early enterprise IT.",
+      "definition": "The tangible hardware-and-cubicle culture spanning everyday 1990s white-collar offices and triumphant PC trade shows—where beige plastic, fluorescent conference rooms, and electric-blue Windows banners announced the networked economy.",
+      "concepts": [
+        "Nineties Office Core",
+        "Y2K Tech Optimism",
+        "Enterprise CRT culture",
+        "Trade-show spectacle",
+        "Analog-to-digital transition"
+      ],
+      "visual_markers": [
+        "Rows of beige CRT monitors and ball mice aligned under glowing cyan Microsoft Windows trusses",
+        "Faux-woodgrain coffee vending machines dispensing paper cups down fluorescent hallways",
+        "Thermal-paper desktop fax machines, corded red desk phones, and spiral steno pads",
+        "Drop-ceiling acoustic tiles, oval laminate conference tables, and mesh task chairs",
+        "Early corporate slogans ('Where do you want to go today?') projected over industrial steel rafters"
+      ],
+      "iconic_brands": [
+        "Microsoft Windows 95/98/XP",
+        "Compaq",
+        "Dell",
+        "Cisco",
+        "Xerox",
+        "Hewlett-Packard",
+        "Intel"
+      ],
+      "economic_logic": "The 1990s desktop PC rollout standardized knowledge work physically before SaaS virtualized it. Every office absorbed the same beige hardware footprint, creating an unmistakable tactile transition era between paper bureaucracy and cloud software.",
+      "palette": [
+        { "name": "Windows Expo Cyan", "hex": "#1B9CE2" },
+        { "name": "Beige CRT Shell", "hex": "#D9D2C0" },
+        { "name": "Fluorescent Office Teal", "hex": "#4B6F7A" },
+        { "name": "Desk Phone Crimson", "hex": "#A62639" },
+        { "name": "Conference Carpet Slate", "hex": "#3A404A" }
+      ]
+    },
+    {
+      "id": "frutiger-aero",
+      "index": "10",
+      "title": "Frutiger Aero & Humanist Glass-Tech Optimism",
+      "period": "2004–2013",
+      "domain": "Graphic & Digital",
+      "era": "1990s–2000s",
+      "hero_image": "/images/aesthetic/frutiger-aero-eco-glass.jpg",
+      "hero_alt": "Glossy translucent sky-blue water spheres and curved specular glass ribbons floating above sunlit green hills and a glass corporate skyline",
+      "hero_caption": "Frutiger Aero visual specimen: glossy water orbs, specular glass ribbons, emerald hills, and sky-blue optimism.",
+      "tagline": "Glossy aero glass, skeuomorphic aqua orbs, sunlit emerald hills, and the utopian promise of clean consumer tech.",
+      "definition": "Named after humanist sans-serif typography (Frutiger) and Windows Aero, Frutiger Aero was the defining corporate and interface visual language of the mid-2000s to early 2010s—fusing high-gloss translucency, nature photography, water droplets, and clean glass architecture into an optimistic vision of technological harmony.",
+      "concepts": [
+        "Frutiger Aero",
+        "Frutiger Eco",
+        "Windows Aero & Mac OS X Aqua",
+        "Skeuomorphism",
+        "Humanist Tech Optimism",
+        "Helvetica Aqua Aero"
+      ],
+      "sub_eras": [
+        {
+          "name": "Aero Glass & OS Skeuomorphism (2004–2011)",
+          "detail": "Windows Vista and 7 frosted Aero glass bars, KDE Plasma glossy panels, Mac OS X Aqua gel buttons, and tactile light-refracting icons designed to make computing feel physical and inviting."
+        },
+        {
+          "name": "Frutiger Eco & Clean-Tech Corporate Ads (2006–2012)",
+          "detail": "Telecom, banking, and energy billboards placing wind turbines, floating water droplets, tropical fish, and glass cities over vivid blue-green stock horizons to frame tech as effortless environmental progress."
+        },
+        {
+          "name": "Mobile Tactility & Pre-Flat Consumer Tech (2007–2013)",
+          "detail": "Nintendo Wii's calm white-and-cyan living-room utopia, iOS 1–6 glossy app badges, specular gradients, and humanist fonts (Frutiger, Segoe UI, Myriad) before iOS 7 flattened the entire digital world."
+        }
+      ],
+      "visual_markers": [
+        "Translucent frosted glass taskbars, specular highlights, bokeh flares, and floating water spheres",
+        "Hyper-saturated cerulean skies meeting manicured emerald-green rolling hills and glass atriums",
+        "Skeuomorphic leather, linen, brushed chrome, and glossy gel buttons in software UI",
+        "Tropical fish, soap bubbles, aurora ribbons, and glowing green leaf motifs in corporate branding",
+        "Clean humanist sans-serif wordmarks (Frutiger, Segoe UI, Myriad Pro) paired with white chrome hardware"
+      ],
+      "iconic_brands": [
+        "Windows Vista / 7 (Aero)",
+        "Apple Mac OS X Aqua & iOS 1–6",
+        "Nintendo Wii",
+        "KDE Plasma 4",
+        "Sony Ericsson",
+        "Samsung (late-2000s)",
+        "Nokia",
+        "HP"
+      ],
+      "economic_logic": "During the broadband and smartphone adoption boom, hardware finally gained the GPU power to render real-time blur, glass, and light refraction. Corporations used nature-infused gloss to soften anxieties about ubiquitous digital life—making computing feel clean, breathable, and benign.",
+      "palette": [
+        { "name": "Aero Gloss Cyan", "hex": "#1FB6FF" },
+        { "name": "Frutiger Eco Green", "hex": "#65C466" },
+        { "name": "Vista Aurora Teal", "hex": "#008299" },
+        { "name": "Specular Sky White", "hex": "#EAF7FF" },
+        { "name": "Aqua Gel Blue", "hex": "#0073E6" }
+      ]
+    },
+    {
+      "id": "flat-saas-defense-tech",
+      "index": "11",
+      "title": "Flat SaaS, Corporate Memphis & Defense-Tech Minimalism",
+      "period": "2013–Present",
+      "domain": "Graphic & Digital",
+      "era": "2010s–Present",
+      "hero_image": "/images/aesthetic/sr71-defense-minimalism.jpg",
+      "hero_alt": "Matte-black Lockheed SR-71 Blackbird reconnaissance aircraft in flight silhouette",
+      "hero_caption": "Lockheed SR-71 Blackbird: the spiritual ancestor of 2020s matte-black defense-tech and aerospace minimalism.",
+      "tagline": "From sanitized pastel Big Tech vector characters to stark, matte-black tactical defense-tech engineering.",
+      "definition": "The dramatic aesthetic bifurcation of contemporary tech power: a decade of hyper-friendly, flat-vector SaaS interfaces (Corporate Memphis / Alegria) colliding with the 2020s pivot toward austere, aerospace-grade defense-tech minimalism.",
+      "concepts": [
+        "Flat Design & Material SaaS (2013–2024)",
+        "Corporate Memphis / Alegria",
+        "Defense-Tech Minimalism (2020s–Present)",
+        "Neo-Industrial Engineering Aesthetic"
+      ],
+      "sub_eras": [
+        {
+          "name": "Flat SaaS & Corporate Memphis / Alegria (2013–2024)",
+          "detail": "Following iOS 7 and Google Material Design, Big Tech stripped away skeuomorphic gloss for flat rounded UI, soft pastel gradients, and rubber-hose vector illustrations (Alegria / Humaaans) meant to make platform monopolies look warm, inclusive, and frictionless."
+        },
+        {
+          "name": "Defense-Tech & Neo-Industrial Minimalism (2020s–Present)",
+          "detail": "Palantir, Anduril, SpaceX, Lockheed Martin, and L3Harris embrace stark monospace telemetry, dark-mode tactical grids, crosshair framing, matte-black stealth composites, and uncompromising sovereign-competence rhetoric."
+        }
+      ],
+      "visual_markers": [
+        "Disproportionate flat vector figures with pastel purples, teals, and rounded sans-serif SaaS cards",
+        "Stark matte-black stealth airframes, carbon-fiber drones, and dark-room hardware reveals",
+        "Monospace coordinate readouts, orbital trajectories, hairline grids, and muted phosphor accents",
+        "Zero decorative whimsy: stark uppercase typography paired with industrial factory and radar photography"
+      ],
+      "iconic_brands": [
+        "Palantir",
+        "Anduril",
+        "SpaceX",
+        "Lockheed Martin",
+        "L3Harris",
+        "Google (Material)",
+        "Meta / Facebook (Alegria)",
+        "Stripe"
+      ],
+      "economic_logic": "Graphic regimes mirror capital's dominant narrative. During zero-interest-rate software expansion, tech projected frictionless friendliness (Corporate Memphis). Amid geopolitical competition and re-industrialization, capital shifted toward austere engineering credibility (Defense-Tech Minimalism).",
+      "palette": [
+        { "name": "Defense Matte Stealth", "hex": "#181A1C" },
+        { "name": "Telemetry Phosphor", "hex": "#8DA69B" },
+        { "name": "SaaS Alegria Indigo", "hex": "#5B4CE2" },
+        { "name": "Stripe Pastel Teal", "hex": "#00D4B6" },
+        { "name": "Radar Alert Amber", "hex": "#E07A38" }
+      ]
+    },
+    {
+      "id": "heavy-infrastructure-living",
+      "index": "12",
+      "title": "Heavy Corporate Infrastructure, Logistics, Finance & Frictionless Living",
+      "period": "1950s–Present",
+      "domain": "Infrastructure & Power",
+      "era": "2010s–Present",
+      "hero_image": "/images/aesthetic/att-long-lines-33-thomas.jpg",
+      "hero_alt": "AT&T Long Lines windowless brutalist skyscraper at 33 Thomas Street in Lower Manhattan",
+      "hero_caption": "33 Thomas Street (AT&T Long Lines): windowless granite telecommunications fortress engineered for pure uptime.",
+      "tagline": "Windowless telecom fortresses, container ports, Bloomberg terminals, Costco bulk aisles, and daily corporate OS.",
+      "definition": "The monumental, unvarnished physical layer of capitalism—merging high-density infrastructure (relay towers, refineries, container ports, financial terminals) with the standardized everyday systems (Costco warehouses, lounges, charging hubs) that keep modern life frictionless.",
+      "concepts": [
+        "Invisible physical capitalism made visible",
+        "Logistics monumentality",
+        "High-density financial data interfaces",
+        "Standardized comfort & daily corporate OS"
+      ],
+      "visual_markers": [
+        "Windowless AT&T Long Lines brutalist switch towers (33 Thomas Street) and microwave horn relays",
+        "Intermodal container ports (Port of Los Angeles), gantry cranes, and Maersk steel stacks",
+        "Bloomberg Terminal amber-on-black CRT and multi-monitor desk density",
+        "Costco concrete warehouse aisles, steel pallet racking, and standardized Hilton/Marriott lobbies",
+        "Amazon fulfillment mega-warehouses, hyperscale data centers, and commercial aviation liveries"
+      ],
+      "iconic_brands": [
+        "AT&T Long Lines",
+        "Bloomberg Terminal",
+        "Port of Los Angeles / Maersk",
+        "Costco",
+        "Amazon Logistics",
+        "Chevron",
+        "Hilton",
+        "Marriott"
+      ],
+      "economic_logic": "At continental scale, form follows thermodynamics, RF line-of-sight, container intermodality, and millisecond latency. For end consumers, the same logistics discipline sells zero-friction predictability across cities, hotels, terminals, and bulk warehouses.",
+      "palette": [
+        { "name": "Bloomberg Amber", "hex": "#FB8B1E" },
+        { "name": "Terminal Obsidian", "hex": "#0A0A0A" },
+        { "name": "Long Lines Concrete", "hex": "#9B9890" },
+        { "name": "Maersk Container Blue", "hex": "#42B0D5" },
+        { "name": "Costco Warehouse Gray", "hex": "#B7B4AC" }
+      ]
+    }
+  ],
+  "then_vs_now": [
+    {
+      "dimension": "Lighting",
+      "then": {
+        "label": "Warm & Atmospheric",
+        "detail": "Incandescent pendant globes, glowing neon tube signage, and 2100K high-pressure sodium (589nm) amber parking lots that softened night corridors."
+      },
+      "now": {
+        "label": "Cool & High-CRI LED",
+        "detail": "5000K–6000K white LED canopy floods, recessed matte downlights, and ultra-bright backlit digital menu boards optimized for camera clarity and energy savings."
+      }
+    },
+    {
+      "dimension": "Architecture",
+      "then": {
+        "label": "Bespoke Brand Silhouettes",
+        "detail": "Classic red mansard McDonald's roofs, yellow Wendy's glass solariums, red Pizza Hut roofs, and sculptural roadside structures built to be recognized from afar."
+      },
+      "now": {
+        "label": "Modular 'Gray Box' Shells",
+        "detail": "Flat-roofed matte charcoal and beige rectangles with interchangeable faux-wood cladding—engineered for REIT liquidity and zero-cost tenant conversion."
+      }
+    },
+    {
+      "dimension": "Digital UI",
+      "then": {
+        "label": "Frutiger Aero & Skeuomorphic Gloss",
+        "detail": "Windows Vista/7 translucent glass, Mac OS X Aqua orbs, water droplets, emerald nature horizons, and tactile light-refracting icons promising clean tech harmony."
+      },
+      "now": {
+        "label": "Flat SaaS vs. Defense-Tech Matte",
+        "detail": "Pastel Corporate Memphis vectors and flat minimalist cards splitting into 2020s stark dark-mode telemetry, monospace grids, and matte-black industrial hardware."
+      }
+    },
+    {
+      "dimension": "Social Function",
+      "then": {
+        "label": "Civic 'Third Place'",
+        "detail": "Indoor PlayPlaces, arcade/N64 kiosks, cushioned booths, and holiday mall atriums designed to maximize family dwell time and social lingering."
+      },
+      "now": {
+        "label": "Drive-Thru & App Throughput",
+        "detail": "Dual-lane drive-thrus, dedicated delivery-courier pickup shelves, minimal hard-surface seating, and frictionless mobile order-ahead queues."
+      }
+    },
+    {
+      "dimension": "Color Palette",
+      "then": {
+        "label": "Saturated Primary & Aqua Gloss",
+        "detail": "High-chroma reds, yellows, teals, burgundy booths, cerulean sky gradients, and warm oak—visibly optimistic and unapologetically commercial."
+      },
+      "now": {
+        "label": "Sanitized Neutrals & Tactical Matte",
+        "detail": "Charcoal, greige, brushed aluminum, muted sage, and stark black-on-white or dark-mode engineering palettes signaling restraint and utility."
+      }
+    },
+    {
+      "dimension": "Urban Footprint",
+      "then": {
+        "label": "Destination Malls & Exit Strips",
+        "detail": "Enclosed suburban shopping malls anchored by department stores, classic interstate exit clusters like Breezewood, and standalone diner pads."
+      },
+      "now": {
+        "label": "Sun Belt Stroads & Power Corridors",
+        "detail": "Car-native pad strips, Walmart Neighborhood Markets, Costco warehouses, EV Supercharger hubs, and fulfillment centers wired into interstate logistics."
+      }
+    }
+  ],
+  "specimens": [
+    { "name": "McDonald's Classic Red", "hex": "#DA291C", "note": "1990s mansard era" },
+    { "name": "McDonald's Golden Arch", "hex": "#FFC72C", "note": "Highway pylon standard" },
+    { "name": "Gray Box Matte Charcoal", "hex": "#2B2D30", "note": "Post-2015 QSR redesign" },
+    { "name": "Walmart Retail Blue", "hex": "#0071CE", "note": "Supercenter fascia" },
+    { "name": "Dunkin' Magenta", "hex": "#DA1884", "note": "Suburban strip corridor" },
+    { "name": "Dunkin' Orange", "hex": "#FF671F", "note": "Drive-thru visibility" },
+    { "name": "Chevron Signal Blue", "hex": "#0054A6", "note": "Canopy & pylon crest" },
+    { "name": "Chevron Signal Red", "hex": "#E21836", "note": "Dual-chevron accent" },
+    { "name": "Sodium Vapor 589nm", "hex": "#FF9E2C", "note": "2100K amber night lot" },
+    { "name": "Cold 6000K LED", "hex": "#EDF5FF", "note": "Modern canopy flood" },
+    { "name": "IBM Grid Blue", "hex": "#0F62FE", "note": "Swiss corporate identity" },
+    { "name": "Bloomberg Amber", "hex": "#FB8B1E", "note": "Amber-on-black density" },
+    { "name": "Aero Gloss Cyan", "hex": "#1FB6FF", "note": "Frutiger Aero / Vista glass" },
+    { "name": "Frutiger Eco Green", "hex": "#65C466", "note": "2006–12 eco-tech optimism" },
+    { "name": "Corporate Noir Indigo", "hex": "#1E263D", "note": "80s–90s night glass block" },
+    { "name": "Defense Matte Stealth", "hex": "#181A1C", "note": "Lockheed / Palantir matte" }
+  ],
+  "field_archive": [
+    {
+      "id": "plate-01",
+      "code": "A-01",
+      "image": "/images/aesthetic/breezewood-interstate-corridor.jpg",
+      "location": "Breezewood, Pennsylvania · I-70 / I-76 Corridor",
+      "category": "Highway Exit Americana",
+      "domain": "Urban & Suburban",
+      "era": "1990s–2000s",
+      "lighting": "Overcast Appalachian daylight",
+      "brands": ["Exxon", "McDonald's", "Shell", "Sunoco", "Pizza Hut", "Taco Bell", "Quiznos", "Perkins"],
+      "caption": "The archetype of American interstate exit urbanism: stacked 100-foot fuel and fast-food pylons compressing an entire travel economy into a single frame.",
+      "credit": "Curated archive"
+    },
+    {
+      "id": "plate-02",
+      "code": "A-02",
+      "image": "/images/aesthetic/times-square-ad-architecture.jpg",
+      "location": "Times Square · Midtown Manhattan, NY",
+      "category": "The Unhidden City",
+      "domain": "Urban & Suburban",
+      "era": "1990s–2000s",
+      "lighting": "Blue hour / saturated LED media glow",
+      "brands": ["McDonald's", "Broadway Marquees", "NYC Taxi Fleet"],
+      "caption": "Ad-architecture at peak vertical density: glowing corporate logos and illuminated billboards replacing masonry as the skin of the city.",
+      "credit": "Curated archive"
+    },
+    {
+      "id": "plate-03",
+      "code": "A-03",
+      "image": "/images/aesthetic/dunkin-suburban-pad.jpg",
+      "location": "Sun Belt Pad Site · Suburban Commercial Strip",
+      "category": "Sun Belt Suburbia",
+      "domain": "Urban & Suburban",
+      "era": "2010s–Present",
+      "lighting": "High-clarity morning daylight",
+      "brands": ["Dunkin' Donuts", "Food Mart"],
+      "caption": "Terracotta-roofed drive-thru pad site surrounded by concrete apron and angled parking—optimized for frictionless commuter throughput.",
+      "credit": "Curated archive"
+    },
+    {
+      "id": "plate-04",
+      "code": "A-04",
+      "image": "/images/aesthetic/walmart-neighborhood-market.jpg",
+      "location": "Suburban Arterial · U.S. Growth Corridor",
+      "category": "Sun Belt Suburbia",
+      "domain": "Urban & Suburban",
+      "era": "2010s–Present",
+      "lighting": "Crisp late-afternoon sun",
+      "brands": ["Walmart Neighborhood Market"],
+      "caption": "Earth-toned stucco, lime-green canopy stripe, and stacked-stone monument signage softening big-box scale for residential neighborhoods.",
+      "credit": "Curated archive"
+    },
+    {
+      "id": "plate-05",
+      "code": "A-05",
+      "image": "/images/aesthetic/mcdonalds-red-mansard-classic.jpg",
+      "location": "Classic Standalone Pad · Pre-Minimalist Era",
+      "category": "Pre-Corporate Minimalism",
+      "domain": "Retail & Fast Food",
+      "era": "1990s–2000s",
+      "lighting": "Direct midday sun / deep cobalt sky",
+      "brands": ["McDonald's"],
+      "caption": "Textbook red-mansard-roof McDonald's with yellow ribs and brick dado—before post-2015 corporate sanitization flattened QSR silhouettes into gray boxes.",
+      "credit": "Curated archive"
+    },
+    {
+      "id": "plate-06",
+      "code": "A-06",
+      "image": "/images/aesthetic/mall-of-america-atrium.jpg",
+      "location": "Bloomington, Minnesota · Mall of America",
+      "category": "Mallsoft & Golden Era Malls",
+      "domain": "Retail & Fast Food",
+      "era": "1990s–2000s",
+      "lighting": "Skylight atrium wash & indoor greenery",
+      "brands": ["Mall of America", "Regional Anchor Retail"],
+      "caption": "Climate-controlled indoor civic plaza where skylights, multi-level walkways, and anchor stores replaced downtown main streets.",
+      "credit": "Wikimedia Commons (CC)"
+    },
+    {
+      "id": "plate-07",
+      "code": "A-07",
+      "image": "/images/aesthetic/sodium-vapor-night-road.jpg",
+      "location": "Night Arterial · Tuntorp Roadway",
+      "category": "Sodium Vapor Night",
+      "domain": "Night & Lighting",
+      "era": "1990s–2000s",
+      "lighting": "2100K High-Pressure Sodium (589nm)",
+      "brands": ["Municipal Highway Infrastructure"],
+      "caption": "The vanishing amber spectrum of late-night road networks prior to mass 5000K–6000K white LED streetlight conversions.",
+      "credit": "Wikimedia Commons (CC)"
+    },
+    {
+      "id": "plate-08",
+      "code": "A-08",
+      "image": "/images/aesthetic/apple-fifth-avenue-cube.jpg",
+      "location": "Fifth Avenue · Manhattan, New York",
+      "category": "Corporate Minimalism",
+      "domain": "Retail & Fast Food",
+      "era": "2010s–Present",
+      "lighting": "Overcast daylight / structural glass glow",
+      "brands": ["Apple"],
+      "caption": "Structural glass and minimal white emblem turning a subterranean retail box into a landmark neo-modernist brand temple.",
+      "credit": "Wikimedia Commons (CC)"
+    },
+    {
+      "id": "plate-09",
+      "code": "A-09",
+      "image": "/images/aesthetic/tesla-supercharger-suburbia.jpg",
+      "location": "Wittenburg · Highway EV Hub",
+      "category": "Corporate Minimalism & EV Infrastructure",
+      "domain": "Retail & Fast Food",
+      "era": "2010s–Present",
+      "lighting": "Clear daylight / crisp white-and-red pylons",
+      "brands": ["Tesla Supercharger"],
+      "caption": "The post-gasoline forecourt: minimalist white-and-crimson charge stalls replacing oil canopies along intercity corridors.",
+      "credit": "Wikimedia Commons (CC)"
+    },
+    {
+      "id": "plate-10",
+      "code": "A-10",
+      "image": "/images/aesthetic/seagram-building-modernism.jpg",
+      "location": "375 Park Avenue · Midtown Manhattan",
+      "category": "Swiss Corporate Modernism",
+      "domain": "Graphic & Digital",
+      "era": "1950s–80s",
+      "lighting": "Crisp sky reflecting off bronze curtain wall",
+      "brands": ["Seagram Building (Mies van der Rohe)"],
+      "caption": "Bronze I-beam discipline and modular glass bays establishing the architectural grammar of mid-century corporate headquarters.",
+      "credit": "Wikimedia Commons (CC)"
+    },
+    {
+      "id": "plate-11",
+      "code": "A-11",
+      "image": "/images/aesthetic/executive-corner-office-night.jpg",
+      "location": "Financial District High-Rise · Night Suite",
+      "category": "Corporate Noir",
+      "domain": "Night & Lighting",
+      "era": "1950s–80s",
+      "lighting": "Fluorescent troffers / glass-block diffusion / skyline",
+      "brands": ["Late-80s Executive Suite"],
+      "caption": "Black tufted leather, mahogany desk, indoor palms, and translucent glass-block wall framing a glowing Wall Street skyline after dark.",
+      "credit": "Curated archive"
+    },
+    {
+      "id": "plate-12",
+      "code": "A-12",
+      "image": "/images/aesthetic/microsoft-windows-expo-y2k.jpg",
+      "location": "PC Trade Show Hall · Late 1990s",
+      "category": "Y2K Tech Expo Optimism",
+      "domain": "Graphic & Digital",
+      "era": "1990s–2000s",
+      "lighting": "Electric-cyan illuminated truss / CRT phosphor",
+      "brands": ["Microsoft", "Windows"],
+      "caption": "Monumental glowing truss branding above rows of beige CRT workstations celebrating the late-90s desktop software boom.",
+      "credit": "Curated archive"
+    },
+    {
+      "id": "plate-13",
+      "code": "A-13",
+      "image": "/images/aesthetic/nineties-corporate-office-core.jpg",
+      "location": "Editorial Montage · 1990s White-Collar Office",
+      "category": "Nineties Office Core",
+      "domain": "Graphic & Digital",
+      "era": "1990s–2000s",
+      "lighting": "Warm tungsten lamp & cool office fluorescent",
+      "brands": ["Vending Coffee", "Thermal Fax", "Corded Desk Phone"],
+      "caption": "The material artifacts of analog-to-digital office life: faux-wood coffee vending, thermal fax rolls, red phones, and oval boardroom tables.",
+      "credit": "Curated archive"
+    },
+    {
+      "id": "plate-14",
+      "code": "A-14",
+      "image": "/images/aesthetic/frutiger-aero-eco-glass.jpg",
+      "location": "Digital Visual Specimen · 2006–2010 Era",
+      "category": "Frutiger Aero",
+      "domain": "Graphic & Digital",
+      "era": "1990s–2000s",
+      "lighting": "Specular lens flare / azure sky & emerald hills",
+      "brands": ["Frutiger Aero / Eco-Tech Paradigm"],
+      "caption": "Floating translucent water orbs, curved glass ribbons, and glass corporate skylines over green hills—distilling pre-flat tech utopianism.",
+      "credit": "Archival studio specimen"
+    },
+    {
+      "id": "plate-15",
+      "code": "A-15",
+      "image": "/images/aesthetic/frutiger-aero-plasma-ui.png",
+      "location": "Desktop Operating System · Late 2000s UI",
+      "category": "Frutiger Aero",
+      "domain": "Graphic & Digital",
+      "era": "1990s–2000s",
+      "lighting": "Translucent glass blur & glowing aurora gradient",
+      "brands": ["KDE Plasma 4 (Frutiger Aero Era)"],
+      "caption": "Real desktop glassmorphism before flat design: glossy window borders, luminous dock panels, and atmospheric blue-green wallpapers.",
+      "credit": "Wikimedia Commons (GPL/CC)"
+    },
+    {
+      "id": "plate-16",
+      "code": "A-16",
+      "image": "/images/aesthetic/sr71-defense-minimalism.jpg",
+      "location": "Aerospace Flight Test · Skunk Works Lineage",
+      "category": "Defense-Tech Minimalism",
+      "domain": "Graphic & Digital",
+      "era": "2010s–Present",
+      "lighting": "High-altitude clear daylight / matte titanium skin",
+      "brands": ["Lockheed Martin (Skunk Works)"],
+      "caption": "Mach 3 matte-black geometry establishing the austere aesthetic vocabulary adopted by modern defense-tech and aerospace firms.",
+      "credit": "Wikimedia Commons (PD / USAF)"
+    },
+    {
+      "id": "plate-17",
+      "code": "A-17",
+      "image": "/images/aesthetic/att-long-lines-33-thomas.jpg",
+      "location": "33 Thomas Street · Lower Manhattan, NY",
+      "category": "Heavy Infrastructure",
+      "domain": "Infrastructure & Power",
+      "era": "1950s–80s",
+      "lighting": "Flat overcast daylight on brutalist granite",
+      "brands": ["AT&T Long Lines"],
+      "caption": "Windowless granite telecommunications skyscraper hardened to run autonomous long-distance switching infrastructure for weeks.",
+      "credit": "Wikimedia Commons (CC)"
+    },
+    {
+      "id": "plate-18",
+      "code": "A-18",
+      "image": "/images/aesthetic/bloomberg-terminal-density.jpg",
+      "location": "Bloomberg Terminal Archive · Financial Data UI",
+      "category": "Heavy Infrastructure & Finance",
+      "domain": "Infrastructure & Power",
+      "era": "1950s–80s",
+      "lighting": "High-contrast phosphor-on-black CRT",
+      "brands": ["Bloomberg Terminal"],
+      "caption": "The foundational amber-on-black market console where institutional density and keyboard speed outrank decorative polish.",
+      "credit": "Wikimedia Commons (CC)"
+    }
+  ],
+  "connected_essays": [
+    {
+      "title": "The Unhidden Aesthetic of Corporations: Chevron, McDonald's, and Buildings with Ads",
+      "url": "/blogs/business-industry/corporate-strategy/corporate-aesthetic-urban-space/",
+      "date": "30 Dec 2025",
+      "description": "How corporate signs, logos, and branded buildings create a second visual layer over the modern city."
+    },
+    {
+      "title": "The Values Companies Provide: Chevron, McDonald's, and Apple",
+      "url": "/blogs/business-industry/corporate-strategy/values-companies-provide-chevron-mcdonalds-apple/",
+      "date": "22 Dec 2025",
+      "description": "Why Chevron, McDonald's, and Apple do not just sell products—they sell distinct regimes of reliability, scale, and identity."
+    },
+    {
+      "title": "Tesla Diner and Vision of Elon Musk",
+      "url": "/blogs/business-industry/mobility-urban-systems/tesla-diner/",
+      "date": "09 Aug 2025",
+      "description": "Retrofuturistic brand temples, Supercharger dwell time, and how mobility companies design physical lifestyle infrastructure."
+    },
+    {
+      "title": "What Makes McDonald's Awesome?",
+      "url": "/blogs/business-industry/fast-food/mcdonalds/",
+      "date": "07 Aug 2025",
+      "description": "Brand standardization, global supply chains, and why nearly 70 million people a day choose frictionless predictability."
+    }
+  ],
+  "references": [
+    {
+      "title": "Learning from Las Vegas",
+      "author": "Robert Venturi, Denise Scott Brown & Steven Izenour",
+      "year": "1972",
+      "note": "Foundational treatise on highway-scale signage, the 'decorated shed', and commercial vernacular."
+    },
+    {
+      "title": "Uncommon Places",
+      "author": "Stephen Shore",
+      "year": "1982",
+      "note": "Large-format color photography documenting North American intersections, gas stations, and suburban light."
+    },
+    {
+      "title": "William Eggleston's Guide",
+      "author": "William Eggleston (ed. John Szarkowski)",
+      "year": "1976",
+      "note": "Democratic color framing of Southern roadside signage, supermarkets, and everyday commercial surfaces."
+    },
+    {
+      "title": "New Topographics: Photographs of a Man-Altered Landscape",
+      "author": "Robert Adams, Lewis Baltz, Bernd & Hilla Becher et al.",
+      "year": "1975",
+      "note": "Deadpan, analytical documentation of industrial parks, suburban tracts, and infrastructure."
+    },
+    {
+      "title": "IBM Graphic Design Guide & Corporate Identity Manuals",
+      "author": "Paul Rand / Massimo Vignelli (Unimark)",
+      "year": "1960s–1980s",
+      "note": "Monolithic Swiss grids, institutional typography, and systematic visual governance."
+    },
+    {
+      "title": "Consumer Aesthetics Research Institute (CARI) Archive",
+      "author": "Evan Collins & CARI Contributors",
+      "year": "2014–Present",
+      "note": "Systematic taxonomy of commercial design eras including Frutiger Aero, Global Village Coffeehouse, Y2K, and Corporate Memphis."
+    }
+  ]
+}

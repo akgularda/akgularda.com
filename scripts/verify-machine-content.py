@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 REPO = Path(__file__).resolve().parents[1]
-ROOT = REPO / 'public'
+ROOT = REPO
 ORIGIN = 'https://arda-akgul.com'
 corpus = (ROOT / 'llms-full.txt').read_text(encoding='utf-8')
 publications = (ROOT / 'publications/index.md').read_text(encoding='utf-8')

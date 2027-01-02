@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>
+(function(){try{var s=localStorage.getItem('aa_theme');document.documentElement.setAttribute('data-theme',s||'light');}catch(e){}})();
+</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RY2DML1TZX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'wait_for_update': 500
+  });
+  gtag('js', new Date());
+  gtag('config', 'G-RY2DML1TZX');
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce | Arda Akgül</title>
+<meta name="description" content="How OpenAI&#x27;s Decisions API and Skydive push enterprise AI beyond chat sidebars, what OSWorld benchmarks show, and how junior workforce roles shift.">
+<meta name="author" content="Arda Akgül">
+<meta name="keywords" content="OpenAI Skydive, Decisions API, GPT-6 Luna, GPT-6.1 Terra, OSWorld, computer use agents, decision models, workforce automation, supervised autonomy, Turing Trap">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:500, max-video-preview:-1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#FAF9F5">
+
+
+
+<link rel="canonical" href="https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/">
+<link rel="sitemap" type="application/xml" href="https://arda-akgul.com/sitemap.xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+
+
+  
+
+
+
+
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/downloads/*"}},{"not":{"href_matches":"/papers/*"}},{"not":{"href_matches":"/econ/api/*"}}]},"eagerness":"moderate"}],"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/downloads/*"}},{"not":{"href_matches":"/papers/*"}},{"not":{"href_matches":"/econ/*"}},{"not":{"href_matches":"/app/*"}},{"not":{"href_matches":"/summit/*"}}]},"eagerness":"conservative"}]}</script>
+
+<link rel="alternate" type="text/plain" href="https://arda-akgul.com/ai.txt" title="AI Context">
+<link rel="alternate" type="text/plain" href="https://arda-akgul.com/llms.txt" title="LLM Context">
+<link rel="alternate" type="text/plain" href="https://arda-akgul.com/llms-full.txt" title="Full LLM Context">
+<link rel="describedby" type="text/plain" href="https://arda-akgul.com/llms.txt" title="LLM Context">
+<link rel="ard" type="application/json" href="https://arda-akgul.com/.well-known/ard.json" title="ARD manifest">
+<link rel="ai-catalog" type="application/json" href="https://arda-akgul.com/.well-known/ai-catalog.json" title="AI catalog">
+<link rel="api-catalog" type="application/json" href="https://arda-akgul.com/.well-known/api-catalog" title="API catalog">
+<script>
+(function () {
+  try {
+    if (navigator.modelContext && navigator.modelContext.provideContext) {
+      navigator.modelContext.provideContext({
+        tools: [
+          {
+            name: "open_site_page",
+            description: "Open a canonical page of arda-akgul.com by short name: about, publications, experience, blogs, faq, contact, llms.",
+            inputSchema: {
+              type: "object",
+              properties: { page: { type: "string", enum: ["about", "publications", "experience", "blogs", "faq", "contact", "llms"] } },
+              required: ["page"]
+            },
+            execute: function (input) {
+              var map = { about: "/about/", publications: "/publications/", experience: "/experience/", blogs: "/blogs/", faq: "/faq/", contact: "/contact/", llms: "/llms.txt" };
+              var path = map[input.page] || "/about/";
+              window.location.href = path;
+              return { opened: path };
+            }
+          }
+        ]
+      });
+    }
+  } catch (e) {}
+})();
+</script>
+
+<link rel="alternate" type="text/markdown" href="https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/index.md" title="Markdown version">
+
+
+<link rel="stylesheet" href="/styles/skydive-visuals.css?v=20261221c">
+<script defer src="/js/skydive-visuals.js?v=20261221c"></script>
+
+<meta property="og:title" content="The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce | Arda Akgül">
+<meta property="og:description" content="How OpenAI&#x27;s Decisions API and Skydive push enterprise AI beyond chat sidebars, what OSWorld benchmarks show, and how junior workforce roles shift.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/">
+<meta property="og:image" content="https://arda-akgul.com/images/blogs/og/openai-skydive-decision-models-workforce.png">
+<meta property="og:image:secure_url" content="https://arda-akgul.com/images/blogs/og/openai-skydive-decision-models-workforce.png">
+<meta property="og:image:alt" content="The Rise of OpenAI Skydive and Decision Models on the Workforce, with OSWorld 1.0 trajectory from 12.2% to 86.0%">
+<meta property="og:site_name" content="Arda Akgül">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce | Arda Akgül">
+<meta name="twitter:description" content="How OpenAI&#x27;s Decisions API and Skydive push enterprise AI beyond chat sidebars, what OSWorld benchmarks show, and how junior workforce roles shift.">
+<meta name="twitter:image" content="https://arda-akgul.com/images/blogs/og/openai-skydive-decision-models-workforce.png">
+<meta name="twitter:url" content="https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/">
+<meta property="article:published_time" content="2026-12-21T00:00:00Z">
+<meta property="article:modified_time" content="2026-12-21T00:00:00Z">
+<meta property="article:section" content="Economics">
+<meta property="article:author" content="Arda Akgül">
+
+  
+
+  
+<link rel="me" href="https://www.linkedin.com/in/ardakgul">
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+
+
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+
+
+
+
+
+  
+  
+    
+  
+
+
+
+
+  
+  
+  
+  
+
+  
+  
+    
+  
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+  
+  
+
+
+
+
+  
+  
+  
+  
+
+  
+  
+  
+  
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@id":"https://arda-akgul.com/#website","@type":"WebSite","about":{"@id":"https://arda-akgul.com/about/#person","@type":"Person","name":"Arda Akgül","url":"https://arda-akgul.com/about/"},"alternateName":["Arda Akgul","arda-akgul.com"],"description":"Economics and business student at TED University. Research and writing on trade, sustainability, energy policy, and technology.","inLanguage":["en","tr"],"name":"Arda Akgül","publisher":{"@id":"https://arda-akgul.com/#publisher"},"url":"https://arda-akgul.com/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@id":"https://arda-akgul.com/#publisher","@type":"Organization","logo":{"@type":"ImageObject","url":"https://arda-akgul.com/images/og-default.jpg"},"name":"Arda Akgül","url":"https://arda-akgul.com/"}</script>
+
+
+
+  
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+
+
+  
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@id":"https://arda-akgul.com/about/#person","@type":"Person","affiliation":[{"@type":"CollegeOrUniversity","name":"TED University"},{"@type":"ResearchOrganization","alternateName":"TEDUsTRC","name":"TED University Sustainable Trade Research Center"},{"@type":"ResearchOrganization","name":"DASAM (Diplomasi ve Stratejik Araştırmalar Merkezi)"},{"@type":"Organization","name":"SDCofA (Strategic Data Company of Ankara)"},{"@type":"Organization","name":"TEDU Economics Research Union"},{"@type":"Organization","name":"RadioTEDU"}],"alternateName":"Arda Akgul","contactPoint":[{"@type":"ContactPoint","availableLanguage":["English","Turkish"],"contactType":"professional contact","email":"mailto:ardakgul4@gmail.com","url":"https://arda-akgul.com/contact/"}],"description":"Economics and business student at TED University. Research and writing on trade, sustainability, energy policy, and technology.","email":"mailto:ardakgul4@gmail.com","familyName":"Akgül","givenName":"Arda","hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"McKinsey Forward Program"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Economics of Money and Banking"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Introduction to Data Science"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Microsoft Excel Temelleri"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Basic Concepts and Major Advantages of Web Conferences"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Birey ve Aileler için Afet Bilinci Eğitimi Programı"}],"hasOccupation":{"@type":"Occupation","name":"Economics and Business Administration Student"},"homeLocation":{"@type":"Place","name":"TED University | Ankara"},"image":"https://arda-akgul.com/images/ardaakgul.jpg","jobTitle":"Economics and Business Administration Student","knowsAbout":["Economics","Trade","Sustainability","Energy policy","Institutions","Technology in public life","Student media","Game theory","Mathematics","Battery technology","Electric vehicles","Blockchain","Cryptography","ESG","Sustainable finance","Financial analysis","Portfolio management","Geopolitical risk","Python"],"knowsLanguage":["English","Turkish"],"mainEntityOfPage":"https://arda-akgul.com/about/","memberOf":[{"@type":"Organization","name":"TEDU Economics Research Union"},{"@type":"Organization","name":"RadioTEDU"}],"name":"Arda Akgül","sameAs":["https://www.linkedin.com/in/ardakgul","https://github.com/akgularda","https://medium.com/@ardakgul","https://x.com/ardakgul","https://orcid.org/0009-0007-9376-9933"],"url":"https://arda-akgul.com/about/","worksFor":{"@type":"ResearchOrganization","alternateName":"TEDUsTRC","name":"TED University Sustainable Trade Research Center"}}</script>
+
+
+
+  
+  
+    
+  
+  
+  
+    
+  
+  
+    
+  
+  
+    
+  
+  
+    
+    
+    
+    
+    
+    
+    
+    
+  
+<script type="application/ld+json">{"@context":"https://schema.org","@id":"https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/","@type":"BlogPosting","articleSection":"Economics, AI \u0026 Innovation","author":{"@id":"https://arda-akgul.com/about/#person","@type":"Person","name":"Arda Akgül","url":"https://arda-akgul.com/about/"},"dateModified":"2026-12-21T00:00:00Z","datePublished":"2026-12-21T00:00:00Z","description":"How OpenAI's Decisions API (~150 ms probability routing) and Skydive (live WebRTC desktop control) move enterprise AI past chat sidebars, what OSWorld 2024 to 2026 benchmarks show, and how tasks, supervision, and junior training shift.","genre":"AI","headline":"The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce","image":"https://arda-akgul.com/images/blogs/og/openai-skydive-decision-models-workforce.png","inLanguage":"en","isPartOf":{"@id":"https://arda-akgul.com/#website"},"keywords":"OpenAI Skydive, Decisions API, GPT-6 Luna, GPT-6.1 Terra, OSWorld, computer use agents, decision models, workforce automation, supervised autonomy, Turing Trap","mainEntityOfPage":{"@id":"https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/","@type":"WebPage"},"name":"The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce","primaryImageOfPage":{"@type":"ImageObject","url":"https://arda-akgul.com/images/blogs/og/openai-skydive-decision-models-workforce.png"},"publisher":{"@id":"https://arda-akgul.com/#publisher"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".prose"]},"timeRequired":"PT16M","url":"https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/","wordCount":3355}</script>
+  
+
+
+
+
+
+
+
+  
+  
+  
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+  
+  
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://arda-akgul.com/","name":"Home","position":1},{"@type":"ListItem","item":"https://arda-akgul.com/blogs/","name":"Writing","position":2},{"@type":"ListItem","item":"https://arda-akgul.com/blogs/economics/","name":"Economics","position":3},{"@type":"ListItem","item":"https://arda-akgul.com/blogs/economics/ai-innovation/","name":"AI \u0026 Innovation Economics","position":4},{"@type":"ListItem","item":"https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/","name":"The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce","position":5}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script defer src="/assets/js/main.js"></script>
+  <meta name="citation_title" content="The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce">
+  <meta name="citation_author" content="Akgül, Arda">
+  <meta name="citation_publication_date" content="2026/12/21">
+  <meta name="citation_pdf_url" content="https://arda-akgul.com/papers/openai-skydive-decision-models-workforce.pdf">
+  <meta name="citation_language" content="en">
+</head>
+<body class="page-inner">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="/" aria-label="Arda Akgül — Home">
+      <span class="brand__mark"><img src="/images/ardaakgul.jpg" alt="" width="40" height="40" decoding="async"></span>
+      <span class="brand__text">
+        <span class="brand__title">Arda Akgül</span>
+        <span class="brand__subtitle">Economics, research and public life.</span>
+      </span>
+    </a>
+    <div class="header-right">
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <a href="/blogs/" class="is-active" aria-current="page">Writing</a><a href="/projects/">Projects</a><a href="/publications/">Publications</a><a href="/music/">Music</a><a href="/about/">About</a><a href="/cv/">CV</a><a href="/contact/">Contact</a>
+      </nav>
+      <button class="cmd-trigger" type="button" data-cmd-open aria-label="Open quick search (Ctrl+K or Command+K)" title="Search (⌘K / Ctrl+K)">
+        <span>⌘K</span>
+      </button>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark Ink theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><span data-theme-label>Paper</span>
+      </button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg><span data-menu-label>Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div id="mobile-nav" class="mobile-nav" hidden>
+  <ul class="mobile-nav__list">
+    <li><a href="/">Home</a></li>
+    <li><a href="/blogs/" class="is-active" aria-current="page">Writing</a></li><li><a href="/projects/">Projects</a></li><li><a href="/publications/">Publications</a></li><li><a href="/music/">Music</a></li><li><a href="/about/">About</a></li><li><a href="/cv/">CV</a></li><li><a href="/contact/">Contact</a></li>
+  </ul>
+  <div class="mobile-nav__secondary">
+    <a class="tag" href="/aesthetic/">Aesthetic</a>
+    <a class="tag" href="/guides/">Guides</a>
+    <a class="tag" href="/experience/">Experience</a>
+    <a class="tag" href="/faq/">FAQ</a>
+    <a class="tag tag--accent" href="/econ/">Ekonomi Laboratuvarı</a>
+  </div>
+  <div class="mobile-nav__meta">
+    <span>Ankara, Türkiye</span>
+    <span><a href="mailto:ardakgul4@gmail.com">Email</a> · <a href="https://github.com/akgularda">GitHub</a> · <a href="/index.xml">RSS</a></span>
+  </div>
+</div>
+  <main id="main" tabindex="-1">
+<section class="page-hero page-hero--wide">
+  <div class="container">
+    <nav aria-label="Breadcrumb">
+  <ol class="breadcrumbs">
+    <li><a href="/">Home</a></li>
+    
+      
+    
+      
+      <li><a href="/blogs/">Writing</a></li>
+      
+    
+      
+      <li><a href="/blogs/economics/">Economics</a></li>
+      
+    
+      
+      <li><a href="/blogs/economics/ai-innovation/">AI &amp; Innovation Economics</a></li>
+      
+    
+    <li aria-current="page">The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce</li>
+  </ol>
+</nav>
+    <h1>The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce</h1><p class="page-hero__lead">How OpenAI&#39;s Decisions API (~150 ms probability routing) and Skydive (live WebRTC desktop control) move enterprise AI past chat sidebars, what OSWorld 2024 to 2026 benchmarks show, and how tasks, supervision, and junior training shift.</p><div class="meta-row"><span>By Arda Akgül</span><time datetime="2026-12-21">21 December 2026</time><span>16 min read</span><span>English</span></div>
+    
+    <div class="reader-tools"><button type="button" class="reader-btn" data-speak-essay aria-pressed="false" hidden>Listen</button><button type="button" class="reader-btn" data-copy-md="index.md">Copy Markdown</button><span class="label" data-reader-status aria-live="polite"></span></div>
+  </div>
+</section>
+<section class="page-body">
+  <div class="container">
+    <div class="reading-grid">
+      <aside class="reading-toc-rail" aria-label="On this page">
+        <p class="reading-toc-rail__title">On this page</p>
+        <nav id="TableOfContents">
+  <ul>
+    <li><a href="#1-introduction">1. Introduction</a></li>
+    <li><a href="#2-decision-models-and-the-decisions-api">2. Decision Models and the Decisions API</a></li>
+    <li><a href="#3-openai-skydive-streaming-execution">3. OpenAI Skydive: Streaming Execution</a></li>
+    <li><a href="#4-the-evolution-of-computer-use-capabilities-osworld">4. The Evolution of Computer Use Capabilities (OSWorld)</a></li>
+    <li><a href="#5-effects-of-the-decision-model-stack-on-the-workforce">5. Effects of the Decision Model Stack on the Workforce</a></li>
+    <li><a href="#6-governance-of-decision-models-and-workforce-policy-implications">6. Governance of Decision Models and Workforce Policy Implications</a></li>
+    <li><a href="#references">References</a></li>
+  </ul>
+</nav>
+      </aside>
+      <div>
+        <details class="article-toc">
+          <summary>On this page</summary>
+          <nav id="TableOfContents">
+  <ul>
+    <li><a href="#1-introduction">1. Introduction</a></li>
+    <li><a href="#2-decision-models-and-the-decisions-api">2. Decision Models and the Decisions API</a></li>
+    <li><a href="#3-openai-skydive-streaming-execution">3. OpenAI Skydive: Streaming Execution</a></li>
+    <li><a href="#4-the-evolution-of-computer-use-capabilities-osworld">4. The Evolution of Computer Use Capabilities (OSWorld)</a></li>
+    <li><a href="#5-effects-of-the-decision-model-stack-on-the-workforce">5. Effects of the Decision Model Stack on the Workforce</a></li>
+    <li><a href="#6-governance-of-decision-models-and-workforce-policy-implications">6. Governance of Decision Models and Workforce Policy Implications</a></li>
+    <li><a href="#references">References</a></li>
+  </ul>
+</nav>
+        </details>
+        <article class="content-pane"><div class="prose"><h2 id="1-introduction">1. Introduction</h2>
+<p>Large language models (LLMs) entered knowledge work faster than almost any software tool in history. Eloundou et al. (2024) found that LLMs behave like a general purpose technology, affecting a large share of tasks in cognitively demanding jobs. Inside most companies, though, the first three years kept them stuck in copilot mode. Employees typed prompts into a chat window, checked drafts, pasted results into coding IDEs, documents, or spreadsheets, and handled the handoff between systems themselves.</p>
+<p>The problem was mostly architectural, not a lack of model intelligence. Early AI agents already used frontier language models, but two practical bottlenecks held them back on everyday operational work. First, asking a text generation model to route tickets, approve claims, or pick backend actions is slow and brittle. It generates tokens one at a time, needs output parsers and retry loops, and still does not tell the calling software how sure it is. Second, early computer use agents worked through screenshot loops, which made them slow, expensive, and blind to whatever changed on screen between clicks.</p>
+<p>In late 2026, OpenAI shipped two products aimed at those exact issues. At DevDay on September 29, 2026, followed by a general beta on October 6, it launched the Decisions API so teams can run dedicated decision models in production pipelines (OpenAI, 2026a, 2026b). Two months later, on December 14 for macOS and December 18 for Windows, it released OpenAI Skydive, a desktop interface that streams live video and native audio to GPT-6.1 Terra (OpenAI, 2026e). On the surface, one is a backend developer API and the other is a desktop assistant. In practice, they sit inside the same decision execution stack and change how knowledge work is divided between software and people. They do run on very different autonomy models, though: the Decisions API works in the background without live attention, while Skydive works alongside a person watching the screen and guiding it by voice or text.</p>
+
+
+<figure class="oai-fig" data-oai="arch">
+  <div class="oai-bar">
+    <div class="oai-bar-meta">
+      <span class="oai-index">FIG. 01</span>
+      <span class="oai-title">Execution timing &amp; transport architecture</span>
+    </div>
+    <div class="oai-controls">
+      <div class="oai-tabs" role="tablist" aria-label="Architecture mode">
+        <span class="oai-tab-ink" aria-hidden="true"></span>
+        <button type="button" role="tab" aria-selected="true" data-value="copilot">Copilot</button>
+        <button type="button" role="tab" aria-selected="false" data-value="decisions">Decisions API</button>
+        <button type="button" role="tab" aria-selected="false" data-value="skydive">Skydive</button>
+      </div>
+      <button type="button" class="oai-action" data-oai-replay>Run</button>
+    </div>
+  </div>
+
+  <div class="oai-stage">
+    
+    <div class="oai-pane is-active" data-pane="copilot">
+      <div class="oai-subrow">
+        <span>Sequential token generation, JSON parse, retry, and manual handoff.</span>
+        <span class="oai-readout" data-cop-ms>0 ms</span>
+      </div>
+      <div class="oai-waterfall">
+        <div class="oai-ruler">
+          <span>0</span><span>600</span><span>1200</span><span>1800</span><span>2400</span><span>3000 ms</span>
+        </div>
+        <div class="oai-wf-row">
+          <div class="oai-wf-lbl">01 &nbsp;Decode</div>
+          <div class="oai-wf-track"><div class="oai-wf-span" data-wf="0" style="left:0%;--w:34%;background:#111111;"></div></div>
+          <div class="oai-wf-val" data-wfv="0">1,020 ms</div>
+        </div>
+        <div class="oai-wf-row">
+          <div class="oai-wf-lbl">02 &nbsp;Parse</div>
+          <div class="oai-wf-track"><div class="oai-wf-span" data-wf="1" style="left:34%;--w:9%;background:#b45309;"></div></div>
+          <div class="oai-wf-val" data-wfv="1">err: EOF</div>
+        </div>
+        <div class="oai-wf-row">
+          <div class="oai-wf-lbl">03 &nbsp;Retry</div>
+          <div class="oai-wf-track"><div class="oai-wf-span" data-wf="2" style="left:43%;--w:30%;background:#111111;"></div></div>
+          <div class="oai-wf-val" data-wfv="2">900 ms</div>
+        </div>
+        <div class="oai-wf-row">
+          <div class="oai-wf-lbl">04 &nbsp;Schema</div>
+          <div class="oai-wf-track"><div class="oai-wf-span" data-wf="3" style="left:73%;--w:8%;background:#525252;"></div></div>
+          <div class="oai-wf-val" data-wfv="3">240 ms</div>
+        </div>
+        <div class="oai-wf-row">
+          <div class="oai-wf-lbl">05 &nbsp;Handoff</div>
+          <div class="oai-wf-track"><div class="oai-wf-span oai-wf-hatch" data-wf="4" style="left:81%;--w:13%;"></div></div>
+          <div class="oai-wf-val" data-wfv="4">no conf.</div>
+        </div>
+        <div class="oai-playhead" data-cop-head></div>
+      </div>
+      <div class="oai-token-strip">
+        <span class="oai-tok-lbl">STREAM</span>
+        <code data-cop-tok>{}</code>
+      </div>
+    </div>
+
+    
+    <div class="oai-pane" data-pane="decisions">
+      <div class="oai-subrow">
+        <span>Single-pass calibrated probabilities over fixed output spaces (up to 400 queries / call).</span>
+        <span class="oai-readout oai-readout--ok" data-dec-ms>0 ms</span>
+      </div>
+      <div class="oai-dec">
+        <div class="oai-dec-left">
+          <div class="oai-micro-hdr">
+            <span>SHARED CONTEXT &times; 400 QUERIES</span>
+            <span data-dec-cnt>0 / 400</span>
+          </div>
+          <div class="oai-tags">
+            <span>text</span><span>json</span><span>image</span><span>history</span>
+          </div>
+          <div class="oai-matrix" aria-hidden="true"></div>
+        </div>
+        <div class="oai-bus" aria-hidden="true">
+          <svg viewBox="0 0 48 164" preserveAspectRatio="none">
+            <line x1="0" y1="82" x2="24" y2="82" stroke="#d4d4d4" stroke-width="1"/>
+            <line x1="24" y1="24" x2="24" y2="140" stroke="#d4d4d4" stroke-width="1"/>
+            <line x1="24" y1="24" x2="48" y2="24" stroke="#d4d4d4" stroke-width="1"/>
+            <line x1="24" y1="82" x2="48" y2="82" stroke="#d4d4d4" stroke-width="1"/>
+            <line x1="24" y1="140" x2="48" y2="140" stroke="#d4d4d4" stroke-width="1"/>
+            <polyline class="oai-bus-hot" points="0,82 24,82 24,24 48,24"/>
+            <polyline class="oai-bus-hot" points="0,82 48,82"/>
+            <polyline class="oai-bus-hot" points="0,82 24,82 24,140 48,140"/>
+          </svg>
+        </div>
+        <div class="oai-prims">
+          <div class="oai-prim">
+            <div class="oai-prim-row"><span><code>predicate</code> rule_holds</span><strong data-p="0">0.00</strong></div>
+            <div class="oai-meter"><div class="oai-meter-fill" data-b="0"></div></div>
+          </div>
+          <div class="oai-prim">
+            <div class="oai-prim-row"><span><code>choice</code> billing_tier_2</span><strong data-p="1">0.00</strong></div>
+            <div class="oai-meter"><div class="oai-meter-fill" data-b="1"></div></div>
+          </div>
+          <div class="oai-prim">
+            <div class="oai-prim-row"><span><code>score</code> policy_risk</span><strong data-p="2">0.00</strong></div>
+            <div class="oai-meter"><div class="oai-meter-fill" data-b="2"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="oai-pane" data-pane="skydive">
+      <div class="oai-subrow">
+        <span>Frame sampling over a 2.0 s loading spinner: sparse snapshots vs. live WebRTC stream.</span>
+        <span class="oai-readout" data-sky-t>0.0 s</span>
+      </div>
+      <div class="oai-timeline-wrap">
+        <div class="oai-ruler">
+          <span>0.0s</span><span>0.8s</span><span>1.6s</span><span>2.4s</span><span>3.2s</span><span>4.0s</span>
+        </div>
+
+        <div class="oai-tl-row">
+          <div class="oai-tl-lbl">UI state<small>ground truth</small></div>
+          <div class="oai-tl-track">
+            <div class="oai-seg-block oai-seg-wait" style="left:0%;width:52%;">SPINNER ACTIVE (0.0&ndash;2.1s)</div>
+            <div class="oai-seg-block oai-seg-ready" style="left:52%;width:48%;">READY FOR INPUT</div>
+          </div>
+        </div>
+
+        <div class="oai-tl-row">
+          <div class="oai-tl-lbl">Screenshot loop<small>~11 min avg</small></div>
+          <div class="oai-tl-track oai-tl-hatch">
+            <span class="oai-snap" style="left:4%;"></span>
+            <span class="oai-snap" style="left:36%;"></span>
+            <span class="oai-snap" style="left:68%;"></span>
+            <span class="oai-snap" style="left:96%;"></span>
+            <span class="oai-ev oai-ev--err" data-ev-err style="left:36%;">MISCLICK @ 1.4s</span>
+          </div>
+        </div>
+
+        <div class="oai-tl-row">
+          <div class="oai-tl-lbl">Skydive WebRTC<small>~2 min avg</small></div>
+          <div class="oai-tl-track oai-tl-dense" data-dense>
+            <span class="oai-ev oai-ev--ok" data-ev-ok style="left:54%;">CLICK @ 2.2s</span>
+          </div>
+        </div>
+
+        <div class="oai-playhead" data-sky-head></div>
+      </div>
+      <div class="oai-tl-foot">
+        <span><i class="oai-key oai-key--blk"></i>Captured frame</span>
+        <span><i class="oai-key oai-key--hatch"></i>Blind interval</span>
+        <span><i class="oai-key oai-key--err"></i>Stale click</span>
+        <span><i class="oai-key oai-key--ok"></i>Verified click</span>
+      </div>
+    </div>
+  </div>
+
+  <figcaption class="oai-cap">
+    <strong>Figure 1.</strong> Execution timing across the three layers in Sections 2 and 3. Diagrams are schematic; reported benchmarks (~150 ms Decisions API, ~11 min screenshot loop, ~2 min Skydive on OSWorld 2.1) come from OpenAI (2026a, 2026e).
+  </figcaption>
+</figure>
+
+
+<h2 id="2-decision-models-and-the-decisions-api">2. Decision Models and the Decisions API</h2>
+<p>Standard LLMs are built to produce open ended token sequences. When teams try to use them for structured routing, such as sorting customer disputes, checking invoice compliance, or picking an agent&rsquo;s next tool, the pipeline turns into a long chain of prompting, sequential token generation, JSON or text parsing, schema checks, format retries, and downstream triggers. In busy production setups, that leads to awful tail latency and way too many surprises when things break.</p>
+<p>Decision models skip free form text generation completely. Powered by GPT-6 Luna, the efficient tier of the GPT-6 family, OpenAI&rsquo;s Decisions API outputs a probability distribution over a fixed, developer defined option space in one pass (OpenAI, 2026a, 2026b). Instead of prose, developers get three built-in primitives. A <code>predicate</code> checks whether a rule or condition holds given the evidence and returns a calibrated probability between 0 and 1. A <code>choice</code> returns a probability distribution across an unordered set of categories for routing and triage. A <code>score</code> produces probability weighted ratings along an ordered scale for risk grading, ranking, or compliance checks.</p>
+<p>Three design choices make this usable at scale. First, context ingestion is natively multimodal, so one call can take raw text, structured JSON payloads, screenshots, document images, and prior tool call histories together (OpenAI, 2026a). Second, shared evidence batching runs up to 400 separate decision queries in parallel against the same piece of context inside a single request. Third, latency drops to about 150 milliseconds per decision, roughly an order of magnitude faster than standard GPT-6 Luna text completions (OpenAI, 2026a).</p>
+<p>For operations teams, the main change is probability gated automation. Normal LLM outputs rarely say how confident the model is. Because decision models return calibrated distributions directly, teams can put confidence thresholds straight into code: routine cases scoring at least 0.95 run automatically, clear rejections below 0.05 close right away, and ambiguous cases between 0.40 and 0.95 go to a human review queue.</p>
+
+
+<figure class="oai-fig" data-oai="thresholds">
+  <div class="oai-bar">
+    <div class="oai-bar-meta">
+      <span class="oai-index">FIG. 04</span>
+      <span class="oai-title">Confidence bands &amp; review queue <span class="oai-note-tag">ILLUSTRATIVE</span></span>
+    </div>
+    <button type="button" class="oai-action" data-thresh-reset>Reset</button>
+  </div>
+  <div class="oai-stage">
+    <div class="oai-kpis">
+      <div class="oai-kpi"><span class="oai-kpi-k">AUTO-CLOSE</span><strong data-k-rej style="color:#991b1b;">0%</strong></div>
+      <div class="oai-kpi"><span class="oai-kpi-k">POLICY GAP</span><strong data-k-mid style="color:#525252;">0%</strong></div>
+      <div class="oai-kpi"><span class="oai-kpi-k">HUMAN QUEUE</span><strong data-k-rev style="color:#b45309;">0%</strong></div>
+      <div class="oai-kpi"><span class="oai-kpi-k">AUTO-RUN</span><strong data-k-auto style="color:#0f766e;">0%</strong></div>
+    </div>
+    <div class="oai-dist" role="img" aria-label="60 illustrative probability scores grouped into threshold bands">
+      <div class="oai-zone" data-zone="rej"></div>
+      <div class="oai-zone" data-zone="mid"></div>
+      <div class="oai-zone" data-zone="rev"></div>
+      <div class="oai-zone" data-zone="app"></div>
+      <div class="oai-cut" data-cut="rej"><span data-cl="rej">0.05</span></div>
+      <div class="oai-cut" data-cut="rev"><span data-cl="rev">0.40</span></div>
+      <div class="oai-cut" data-cut="app"><span data-cl="app">0.95</span></div>
+      <div class="oai-zlbl" data-zlbl="rej"></div>
+      <div class="oai-zlbl" data-zlbl="mid"></div>
+      <div class="oai-zlbl" data-zlbl="rev"></div>
+      <div class="oai-zlbl" data-zlbl="app"></div>
+    </div>
+    <div class="oai-sliders">
+      <label><span>Auto-close &lt; <code data-v-rej>0.05</code></span><input type="range" min="0.01" max="0.35" step="0.01" value="0.05" data-s-rej style="accent-color:#991b1b;"></label>
+      <label><span>Review starts <code data-v-rev>0.40</code></span><input type="range" min="0.10" max="0.80" step="0.01" value="0.40" data-s-rev style="accent-color:#b45309;"></label>
+      <label><span>Auto-run &ge; <code data-v-app>0.95</code></span><input type="range" min="0.55" max="0.99" step="0.01" value="0.95" data-s-app style="accent-color:#0f766e;"></label>
+    </div>
+  </div>
+  <figcaption class="oai-cap">
+    <strong>Figure 4.</strong> Sixty synthetic scores (not empirical data) showing how moving confidence cutoffs reallocates cases between automation and human review (Agrawal et al., 2022). Defaults match Section 2: reject &lt; 0.05, review 0.40 to 0.95, auto-run &ge; 0.95.
+  </figcaption>
+</figure>
+
+
+<h2 id="3-openai-skydive-streaming-execution">3. OpenAI Skydive: Streaming Execution</h2>
+<p>While the Decisions API speeds up backend routing, OpenAI Skydive changes how models use software that has no good API. Earlier computer use agents, including OpenAI&rsquo;s January 2025 Computer-Using Agent (OpenAI, 2025), worked in a slow cycle: take a static screenshot, wait for inference, send one click or keystroke, and take another screenshot to check the result. Every turn added delay and left the model blind between frames.</p>
+<p>It is natural to assume Skydive gets its speed from GPT-6 Astra, OpenAI&rsquo;s September 2026 frontier reasoning model (OpenAI, 2026c). It actually runs on GPT-6.1 Terra, a smaller office model released on October 26, 2026 at $1 per million input tokens and $5 per million output tokens, well below Astra&rsquo;s $8 to $10 input and $40 to $50 output pricing (OpenAI, 2026c, 2026d). The speedup comes from fixing the transport layer, not from using a bigger reasoning model.</p>
+<p>Instead of static screenshots, Skydive watches the desktop over a live WebRTC video stream and processes spoken instructions as native audio tokens without speech-to-text middleware (OpenAI, 2026e). Live video lets the model see whether a loading spinner has been stuck for two seconds or twenty, so it avoids misclicks and broken retry loops. On OSWorld 2.1, that keeps GPT-6.1 Terra&rsquo;s accuracy steady while cutting average task time from about 11 minutes to 2 minutes, which is over 5x faster overall with 17x to 26x quicker interactive responses (OpenAI, 2026e). Skydive also does not hide inside a headless sandbox. Users watch it work live, redirect the cursor by voice or text, change mouse speed, and approve irreversible actions like deleting files or sending messages before they go through (OpenAI, 2026e). That is what separates it from the Decisions API&rsquo;s background setup: people stay in the live loop instead of getting pinged only for exceptions.</p>
+<p>Table 1 compares all three approaches using the four stages of automation from Parasuraman et al. (2000). Autoregressive copilots mostly assist with gathering and analyzing information, leaving employees to edit text and copy data between apps. The Decisions API handles stage three (decision and action selection) in parallel over fixed option sets, pushing human work toward policy rules, thresholds, and exception queues. Skydive brings stage four (action implementation) into real time on legacy GUIs, so the operator watches, steers, and approves risky steps.</p>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Architecture</th>
+          <th style="text-align: left">Primary Stage</th>
+          <th style="text-align: left">Mechanism &amp; Speed</th>
+          <th style="text-align: left">Key Constraint</th>
+          <th style="text-align: left">Human Role</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">Autoregressive copilots</td>
+          <td style="text-align: left">Stages 1 to 2: gathering and analysis</td>
+          <td style="text-align: left">Sequential token generation across multi-second chat turns; variable latency.</td>
+          <td style="text-align: left">Parsing/schema drift, hallucinations, copy-paste friction.</td>
+          <td style="text-align: left">Prompt writing, editing prose, manual transfer across apps.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Decisions API (GPT-6 Luna)</td>
+          <td style="text-align: left">Stage 3: decision and action selection</td>
+          <td style="text-align: left">Single-pass probabilities (<code>predicate</code>, <code>choice</code>, <code>score</code>); ~150 ms (~10x faster), up to 400 parallel queries.</td>
+          <td style="text-align: left">Closed option space; no open ended strategic judgment.</td>
+          <td style="text-align: left">Policy design, threshold tuning, low-confidence exceptions.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">OpenAI Skydive (GPT-6.1 Terra)</td>
+          <td style="text-align: left">Stage 4: action implementation</td>
+          <td style="text-align: left">Live WebRTC desktop stream and native audio tokens; OSWorld 2.1 time cut from ~11 to ~2 min (17x to 26x faster responses).</td>
+          <td style="text-align: left">Residual accuracy ceilings, third-party UI lag, external rate limits.</td>
+          <td style="text-align: left">Live monitoring, real time steering, approving irreversible steps.</td>
+      </tr>
+  </tbody>
+</table>
+<p><em>Table 1. Comparison of enterprise AI architectures adapted from the four stages of automation in Parasuraman et al. (2000) using specifications from OpenAI (2026a, 2026b, 2026d, 2026e).</em></p>
+<h2 id="4-the-evolution-of-computer-use-capabilities-osworld">4. The Evolution of Computer Use Capabilities (OSWorld)</h2>
+<p>Skydive changes the economics of enterprise deployment without setting a new accuracy record. You can see why across the two OSWorld benchmark suites (Xie et al., 2024). Instead of synthetic web clicks, OSWorld runs agents inside live virtual machines with Chrome, LibreOffice, VS Code, GIMP, Thunderbird, and cross-app workflows, grading them on final system state. Figure 2 plots the two suites separately because their task sets are very different.</p>
+
+
+<figure class="oai-fig" data-oai="osworld">
+  <div class="oai-bar">
+    <div class="oai-bar-meta">
+      <span class="oai-index">FIG. 02</span>
+      <span class="oai-title">OSWorld computer use trajectory (2024 to late 2026)</span>
+    </div>
+    <div class="oai-controls">
+      <div class="oai-tabs" role="tablist" aria-label="OSWorld suite view">
+        <span class="oai-tab-ink" aria-hidden="true"></span>
+        <button type="button" role="tab" aria-selected="true" data-value="both">Both</button>
+        <button type="button" role="tab" aria-selected="false" data-value="a">1.0 / Verified</button>
+        <button type="button" role="tab" aria-selected="false" data-value="b">2.0 / 2.1</button>
+      </div>
+      <label class="oai-check">
+        <input type="checkbox" data-oai-gap checked>
+        Opus 5 strict gap
+      </label>
+    </div>
+  </div>
+  <div class="oai-osw-grid">
+    <div class="oai-osw-panel oai-osw-a">
+      <div class="oai-osw-hdr"><span>A. OSWorld 1.0 / Verified</span><code>n = 369</code></div>
+      <svg viewBox="0 0 440 258" role="img" aria-label="OSWorld 1.0 and Verified time series from 12.24% to 86.0%"></svg>
+      <div class="oai-tip" role="status"></div>
+    </div>
+    <div class="oai-osw-panel oai-osw-b">
+      <div class="oai-osw-hdr"><span>B. OSWorld 2.0 / 2.1</span><code>n = 108</code></div>
+      <svg viewBox="0 0 410 258" role="img" aria-label="OSWorld 2.0 and 2.1 partial credit scores and Opus 5 strict gap"></svg>
+      <div class="oai-tip" role="status"></div>
+    </div>
+  </div>
+  <figcaption class="oai-cap">
+    <strong>Figure 2.</strong> Move across either plot to read exact reported scores. Suites are separated because OSWorld 2.0/2.1 introduces harder cross-app workflows (human median 96 min). Open markers indicate approximate periods (<strong>*</strong>) or model release months (<strong>&dagger;</strong>).
+  </figcaption>
+</figure>
+
+
+<p>On the first suite (OSWorld 1.0 and OSWorld-Verified, 369 tasks), scores rose fast after GPT-4V started at 12.24% in April 2024 against a 72.36% human baseline (Xie et al., 2024). Turn-by-turn agents reached 22.0% with Claude 3.5 Sonnet in October 2024, 38.1% with OpenAI&rsquo;s Operator in January 2025 (OpenAI, 2025), and 66.3% with Claude Opus 4.5 by late 2025. In early 2026, Claude Opus 4.6 (72.7%) and GPT-5.4 (75.0%) passed the human baseline, and Claude Fable 5 reached 86.0% in July 2026, leaving little headroom on the original benchmark.</p>
+<p>Mid-2026 brought OSWorld 2.0 and 2.1, a harder set of 108 workflows across multiple apps that take humans a median of 96 minutes. After GPT-5.6 Sol opened at 65.7% in August 2026, frontier partial credit scores climbed to 87.2% for Claude Opus 5.5 and 89.3% for Claude Fable 5.2 by November 2026 (Anthropic, 2026). Two problems remained, though. First, strict completion stayed far behind partial credit: Claude Opus 5 hit 77.67% partial credit on OSWorld 2.0 v2.1 but only 44.33% strict, a gap of 33.34 percentage points. Second, runs were still slow. GPT-6 Astra scored 72.6% on OSWorld 2.0 (79.5% on OSWorld 2.1 offline) at about 40 minutes per task (OpenAI, 2026c), while GPT-6.1 Terra in a screenshot loop scored 74.2% in roughly 11 minutes (OpenAI, 2026d). Keeping Terra&rsquo;s ~74.2% score while cutting runtime to about 2 minutes removes the worst of that delay, turning slow background jobs into live runs roughly 48x faster than the human median.</p>
+
+
+<figure class="oai-fig" data-oai="race">
+  <div class="oai-bar">
+    <div class="oai-bar-meta">
+      <span class="oai-index">FIG. 03</span>
+      <span class="oai-title">OSWorld 2.0 / 2.1 average task runtime</span>
+    </div>
+    <div class="oai-controls">
+      <span class="oai-readout" data-race-clock>00:00</span>
+      <button type="button" class="oai-action oai-action--dark" data-race-play>Play</button>
+    </div>
+  </div>
+  <div class="oai-stage">
+    <div class="oai-race-grid">
+      <div class="oai-race-ruler-row">
+        <div></div>
+        <div class="oai-ruler">
+          <span>0m</span><span>20m</span><span>40m</span><span>60m</span><span>80m</span><span>96m</span>
+        </div>
+        <div></div>
+      </div>
+      <div class="oai-lane" data-minutes="2">
+        <div class="oai-lane-lbl">Skydive (GPT-6.1 Terra)<small>live WebRTC · ~48&times; vs. human</small></div>
+        <div class="oai-lane-track"><div class="oai-lane-fill" style="background:#0f766e;"></div><span class="oai-lane-mark" style="left:2.08%;"></span></div>
+        <div class="oai-lane-val">0.0m</div>
+      </div>
+      <div class="oai-lane" data-minutes="11">
+        <div class="oai-lane-lbl">GPT-6.1 Terra (loop)<small>static screenshots · 74.2%</small></div>
+        <div class="oai-lane-track"><div class="oai-lane-fill" style="background:#111111;"></div><span class="oai-lane-mark" style="left:11.46%;"></span></div>
+        <div class="oai-lane-val">0.0m</div>
+      </div>
+      <div class="oai-lane" data-minutes="40">
+        <div class="oai-lane-lbl">GPT-6 Astra<small>72.6% (2.0) · 79.5% (2.1 offline)</small></div>
+        <div class="oai-lane-track"><div class="oai-lane-fill" style="background:#525252;"></div><span class="oai-lane-mark" style="left:41.67%;"></span></div>
+        <div class="oai-lane-val">0.0m</div>
+      </div>
+      <div class="oai-lane" data-minutes="96">
+        <div class="oai-lane-lbl">Human median<small>108 cross-app workflows</small></div>
+        <div class="oai-lane-track"><div class="oai-lane-fill" style="background:#991b1b;"></div><span class="oai-lane-mark" style="left:100%;"></span></div>
+        <div class="oai-lane-val">0.0m</div>
+      </div>
+    </div>
+    <div class="oai-scrub">
+      <span>SCRUB</span>
+      <input type="range" min="0" max="96" step="0.25" value="0" data-race-scrub aria-label="Scrub elapsed task time">
+      <span data-race-pct>0%</span>
+    </div>
+  </div>
+  <figcaption class="oai-cap">
+    <strong>Figure 3.</strong> Average model runtimes against the 96-minute human median on OSWorld 2.0/2.1 (OpenAI, 2026c, 2026d, 2026e).
+  </figcaption>
+</figure>
+
+
+<h2 id="5-effects-of-the-decision-model-stack-on-the-workforce">5. Effects of the Decision Model Stack on the Workforce</h2>
+<p>Putting millisecond routing next to two-minute desktop execution affects office work in more ways than faster drafting. As Autor (2015) argued, automation usually hits individual tasks long before it replaces whole jobs. In white-collar roles, a big part of the week goes into moving data between systems that do not connect well: ERPs, CRMs, ticket queues, spreadsheets, email, and older desktop apps. Classic robotic process automation (RPA) only covered the most rigid versions of that work because small UI changes broke the scripts. The Decisions API and Skydive cover both ends of the problem. Routine triage, document checks, and policy routing can run on the Decisions API in 150 milliseconds, while spreadsheet reconciliation, reporting, and legacy GUI work go to Skydive. Most companies will not combine them into one unattended pipeline. Background decision models handle high-volume work by exception, while Skydive takes on messier desktop tasks with someone watching. In Acemoglu and Restrepo&rsquo;s (2019) framework, that produces a direct displacement effect. Job titles may stay the same, but cutting a 96-minute workflow down to two minutes of supervised execution still trims the hours required to get it done.</p>
+<p>Many IT teams are already moving that direction. In a late-2026 Futurum Group (2026) survey of 833 IT leaders, 42.7% favored autonomous agents over standard copilots at 31.2%. Still, firms cannot turn agents loose on core systems with no supervision. The gap between partial and strict completion on OSWorld 2.1, plus liability rules, keeps deployment split between threshold-based routing on the backend and live oversight on the desktop. Skydive fits what Futurum Group (2026) call <em>supervised autonomy</em>: the software runs on its own while someone watches, intervenes if it drifts, and signs off on sensitive actions. This matches the distinction Agrawal et al. (2022) make between prediction and judgment. A decision model can flag a transaction with a 0.82 probability of breaking policy, but a person still decides whether false positives or false negatives cost more. Picking those thresholds, setting task goals, and auditing agent output create new tasks (what Acemoglu and Restrepo, 2019 call the reinstatement effect) around policy design, calibration checks, and agent oversight.</p>
+<p>There is a catch. Parasuraman et al. (2000) showed that automating selection and execution pushes human monitors out of the loop and causes vigilance fatigue. Watching a cursor jump across screens at machine speed while trying to catch a subtle error is exhausting. The fact that Skydive lets users slow down the mouse and pauses before destructive steps shows that agent speed is already past comfortable human attention. That bottleneck hits live execution hardest: background decision models scale horizontally on their own, while desktop agents stay limited by the attention span of the person supervising them.</p>
+<p>Using these tools only to cut headcount also carries a real risk. Brynjolfsson (2022) warned of the Turing Trap, where companies build AI to imitate and replace workers instead of expanding what people can do. Because Skydive copies human screen work and decision models copy fast triage, cutting junior and mid-level staff can look tempting. Over time, that creates two problems. First, it breaks the training pipeline. Senior analysts catch a wrong formula in a two-minute run, or pick sensible risk thresholds, because they learned the basics doing routine work early in their careers. Take those tasks out of entry-level jobs, and companies eventually run short of people who actually know how to supervise the agents. Second, it widens gaps inside knowledge work, matching earlier labor market patterns noted by Autor (2015): a small group that writes policies and runs agent fleets gains leverage and pay, while workers stuck clicking through low autonomy approval queues risk deskilling and flat wages. None of this will happen overnight. OpenAI (2026e) notes that Skydive&rsquo;s real speed depends on third-party page loads, rendering lag, and app rate limits. Its initial lack of Pro access in the EEA, the UK, and Switzerland also points to regulatory pushback around continuous screen and audio streaming. In practice, adoption will follow corporate IT upgrades and compliance reviews more closely than benchmark scores. Table 2 lays out how tasks, controls, and risks change across four common workflows.</p>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Workflow</th>
+          <th style="text-align: left">Legacy Manual Task</th>
+          <th style="text-align: left">Stack Role</th>
+          <th style="text-align: left">Reinstated Human Task</th>
+          <th style="text-align: left">Primary Risk</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">Operational triage and support</td>
+          <td style="text-align: left">Reading inbound tickets, judging urgency, routing to queues.</td>
+          <td style="text-align: left">Decisions API (<code>choice</code>, <code>predicate</code>) routing text and images in ~150 ms.</td>
+          <td style="text-align: left">Confidence-threshold calibration and low-probability exception handling.</td>
+          <td style="text-align: left">Silent misrouting from uncalibrated probability drift.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Finance, audit, and compliance</td>
+          <td style="text-align: left">Checking invoices, contracts, and screenshots against checklists.</td>
+          <td style="text-align: left">Decisions API scoring up to 400 compliance rules in parallel (<code>score</code>).</td>
+          <td style="text-align: left">Type I / Type II error cost policy design and periodic model audits.</td>
+          <td style="text-align: left">Novel edge-case risks outside closed option sets.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Legacy desktop and ERP ops</td>
+          <td style="text-align: left">Manual data entry across non-API ERP and desktop tools.</td>
+          <td style="text-align: left">OpenAI Skydive driving GUIs over live WebRTC video and voice.</td>
+          <td style="text-align: left">Goal framing, live redirection, confirming irreversible steps.</td>
+          <td style="text-align: left">Vigilance fatigue, third-party rate limits, privacy compliance.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Analysis and reporting</td>
+          <td style="text-align: left">Pulling multi-app data, updating models, assembling decks.</td>
+          <td style="text-align: left">Decision model filtering paired with Skydive desktop execution.</td>
+          <td style="text-align: left">Problem framing, strategic judgment, final accountability.</td>
+          <td style="text-align: left">Loss of junior practice and tacit domain knowledge.</td>
+      </tr>
+  </tbody>
+</table>
+<p><em>Table 2. Task reallocation and governance matrix across enterprise workflows, synthesized from Acemoglu and Restrepo (2019), Agrawal et al. (2022), and Parasuraman et al. (2000) applied to OpenAI (2026a, 2026e).</em></p>
+<h2 id="6-governance-of-decision-models-and-workforce-policy-implications">6. Governance of Decision Models and Workforce Policy Implications</h2>
+<p>Once teams put the decision execution stack into daily operations, adoption becomes an organizational problem as much as a technical one. Avoiding the Turing Trap (Brynjolfsson, 2022) means rethinking workflows instead of swapping out single tasks one by one. As Agrawal et al. (2022) point out, adding predictive or agentic tools on top of old processes just to save hours usually yields brittle, limited gains. Companies get far more out of fast probability routing and live GUI control when they redesign work around them and use the freed time for deeper analysis, better judgment, and client work.</p>
+<p>Safe deployment also depends on clear probability rules and reasonable pacing. Teams using the Decisions API and Skydive-style tools need written policies covering which confidence bands run on their own, which steps require human approval, and how review queues are paced so staff do not hit vigilance limits (Parasuraman et al., 2000). Background decision models and live desktop agents should not share the same rules. Backend models need regular audits and recalibration checks on exception queues, while live tools need session pacing limits and explicit voice or click checkpoints. Without those checks, fast streaming runs push reviewers toward rubber stamping and let small mistakes slip straight into production.</p>
+<p>Early-career training also has to change. As manual software work shrinks, universities and company onboarding can no longer train juniors mainly to operate menus and forms. Training needs to introduce error cost analysis, decision policy design, live agent debugging, and adversarial auditing much earlier so the path to senior judgment stays open. In the long run, the economic impact of post-2026 AI will depend less on 150-millisecond latencies or two-minute OSWorld scores than on how organizations use them. Treating human judgment as a layer to route around produces very different results from treating it as the part that sets direction and accountability.</p>
+<h2 id="references">References</h2>
+<ul>
+<li>Acemoglu, D. and Restrepo, P. (2019). Automation and new tasks: How technology displaces and reinstates labor. <em>Journal of Economic Perspectives</em>, 33(2):3-30. 
+
+
+<a
+  href="https://doi.org/10.1257/jep.33.2.3"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://doi.org/10.1257/jep.33.2.3</a>
+</li>
+<li>Agrawal, A., Gans, J., and Goldfarb, A. (2022). <em>Power and prediction: The disruptive economics of artificial intelligence</em>. Harvard Business Review Press.</li>
+<li>Anthropic (2026). Introducing Claude Fable 5.2 and Claude Mythos 5.2. November 9, 2026. 
+
+
+<a
+  href="https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://www.anthropic.com/claude-fable-and-mythos-5-2</a>
+</li>
+<li>Autor, D. H. (2015). Why are there still so many jobs? The history and future of workplace automation. <em>Journal of Economic Perspectives</em>, 29(3):3-30. 
+
+
+<a
+  href="https://doi.org/10.1257/jep.29.3.3"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://doi.org/10.1257/jep.29.3.3</a>
+</li>
+<li>Brynjolfsson, E. (2022). The Turing trap: The promise and peril of human-like artificial intelligence. <em>Daedalus</em>, 151(2):272-287. 
+
+
+<a
+  href="https://doi.org/10.1162/daed_a_01915"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://doi.org/10.1162/daed_a_01915</a>
+</li>
+<li>Eloundou, T., Manning, S., Mishkin, P., and Rock, D. (2024). GPTs are GPTs: Labor market impact potential of LLMs. <em>Science</em>, 384(6702):1306-1308. 
+
+
+<a
+  href="https://doi.org/10.1126/science.adj0998"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://doi.org/10.1126/science.adj0998</a>
+</li>
+<li>Futurum Group (2026). Is OpenAI Skydive ready for the enterprise desktop? December 17, 2026. 
+
+
+<a
+  href="https://futurumgroup.com/insights/is-openai-skydive-ready-for-the-enterprise-desktop/"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://futurumgroup.com/insights/is-openai-skydive-ready-for-the-enterprise-desktop/</a>
+</li>
+<li>OpenAI (2025). Computer-Using Agent. January 23, 2025. 
+
+
+<a
+  href="https://openai.com/index/computer-using-agent/"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://openai.com/index/computer-using-agent/</a>
+</li>
+<li>OpenAI (2026a). Decisions [API documentation]. OpenAI Developers. 
+
+
+<a
+  href="https://developers.openai.com/api/docs/decisions"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://developers.openai.com/api/docs/decisions</a>
+</li>
+<li>OpenAI (2026b). DevDay 2026 recap. September 29, 2026. 
+
+
+<a
+  href="https://openai.com/index/devday-2026-recap/"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://openai.com/index/devday-2026-recap/</a>
+</li>
+<li>OpenAI (2026c). GPT-6 Astra: A new generation of intelligence. September 3, 2026. 
+
+
+<a
+  href="https://openai.com/index/gpt-6-astra/"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://openai.com/index/gpt-6-astra/</a>
+</li>
+<li>OpenAI (2026d). Introducing GPT-6.1 Terra. October 26, 2026. 
+
+
+<a
+  href="https://openai.com/index/introducing-gpt-6-1-terra/"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://openai.com/index/introducing-gpt-6-1-terra/</a>
+</li>
+<li>OpenAI (2026e). Meet Skydive. December 14, 2026. 
+
+
+<a
+  href="https://openai.com/index/meet-skydive/"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://openai.com/index/meet-skydive/</a>
+</li>
+<li>Parasuraman, R., Sheridan, T. B., and Wickens, C. D. (2000). A model for types and levels of human interaction with automation. <em>IEEE Transactions on Systems, Man, and Cybernetics: Part A: Systems and Humans</em>, 30(3):286-297. 
+
+
+<a
+  href="https://doi.org/10.1109/3468.844354"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://doi.org/10.1109/3468.844354</a>
+</li>
+<li>Xie, T., Zhang, D., Chen, J., Li, X., Zhao, S., Cao, R., Hua, T. J., Cheng, Z., Shin, D., Lei, F., Liu, Y., Xu, Y., Zhou, S., Savarese, S., Xiong, C., Zhong, V., and Yu, T. (2024). OSWorld: Benchmarking multimodal agents for open-ended tasks in real computer environments. <em>Advances in Neural Information Processing Systems</em>, 37. 
+
+
+<a
+  href="https://arxiv.org/abs/2404.07972"
+  
+  target="_blank" rel="external noopener noreferrer"
+  data-link-type="external">https://arxiv.org/abs/2404.07972</a>
+</li>
+</ul>
+</div></article>
+        <section class="home-section" aria-labelledby="related-title"><div class="section-top"><h2 id="related-title">Keep reading</h2><a class="text-link" href="/blogs/">Writing archive ↗</a></div><div class="writing-list">
+
+<article class="writing-entry">
+  <div class="entry-meta"><time datetime="2026-11-05">05 Nov 2026</time><span>Culture &amp; Ideas</span><span lang="en">English</span><span>16 min read</span></div>
+  <h3><a href="/blogs/culture/lisbon-economics-everyday-life/">Lisbon and the Economics of Everyday Life</a></h3>
+  <p>A week in Lisbon with my girlfriend, a day in Porto, and the economics I kept noticing between buses, cafés, universities and a Gulbenkian concert.</p>
+</article>
+
+
+<article class="writing-entry">
+  <div class="entry-meta"><time datetime="2026-09-24">24 Sep 2026</time><span>Economics</span><span lang="en">English</span><span>15 min read</span></div>
+  <h3><a href="/blogs/economics/macroeconomics/data-looks-good-world-economics/">Data Looks Good, yet What&#39;s the Problem of World Economics?</a></h3>
+  <p>Growth is positive. Unemployment is low. Nasdaq is at a record. Corporate profits are rising. So why does the economy still feel wrong?</p>
+</article>
+</div></section>
+<div class="reading-footer"><p>Follow new essays and notes.</p><a class="button" href="/index.xml">Follow via RSS ↗</a><a class="text-link" href="/contact/">Contact the author ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer class="site-footer" data-nosnippet>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand__title"><span class="brand__dot" aria-hidden="true"></span>Arda Akgül</p>
+        <p class="footer-brand__text">Economics, forecasting, communications, and complex systems. TED University, Ankara.</p>
+      </div>
+      <nav class="footer-col" aria-label="Primary pages">
+        <p class="footer-col__title">Index</p>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blogs/">Writing</a></li>
+          <li><a href="/projects/">Projects</a></li>
+          <li><a href="/publications/">Publications</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/cv/">CV &amp; biography</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Additional pages">
+        <p class="footer-col__title">More</p>
+        <ul>
+          <li><a href="/aesthetic/">Aesthetic</a></li>
+          <li><a href="/experience/">Experience</a></li>
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/music/">Music</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/econ/">Ekonomi Laboratuvarı</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <p class="footer-col__title">Connect</p>
+        <ul>
+          <li><a href="mailto:ardakgul4@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/ardakgul" target="_blank" rel="external noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/akgularda" target="_blank" rel="external noopener noreferrer">GitHub</a></li>
+          <li><a href="https://medium.com/@ardakgul" target="_blank" rel="external noopener noreferrer">Medium</a></li>
+          <li><a href="https://x.com/ardakgul" target="_blank" rel="external noopener noreferrer">X</a></li>
+          <li><a href="https://scholar.google.com/scholar?q=author%3A%22Arda+Akg%C3%BCl%22" target="_blank" rel="external noopener noreferrer">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0009-0007-9376-9933" target="_blank" rel="external noopener noreferrer">ORCID</a></li>
+          <li><a href="/index.xml">RSS</a></li>
+          <li><a href="https://google.com/preferences/source?q=arda-akgul.com" target="_blank" rel="external noopener noreferrer">Follow on Google Search</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>
+        <a rel="license" href="http://creativecommons.org/publicdomain/zero/1.0/">CC0</a> —
+        To the extent possible under law, Arda Akgül has waived all copyright and related or neighboring rights to this work.
+      </p>
+      <ul class="footer-legal" aria-label="Legal and machine-readable links">
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/cookies/">Cookies</a></li>
+        <li><a href="/terms/">Terms</a></li>
+        <li><a href="#" id="cookie-settings-btn">Cookie settings</a></li>
+        <li><a href="/llms.txt">llms.txt</a></li>
+        <li><a href="/llms-full.txt">llms-full.txt</a></li>
+        <li><a href="/ai.txt">ai.txt</a></li>
+        <li><a href="/humans.txt">humans.txt</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+  <dialog id="cmd-palette" class="cmd-palette" closedby="any" aria-label="Quick search and commands">
+  <div class="cmd-palette__head">
+    <input type="search" autocomplete="off" spellcheck="false" placeholder="Jump to essay, project, or action…" aria-label="Search site" data-cmd-input>
+    <kbd>ESC</kbd>
+  </div>
+  <ul class="cmd-palette__list" role="listbox" data-cmd-list></ul>
+  <div class="cmd-palette__foot">
+    <span>↑↓ navigate · ↵ open</span>
+    <span data-cmd-status aria-live="polite"></span>
+  </div>
+</dialog>
+  <div id="consent-banner" class="consent-banner" data-nosnippet role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+  <div class="consent-banner__inner">
+    <div class="consent-banner__text">
+      <p class="consent-banner__title">Privacy &amp; cookies</p>
+      <p class="consent-banner__body">
+        This site uses cookies and Google Analytics to understand readership.
+        You can accept or reject non-essential cookies at any time.
+        See <a href="/privacy/">Privacy Policy</a> and <a href="/cookies/">Cookie Policy</a>.
+      </p>
+    </div>
+    <div class="consent-banner__actions">
+      <button type="button" class="consent-btn" id="consent-reject">Reject all</button>
+      <button type="button" class="consent-btn" id="consent-customize" aria-expanded="false" aria-controls="consent-prefs">Customize</button>
+      <button type="button" class="consent-btn consent-btn--primary" id="consent-accept">Accept all</button>
+    </div>
+    <div class="consent-banner__prefs" id="consent-prefs" hidden>
+      <label class="consent-pref">
+        <input type="checkbox" id="consent-pref-analytics">
+        <span><strong>Analytics storage</strong> — Google Analytics usage statistics (G-RY2DML1TZX).</span>
+      </label>
+      <label class="consent-pref">
+        <input type="checkbox" id="consent-pref-ads">
+        <span><strong>Advertising storage &amp; personalization</strong> — reserved for Google signals. No ads are shown.</span>
+      </label>
+      <button type="button" class="consent-btn consent-btn--primary" id="consent-save">Save preferences</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

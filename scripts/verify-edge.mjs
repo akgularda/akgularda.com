@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import worker from '../infra/arda-edge.mjs';
 
 // Use Hugo's actual minified HTML: href attributes may be unquoted.
-const html = await readFile(new URL('../public/publications/index.html', import.meta.url), 'utf8');
+const html = await readFile(new URL('../publications/index.html', import.meta.url), 'utf8');
 const originalFetch = globalThis.fetch;
 globalThis.fetch = async () => new Response(html, { headers: { 'Content-Type': 'text/html' } });
 try {

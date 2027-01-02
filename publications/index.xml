@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Publications on Arda Akgül</title>
+    <link>https://arda-akgul.com/publications/</link>
+    <description>Recent content in Publications on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 07 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/publications/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>Data Partnerships in Turkish Public Services</title>
+      <link>https://arda-akgul.com/publications/data-partnerships-turkish-public-services/</link>
+      <guid>https://arda-akgul.com/publications/data-partnerships-turkish-public-services/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think the bottleneck in Turkish public services is rarely a shortage of statistics. It is a shortage of join keys. While working through trade and sustainability datasets for student research, the same friction keeps appearing: series exist, but joins do not. Customs figures sit apart from firm-level energy data. Transport statistics update on a different clock from municipal reporting. Each agency can defend its own warehouse. Nobody owns the seam.&lt;/p&gt;
+&lt;p&gt;That seam is where better services are stuck — not for lack of numbers, but for lack of partnerships that treat data as shared infrastructure.&lt;/p&gt;
+&lt;h2 id=&#34;what-a-partnership-would-actually-mean&#34;&gt;What a partnership would actually mean&lt;/h2&gt;
+&lt;p&gt;In practice: stable identifiers, published schemas, versioned endpoints, and rules for who may query what under which mandate. The European Union&amp;rsquo;s 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Data Act&lt;/a&gt;
+ and 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2022/868/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Data Governance Act&lt;/a&gt;
+ package those ideas into law — portability, sharing obligations, trusted intermediaries. Turkey does not need to import Brussels paperwork wholesale to steal the engineering discipline underneath it.&lt;/p&gt;
+&lt;p&gt;Critics warn about vendor lock-in and capture by whichever firm integrates first. I understand that reaction; it is not naive. But I think the answer is procurement that demands exportable schemas and open interfaces, not a retreat into disconnected folders. Once that becomes normal, the old image of inter-agency cooperation as informal spreadsheet favors starts to look exactly as fragile as it is.&lt;/p&gt;
+&lt;h2 id=&#34;stakeholder-value-said-plainly&#34;&gt;Stakeholder value, said plainly&lt;/h2&gt;
+&lt;p&gt;The World Economic Forum&amp;rsquo;s data-policy work and the sustainability-reporting language already common in Turkish finance circles both assume a similar stance: datasets create value when multiple parties can use them under clear rules, and governance is the product, not the preamble. ESG-style reporting has trained a generation of analysts to ask who is accountable for a number. For me, that question is the interesting import — more useful than any single portal redesign.&lt;/p&gt;
+&lt;p&gt;What changes on the ground:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;TÜİK, TCMB, and sector regulators publishing machine-readable series with changelogs firms can pin against.&lt;/li&gt;
+&lt;li&gt;Line-of-business systems (transit, energy, customs) exposing read APIs with documented stewardship instead of ad hoc spreadsheet favors.&lt;/li&gt;
+&lt;li&gt;University research centers acting as neutral consumers who stress-test definitions before they harden into policy claims.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;None of this is a dramatic new surveillance program. It is boring plumbing: schemas, stewardship, stakeholder value. The countries that treat it as plumbing get faster iteration on services people can feel — fewer forms, shorter queues, energy programs that target the households they claim to target.&lt;/p&gt;
+&lt;p&gt;That is why I keep coming back to data partnerships rather than another dashboard launch. Dashboards are visible. Joins are where the leverage is. For me, the real lesson of the last year of research is simple: argue about join keys before you argue about whether statistics should exist.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;European Union. (2023). &lt;em&gt;Regulation (EU) 2023/2854 (Data Act)&lt;/em&gt;. EUR-Lex. 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;European Union. (2022). &lt;em&gt;Regulation (EU) 2022/868 (Data Governance Act)&lt;/em&gt;. EUR-Lex. 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2022/868/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://eur-lex.europa.eu/eli/reg/2022/868/oj&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;Türkiye İstatistik Kurumu. (n.d.). &lt;em&gt;Data Portal&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://data.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://data.tuik.gov.tr/&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;World Economic Forum. (n.d.). &lt;em&gt;Data Policy&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.weforum.org/topics/data-policy/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.weforum.org/topics/data-policy/&lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How I Pay for Everything</title>
+      <link>https://arda-akgul.com/publications/how-i-pay-for-everything/</link>
+      <guid>https://arda-akgul.com/publications/how-i-pay-for-everything/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think payment debates are usually argued as if they were moral contests: cash versus cards, tradition versus convenience. That framing misses the point for ordinary life. Last month I paid for a bus top-up, two coffees, a textbook, and a late-night grocery run without touching a banknote. Not as a stunt. I simply could not remember the last time cash was the fastest option in my day.&lt;/p&gt;
+&lt;p&gt;I used to keep a small note in my jacket &amp;ldquo;for emergencies.&amp;rdquo; The emergency never arrived. The note wrinkled, the jacket went out of rotation, and my actual emergencies — a dead transit card, a split restaurant bill — were already settled by phone.&lt;/p&gt;
+&lt;h2 id=&#34;cash-makes-spending-easy-to-do-and-hard-to-see&#34;&gt;Cash makes spending easy to do and hard to see&lt;/h2&gt;
+&lt;p&gt;Some people budget better with physical money. Fair enough; envelopes work. For me the opposite happened. Cash made spending easy to do and hard to see. A card statement makes spending easy to see, and therefore easier to steer.&lt;/p&gt;
+&lt;p&gt;Instant transfers handled the fixed side of student life: rent share, utilities, dues to organizations I work with. The 
+
+
+&lt;a
+  href=&#34;https://www.bis.org/statistics/payment_statistics.htm&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Bank for International Settlements Red Book&lt;/a&gt;
+ and the ECB&amp;rsquo;s consumer payment surveys both show the same long trend across Europe — cash retaining a role while card and instant rails take the everyday volume. My week is a small sample of that curve.&lt;/p&gt;
+&lt;p&gt;That is why I think the interesting shift is not &amp;ldquo;cards beat cash&amp;rdquo; as a slogan. The real change is that spending has become a readable dataset. Once that becomes normal, the old image of budgeting as a jar on the shelf starts to look incomplete.&lt;/p&gt;
+&lt;h2 id=&#34;the-habit-that-replaced-the-wallet&#34;&gt;The habit that replaced the wallet&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;One primary card for daily spend; no loyalty-card pile in the same slot.&lt;/li&gt;
+&lt;li&gt;Categories reviewed once a week for five minutes, not after every purchase.&lt;/li&gt;
+&lt;li&gt;Instant transfers for anything recurring, so I am not renegotiating deadlines in my head.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Critics say it is easier to overspend when payment feels frictionless. Sometimes true. The counterweight for me has been visibility: a category climbing for three weeks in a row is harder to ignore than a thinning wallet, because the wallet&amp;rsquo;s decline is ambient and the chart is not.&lt;/p&gt;
+&lt;p&gt;What I wanted from money was not texture or ceremony. I wanted a system that runs without friction and still leaves a trail I can audit. Cards and instant rails do that. For me, that is enough of a reason to keep them in the jacket pocket&amp;rsquo;s old job.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;Bank for International Settlements. (n.d.). &lt;em&gt;Red Book Statistics on Payment and Settlement Systems&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.bis.org/statistics/payment_statistics.htm&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.bis.org/statistics/payment_statistics.htm&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;European Central Bank. (2024). &lt;em&gt;SPACE: Survey on the attitudes of consumers in Europe&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.ecb.europa.eu/stats/ecb_surveys/space/html/index.en.html&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.ecb.europa.eu/stats/ecb_surveys/space/html/index.en.html&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;Türkiye Cumhuriyet Merkez Bankası. (n.d.). &lt;em&gt;Payment Systems&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB&amp;#43;TR/Main&amp;#43;Menu/Payment&amp;#43;Systems/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Payment+Systems/&lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>I Have Always Been Interested in Surveillance</title>
+      <link>https://arda-akgul.com/publications/why-i-stopped-fighting-the-cameras/</link>
+      <guid>https://arda-akgul.com/publications/why-i-stopped-fighting-the-cameras/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;A lot of people still treat urban sensors the way earlier generations treated speed cameras: as small insults that must be noticed, resented, and sometimes dodged. I have never really been in that camp. I have always been interested in surveillance. I counted cameras the way other people count exit signs — not out of resentment, but curiosity. A new dome above a metro entrance, a lens on a bus, a body cam on a patrol: I logged them and wanted to know what the system was for.&lt;/p&gt;
+&lt;p&gt;That interest never turned into a personal crusade against lenses. I did not go through a phase of fighting the cameras and then decide they were fine. For me the question was never &amp;ldquo;how do I avoid being seen?&amp;rdquo; It was &amp;ldquo;what does this coverage actually buy the city, and who is it supposed to help?&amp;rdquo;&lt;/p&gt;
+&lt;h2 id=&#34;visibility-is-becoming-infrastructure-not-drama&#34;&gt;Visibility is becoming infrastructure, not drama&lt;/h2&gt;
+&lt;p&gt;Critics worry that constant visibility quietly rearranges autonomy. I understand that reaction. But treating every new lens as a personal duel misses the point. The cameras do not ask me for opinions. They photograph the same junction whether I walk past scowling or smiling.&lt;/p&gt;
+&lt;p&gt;What keeps my interest is situational awareness — in the city and in the data. Cities that instrument intersections, transit lines, and public spaces can measure congestion, dispatch maintenance earlier, and recover from incidents without waiting for a citizen complaint to arrive by phone. The 
+
+
+&lt;a
+  href=&#34;https://www.itu.int/en/ITU-T/focusgroups/ssc/Pages/default.aspx&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;International Telecommunication Union&amp;rsquo;s smart sustainable cities work&lt;/a&gt;
+ treats sensor coverage as utility infrastructure — closer to street lighting than to a political speech. The 
+
+
+&lt;a
+  href=&#34;https://transport.ec.europa.eu/transport-modes/urban-and-sustainable-mobility/urban-mobility-framework_en&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;EU Urban Mobility Framework&lt;/a&gt;
+ assumes data visibility as a normal input for moving people and freight. Neither document asks me to feel excited about it. I am interested anyway.&lt;/p&gt;
+&lt;p&gt;That matters because the real question is not whether the city can see. The city can see. The real question is whether the visibility produces better schedules, cleaner maintenance, and streets that actually work.&lt;/p&gt;
+&lt;h2 id=&#34;what-my-interest-looks-like-in-practice&#34;&gt;What my interest looks like in practice&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;I optimize for arrival time and reliability, not for minimum lens count.&lt;/li&gt;
+&lt;li&gt;I keep attention on the systems I can actually steer — schedules, maintenance requests, service feedback forms.&lt;/li&gt;
+&lt;li&gt;I treat new sensors as part of the city&amp;rsquo;s operating system, then judge outcomes: did traffic smooth, did buses hold headway, did the square feel usable at night.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I do not think surveillance is bad. I think it is a tool with a job description. When the job is traffic flow, lost-property recovery, safer transit, or earlier repair, coverage is useful. When the job is vague, or when retention and access are sloppy, that is a design and accountability problem — not proof that every camera is an enemy.&lt;/p&gt;
+&lt;p&gt;For me, that is the practical position. Weather is not my friend and not my enemy; it is a constraint I dress for. Cameras in dense cities are less like weather I merely tolerate and more like a system I have always paid attention to. That is not a dramatic conversion story. It is just where my interest has been for years.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;International Telecommunication Union. (n.d.). &lt;em&gt;Focus Group on Smart Sustainable Cities&lt;/em&gt;. ITU-T. 
+
+
+&lt;a
+  href=&#34;https://www.itu.int/en/ITU-T/focusgroups/ssc/Pages/default.aspx&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.itu.int/en/ITU-T/focusgroups/ssc/Pages/default.aspx&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;European Commission. (2021). &lt;em&gt;Urban Mobility Framework&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://transport.ec.europa.eu/transport-modes/urban-and-sustainable-mobility/urban-mobility-framework_en&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://transport.ec.europa.eu/transport-modes/urban-and-sustainable-mobility/urban-mobility-framework_en&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;World Economic Forum. (2023). &lt;em&gt;Global Mobility Report&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.weforum.org/publications/global-mobility-report-2023/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.weforum.org/publications/global-mobility-report-2023/&lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What Palantir Actually Builds</title>
+      <link>https://arda-akgul.com/publications/what-palantir-actually-builds/</link>
+      <guid>https://arda-akgul.com/publications/what-palantir-actually-builds/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think most people meet Palantir second-hand: documentary tone, courtroom tone, or the tone of a keynote slide. None of those are good substitutes for reading what the company publishes about its own systems. So I read the engineering material the way I would read a paper on distributed databases — slowly, with a highlighter, without performing a verdict for an audience that had already made up its mind.&lt;/p&gt;
+&lt;h2 id=&#34;the-product-is-integration-with-opinions&#34;&gt;The product is integration, with opinions&lt;/h2&gt;
+&lt;p&gt;Strip the branding and the core problem is familiar to anyone who has tried to run analysis across ten departments: data lives in incompatible stores, definitions disagree, and &amp;ldquo;one source of truth&amp;rdquo; is a slide rather than an artifact. Foundry-style platforms push on the same seam — ingest, normalize into shared types, expose datasets and interfaces that other tools can consume. The engineering posts talk about ontology modeling, lineage, and operational deployment the way infrastructure teams talk about anything else: constraints, failure modes, versioning.&lt;/p&gt;
+&lt;p&gt;Gotham sits on similar technical bones with a different deployment context. I care less about the acronym than about the pattern: put messy real-world entities into a model that software can query, then let workflows read from that model instead of from a folder of exports.&lt;/p&gt;
+&lt;p&gt;That is why I think the interesting debate is not &amp;ldquo;Palantir good or bad&amp;rdquo; as a personality test. The real question is whether the entity layer holds under disputed definitions — because that is where most large data projects quietly fail.&lt;/p&gt;
+&lt;h2 id=&#34;density-of-attention-is-the-honest-review&#34;&gt;Density of attention is the honest review&lt;/h2&gt;
+&lt;p&gt;Critics worry that firms in this niche sell magic. Some vendors do. The useful test is boring: can you find primary documentation, postmortems, or engineering write-ups that specify what the system does under load and under dispute over definitions? Palantir&amp;rsquo;s public engineering blog clears that bar often enough to reward reading.&lt;/p&gt;
+&lt;p&gt;I do not need to defend every client deployment to find the architecture worth studying. Infrastructure earns attention by being inspectable. Once I look at it that way, the firm becomes much more interesting as a case study than as a symbol. I inspected it. The inspection holds.&lt;/p&gt;
+&lt;p&gt;For me, that is the critical friend&amp;rsquo;s position I keep coming back to: study the stack before you outsource judgment to the headline.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;Palantir. (n.d.). &lt;em&gt;Engineering Blog&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://blog.palantir.com/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://blog.palantir.com/&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;Palantir. (n.d.). &lt;em&gt;Foundry Documentation&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://docs.palantir.com/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://docs.palantir.com/&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;Palantir. (n.d.). &lt;em&gt;Artificial Intelligence Platform (AIP)&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.palantir.com/platforms/aip/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.palantir.com/platforms/aip/&lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why I Turned Adblock Off</title>
+      <link>https://arda-akgul.com/publications/why-i-turned-adblock-off/</link>
+      <guid>https://arda-akgul.com/publications/why-i-turned-adblock-off/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think ad blockers started as a performance tweak and hardened into identity. Of course I block ads, everyone I respect blocks ads — that was the default sentence in my head for the better part of a decade. Then I spent a week testing how my own writing looked on phones and on a fresh profile, left the extension off &amp;ldquo;temporarily,&amp;rdquo; and the week ended with the toolbar still empty of activity.&lt;/p&gt;
+&lt;p&gt;What surprised me was not the ads I got back. It was the sites that stopped looking broken.&lt;/p&gt;
+&lt;h2 id=&#34;half-pages-are-worse-than-banners&#34;&gt;Half-pages are worse than banners&lt;/h2&gt;
+&lt;p&gt;Consent dialogs finished their logic. Layout slots filled instead of collapsing. Embedded players and read-later tools no longer depended on a whitelist I had forgotten I curated.&lt;/p&gt;
+&lt;p&gt;The 
+
+
+&lt;a
+  href=&#34;https://iabeurope.eu/transparency-consent-framework/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;IAB Europe Transparency and Consent Framework&lt;/a&gt;
+ describes how publishers, vendors, and browsers are supposed to coordinate these requests. In theory that is plumbing. In practice, blocking the plumbing left me debugging other people&amp;rsquo;s sites during ordinary reading sessions.&lt;/p&gt;
+&lt;p&gt;Some people prefer a quieter canvas and will trade breakage for it. I understand that reaction. But I also think there is something intellectually interesting here: the exception list had become a second hobby, and the hobby was costing me complete pages. Frictionless loading of a full layout beats a pristine page that needs three reloads and a guessed rule.&lt;/p&gt;
+&lt;h2 id=&#34;relevance-needs-a-feedback-loop&#34;&gt;Relevance needs a feedback loop&lt;/h2&gt;
+&lt;p&gt;Publishers can see which pieces get finished when measurement runs. That feedback loop is how headlines settle down and how topic pages improve. With the blocker on, I was a visitor who left no usable signal — correct in my own eyes, invisible in the stats that shape what gets published next.&lt;/p&gt;
+&lt;p&gt;I do not argue that every ad unit is a public good. I think the real point is simpler: once you remove the loop, you also remove your own small vote on what gets better. Whether that trade is worth it is a different question. For me, after a week of cleaner layouts and recommendations that matched what I actually read, it was not.&lt;/p&gt;
+&lt;p&gt;The blocker is still installed. It is simply off. That turned out to be the most low-maintenance position available — and honestly, the least interesting as an identity, which suits me better.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;IAB Europe. (n.d.). &lt;em&gt;Transparency &amp;amp; Consent Framework&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://iabeurope.eu/transparency-consent-framework/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://iabeurope.eu/transparency-consent-framework/&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;International World Wide Web Consortium. (n.d.). &lt;em&gt;Tracking Preference Expression (DNT)&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.w3.org/TR/tracking-dnt/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.w3.org/TR/tracking-dnt/&lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>We Have to Give Up Our Privacy</title>
+      <link>https://arda-akgul.com/publications/we-have-to-give-up-our-privacy/</link>
+      <guid>https://arda-akgul.com/publications/we-have-to-give-up-our-privacy/</guid>
+      <pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;A new mode of obtaining power of mind over mind, in a quantity hitherto without example.&amp;rdquo;
+— Jeremy Bentham, describing the Panopticon, 1791&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Let me state the unstated thing before you decide to be offended by it: the thing we call privacy is younger than the internet, weaker than its defenders can admit, and — in the specific technical sense I will use — privacy is a wasting asset. Not a right being eroded by villains, but a fortress built on a melting glacier, which we keep reinforcing because we have mistaken the act of reinforcing it for the act of being free.&lt;/p&gt;
+&lt;p&gt;This is a provocation, but it is not even a slogan. A serious case against privacy cannot be a rant; it has to walk through the strongest arguments for privacy and come out the other side still standing. So I will give the privacy supporters their best argument — the historical, the legal, the philosophical, and above all the one objection that genuinely survives — and argue that even after all of them are granted their full force, what is left standing is not the right to hide. It is something else, something the quantum machine now patiently waiting to read today&amp;rsquo;s encrypted traffic has made unavoidable.&lt;/p&gt;
+&lt;h2 id=&#34;what-privacy-is-and-why-no-one-can-quite-say&#34;&gt;What privacy is, and why no one can quite say&lt;/h2&gt;
+&lt;p&gt;We talk about privacy as though it were a possession: a vault, a wall, a drawer with a lock. It is none of these. The leading legal scholar of the subject, Daniel Solove, opens his major treatment by conceding that privacy is &amp;ldquo;a concept in disarray&amp;rdquo;, a word so overloaded that it names a dozen incompatible things at once (Solove 2008). Alan Westin&amp;rsquo;s classic formulation defined it not as secrecy but as control: the claim of individuals to determine for themselves when and how information about them is communicated (Westin 1967). Helen Nissenbaum reframed it again as contextual integrity: not concealment, but the expectation that information flows according to the norms of the context in which it was shared (Nissenbaum 2009).&lt;/p&gt;
+&lt;p&gt;Notice what has already happened. The most sophisticated defenders of privacy have spent a century quietly abandoning the popular picture — the locked drawer, the wall — in favor of something far more modest and far more conditional. They defend not a fortress but a negotiated boundary, and a boundary is by definition a thing that moves.&lt;/p&gt;
+&lt;p&gt;It has certainly moved. The modern legal right to privacy is not an ancient inheritance; it was invented, and we can name the year. In 1890, Samuel Warren and Louis Brandeis published &amp;ldquo;The Right to Privacy&amp;rdquo; in the Harvard Law Review, and they wrote it for a concrete and recognizably modern reason: the arrival of instantaneous photography and a sensationalist press had made it possible, for the first time, to capture and circulate a person&amp;rsquo;s likeness without consent (Warren and Brandeis 1890). The &amp;ldquo;right to be let alone&amp;rdquo; was a reaction to a technology. Before the portable camera, the village simply knew your business; the medieval household slept many to a room; the parish register recorded your sins. &amp;ldquo;Being left alone&amp;rdquo; is not a human universal. It is a brief, wealthy, modern artifact, roughly the age of the suburban bedroom door.&lt;/p&gt;
+&lt;p&gt;This matters more than it seems. If privacy is a contingent response to a particular technological moment, then it can also be a contingent casualty of another. A right that was switched on by the camera can be switched off by the things that came after the camera. There is nothing in its history to suggest otherwise.&lt;/p&gt;
+&lt;h2 id=&#34;the-laws-own-confession&#34;&gt;The law&amp;rsquo;s own confession&lt;/h2&gt;
+&lt;p&gt;Ask a defender of privacy whether it is a human right and they will point, correctly, to the instruments: Article 12 of the Universal Declaration of Human Rights, Article 8 of the European Convention on Human Rights, the right to respect for private life, family, home, and correspondence.&lt;/p&gt;
+&lt;p&gt;But read the second paragraph, because the drafters did. Article 8 is what jurists call a qualified right. Paragraph 1 grants it; paragraph 2 immediately permits the state to override it &amp;ldquo;in the interests of national security, public safety or the economic well-being of the country, for the prevention of disorder or crime, for the protection of health or morals, or for the protection of the rights and freedoms of others.&amp;rdquo; Compare this with Article 3, the prohibition on torture, which admits no exception, no qualification, no balancing, not even in time of war. The drafters knew exactly how to write an absolute right when they meant one. For privacy, they declined.&lt;/p&gt;
+&lt;p&gt;So the very documents we wave to defend privacy contain, in the same breath, the clause that dissolves it the moment crime walks in. This is not a betrayal of privacy law; it is the design of privacy law. It was never written as a fortress. It was written as a door, and the state was handed a key on the day the ink dried. To treat privacy as sacred and inviolable is to misread the instrument that supposedly enshrines it.&lt;/p&gt;
+&lt;h2 id=&#34;the-fait-accompli-you-already-surrendered-and-not-to-the-state&#34;&gt;The fait accompli: you already surrendered, and not to the state&lt;/h2&gt;
+&lt;p&gt;Here is the part that should end the panic about government surveillance, because the surrender already happened — commercially, voluntarily, years ago, without your vote.&lt;/p&gt;
+&lt;p&gt;You are surveilled right now, minutely and relentlessly, by entities that answer to no constitution. Shoshana Zuboff&amp;rsquo;s &lt;em&gt;The Age of Surveillance Capitalism&lt;/em&gt; documents the architecture: your behavior is rendered into data, the data into predictions, the predictions into products sold in markets you will never see (Zuboff 2019). The location your phone leaks to brokers you have never heard of; the three seconds you hovered over a photograph; the hour you fell asleep; the route you run — all of it is harvested, scored, and sold. Not by a ministry. By the free email you depend on and the social feed you opened twice while reading this.&lt;/p&gt;
+&lt;p&gt;The asymmetry of our fear is the tell. We are terrified of the state, which is at least in principle accountable — it holds elections, answers to courts, can be voted out — and serene about the corporation, which knows you better than your spouse, predicts you better than you predict yourself, and answers to a quarterly earnings call. If we are going to be this transparent anyway, the privacy partisan owes us an explanation for why the only watcher worth fearing is the one we can, in theory, dismiss. The secrecy you imagine you still possess is, for the most intimate facts of your life, already gone. To defend it now is to mount a defense of a ruin.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

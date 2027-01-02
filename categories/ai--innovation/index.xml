@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI &amp; Innovation on Arda Akgül</title>
+    <link>https://arda-akgul.com/categories/ai--innovation/</link>
+    <description>Recent content in AI &amp; Innovation on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/categories/ai--innovation/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce</title>
+      <link>https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/</link>
+      <guid>https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>During the first three years of generative AI inside companies, most models stayed in chat sidebars while employees moved information between apps by hand. In late 2026, OpenAI&amp;rsquo;s Decisions API and Skydive shifted routine routing to millisecond probability models and slow cross-app runs down to about two minutes with a person watching.</description>
+    </item>
+  </channel>
+</rss>

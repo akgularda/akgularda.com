@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Porto on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/porto/</link>
+    <description>Recent content in Porto on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 05 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/porto/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>Lisbon and the Economics of Everyday Life</title>
+      <link>https://arda-akgul.com/blogs/culture/lisbon-economics-everyday-life/</link>
+      <guid>https://arda-akgul.com/blogs/culture/lisbon-economics-everyday-life/</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <description>A week in Lisbon and a day in Porto made me think about the value of a bus ride, an affordable café stop and a free concert. These are my notes on travelling, everyday prices and the people who make a city work.</description>
+    </item>
+  </channel>
+</rss>

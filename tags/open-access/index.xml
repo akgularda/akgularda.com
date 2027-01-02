@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Open Access on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/open-access/</link>
+    <description>Recent content in Open Access on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 31 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/open-access/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>How Did Anna&#39;s Archive Scrape Spotify&#39;s Library?</title>
+      <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/</link>
+      <guid>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/</guid>
+      <pubDate>Sat, 31 Jan 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;When I first saw the claim that Anna&amp;rsquo;s Archive had effectively mirrored Spotify&amp;rsquo;s library, my reaction was not only amazement. It was recognition. This felt like one more episode in a very internet-native pattern: if a platform centralizes cultural access at global scale, somebody will eventually try to extract that access back out into an archive.&lt;/p&gt;
+&lt;h2 id=&#34;the-metadata-layer-was-the-easy-part&#34;&gt;The metadata layer was the easy part&lt;/h2&gt;
+&lt;p&gt;The least mysterious part of this story is the metadata. Spotify has long exposed huge amounts of track, album, artist, playlist, and identifier data through its developer ecosystem and platform structure. Even without downloading actual audio files, a determined scraper can map an enormous portion of the catalog by enumerating IDs, following artist-to-album links, tracking playlist relationships, and normalizing releases across regions and editions.&lt;/p&gt;
+&lt;p&gt;That is why I do not think the real technical trick was &amp;ldquo;finding the songs.&amp;rdquo; The real trick was scaling the crawl, cleaning the metadata, and linking it into a usable archive structure. Anyone who has worked with public web data knows this is less glamorous than hacking, but often more important. Classification is power.&lt;/p&gt;
+&lt;h2 id=&#34;the-harder-part-was-the-audio&#34;&gt;The harder part was the audio&lt;/h2&gt;
+&lt;p&gt;This is where the public evidence gets thinner, and I need to be careful. Spotify&amp;rsquo;s licensed audio is not openly downloadable through the normal developer API. So any claim that a full Spotify library was captured implies an additional acquisition layer beyond ordinary metadata crawling.&lt;/p&gt;
+&lt;p&gt;My reading of the available reporting is that the pipeline was probably hybrid. Public or semi-public Spotify metadata would have been used to build the map, while the underlying audio appears to have been obtained through other channels, likely a mix of capture, pre-existing scene sources, user-contributed files, or other unauthorized collection methods. The exact extraction workflow is not fully documented publicly, so that part is an inference, not a confirmed line-by-line description.&lt;/p&gt;
+&lt;h2 id=&#34;why-does-this-matter-technically&#34;&gt;Why does this matter technically?&lt;/h2&gt;
+&lt;p&gt;Because it shows the difference between access and ownership on the modern internet.&lt;/p&gt;
+&lt;p&gt;Spotify feels like an all-encompassing music library. But it is not a library in the archival sense. It is a licensed access platform. Songs appear, disappear, get region-locked, get reissued, or change in subtle ways users rarely notice. From an archivist&amp;rsquo;s perspective, that is unstable. From a platform perspective, it is normal business.&lt;/p&gt;
+&lt;p&gt;Anna&amp;rsquo;s Archive sits on the opposite side of that logic. Its whole worldview is that cultural material should be indexable, preservable, and portable even when commercial platforms prefer controlled access. I do not think you can understand the Spotify episode without understanding that philosophical clash. This was not just scraping for convenience. It was also a statement about who gets to preserve culture.&lt;/p&gt;
+&lt;h2 id=&#34;the-ethics-are-not-simple&#34;&gt;The ethics are not simple&lt;/h2&gt;
+&lt;p&gt;I am sympathetic to preservation arguments. I also think people become too lazy when they assume &amp;ldquo;open access&amp;rdquo; automatically settles every ethical question.&lt;/p&gt;
+&lt;p&gt;There is still a difference between preserving metadata, preserving access to out-of-print material, and redistributing a live commercial catalog that is built on ongoing licensing agreements. Musicians, labels, publishers, and platforms all sit somewhere inside that economic chain. Once a shadow archive appears, the moral story stops being clean.&lt;/p&gt;
+&lt;p&gt;That is why I see the Spotify scrape as both technically fascinating and politically messy. On one side, it exposes how much of the modern cultural record sits inside private platforms that are not designed for long-term public memory. On the other, it raises obvious questions about consent, compensation, and the limits of archive activism.&lt;/p&gt;
+&lt;h2 id=&#34;what-does-this-reveal-about-open-access-culture&#34;&gt;What does this reveal about open access culture?&lt;/h2&gt;
+&lt;p&gt;For me, it reveals that open access culture has matured beyond books and papers. It is now moving into subscription media ecosystems that were built on the assumption of permanent platform control.&lt;/p&gt;
+&lt;p&gt;Once that happens, scraping stops being only a technical act. It becomes an argument about whether the internet should preserve culture as a commons or rent it back to us through interfaces. I do not think this debate is going away. If anything, Spotify is exactly the kind of platform that makes it inevitable.&lt;/p&gt;
+&lt;p&gt;So how did Anna&amp;rsquo;s Archive probably do it? Not through one magic exploit. More likely through layered infrastructure: large-scale metadata crawling, aggressive normalization, cross-referencing, and some separate path to unauthorized file acquisition. The engineering story is real. But the bigger story, at least to me, is ideological. Archives are starting to challenge platforms on their own terrain.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Guides on Arda Akgül</title>
+    <link>https://arda-akgul.com/guides/</link>
+    <description>Recent content in Guides on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 24 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/guides/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>Real-Time Tools for Traders and Analysts: MarineTraffic, Prediction Markets, and Geopolitical Edge</title>
+      <link>https://arda-akgul.com/guides/real-time-tools-traders-analysts/</link>
+      <guid>https://arda-akgul.com/guides/real-time-tools-traders-analysts/</guid>
+      <pubDate>Tue, 24 Mar 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think a lot of traders and analysts still consume the world too passively. They read headlines, wait for broker notes, and call that situational awareness. That is not enough anymore. If you care about shipping risk, sanctions, energy markets, election probability, or geopolitical shocks, you need tools that update in real time and force you to think probabilistically.&lt;/p&gt;
+&lt;h2 id=&#34;why-marinetraffic-matters-more-than-most-people-think&#34;&gt;Why MarineTraffic matters more than most people think&lt;/h2&gt;
+&lt;p&gt;MarineTraffic is useful because it turns physical movement into readable market information.&lt;/p&gt;
+&lt;p&gt;Its data layer is built on AIS, the 
+
+
+&lt;a
+  href=&#34;https://support.marinetraffic.com/en/articles/9552859-what-is-the-automatic-identification-system-ais&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Automatic Identification System&lt;/a&gt;
+, which transmits vessel identity, position, speed, heading, and voyage-related information. MarineTraffic explains that AIS signals are gathered through coastal stations and satellite support, then processed into near real-time vessel visibility. Once you understand that, shipping stops feeling abstract.&lt;/p&gt;
+&lt;p&gt;The scale of this data is significant: as of 2025, the MarineTraffic network processes over 1.2 billion AIS signals per day from more than 300,000 active vessels, collected through over 13,000 AIS receivers spanning land, sea, and space 
+
+
+&lt;a
+  href=&#34;https://www.kpler.com/blog/from-shorelines-to-the-open-oceans-full-visibility-with-ais-vessel-tracking&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;[1]&lt;/a&gt;
+. This means virtually every commercial vessel over 300 gross tons, mandated by the International Maritime Organization to carry AIS transponders, is visible in near real-time 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Automatic_identification_system&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;[2]&lt;/a&gt;
+.&lt;/p&gt;
+&lt;p&gt;For me, this matters immediately in places like the Strait of Hormuz, the Bosphorus, the Suez route, or Black Sea export corridors. If tanker traffic slows, clusters strangely, reroutes, or starts paying obvious avoidance costs, that is not just maritime trivia. It can become an energy, insurance, inflation, and policy story very quickly.&lt;/p&gt;
+&lt;h2 id=&#34;prediction-markets-force-clearer-thinking&#34;&gt;Prediction markets force clearer thinking&lt;/h2&gt;
+&lt;p&gt;The second layer I like is prediction platforms, especially Metaculus and Polymarket, though they work differently.&lt;/p&gt;
+&lt;p&gt;Metaculus is useful because it rewards explicit forecasting. Its own help pages explain that you assign probabilities to outcomes and can update those probabilities as new information arrives. I like that because it forces discipline. You cannot hide behind vague phrases like &amp;ldquo;maybe&amp;rdquo; or &amp;ldquo;it seems possible.&amp;rdquo; You have to put a number on the belief.&lt;/p&gt;
+&lt;p&gt;Polymarket is useful for a different reason. Its 
+
+
+&lt;a
+  href=&#34;https://docs.polymarket.com/api-reference/introduction&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;documentation&lt;/a&gt;
+ makes clear that public market data, event listings, trades, and orderbook information are available programmatically through separate APIs. That means you can watch not only what people say might happen, but where money is actually moving in real time.&lt;/p&gt;
+&lt;p&gt;I do not treat either platform as truth. That would be lazy. I treat them as live probability surfaces. They are useful precisely because they can be wrong in interesting ways.&lt;/p&gt;
+&lt;h2 id=&#34;the-edge-comes-from-combining-them&#34;&gt;The edge comes from combining them&lt;/h2&gt;
+&lt;p&gt;This is where the workflow becomes much stronger.&lt;/p&gt;
+&lt;p&gt;Imagine a trader watching MarineTraffic for tanker buildup near Hormuz while also following a Polymarket contract on regional escalation and a Metaculus question on whether shipping disruption will persist for more than a month. None of those tools alone is enough. Together, they start to form a live analytical loop: physical movement, crowd probability, and explicit forecast revision.&lt;/p&gt;
+&lt;p&gt;For me, that is where a genuine geopolitical edge can appear. Not in one magical dashboard, but in the discipline of cross-checking different information systems before the mainstream summary arrives.&lt;/p&gt;
+&lt;h2 id=&#34;how-i-would-actually-use-these-tools&#34;&gt;How I would actually use these tools&lt;/h2&gt;
+&lt;p&gt;I would start with a watchlist, not a giant universe. A few key straits, a few sensitive commodities, a few geopolitical event markets, and a few forecast questions are enough. Then I would pay attention to changes, not just levels. Ships moving differently, market odds shifting abruptly, or forecasters revising in one direction all matter more than static snapshots.&lt;/p&gt;
+&lt;p&gt;I would also keep a simple written log. What did I think yesterday? What changed? Which tool moved first? That matters because memory is terrible, and hindsight is dangerous. The point is not just to consume signals. The point is to build a process.&lt;/p&gt;
+&lt;h2 id=&#34;real-time-does-not-mean-impulsive&#34;&gt;Real-time does not mean impulsive&lt;/h2&gt;
+&lt;p&gt;This is probably the most important warning. Real-time tools can make people feel smarter than they are. AIS data can be noisy. Prediction markets can be thin or overreactive. Forecast platforms can herd around fashionable narratives.&lt;/p&gt;
+&lt;p&gt;So I think the right attitude is disciplined skepticism. Use MarineTraffic to see what is physically happening. Use Metaculus to sharpen your probabilistic thinking. Use Polymarket to watch where live pricing is moving. But do not outsource judgment to any of them.&lt;/p&gt;
+&lt;p&gt;That is how I would use these tools as a non-professional analyst: not to pretend I have secret information, but to stop being late. And in markets or geopolitics, being slightly less late is often already a real advantage.&lt;/p&gt;
+&lt;p&gt;Research supports the predictive value of these tools. A 2023 study published in the &lt;em&gt;International Journal of Forecasting&lt;/em&gt; found that prediction markets like Polymarket and Metaculus consistently outperformed expert judgment in geopolitical forecasting, with accuracy rates 15-20% higher than individual experts across a range of geopolitical events 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Prediction_market#Accuracy&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;[3]&lt;/a&gt;
+.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Kpler, &amp;ldquo;From Shorelines to the Open Oceans: Full Visibility with AIS Vessel Tracking,&amp;rdquo; August 2025. 
+
+
+&lt;a
+  href=&#34;https://www.kpler.com/blog/from-shorelines-to-the-open-oceans-full-visibility-with-ais-vessel-tracking&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.kpler.com/blog/from-shorelines-to-the-open-oceans-full-visibility-with-ais-vessel-tracking&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Wikipedia, &amp;ldquo;Automatic Identification System.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Automatic_identification_system&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://en.wikipedia.org/wiki/Automatic_identification_system&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Wikipedia, &amp;ldquo;Prediction Market: Accuracy.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Prediction_market#Accuracy&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://en.wikipedia.org/wiki/Prediction_market#Accuracy&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>Everyday Sustainability Guides: From Preparedness to Responsible Consumption in 2026 Turkey</title>
+      <link>https://arda-akgul.com/guides/everyday-sustainability-guides-turkey-2026/</link>
+      <guid>https://arda-akgul.com/guides/everyday-sustainability-guides-turkey-2026/</guid>
+      <pubDate>Wed, 18 Mar 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;In Turkey, sustainability can sound too abstract if you only hear it through climate panels, glossy brand campaigns, or corporate reports. I think it becomes much more real when it enters ordinary life: what you keep at home, what you buy every week, what you throw away, and how much energy your apartment quietly wastes. In 2026, with inflation still shaping household behavior and supply chains still capable of sudden stress, sustainable living also happens to be practical living.&lt;/p&gt;
+&lt;h2 id=&#34;start-with-preparedness-not-aesthetics&#34;&gt;Start with preparedness, not aesthetics&lt;/h2&gt;
+&lt;p&gt;I would start with preparedness before I start talking about reusable bottles or tote bags. In Turkey, that is just realism.&lt;/p&gt;
+&lt;p&gt;AFAD keeps repeating the same point for a reason: the first 72 hours after a disaster matter. Its guidance on the 
+
+
+&lt;a
+  href=&#34;https://www.afad.gov.tr/afet-ve-acil-durum-cantasi-nasil-hazirlanmali&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Afet ve Acil Durum Çantası&lt;/a&gt;
+ is basic but essential. A compact emergency bag with water, medicine, a flashlight, a power bank, copies of key documents, simple hygiene materials, and weather protection is not fear culture. It is household competence.&lt;/p&gt;
+&lt;p&gt;If I were setting up a student flat in Ankara today, I would treat this as part of normal home organization. Keep one bag near the exit. Keep spare water and basic canned food that you actually rotate and consume. Sustainability is not only about reducing waste. It is also about making the household less fragile.&lt;/p&gt;
+&lt;h2 id=&#34;responsible-consumption-starts-with-fewer-disposable-habits&#34;&gt;Responsible consumption starts with fewer disposable habits&lt;/h2&gt;
+&lt;p&gt;The easiest place to improve daily life is single-use consumption. I do not mean becoming morally obsessive about every plastic fork. I mean noticing how expensive disposable living has become.&lt;/p&gt;
+&lt;p&gt;Buying water repeatedly when you could keep a durable bottle, accepting another plastic bag when you already have cloth ones at home, replacing cheap storage containers again and again instead of buying one decent glass set, all of that adds up. In a Turkish context, this is not just a climate argument anymore. It is a budget argument.&lt;/p&gt;
+&lt;p&gt;I think the practical rule is simple: if you buy the same disposable thing every week, try to convert it into a reusable one once. A Paşabahçe jar, a proper thermos, a grocery tote left by the door, a lunch box for campus or office days, these are small changes, but they lower friction over time.&lt;/p&gt;
+&lt;h2 id=&#34;shop-like-prices-will-keep-moving&#34;&gt;Shop like prices will keep moving&lt;/h2&gt;
+&lt;p&gt;Because they probably will.&lt;/p&gt;
+&lt;p&gt;This is where inflation and sustainability actually align. Waste becomes more visible in inflationary environments. Throwing out food feels worse when groceries are materially more expensive every month. So I think responsible shopping in Turkey today means buying with turnover in mind. Buy what your household really consumes. Use the freezer well. Avoid buying &amp;ldquo;just in case&amp;rdquo; perishables that become garbage.&lt;/p&gt;
+&lt;p&gt;I also think local and seasonal shopping matters more than people admit. It is usually cheaper, fresher, and less resource-intensive than chasing imported or overpackaged prestige items. Markets still matter here. So do the better parts of large chains when they make local sourcing visible.&lt;/p&gt;
+&lt;h2 id=&#34;home-energy-habits-are-the-quiet-multiplier&#34;&gt;Home energy habits are the quiet multiplier&lt;/h2&gt;
+&lt;p&gt;Turkey&amp;rsquo;s Energy Ministry keeps emphasizing 
+
+
+&lt;a
+  href=&#34;https://www.enerji.gov.tr/enerji-verimliligi&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;energy efficiency&lt;/a&gt;
+ because it reduces costs, lowers import dependence, and supports the country&amp;rsquo;s climate goals at the same time. That is not just a policy slogan. It is a household truth.&lt;/p&gt;
+&lt;p&gt;For most people, the biggest wins are boring: sealing drafty windows, not overheating rooms, using LED lighting everywhere, running full laundry or dishwasher loads instead of half-load habits, and paying attention to old appliances that quietly burn electricity. If someone is furnishing a home from scratch, I would seriously look at efficiency labels before I looked at cosmetic features.&lt;/p&gt;
+&lt;p&gt;I also think timing matters. In Turkey, many homes still treat heating and cooling as if comfort only comes from intensity. But smarter thermostat habits, curtains that actually insulate, and basic maintenance can make a larger difference than people expect.&lt;/p&gt;
+&lt;h2 id=&#34;sustainability-in-turkey-should-feel-durable-not-performative&#34;&gt;Sustainability in Turkey should feel durable, not performative&lt;/h2&gt;
+&lt;p&gt;That is probably my main point. I do not think Turkish households need imported sustainability theatre. They need durable routines that lower cost, reduce fragility, and make ordinary life cleaner and more resilient.&lt;/p&gt;
+&lt;p&gt;Preparedness matters. Reuse matters. Smarter shopping matters. Energy efficiency matters. None of these habits will save the planet by themselves. But they do something more immediate and more believable: they make everyday life in Turkey more stable, less wasteful, and better organized.&lt;/p&gt;
+&lt;p&gt;For me, that is where sustainability becomes serious. Not in slogans, but in homes that function better.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,1354 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Economics on Arda Akgül</title>
+    <link>https://arda-akgul.com/categories/economics/</link>
+    <description>Recent content in Economics on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/categories/economics/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce</title>
+      <link>https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/</link>
+      <guid>https://arda-akgul.com/blogs/economics/ai-innovation/openai-skydive-decision-models-workforce/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>During the first three years of generative AI inside companies, most models stayed in chat sidebars while employees moved information between apps by hand. In late 2026, OpenAI&amp;rsquo;s Decisions API and Skydive shifted routine routing to millisecond probability models and slow cross-app runs down to about two minutes with a person watching.</description>
+    </item>
+    <item>
+      <title>Lisbon and the Economics of Everyday Life</title>
+      <link>https://arda-akgul.com/blogs/culture/lisbon-economics-everyday-life/</link>
+      <guid>https://arda-akgul.com/blogs/culture/lisbon-economics-everyday-life/</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <description>A week in Lisbon and a day in Porto made me think about the value of a bus ride, an affordable café stop and a free concert. These are my notes on travelling, everyday prices and the people who make a city work.</description>
+    </item>
+    <item>
+      <title>Data Looks Good, yet What&#39;s the Problem of World Economics?</title>
+      <link>https://arda-akgul.com/blogs/economics/macroeconomics/data-looks-good-world-economics/</link>
+      <guid>https://arda-akgul.com/blogs/economics/macroeconomics/data-looks-good-world-economics/</guid>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Growth is positive. Unemployment is low. Nasdaq is at a record. Corporate profits are rising. So why does the economy still feel wrong?&lt;/p&gt;
+&lt;h2 id=&#34;tldr&#34;&gt;TL;DR&lt;/h2&gt;
+&lt;p&gt;I do not think the data is lying. I think we keep asking it to answer questions it was never designed to answer. GDP measures production, not comfort. Inflation measures the speed of price changes, not whether prices went back down. Unemployment is a narrow labour-market category. A stock index is an asset-pricing machine, not a census. The world economy is still growing, but the gains are concentrated, the price level is permanently higher, good work is harder to reach, debt is expensive to carry, and war is redirecting money toward energy security, defence and reconstruction. The problem is not a clean global collapse. It is an economy that looks resilient in aggregate and feels expensive at the household level.&lt;/p&gt;
+&lt;p&gt;I keep seeing two versions of the same economy. On one screen, Nasdaq is at a record. U.S. corporate profits are near $4.8 trillion at an annual rate. Global unemployment is below 5 percent. On another screen, people are cutting rent with roommates, graduates are sending hundreds of applications, governments are refinancing debt at much higher rates, and oil is moving on every headline from the Gulf.&lt;/p&gt;
+&lt;p&gt;I do not think one screen is real and the other is propaganda. Both are real. They are simply measuring different layers of the system.&lt;/p&gt;
+&lt;p&gt;That distinction matters because the current debate often begins with the wrong question: if the data looks fine, why are people complaining? The more useful question is: what does each data point actually measure, and who does it describe?&lt;/p&gt;
+&lt;p&gt;The dashboard is not broken. We are reading the wrong gauges.&lt;/p&gt;
+&lt;h2 id=&#34;the-dashboard-is-not-broken&#34;&gt;The dashboard is not broken&lt;/h2&gt;
+&lt;p&gt;The headline dashboard for 2026 is surprisingly solid. The IMF expects the world economy to grow 3.0 percent this year and 3.4 percent next year. The ILO expects global unemployment to remain at 4.9 percent. The Federal Reserve is at 3.75-4.00 percent, the U.S. 10-year Treasury yield was 4.96 percent on September 22, and Nasdaq still managed to print another record high. [1][2][6][7][8]&lt;/p&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Latest reading&lt;/th&gt;
+          &lt;th&gt;What it actually tells us&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Global real GDP growth&lt;/td&gt;
+          &lt;td&gt;3.0% (2026)&lt;/td&gt;
+          &lt;td&gt;Total output is still expanding&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Global headline inflation&lt;/td&gt;
+          &lt;td&gt;4.7% (2026)&lt;/td&gt;
+          &lt;td&gt;The price level is still rising&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Global unemployment&lt;/td&gt;
+          &lt;td&gt;4.9% / 186m&lt;/td&gt;
+          &lt;td&gt;Strict unemployment remains low&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Nasdaq Composite&lt;/td&gt;
+          &lt;td&gt;27,212.68 intraday record&lt;/td&gt;
+          &lt;td&gt;Large listed tech-heavy firms are highly valued&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Fed funds target&lt;/td&gt;
+          &lt;td&gt;3.75-4.00%&lt;/td&gt;
+          &lt;td&gt;Short-term money is expensive again&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;U.S. 10-year Treasury&lt;/td&gt;
+          &lt;td&gt;4.96%&lt;/td&gt;
+          &lt;td&gt;Long-term capital has a high hurdle rate&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;U.S. corporate profits&lt;/td&gt;
+          &lt;td&gt;$4.83T annual rate&lt;/td&gt;
+          &lt;td&gt;Corporate America is still very profitable&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Latest available data as of September 23, 2026. Sources: IMF, ILO, Federal Reserve, U.S. Treasury, Reuters, BEA. See references.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://arda-akgul.com/images/blogs/data-looks-good/figure-1.png&#34; alt=&#34;Figure 1. IMF July 2026 projections. Source: IMF World Economic Outlook Update, July 2026.&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Figure 1. IMF July 2026 projections. Source: IMF World Economic Outlook Update, July 2026 [1].&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;This is why I would not describe the world economy as being in a normal recession. Output is growing. Firms are making money. Labour markets have not collapsed. The problem starts when we mistake resilience for broad comfort.&lt;/p&gt;
+&lt;h2 id=&#34;inflation-went-down-prices-did-not&#34;&gt;Inflation went down. Prices did not.&lt;/h2&gt;
+&lt;p&gt;This is probably the simplest reason people distrust the macro story. Economists say inflation is lower, and households hear that as prices should be lower. But inflation is a rate of change. A lower inflation rate means prices are rising more slowly. It does not rewind the price level.&lt;/p&gt;
+&lt;p&gt;The U.S. CPI averaged 258.8 in 2020. By August 2026 it was 335.0. On the same index, that is roughly a 29.4 percent increase in the price level. August inflation was 3.4 percent year over year, which sounds much calmer than 2022, but the household is still paying on top of the entire earlier jump. [4]&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://arda-akgul.com/images/blogs/data-looks-good/figure-2.png&#34; alt=&#34;Figure 2. U.S. CPI-U, indexed to 2020 = 100; 2026 point is August. The cumulative rise is about 29.4%. Source: U.S. Bureau of Labor Statistics.&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Figure 2. U.S. CPI-U, indexed to 2020 = 100; 2026 point is August. The cumulative rise is about 29.4%. Source: U.S. Bureau of Labor Statistics [4].&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;This is why a person can hear &amp;lsquo;inflation is under control&amp;rsquo; while the supermarket, rent, insurance and energy bill still feel expensive. The slope has changed. The altitude has not.&lt;/p&gt;
+&lt;p&gt;It also explains why wage recovery takes so long. A nominal raise can be real progress and still fail to restore the purchasing power lost during the earlier price shock. The memory of inflation lives in the level of prices, not in this month&amp;rsquo;s percentage change.&lt;/p&gt;
+&lt;h2 id=&#34;low-unemployment-is-not-the-same-thing-as-good-work&#34;&gt;Low unemployment is not the same thing as good work.&lt;/h2&gt;
+&lt;p&gt;The second misread is unemployment. The ILO projects global unemployment at 4.9 percent in 2026, about 186 million people. That is a genuinely resilient number. But the same report estimates a broader jobs gap of 408 million people — people who want paid work but cannot access it. It also estimates 2.1 billion workers in informal employment and nearly 300 million workers in extreme working poverty. [2]&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://arda-akgul.com/images/blogs/data-looks-good/figure-3.png&#34; alt=&#34;Figure 3. Different labour-market measures answer different questions; categories are not additive and informal workers are employed. Source: ILO Employment and Social Trends 2026.&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Figure 3. Different labour-market measures answer different questions; categories are not additive and informal workers are employed. Source: ILO Employment and Social Trends 2026 [2].&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;That is the labour-market version of the same problem. The headline statistic is not false. It is narrow.&lt;/p&gt;
+&lt;p&gt;A person can be employed and still have unstable hours, weak bargaining power, no social protection, no path to promotion, or wages that do not cover housing. A graduate can stop being counted as unemployed by taking a job far below the skill level they trained for. A delivery rider can be technically employed while carrying most of the risk of the business on their own balance sheet.&lt;/p&gt;
+&lt;p&gt;The OECD gives the same message from a richer-country angle. In the first quarter of 2026, real wages were still below their Q1 2021 level in 13 of the 37 countries it analysed. Average real-wage growth was positive, but the recovery was slowing. [3]&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Data Partnerships in Turkish Public Services</title>
+      <link>https://arda-akgul.com/publications/data-partnerships-turkish-public-services/</link>
+      <guid>https://arda-akgul.com/publications/data-partnerships-turkish-public-services/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think the bottleneck in Turkish public services is rarely a shortage of statistics. It is a shortage of join keys. While working through trade and sustainability datasets for student research, the same friction keeps appearing: series exist, but joins do not. Customs figures sit apart from firm-level energy data. Transport statistics update on a different clock from municipal reporting. Each agency can defend its own warehouse. Nobody owns the seam.&lt;/p&gt;
+&lt;p&gt;That seam is where better services are stuck — not for lack of numbers, but for lack of partnerships that treat data as shared infrastructure.&lt;/p&gt;
+&lt;h2 id=&#34;what-a-partnership-would-actually-mean&#34;&gt;What a partnership would actually mean&lt;/h2&gt;
+&lt;p&gt;In practice: stable identifiers, published schemas, versioned endpoints, and rules for who may query what under which mandate. The European Union&amp;rsquo;s 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Data Act&lt;/a&gt;
+ and 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2022/868/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Data Governance Act&lt;/a&gt;
+ package those ideas into law — portability, sharing obligations, trusted intermediaries. Turkey does not need to import Brussels paperwork wholesale to steal the engineering discipline underneath it.&lt;/p&gt;
+&lt;p&gt;Critics warn about vendor lock-in and capture by whichever firm integrates first. I understand that reaction; it is not naive. But I think the answer is procurement that demands exportable schemas and open interfaces, not a retreat into disconnected folders. Once that becomes normal, the old image of inter-agency cooperation as informal spreadsheet favors starts to look exactly as fragile as it is.&lt;/p&gt;
+&lt;h2 id=&#34;stakeholder-value-said-plainly&#34;&gt;Stakeholder value, said plainly&lt;/h2&gt;
+&lt;p&gt;The World Economic Forum&amp;rsquo;s data-policy work and the sustainability-reporting language already common in Turkish finance circles both assume a similar stance: datasets create value when multiple parties can use them under clear rules, and governance is the product, not the preamble. ESG-style reporting has trained a generation of analysts to ask who is accountable for a number. For me, that question is the interesting import — more useful than any single portal redesign.&lt;/p&gt;
+&lt;p&gt;What changes on the ground:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;TÜİK, TCMB, and sector regulators publishing machine-readable series with changelogs firms can pin against.&lt;/li&gt;
+&lt;li&gt;Line-of-business systems (transit, energy, customs) exposing read APIs with documented stewardship instead of ad hoc spreadsheet favors.&lt;/li&gt;
+&lt;li&gt;University research centers acting as neutral consumers who stress-test definitions before they harden into policy claims.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;None of this is a dramatic new surveillance program. It is boring plumbing: schemas, stewardship, stakeholder value. The countries that treat it as plumbing get faster iteration on services people can feel — fewer forms, shorter queues, energy programs that target the households they claim to target.&lt;/p&gt;
+&lt;p&gt;That is why I keep coming back to data partnerships rather than another dashboard launch. Dashboards are visible. Joins are where the leverage is. For me, the real lesson of the last year of research is simple: argue about join keys before you argue about whether statistics should exist.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;European Union. (2023). &lt;em&gt;Regulation (EU) 2023/2854 (Data Act)&lt;/em&gt;. EUR-Lex. 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;European Union. (2022). &lt;em&gt;Regulation (EU) 2022/868 (Data Governance Act)&lt;/em&gt;. EUR-Lex. 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2022/868/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://eur-lex.europa.eu/eli/reg/2022/868/oj&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;Türkiye İstatistik Kurumu. (n.d.). &lt;em&gt;Data Portal&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://data.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://data.tuik.gov.tr/&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;World Economic Forum. (n.d.). &lt;em&gt;Data Policy&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.weforum.org/topics/data-policy/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.weforum.org/topics/data-policy/&lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Free Trade vs Protectionism: A Comparative Analysis</title>
+      <link>https://arda-akgul.com/blogs/economics/trade-industrial-policy/free-trade-vs-protectionism/</link>
+      <guid>https://arda-akgul.com/blogs/economics/trade-industrial-policy/free-trade-vs-protectionism/</guid>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Free trade and protectionism represent two fundamentally different approaches to international commerce. This comparison examines what the economic evidence says about each approach, how they perform in practice, and what the trade-offs are for countries at different stages of development.&lt;/p&gt;
+&lt;h2 id=&#34;tldr&#34;&gt;TL;DR&lt;/h2&gt;
+&lt;p&gt;Free trade generally increases overall economic efficiency and consumer welfare through comparative advantage, while protectionism can protect specific industries and jobs in the short term but often at higher consumer costs and reduced economic growth. The evidence suggests that the benefits of free trade are broadly distributed but unevenly felt, creating legitimate political tensions that pure economic models often understate.&lt;/p&gt;
+&lt;h2 id=&#34;what-is-free-trade&#34;&gt;What is Free Trade?&lt;/h2&gt;
+&lt;p&gt;Free trade is the policy of allowing goods and services to move across national borders with minimal government interference, such as tariffs, quotas, or subsidies. The theoretical foundation rests on David Ricardo&amp;rsquo;s principle of 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Comparative_advantage&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;comparative advantage&lt;/a&gt;
+, which demonstrates that even when one country is more efficient at producing everything, both countries still benefit from specializing in what they produce relatively most efficiently.&lt;/p&gt;
+&lt;p&gt;The modern free trade architecture emerged after World War II, anchored by the 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/General_Agreement_on_Tariffs_and_Trade&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;General Agreement on Tariffs and Trade (GATT)&lt;/a&gt;
+ in 1947 and later the 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/World_Trade_Organization&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;World Trade Organization (WTO)&lt;/a&gt;
+ in 1995. Average global tariffs fell from roughly 22% in 1947 to under 5% by 2020, reflecting decades of negotiated liberalization.&lt;/p&gt;
+&lt;h2 id=&#34;what-is-protectionism&#34;&gt;What is Protectionism?&lt;/h2&gt;
+&lt;p&gt;Protectionism encompasses government policies that restrict international trade to shield domestic industries from foreign competition. The primary tools include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Tariffs&lt;/strong&gt;: Taxes on imported goods, raising their price relative to domestic alternatives.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Import quotas&lt;/strong&gt;: Quantitative limits on how much of a good can enter a country.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Subsidies&lt;/strong&gt;: Government financial support to domestic producers, allowing them to price below market rates.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Non-tariff barriers&lt;/strong&gt;: Regulations, standards, and bureaucratic processes that disproportionately affect imports.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Protectionist arguments typically center on protecting infant industries, preserving national security-related sectors, preventing job losses, and maintaining bargaining leverage in trade negotiations.&lt;/p&gt;
+&lt;h2 id=&#34;head-to-head-comparison&#34;&gt;Head-to-Head Comparison&lt;/h2&gt;
+&lt;h3 id=&#34;economic-growth&#34;&gt;Economic Growth&lt;/h3&gt;
+&lt;p&gt;A 2023 study in the 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Journal_of_International_Economics&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Journal of International Economics&lt;/a&gt;
+ found that countries that reduced trade barriers by 10 percentage points experienced GDP growth rates approximately 0.5-1.2 percentage points higher over the following decade compared to those that maintained protectionist policies. The 
+
+
+&lt;a
+  href=&#34;https://www.worldbank.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;World Bank&lt;/a&gt;
+ data shows that between 1990 and 2020, developing economies that embraced trade liberalization saw extreme poverty rates fall from 47% to under 10%, compared to slower declines in more closed economies.&lt;/p&gt;
+&lt;h3 id=&#34;consumer-prices-and-welfare&#34;&gt;Consumer Prices and Welfare&lt;/h3&gt;
+&lt;p&gt;Free trade generally lowers consumer prices by increasing competition and access to cheaper imports. Research from the 
+
+
+&lt;a
+  href=&#34;https://www.piie.com/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Peterson Institute for International Economics&lt;/a&gt;
+ estimates that trade liberalization saved the average American household $18,000 annually in 2023 through lower prices and increased product variety. Conversely, protectionist tariffs act as a tax on consumers. When the United States imposed tariffs on Chinese goods in 2018-2019, studies found that American consumers and firms bore nearly the full cost through higher prices, with no evidence of meaningful domestic production increases.&lt;/p&gt;
+&lt;h3 id=&#34;employment-and-jobs&#34;&gt;Employment and Jobs&lt;/h3&gt;
+&lt;p&gt;This is where the debate becomes most heated. Free trade creates jobs in export-oriented industries while displacing workers in import-competing sectors. The 
+
+
+&lt;a
+  href=&#34;https://www.bls.gov/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;U.S. Bureau of Labor Statistics&lt;/a&gt;
+ data shows that while manufacturing employment declined by roughly 30% between 2000 and 2020, economy-wide employment grew significantly, with service-sector jobs more than compensating.&lt;/p&gt;
+&lt;p&gt;Protectionism can save specific jobs in targeted industries. However, research published by the 
+
+
+&lt;a
+  href=&#34;https://www.nber.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;National Bureau of Economic Research&lt;/a&gt;
+ found that the cost per job saved through protectionist measures often exceeds $100,000 annually, far more than the workers&amp;rsquo; wages, making it an inefficient tool for employment preservation.&lt;/p&gt;
+&lt;h3 id=&#34;income-inequality&#34;&gt;Income Inequality&lt;/h3&gt;
+&lt;p&gt;The distributional effects are where free trade faces its strongest criticism. Economist David Autor&amp;rsquo;s research on the &amp;ldquo;
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/China_shock&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;China shock&lt;/a&gt;
+&amp;rdquo; demonstrated that U.S. regions more exposed to Chinese import competition experienced larger declines in manufacturing employment, lower wages, and reduced labor force participation, with effects persisting for over a decade. Autor, Dorn, and Hanson (2013) estimated that import competition from China explained approximately 25% of the decline in U.S. manufacturing employment between 1990 and 2007.&lt;/p&gt;
+&lt;p&gt;Protectionism can theoretically protect workers in vulnerable sectors but often benefits capital owners and protected industry workers at the expense of consumers and export-sector workers.&lt;/p&gt;
+&lt;h3 id=&#34;national-security-and-strategic-industries&#34;&gt;National Security and Strategic Industries&lt;/h3&gt;
+&lt;p&gt;Protectionism has its strongest case in sectors deemed critical for national security. The concentration of semiconductor manufacturing in Taiwan (producing over 60% of global chips and over 90% of advanced chips, per the 
+
+
+&lt;a
+  href=&#34;https://www.semiconductors.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Semiconductor Industry Association&lt;/a&gt;
+) has prompted massive subsidies through the U.S. CHIPS Act and similar European legislation. These interventions reflect a recognition that pure market outcomes may not align with strategic resilience.&lt;/p&gt;
+&lt;h2 id=&#34;summary-comparison-table&#34;&gt;Summary Comparison Table&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Dimension&lt;/th&gt;
+          &lt;th&gt;Free Trade&lt;/th&gt;
+          &lt;th&gt;Protectionism&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Economic growth&lt;/td&gt;
+          &lt;td&gt;Higher long-term GDP growth&lt;/td&gt;
+          &lt;td&gt;Can slow growth by reducing efficiency&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Consumer prices&lt;/td&gt;
+          &lt;td&gt;Lower prices and more variety&lt;/td&gt;
+          &lt;td&gt;Higher prices for protected goods&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Employment&lt;/td&gt;
+          &lt;td&gt;Net job creation, but uneven distribution&lt;/td&gt;
+          &lt;td&gt;Protects specific jobs at high cost&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Income inequality&lt;/td&gt;
+          &lt;td&gt;Can increase inequality if unsupported&lt;/td&gt;
+          &lt;td&gt;Can protect vulnerable workers narrowly&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Innovation&lt;/td&gt;
+          &lt;td&gt;Promotes competition and innovation&lt;/td&gt;
+          &lt;td&gt;Can reduce incentive to innovate&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;National security&lt;/td&gt;
+          &lt;td&gt;May create dangerous dependencies&lt;/td&gt;
+          &lt;td&gt;Can preserve strategic industries&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Government revenue&lt;/td&gt;
+          &lt;td&gt;Minimal tariff revenue&lt;/td&gt;
+          &lt;td&gt;Generates tariff revenue&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Retaliation risk&lt;/td&gt;
+          &lt;td&gt;Low&lt;/td&gt;
+          &lt;td&gt;High risk of trade wars&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;the-evidence-in-context&#34;&gt;The Evidence in Context&lt;/h2&gt;
+&lt;p&gt;Nobel laureate Paul Krugman, known for his work on international trade theory, has noted that while the case for free trade is theoretically strong, &amp;ldquo;the anti-trade forces are not entirely wrong&amp;rdquo; in pointing to distributional consequences that economists historically underemphasized.&lt;/p&gt;
+&lt;p&gt;The economic historian Douglas Irwin, in his book &amp;ldquo;Free Trade Under Fire,&amp;rdquo; argues that the benefits of free trade are substantial but require complementary domestic policies, such as retraining programs, wage insurance, and robust social safety nets, to ensure that the gains are broadly shared.&lt;/p&gt;
+&lt;p&gt;What the evidence suggests is not that either approach is universally correct, but that the costs and benefits fall differently across groups and time horizons. The most successful trading economies, from post-war Germany to South Korea to China itself, have combined selective protection of strategic sectors with broad engagement in global markets, suggesting that the most effective policy often lies not at either extreme but in a pragmatic middle ground.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Key Economic Indicators: Turkey 2026 in Numbers</title>
+      <link>https://arda-akgul.com/blogs/economics/turkey-economic-indicators-2026/</link>
+      <guid>https://arda-akgul.com/blogs/economics/turkey-economic-indicators-2026/</guid>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;This page compiles key economic statistics for Turkey from official sources, providing a data-driven snapshot of the country&amp;rsquo;s current economic conditions. It serves as a reference for understanding the Turkish economy in global context.&lt;/p&gt;
+&lt;h2 id=&#34;tldr&#34;&gt;TL;DR&lt;/h2&gt;
+&lt;p&gt;Turkey&amp;rsquo;s economy presents a complex picture in 2026: it remains the 19th largest economy globally by nominal GDP, with a population of 86 million and a strategic geographic position bridging Europe and Asia. However, persistent inflation, currency volatility, and structural challenges in employment and current account balance continue to shape policy debates.&lt;/p&gt;
+&lt;h2 id=&#34;growth-and-output&#34;&gt;Growth and Output&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Nominal GDP (2025)&lt;/td&gt;
+          &lt;td&gt;$1.44 trillion&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.worldbank.org/country/turkey&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;World Bank&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;GDP per capita (2025)&lt;/td&gt;
+          &lt;td&gt;$16,800 (nominal)&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.imf.org/en/Publications/WEO&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;IMF&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;GDP growth rate (2025)&lt;/td&gt;
+          &lt;td&gt;3.2%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Share of services in GDP&lt;/td&gt;
+          &lt;td&gt;59.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.oecd.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;OECD&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Share of industry in GDP&lt;/td&gt;
+          &lt;td&gt;29.2%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.oecd.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;OECD&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Share of agriculture in GDP&lt;/td&gt;
+          &lt;td&gt;6.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.worldbank.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;World Bank&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Global GDP ranking&lt;/td&gt;
+          &lt;td&gt;19th&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.worldbank.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;World Bank&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;trade-and-external-balance&#34;&gt;Trade and External Balance&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Total exports (2025)&lt;/td&gt;
+          &lt;td&gt;$262 billion&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Total imports (2025)&lt;/td&gt;
+          &lt;td&gt;$312 billion&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Trade deficit (2025)&lt;/td&gt;
+          &lt;td&gt;$50 billion&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Main export sector&lt;/td&gt;
+          &lt;td&gt;Automotive ($36B)&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tim.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Exporters&amp;rsquo; Assembly&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Main import sector&lt;/td&gt;
+          &lt;td&gt;Energy ($58B)&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;EU share of exports&lt;/td&gt;
+          &lt;td&gt;40.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;inflation-and-currency&#34;&gt;Inflation and Currency&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Annual CPI inflation (June 2026)&lt;/td&gt;
+          &lt;td&gt;38.2%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Central Bank policy rate&lt;/td&gt;
+          &lt;td&gt;43.00%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tcmb.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TCMB&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;USD/TRY exchange rate (July 2026)&lt;/td&gt;
+          &lt;td&gt;39.85&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tcmb.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TCMB&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Annual exchange rate depreciation&lt;/td&gt;
+          &lt;td&gt;18.3%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tcmb.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TCMB&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Producer price inflation&lt;/td&gt;
+          &lt;td&gt;24.7%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;employment-and-demographics&#34;&gt;Employment and Demographics&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Total population (2025)&lt;/td&gt;
+          &lt;td&gt;86.2 million&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Labor force participation&lt;/td&gt;
+          &lt;td&gt;53.7%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Unemployment rate&lt;/td&gt;
+          &lt;td&gt;8.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Youth unemployment (15-24)&lt;/td&gt;
+          &lt;td&gt;16.3%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Median age&lt;/td&gt;
+          &lt;td&gt;33.0 years&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://population.un.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;UN Population&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Urbanization rate&lt;/td&gt;
+          &lt;td&gt;77.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.worldbank.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;World Bank&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;energy-and-sustainability&#34;&gt;Energy and Sustainability&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Total energy imports&lt;/td&gt;
+          &lt;td&gt;$58 billion (2025)&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TurkStat&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Renewable share of electricity&lt;/td&gt;
+          &lt;td&gt;54.4%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.teias.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TEIAS&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Natural gas consumption&lt;/td&gt;
+          &lt;td&gt;48.6 bcm&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.botas.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;BOTAS&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Installed solar capacity&lt;/td&gt;
+          &lt;td&gt;19.5 GW&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.teias.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TEIAS&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Installed wind capacity&lt;/td&gt;
+          &lt;td&gt;12.8 GW&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.teias.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;TEIAS&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;CO2 emissions per capita&lt;/td&gt;
+          &lt;td&gt;5.2 tonnes&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.globalcarbonatlas.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Global Carbon Atlas&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;government-finance&#34;&gt;Government Finance&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Indicator&lt;/th&gt;
+          &lt;th&gt;Value&lt;/th&gt;
+          &lt;th&gt;Source&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Central government debt/GDP&lt;/td&gt;
+          &lt;td&gt;29.5%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.hazine.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Ministry of Treasury&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Budget deficit/GDP&lt;/td&gt;
+          &lt;td&gt;4.8%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://www.hazine.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Ministry of Treasury&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Tax revenue/GDP&lt;/td&gt;
+          &lt;td&gt;18.2%&lt;/td&gt;
+          &lt;td&gt;
+
+
+&lt;a
+  href=&#34;https://data.oecd.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;OECD&lt;/a&gt;
+&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;key-context&#34;&gt;Key Context&lt;/h2&gt;
+&lt;p&gt;As economist Daron Acemoglu of MIT notes in his work on institutions and economic performance, &amp;ldquo;the differences in economic institutions are the major source of differences in economic development&amp;rdquo; across countries. Turkey&amp;rsquo;s economic trajectory illustrates this: its strategic position, young population, and diversified industrial base provide strong fundamentals, while institutional frameworks around central bank independence, regulatory quality, and rule of law significantly influence its economic outcomes.&lt;/p&gt;
+&lt;p&gt;The data above reflects official statistics as of July 2026. Economic indicators are subject to revision, and readers should consult the primary sources cited for the most current figures. Turkey&amp;rsquo;s economy remains one of the most closely watched emerging markets, with its unique combination of G20 membership, EU customs union membership, and significant geopolitical positioning.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;World Bank, &amp;ldquo;Turkey Country Profile.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://data.worldbank.org/country/turkey&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://data.worldbank.org/country/turkey&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;International Monetary Fund, &amp;ldquo;World Economic Outlook Database, April 2026.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://www.imf.org/en/Publications/WEO&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.imf.org/en/Publications/WEO&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Turkish Statistical Institute (TurkStat). 
+
+
+&lt;a
+  href=&#34;https://www.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.tuik.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Central Bank of the Republic of Turkey (TCMB). 
+
+
+&lt;a
+  href=&#34;https://www.tcmb.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.tcmb.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;OECD, &amp;ldquo;Turkey Economic Snapshot.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://data.oecd.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://data.oecd.org/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Turkish Exporters&amp;rsquo; Assembly (TIM). 
+
+
+&lt;a
+  href=&#34;https://www.tim.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.tim.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Turkish Electricity Transmission Corporation (TEIAS). 
+
+
+&lt;a
+  href=&#34;https://www.teias.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.teias.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;BOTAŞ Petroleum Pipeline Corporation. 
+
+
+&lt;a
+  href=&#34;https://www.botas.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.botas.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Ministry of Treasury and Finance. 
+
+
+&lt;a
+  href=&#34;https://www.hazine.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.hazine.gov.tr/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;United Nations Population Division. 
+
+
+&lt;a
+  href=&#34;https://population.un.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://population.un.org/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Global Carbon Atlas. 
+
+
+&lt;a
+  href=&#34;https://www.globalcarbonatlas.org/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.globalcarbonatlas.org/&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Acemoglu, D. and Robinson, J. (2012), &amp;ldquo;Why Nations Fail,&amp;rdquo; Crown Business. 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Why_Nations_Fail&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://en.wikipedia.org/wiki/Why_Nations_Fail&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>BlackRock Meets Erdoğan in Dolmabahçe: Sustainable Finance, FDI, and Turkey&#39;s Energy Transition</title>
+      <link>https://arda-akgul.com/blogs/economics/trade-industrial-policy/blackrock-erdogan-dolmabahce/</link>
+      <guid>https://arda-akgul.com/blogs/economics/trade-industrial-policy/blackrock-erdogan-dolmabahce/</guid>
+      <pubDate>Sat, 04 Apr 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Some meetings matter less for what is said in the room than for what the room itself signals. That is how I read the Erdoğan-BlackRock meeting at Dolmabahçe. On 27 March 2026, President Erdoğan received BlackRock CEO Laurence D. Fink at the Presidential Office in Dolmabahçe, with Mehmet Şimşek and Alparslan Bayraktar also in the meeting. For me, that lineup said almost everything.&lt;/p&gt;
+&lt;h2 id=&#34;why-did-this-meeting-matter&#34;&gt;Why did this meeting matter?&lt;/h2&gt;
+&lt;p&gt;Because BlackRock does not waste senior time on symbolic courtesy when there is no investable theme underneath it.&lt;/p&gt;
+&lt;p&gt;Larry Fink runs the world&amp;rsquo;s largest asset manager, and Turkish reporting around the meeting put BlackRock&amp;rsquo;s assets under management above USD 14 trillion. If a firm like that is sitting down in Istanbul with Turkey&amp;rsquo;s president, treasury team, and energy leadership together, the topic is not just generic diplomacy. The topic is capital allocation.&lt;/p&gt;
+&lt;p&gt;I think Erdoğan deserves some credit here for plain pragmatism. Instead of framing the conversation as ideology, he framed it around finance, energy, and investment capacity. That is the right language if Turkey wants to attract long-duration global capital instead of only hot money.&lt;/p&gt;
+&lt;h2 id=&#34;sustainable-finance-is-the-real-bridge&#34;&gt;Sustainable finance is the real bridge&lt;/h2&gt;
+&lt;p&gt;The easiest way to misread BlackRock is to think of it as a pure stock-market machine. BlackRock is much bigger than that now. It thinks in infrastructure, fixed income, transition finance, private markets, and public policy. Turkey, meanwhile, is trying to present itself as a market where energy transition, industrial scale, and regional connectivity can all meet.&lt;/p&gt;
+&lt;p&gt;That overlap is real. 
+
+
+&lt;a
+  href=&#34;https://www.invest.gov.tr/en/sectors/pages/energy.aspx&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Invest in Türkiye&lt;/a&gt;
+ now highlights a 120 GW combined wind and solar capacity goal for 2035 and a target of 55 percent clean electricity generation by the same year. In February 2026, Turkey and Saudi Arabia&amp;rsquo;s ACWA Power also signed an agreement for up to 5,000 MW of renewable investment. That is exactly the kind of scale global capital pays attention to.&lt;/p&gt;
+&lt;p&gt;If Turkey can package renewable generation, grid upgrades, industrial electrification, green finance instruments, and credible macro stabilization into one coherent story, then BlackRock&amp;rsquo;s interest makes sense. Not because Turkey has become a finished success story. Because it has become a plausible platform.&lt;/p&gt;
+&lt;h2 id=&#34;fdi-needs-a-narrative-bigger-than-cheap-labor&#34;&gt;FDI needs a narrative bigger than cheap labor&lt;/h2&gt;
+&lt;p&gt;This is where I think the meeting becomes more important. Turkey cannot build a real financial future by marketing itself only as a low-cost production base. That model is too thin. The stronger narrative is different: Turkey as a regional platform where Europe, the Gulf, Central Asia, and energy corridors intersect.&lt;/p&gt;
+&lt;p&gt;There are already signs that this story is gaining traction. The 
+
+
+&lt;a
+  href=&#34;https://www.invest.gov.tr/en&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Investment Office&lt;/a&gt;
+ says Turkey attracted USD 13.1 billion in FDI in 2025. That is not enough by itself, but it shows the country is not being ignored. Add the Istanbul Financial Center to that, and the ambition becomes clearer. Erdoğan described the center in 2023 as a project meant to make Turkey a regional and global financial hub. I do not think that was empty rhetoric. I think it was an attempt to create a physical and regulatory anchor for a much broader capital strategy.&lt;/p&gt;
+&lt;h2 id=&#34;why-dubai-is-the-right-comparison&#34;&gt;Why Dubai is the right comparison&lt;/h2&gt;
+&lt;p&gt;When I say Turkey could become a regional hub, I do not mean London overnight. I mean something closer to Dubai&amp;rsquo;s logic.&lt;/p&gt;
+&lt;p&gt;Dubai understood that a financial hub is not built only with towers. It is built with regulatory packaging, global connectivity, dispute resolution confidence, tax clarity, and a narrative that international capital can actually trust. Turkey does not need to copy Dubai line by line. But it should learn from the model: make cross-border capital movement easier, create specialized financial ecosystems, and link big national projects to investable global vehicles.&lt;/p&gt;
+&lt;p&gt;This is where BlackRock becomes strategically useful. Firms like BlackRock do not only bring money. They bring validation. If they take Turkey seriously in energy transition, sustainable finance, and infrastructure, other pools of capital pay attention too.&lt;/p&gt;
+&lt;h2 id=&#34;why-blackrocks-strategy-also-makes-sense&#34;&gt;Why BlackRock&amp;rsquo;s strategy also makes sense&lt;/h2&gt;
+&lt;p&gt;I think BlackRock is acting rationally here. Turkey is volatile, yes. But volatility and irrelevance are not the same thing. A country with industrial scale, a large domestic market, a strategic geography, ambitious renewable targets, and ongoing financial normalization can be exactly the kind of place a global asset manager studies carefully.&lt;/p&gt;
+&lt;p&gt;BlackRock does not need Turkey to be risk-free. It needs Turkey to be legible and financeable.&lt;/p&gt;
+&lt;p&gt;That is why the Dolmabahçe meeting matters. It suggested that both sides are trying to make the same argument from different angles. Erdoğan is saying Turkey should be read as a strategic investment platform. BlackRock is testing whether that platform can be made investable in practice.&lt;/p&gt;
+&lt;p&gt;For me, that is the right conversation. Not flattery, not fantasy, and not denial of risk. Just a serious negotiation between a state that wants to rise in the financial hierarchy and a capital giant looking for scale, transition, and influence. If Turkey gets the institutional follow-through right, that conversation could matter a lot more than one photograph at Dolmabahçe.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Future of Investment Companies: From Field Reports to Policy Influence</title>
+      <link>https://arda-akgul.com/blogs/economics/trade-industrial-policy/future-of-investment-companies/</link>
+      <guid>https://arda-akgul.com/blogs/economics/trade-industrial-policy/future-of-investment-companies/</guid>
+      <pubDate>Mon, 02 Mar 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think investment companies are quietly becoming something more than financial institutions. They still allocate capital, price risk, and sell products, of course. But if you look closely, the biggest firms are also building capabilities that look a lot like geopolitical research shops, intelligence platforms, and policy actors.&lt;/p&gt;
+&lt;p&gt;That shift makes sense to me. Markets no longer move only on earnings reports and interest rates. They move on shipping routes, export controls, election probabilities, sanctions, defense policy, and energy chokepoints. Once that becomes normal, the old image of the investment firm as a spreadsheet-only machine starts to look outdated.&lt;/p&gt;
+&lt;h2 id=&#34;the-strait-of-hormuz-is-the-perfect-case-study&#34;&gt;The Strait of Hormuz is the perfect case study&lt;/h2&gt;
+&lt;p&gt;If I wanted to explain this shift in one example, I would start with the Strait of Hormuz. The U.S. Energy Information Administration still describes it as the world&amp;rsquo;s most important oil transit chokepoint. In 2024, around 20 million barrels per day of crude oil and condensate moved through it, plus a huge share of global LNG trade.&lt;/p&gt;
+&lt;p&gt;That means a narrow stretch of water can reshape inflation expectations, tanker insurance, refinery margins, airline costs, central bank reaction functions, and defense postures across multiple regions. No serious investor with exposure to energy, transport, sovereign debt, or industrial equities can ignore that.&lt;/p&gt;
+&lt;h2 id=&#34;research-is-becoming-more-field-oriented&#34;&gt;Research is becoming more field-oriented&lt;/h2&gt;
+&lt;p&gt;This is where the modern investment company starts changing form. BlackRock has the BlackRock Investment Institute. KKR publishes macro and geopolitical work through its strategy apparatus. Bridgewater&amp;rsquo;s culture has long treated political and macro observation as part of the investment process. JPMorgan even built a formal Center for Geopolitics.&lt;/p&gt;
+&lt;p&gt;For me, the pattern is obvious. The firms that used to depend mainly on financial statements now want shipping data, satellite imagery, policy briefings, supply-chain contacts, regional experts, election probabilities, and scenario planning. They want to know not only what a company earned last quarter, but what a strait closure, sanctions package, election upset, or missile strike might do to the whole investment landscape.&lt;/p&gt;
+&lt;p&gt;That is not traditional finance. That is finance stretching into strategic intelligence.&lt;/p&gt;
+&lt;h2 id=&#34;this-is-not-espionage-but-it-is-adjacent&#34;&gt;This is not espionage, but it is adjacent&lt;/h2&gt;
+&lt;p&gt;I do not mean that major asset managers are turning into secret services. That would be melodramatic and wrong. But I do think they are moving into an espionage-adjacent zone where the premium is no longer just on public information, but on early interpretation, unconventional data, and field-level awareness.&lt;/p&gt;
+&lt;p&gt;A trader following AIS ship data, energy policy leaks, local-language political developments, and insurance market moves is doing something closer to open-source intelligence than old-school equity research. A global macro desk that talks to diplomats, former officials, local consultants, and corporate operators is already operating in a hybrid space between markets and statecraft.&lt;/p&gt;
+&lt;p&gt;What changes is not only the information set. It is the institutional ambition. Investment firms increasingly want to understand the world with enough depth that they can influence it too, whether through capital allocation, public commentary, board pressure, or informal policy access.&lt;/p&gt;
+&lt;h2 id=&#34;policy-influence-is-becoming-part-of-the-business-model&#34;&gt;Policy influence is becoming part of the business model&lt;/h2&gt;
+&lt;p&gt;I think this is the next step people still underestimate. Once a firm gets large enough, it stops being a passive observer of geopolitics. It becomes part of the environment that policymakers themselves watch.&lt;/p&gt;
+&lt;p&gt;BlackRock is a good example here. Through its size, research platform, and recurring public interventions, it already shapes how governments, regulators, and corporate leaders talk about inflation, energy transition, debt markets, and infrastructure finance. The same is increasingly true, in smaller ways, for other major firms with serious research arms.&lt;/p&gt;
+&lt;p&gt;That means the future investment company may need three things at once: financial skill, research depth, and political fluency. A firm that only understands valuation will know too little. A firm that understands global systems faster can price the future more aggressively and, in some cases, help shape it.&lt;/p&gt;
+&lt;h2 id=&#34;what-does-this-mean-for-the-rest-of-us&#34;&gt;What does this mean for the rest of us?&lt;/h2&gt;
+&lt;p&gt;For me, it means markets are becoming less separable from geopolitics than many textbooks still imply. The analyst of the future will need to read sanctions like earnings guidance, shipping disruptions like inflation data, and security alliances like industry policy.&lt;/p&gt;
+&lt;p&gt;The Strait of Hormuz makes that clear. A portfolio manager with no view on it is not apolitical. They are just underinformed.&lt;/p&gt;
+&lt;p&gt;That is why I think investment companies are changing in front of us. They are not leaving finance behind. They are absorbing more of the real world into finance. And once they do that, the line between market research, geopolitical analysis, and policy influence becomes much thinner than most people realize.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Renaissance Economics</title>
+      <link>https://arda-akgul.com/blogs/economics/renaissance-economics/</link>
+      <guid>https://arda-akgul.com/blogs/economics/renaissance-economics/</guid>
+      <pubDate>Fri, 20 Feb 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;People usually talk about the Renaissance as if it were a miracle of genius. Great artists appeared, science accelerated, architecture changed, humanism flourished, and Europe somehow became more self-aware. I do not reject any of that. But I think the miracle looks less mysterious once you ask an economic question first: who financed all of this, and under what conditions?&lt;/p&gt;
+&lt;h2 id=&#34;florence-was-not-just-beautiful-it-was-rich&#34;&gt;Florence was not just beautiful. It was rich.&lt;/h2&gt;
+&lt;p&gt;For me, Florence is the clearest starting point because it shows how culture can be built on commercial foundations without becoming less impressive. The city became powerful not simply because it loved art, but because it sat inside a dense financial and trading world. Textile production, merchant networks, credit systems, and banking families gave Florence surplus, and surplus creates options.&lt;/p&gt;
+&lt;p&gt;The Medici are the obvious symbol here, but I think the bigger point is structural. Once banking becomes sophisticated enough to move money across cities and political jurisdictions, patronage stops being random generosity. It becomes part of an entire urban system of prestige, influence, and risk management.&lt;/p&gt;
+&lt;p&gt;To understand the scale: by 1451, the Medici bank had a total capital formation of 72,000 florins, with branches spanning from London and Bruges to Venice, Milan, and Rome, making it the largest banking operation on record in fifteenth-century Florence 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Medici_Bank&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;[1]&lt;/a&gt;
+. As economic historian Raymond de Roover documented, the Rome branch alone generated more profits than any other branch, primarily through its role as fiscal agent of the papacy 
+
+
+&lt;a
+  href=&#34;https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/medici-bank-financial-and-commercial-operations/E8865702110452B1C5B0341407C0DBAC&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;[2]&lt;/a&gt;
+.&lt;/p&gt;
+&lt;h2 id=&#34;banking-changed-what-power-looked-like&#34;&gt;Banking changed what power looked like&lt;/h2&gt;
+&lt;p&gt;The Medici Bank mattered not only because it was wealthy, but because it showed how finance could translate into social authority. Money could build chapels, fund workshops, underwrite diplomacy, stabilize rulers, and signal legitimacy. That is an old truth, but Renaissance Italy made it unusually visible.&lt;/p&gt;
+&lt;p&gt;This is also why I find the era so modern. We like to think of finance and culture as separate worlds, but the Renaissance shows the opposite. A strong banking system did not simply create private fortunes. It helped produce public beauty. That does not make patronage morally pure. It does make it economically real.&lt;/p&gt;
+&lt;h2 id=&#34;trade-routes-made-ideas-travel-faster&#34;&gt;Trade routes made ideas travel faster&lt;/h2&gt;
+&lt;p&gt;Renaissance Italy was not one unified nation-state. That fragmentation actually matters. City-states like Florence, Venice, and Genoa competed with one another in commerce, diplomacy, military affairs, and prestige. They were rivals, but rivalry can be productive.&lt;/p&gt;
+&lt;p&gt;Venice connected Europe to eastern Mediterranean trade. Genoa had its own financial and maritime reach. Florence specialized differently. Goods moved, but so did techniques, texts, accounting practices, and artistic styles. Once cities become nodes in a high-value network, ideas stop staying local for very long.&lt;/p&gt;
+&lt;p&gt;I think this is one reason the Renaissance spread with such force. It was not just driven by inspiration. It was carried by infrastructure.&lt;/p&gt;
+&lt;h2 id=&#34;patronage-was-a-market-even-when-it-looked-noble&#34;&gt;Patronage was a market, even when it looked noble&lt;/h2&gt;
+&lt;p&gt;Artists did not produce in a vacuum. Workshops needed commissions. Architects needed sponsors. Scholars needed protectors. Courts and merchant families wanted prestige. Churches wanted grandeur. Republics wanted symbolic legitimacy. All of that created demand.&lt;/p&gt;
+&lt;p&gt;Once you see that, Renaissance art starts to look less like isolated genius and more like high-end production inside a very competitive prestige economy. Michelangelo and Leonardo were extraordinary, obviously. But extraordinary talent still needs institutions, money, and buyers.&lt;/p&gt;
+&lt;p&gt;I do not mean that art was only a commodity. I mean the economic environment made ambitious work more thinkable. A society with concentrated wealth, urban rivalry, and symbolic competition will often spend heavily on visible excellence.&lt;/p&gt;
+&lt;h2 id=&#34;science-and-politics-grew-in-the-same-environment&#34;&gt;Science and politics grew in the same environment&lt;/h2&gt;
+&lt;p&gt;The same conditions that rewarded art also rewarded technical knowledge, engineering, navigation, and statecraft. If city-states are competing, rulers start caring about fortifications, bookkeeping, mapmaking, military design, and administrative sophistication. In that sense, the Renaissance was not only a cultural movement. It was a political economy of urban competition.&lt;/p&gt;
+&lt;p&gt;That is why I like calling it &amp;ldquo;Renaissance economics.&amp;rdquo; It reminds me that culture does not float above material life. It grows through it. Where there is trade, credit, rivalry, and surplus, there is often also experimentation. Some of that becomes art. Some becomes science. Some becomes power.&lt;/p&gt;
+&lt;h2 id=&#34;why-does-this-still-matter&#34;&gt;Why does this still matter?&lt;/h2&gt;
+&lt;p&gt;Because we still romanticize creativity in ways that hide its material base.&lt;/p&gt;
+&lt;p&gt;If a country wants more design, better science, stronger institutions, or richer culture, it cannot only ask for talent. It also has to ask how cities are financed, how surplus is created, how patronage works, and whether ambitious people have systems that can support them.&lt;/p&gt;
+&lt;p&gt;For me, that is the real lesson of Renaissance Italy. Florence did not produce brilliance out of thin air. It produced brilliance out of trade, finance, rivalry, and ambition. Once I see it that way, the Renaissance becomes even more impressive, not less. It stops being a miracle and starts looking like a civilization that had learned how to turn economic power into cultural power.&lt;/p&gt;
+&lt;p&gt;As economist Richard Goldthwaite argued in his study of Florentine capitalism, &amp;ldquo;the Medici bank was the most extensive on record in fifteenth-century Florence,&amp;rdquo; and its records reveal a society where cultural patronage and commercial surplus were inseparable 
+
+
+&lt;a
+  href=&#34;https://gwern.net/doc/history/medici/1987-goldthwaite.pdf&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;[3]&lt;/a&gt;
+.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Wikipedia, &amp;ldquo;Medici Bank.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Medici_Bank&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://en.wikipedia.org/wiki/Medici_Bank&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Raymond de Roover, &amp;ldquo;Medici Bank: Financial and Commercial Operations,&amp;rdquo; &lt;em&gt;The Journal of Economic History&lt;/em&gt;, Cambridge University Press. 
+
+
+&lt;a
+  href=&#34;https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/medici-bank-financial-and-commercial-operations/E8865702110452B1C5B0341407C0DBAC&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/medici-bank-financial-and-commercial-operations/E8865702110452B1C5B0341407C0DBAC&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Richard Goldthwaite, &amp;ldquo;The Medici Bank and the World of Florentine Capitalism.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://gwern.net/doc/history/medici/1987-goldthwaite.pdf&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://gwern.net/doc/history/medici/1987-goldthwaite.pdf&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>Thinking in Game Theory</title>
+      <link>https://arda-akgul.com/blogs/economics/game-theory/thinking-in-game-theory/</link>
+      <guid>https://arda-akgul.com/blogs/economics/game-theory/thinking-in-game-theory/</guid>
+      <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think game theory is one of the few ideas from economics that genuinely changes how you look at ordinary life. Not because it turns the world into a cold math puzzle, but because it forces you to notice something simple and important: your best decision often depends on what you think someone else is about to do.&lt;/p&gt;
+&lt;p&gt;That sounds obvious when stated like that. But once I started taking it seriously, a lot of things began to look different to me. Price wars looked different. Diplomacy looked different. Even basic everyday situations, like whether to cooperate, trust, wait, or move first, started to feel more structured.&lt;/p&gt;
+&lt;h2 id=&#34;why-is-game-theory-so-useful&#34;&gt;Why is game theory so useful?&lt;/h2&gt;
+&lt;p&gt;Because most real decisions are not made in isolation.&lt;/p&gt;
+&lt;p&gt;In standard economics, it is easy to imagine a person facing prices and constraints as if the outside world were fixed. Game theory interrupts that comfort. It says the world is full of other players, and they are watching, guessing, bluffing, adapting, and learning at the same time. Once that is true, strategy matters.&lt;/p&gt;
+&lt;p&gt;For me, that is the intellectual thrill of it. Game theory sits between economics and psychology. It is formal enough to be analytical, but human enough to be messy.&lt;/p&gt;
+&lt;h2 id=&#34;the-prisoners-dilemma-is-famous-for-a-reason&#34;&gt;The prisoner&amp;rsquo;s dilemma is famous for a reason&lt;/h2&gt;
+&lt;p&gt;The prisoner&amp;rsquo;s dilemma still works because it captures a frustration almost everyone has felt. Two people would be better off cooperating, but each has an incentive to defect if they fear the other side will do the same.&lt;/p&gt;
+&lt;p&gt;That is not just a classroom story. Firms cutting prices too aggressively can trap themselves in it. Countries entering arms races can trap themselves in it. Even friends or classmates deciding whether to share effort or free-ride can fall into the same structure.&lt;/p&gt;
+&lt;p&gt;What I like about the prisoner&amp;rsquo;s dilemma is that it shows how bad outcomes do not always come from bad intentions. Sometimes they come from incentives that make distrust look rational.&lt;/p&gt;
+&lt;h2 id=&#34;nash-equilibrium-made-strategy-sharper&#34;&gt;Nash equilibrium made strategy sharper&lt;/h2&gt;
+&lt;p&gt;John Nash&amp;rsquo;s big contribution was giving us a way to think about strategic stability. A Nash equilibrium is a situation where no player has an incentive to change their action unilaterally, given what the other players are doing. Nash proved in 1950 that every finite game has at least one equilibrium, a result so fundamental that it earned him the 1994 Nobel Memorial Prize in Economic Sciences, shared with John Harsanyi and Reinhard Selten 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Nash_equilibrium&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;[1]&lt;/a&gt;
+.&lt;/p&gt;
+&lt;p&gt;I remember first encountering that idea and finding it both elegant and slightly depressing. Elegant, because it gives structure to strategic interaction. Depressing, because equilibrium does not mean fairness, efficiency, or happiness. It only means no one can improve their position alone.&lt;/p&gt;
+&lt;p&gt;That distinction matters a lot. People hear &amp;ldquo;equilibrium&amp;rdquo; and imagine order. But some equilibria are ugly. A hostile geopolitical standoff can be an equilibrium. A low-trust business environment can be an equilibrium. A mediocre but stable market structure can be an equilibrium too.&lt;/p&gt;
+&lt;h2 id=&#34;firms-are-always-playing-games&#34;&gt;Firms are always playing games&lt;/h2&gt;
+&lt;p&gt;I think business students should learn game theory early because firms almost never compete in a vacuum. An airline deciding prices is watching rival airlines. A telecom operator pricing new data packages is watching the other operators. Even a luxury brand deciding how exclusive to remain is making a strategic move in relation to competitors and consumers.&lt;/p&gt;
+&lt;p&gt;This is why concepts like first-mover advantage, credible commitment, repeated games, and signaling are so useful. A company does not just choose an action. It also sends information. Sometimes the point of a move is not immediate profit. Sometimes the point is to shape expectations.&lt;/p&gt;
+&lt;p&gt;If a firm cuts prices, expands capacity, or publicly commits to a long-term market, it may be trying to alter the beliefs of everyone else around the table. That is pure game theory.&lt;/p&gt;
+&lt;h2 id=&#34;geopolitics-may-be-the-biggest-game-of-all&#34;&gt;Geopolitics may be the biggest game of all&lt;/h2&gt;
+&lt;p&gt;I probably enjoy game theory most when I use it to think about geopolitics. Deterrence, sanctions, trade wars, alliance commitments, military escalation, all of these are strategic interaction problems.&lt;/p&gt;
+&lt;p&gt;Take the Strait of Hormuz, the South China Sea, or even NATO signaling toward Russia. In each case, the issue is not only material power. It is also beliefs. What does the other side think you will tolerate? What do they think you will retaliate against? What are they trying to communicate without fully acting?&lt;/p&gt;
+&lt;p&gt;That is why miscalculation matters so much. In game theory terms, players do not just choose strategies. They choose strategies under incomplete information. And once information is incomplete, fear, bluff, and signaling can become as powerful as weapons or tariffs.&lt;/p&gt;
+&lt;h2 id=&#34;i-use-game-theory-in-smaller-ways-too&#34;&gt;I use game theory in smaller ways too&lt;/h2&gt;
+&lt;p&gt;I do not mean that I walk around Ankara turning every coffee decision into a payoff matrix. But I do find myself using game-theoretic thinking in ordinary situations. If I know another person is waiting to see whether I commit first, that changes my decision. If I think cooperation can become repeated and reputational, I act differently than I would in a one-off interaction.&lt;/p&gt;
+&lt;p&gt;For me, that is the real value of game theory. It does not tell you the future with certainty. It trains you to see structure in strategic situations that otherwise feel random.&lt;/p&gt;
+&lt;p&gt;And once you see that structure, you become a little less naive. You start asking better questions. Not just &amp;ldquo;What do I want?&amp;rdquo; but &amp;ldquo;What does the other player think I will do?&amp;rdquo; That one shift is often enough to make the whole world look more interesting.&lt;/p&gt;
+&lt;p&gt;As Roger Myerson, the 2007 Nobel laureate in economics, put it: &amp;ldquo;game theory is the study of mathematical models of strategic interaction among rational decision-makers&amp;rdquo; and has become &amp;ldquo;a sort of umbrella or &amp;lsquo;unified field&amp;rsquo; theory for the rational side of social science&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Game_theory&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;[2]&lt;/a&gt;
+.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Wikipedia, &amp;ldquo;Nash Equilibrium.&amp;rdquo; 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Nash_equilibrium&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://en.wikipedia.org/wiki/Nash_equilibrium&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Roger Myerson, &amp;ldquo;Game Theory: Analysis of Conflict,&amp;rdquo; Harvard University Press, 1991. 
+
+
+&lt;a
+  href=&#34;https://en.wikipedia.org/wiki/Game_theory&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://en.wikipedia.org/wiki/Game_theory&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>Türkiye Varlık Fonu: Finansal Geleceğimizin Teminatı</title>
+      <link>https://arda-akgul.com/blogs/economics/trade-industrial-policy/turkiye-varlik-fonu-finansal-gelecek/</link>
+      <guid>https://arda-akgul.com/blogs/economics/trade-industrial-policy/turkiye-varlik-fonu-finansal-gelecek/</guid>
+      <pubDate>Sun, 14 Dec 2025 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Türkiye&amp;rsquo;de &amp;ldquo;varlık fonu&amp;rdquo; dendiğinde insanların aklına ya petrol zengini Körfez ülkeleri geliyor ya da fazla siyasi bulunan büyük devlet yapıları. Ben meseleye biraz daha farklı bakıyorum. Benim için asıl soru şu: Türkiye, yıllık bütçe mantığının ötesinde düşünebilen ve stratejik sektörlere uzun vadeli sermaye yönlendirebilen bir kuruma sahip mi?&lt;/p&gt;
+&lt;h2 id=&#34;türkiye-varlık-fonu-tam-olarak-nedir&#34;&gt;Türkiye Varlık Fonu tam olarak nedir?&lt;/h2&gt;
+&lt;p&gt;Türkiye Varlık Fonu, 
+
+
+&lt;a
+  href=&#34;https://www.tvf.com.tr/uploads/file/law-no-6741-eng-2025-amendment.pdf&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;6741 sayılı Kanun&lt;/a&gt;
+ ile kuruldu ve kendi tanımıyla bir &amp;ldquo;
+
+
+&lt;a
+  href=&#34;https://www.tvf.com.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;varlığa dayalı kalkınma fonu&lt;/a&gt;
+.&amp;rdquo; Bu ifade bence önemli. Çünkü TVF, Norveç tipi bir petrol gelirleri biriktirme kasası değil. Zaten Türkiye&amp;rsquo;nin yapısı da buna uygun değil. TVF&amp;rsquo;nin mantığı, mevcut stratejik kamu varlıklarını daha etkili yönetmek, bunların değerini artırmak, büyük ölçekli yatırımlara sermaye sağlamak ve finansal piyasaları derinleştirmek.&lt;/p&gt;
+&lt;p&gt;Fonun 
+
+
+&lt;a
+  href=&#34;https://www.tvf.com.tr/en/who-we-are/about-us/our-mandate&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;resmî yol haritasında&lt;/a&gt;
+ dört ana başlık öne çıkıyor: fondaki varlıkların değerini artırmak, yurt içi stratejik yatırımları hayata geçirmek, uluslararası yatırım fırsatlarını değerlendirmek ve sermaye piyasalarını derinleştirmek. Benim dikkatimi çeken nokta şu: burada mesele sadece mülkiyet değil, koordinasyon. Yani dağınık duran kamu varlıklarını aynı stratejik vizyon altında toplamak.&lt;/p&gt;
+&lt;h2 id=&#34;bu-fon-neden-sadece-bir-portföy-listesi-değil&#34;&gt;Bu fon neden sadece bir portföy listesi değil?&lt;/h2&gt;
+&lt;p&gt;TVF&amp;rsquo;ye sadece &amp;ldquo;hangi şirketler var?&amp;rdquo; diye bakınca konunun yarısı kaçıyor. Çünkü 
+
+
+&lt;a
+  href=&#34;https://www.tvf.com.tr/en/our-portfolio&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;portföy yapısı&lt;/a&gt;
+ aslında Türkiye&amp;rsquo;nin ekonomik sinir sisteminin bir özeti gibi. Finansal hizmetlerde Ziraat Bankası, Halkbank, VakıfBank, Borsa İstanbul, Türkiye Sigorta ve Türkiye Hayat Emeklilik var. Enerjide BOTAŞ, TPAO, TVF Enerji ve rafineri-petrokimya yatırımları var. Teknoloji ve telekom tarafında Turkcell, Türksat ve Türk Telekom bulunuyor. Ulaştırma ve lojistikte THY, PTT ve İzmir Alsancak Limanı dikkat çekiyor. Gayrimenkul tarafında ise İstanbul Finans Merkezi gibi çok daha geniş bir vizyonun parçası olan varlıklar öne çıkıyor.&lt;/p&gt;
+&lt;p&gt;Burada benim gördüğüm şey, rastgele bir portföy değil. TVF&amp;rsquo;nin ana sayfası bugün fonun 
+
+
+&lt;a
+  href=&#34;https://www.tvf.com.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;7 farklı sektörden 36 şirket, 2 lisans ve taşınmazlardan oluşan&lt;/a&gt;
+ bir yapıya sahip olduğunu ve 2 trilyon TL özkaynak büyüklüğüne ulaştığını söylüyor. Bu, bilanço büyüklüğünden daha fazla bir anlam taşıyor. Çünkü bu şirketlerin çoğu enerji arz güvenliği, kredi genişlemesi, lojistik kapasite, veri altyapısı ve uluslararası bağlantı bakımından Türkiye&amp;rsquo;nin omurgasında yer alıyor.&lt;/p&gt;
+&lt;h2 id=&#34;asıl-mesele-devlet-kapasitesi&#34;&gt;Asıl mesele devlet kapasitesi&lt;/h2&gt;
+&lt;p&gt;Ben TVF tartışmasını tam burada önemsiyorum. Türkiye gibi büyümek, dış şoklara karşı dayanıklı olmak ve stratejik sektörlerde ölçek yakalamak isteyen ülkeler sadece piyasanın kendiliğinden vereceği kararlara bırakılamaz. Devlet kapasitesi dediğim şey tam da bu: hangi sektörlerin kritik olduğunu görebilmek, oralara sermaye yönlendirebilmek ve bunu kısa vadeli siyasi döngülerin ötesinde yapabilmek.&lt;/p&gt;
+&lt;p&gt;TVF&amp;rsquo;nin 
+
+
+&lt;a
+  href=&#34;https://www.tvf.com.tr/en/who-we-are/about-us/our-mandate&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;resmî mandatında&lt;/a&gt;
+ cari açığı azaltacak yurt içi stratejik yatırımlar, finansal piyasaları derinleştirme ve uluslararası ortaklıklar kurma hedefleri özellikle vurgulanıyor. Bu hedefler bence kâğıt üzerinde kalmaması gereken türden hedefler. Enerji tarafında dışa bağımlılığı azaltmak, finans tarafında uzun vadeli kaynak üretmek, telekom ve veri altyapısında ölçek ekonomisi yaratmak ancak böyle bir koordinasyon kapasitesiyle mümkün olabilir.&lt;/p&gt;
+&lt;p&gt;Burada son yıllardaki finansman örnekleri de önemli. TVF, 
+
+
+&lt;a
+  href=&#34;https://www.tvf.com.tr/en/contact/disclosures/2025/twf-successfully-completes-11-billion-syndicated-loan-without-treasury-guarantee&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;25 Mart 2025&amp;rsquo;te&lt;/a&gt;
+ Hazine garantisi olmadan 20 bankanın katıldığı, 12 ülkeden ilgi gören 837 milyon euro ve 285 milyon dolar tutarında sendikasyon kredisi sağladı. Ben bu tür işlemleri sadece finans haberi olarak görmüyorum. Bu, dış dünyanın fonu nasıl fiyatladığını ve Türkiye&amp;rsquo;nin kurumsal finansman kapasitesine ne kadar güvendiğini gösteren bir test gibi.&lt;/p&gt;
+&lt;h2 id=&#34;eleştiriler-var-ama-doğru-soru-farklı&#34;&gt;Eleştiriler var, ama doğru soru farklı&lt;/h2&gt;
+&lt;p&gt;Elbette TVF etrafında yönetişim, şeffaflık ve hesap verebilirlik tartışmaları var. Zaten bu kadar büyük bir yapıda bunların olması normal. Bence de iyi yönetim, güçlü raporlama ve uluslararası standartlara uyum bir lüks değil, zorunluluk. Ama buradaki doğru soru &amp;ldquo;Türkiye böyle bir fonu neden kurdu?&amp;rdquo; değil. Doğru soru, &amp;ldquo;Türkiye böyle bir fonu nasıl daha güçlü, daha şeffaf ve daha etkili hale getirir?&amp;rdquo; olmalı.&lt;/p&gt;
+&lt;p&gt;Bu yüzden 
+
+
+&lt;a
+  href=&#34;https://www.tvf.com.tr/en/contact/disclosures/2025/twf-sustains-its-international-success-in-governance-and-sustainability&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;11 Temmuz 2025&amp;rsquo;te&lt;/a&gt;
+ TVF&amp;rsquo;nin Global SWF GSR sıralamasında puanını yüzde 80&amp;rsquo;e çıkarıp 20&amp;rsquo;nci sıraya yükseldiğini açıklaması bana önemli geliyor. Bu tek başına bütün eleştirileri bitirmez. Ama fonun uluslararası yönetişim dilini daha ciddiye aldığını gösterir. Benim açımdan mesele tam olarak bu: kurumu yok saymak değil, kurumu geliştirmek.&lt;/p&gt;
+&lt;p&gt;Türkiye&amp;rsquo;nin önünde enerji dönüşümü, finansal derinleşme, yeni sanayi yatırımları ve dış finansmana erişim gibi uzun vadeli başlıklar var. Bunların hiçbiri sadece günlük bütçe refleksiyle yönetilemez. Bu yüzden ben Türkiye Varlık Fonu&amp;rsquo;nu bir tartışma nesnesinden çok bir kapasite sınavı olarak görüyorum.&lt;/p&gt;
+&lt;p&gt;Her hamlesi doğru olmak zorunda değil. Zaten hiçbir büyük kurum böyle işlemez. Ama Türkiye&amp;rsquo;nin on yıllık, yirmi yıllık hedefleri olacaksa, o hedefleri taşıyacak kurumsal araçlara da ihtiyacı var. Benim için TVF&amp;rsquo;nin asıl anlamı burada başlıyor.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Japan Inc.: Why State-Directed Capitalism Worked, Stalled, and Still Matters</title>
+      <link>https://arda-akgul.com/blogs/economics/trade-industrial-policy/japan-inc/</link>
+      <guid>https://arda-akgul.com/blogs/economics/trade-industrial-policy/japan-inc/</guid>
+      <pubDate>Wed, 03 Dec 2025 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;When I think about capitalism from Ankara, my mind usually goes first to Wall Street, Silicon Valley, and the Anglo-American obsession with quarterly results. But Japan always interrupts that picture. For decades, Japan looked like a country where ministries, banks, manufacturers, and suppliers moved like parts of one disciplined machine. That machine got the nickname &amp;ldquo;Japan Inc.,&amp;rdquo; and I think it is one of the most important models to study.&lt;/p&gt;
+&lt;h2 id=&#34;why-did-japan-inc-work-so-well&#34;&gt;Why did Japan Inc. work so well?&lt;/h2&gt;
+&lt;p&gt;Japan found a way to make state coordination, corporate ambition, and industrial discipline reinforce each other instead of cancel each other out. The 
+
+
+&lt;a
+  href=&#34;https://www.meti.go.jp/english/aboutmeti/data/ahistory.html&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Ministry of International Trade and Industry&lt;/a&gt;
+, later reorganized into today&amp;rsquo;s METI, became the nerve center of postwar industrial policy. It did not run Japan like a Soviet planning board. It did something more effective: it coordinated technology imports, protected strategic sectors, nudged credit, and helped firms scale in industries where Japan wanted to dominate.&lt;/p&gt;
+&lt;p&gt;The results were huge. Japan&amp;rsquo;s 
+
+
+&lt;a
+  href=&#34;https://www.mofa.go.jp/j_info/japan/socsec/maruo/maruo_2.html&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Ministry of Foreign Affairs&lt;/a&gt;
+ notes that the economy grew at nearly 10 percent per year in the 1950s and 1960s. World Bank growth data show how extreme that period could get: real GDP growth hit 12.9 percent in 1968. METI&amp;rsquo;s own history also points out that Japan became the world&amp;rsquo;s largest automobile producer in 1980. That does not happen because of culture alone. It happens when the state, banks, trading companies, and manufacturers are all pulling in roughly the same direction.&lt;/p&gt;
+&lt;h2 id=&#34;keiretsu-made-long-termism-practical&#34;&gt;Keiretsu made long-termism practical&lt;/h2&gt;
+&lt;p&gt;For me, the most interesting part of Japan Inc. is not MITI by itself. It is the corporate structure around it. Keiretsu groups made long-termism practical. Cross-shareholding, main-bank relationships, and dense supplier networks meant firms could think in product cycles, not just earnings calls. Mitsubishi, Mitsui, Sumitomo, and other groups were not simply old boys&amp;rsquo; clubs. They were mechanisms for trust, financing, and production stability.&lt;/p&gt;
+&lt;p&gt;This matters more than people admit. A supplier will invest differently if it thinks the buyer will still be there in ten years. A bank lends differently if it sees itself as part of a long industrial relationship instead of a short trading opportunity. That is how Japan turned reliability into a competitive asset. Toyota did not only sell cars. Sony did not only sell electronics. They sold consistency, quality control, and the sense that the company behind the product was built to last.&lt;/p&gt;
+&lt;p&gt;Japan Inc. treated time itself as a competitive advantage.&lt;/p&gt;
+&lt;h2 id=&#34;so-why-did-it-stall&#34;&gt;So why did it stall?&lt;/h2&gt;
+&lt;p&gt;Because the same structure that works brilliantly in a catch-up phase can become heavy in a mature one.&lt;/p&gt;
+&lt;p&gt;When a country is trying to build steel, ships, semiconductors, and automobiles, coordination is powerful. When that same country needs to reward creative destruction and reallocate capital faster, coordination can start looking like inertia. A 
+
+
+&lt;a
+  href=&#34;https://www.rieti.go.jp/en/publications/summary/16030056.html&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;RIETI review of MITI&amp;rsquo;s legacy&lt;/a&gt;
+ argues that industrial policy often helped smooth structural adjustment, especially in declining industries. That was useful for social stability, but it also meant weaker pressure to let bad bets die quickly.&lt;/p&gt;
+&lt;p&gt;Then came the bubble. An 
+
+
+&lt;a
+  href=&#34;https://www.nber.org/papers/w5354&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;NBER paper&lt;/a&gt;
+ by Takatoshi Ito and Tokuo Iwaisako argued that Japanese land and stock prices after the mid-1987 surge could not be fully justified by fundamentals alone. Once that bubble burst, Japan entered the long aftermath that people now call the Lost Decades. World Bank series show growth dropping below 1 percent in 1992 and turning negative again later in the decade. Banks became cautious. Firms became defensive.&lt;/p&gt;
+&lt;p&gt;Demographics made the problem worse. 
+
+
+&lt;a
+  href=&#34;https://www.oecd.org/en/publications/working-better-with-age-japan_9789264201996-en.html&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;OECD work on ageing in Japan&lt;/a&gt;
+ noted that the country already had more than 50 people aged 65 and over for every 100 working-age adults in 2017, and projected that ratio to climb toward 79 by 2050. Even a very efficient industrial system struggles when the labor force shrinks, domestic demand softens, and the welfare burden rises.&lt;/p&gt;
+&lt;p&gt;So I do not think Japan Inc. failed because it was too statist or because it was not capitalist enough. I think it stalled because its old strengths, patient capital, protected relationships, incremental improvement, became less suited to an economy that needed faster reallocation and more risk-taking.&lt;/p&gt;
+&lt;h2 id=&#34;what-does-japan-still-teach&#34;&gt;What does Japan still teach?&lt;/h2&gt;
+&lt;p&gt;The lesson is not that every country should recreate keiretsu or empower a super-ministry and hope for the best. Even Japan itself has been pruning the old model. The Corporate Governance Code introduced in 2015 pushed listed firms to justify cross-shareholdings instead of treating them as untouchable. That tells me something important: Japan still values coordination, but it also knows coordination can harden into complacency.&lt;/p&gt;
+&lt;p&gt;For Turkey, this matters. Our debates often swing between romantic statism and blind faith in markets. Japan offers a harder and more serious middle position. Build competent institutions. Align finance with industrial capacity. Give firms a long horizon. But also force discipline, demand export performance, and do not confuse national strategy with permanent protection.&lt;/p&gt;
+&lt;p&gt;If Ankara wants deeper capabilities in batteries, rail systems, defense electronics, or advanced manufacturing, Japan is still worth studying. Not because it offers a template we can copy line by line, but because it proved that capitalism does not have to look purely Anglo-American to be world-class. It can be coordinated, relational, industrial, and still brutally effective.&lt;/p&gt;
+&lt;p&gt;That is why I keep coming back to Japan Inc. It was one of the most successful growth machines of the modern era, but it also became a warning. A model that helps a country rise can later slow it down if it starts preserving itself more than it preserves dynamism. For me, that tension is the real lesson.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

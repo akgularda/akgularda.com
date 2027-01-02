@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>5G on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/5g/</link>
+    <description>Recent content in 5G on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 03 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/5g/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>With 5G Standalone, IoT Will Be in Its Peak</title>
+      <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/with-5g-standalone-iot-will-be-in-its-peak/</link>
+      <guid>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/with-5g-standalone-iot-will-be-in-its-peak/</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;When people hear 5G, they still hear download speed. I think that framing is already stale. The interesting branch of 5G is not the marketing brochure for phones; it is 5G Standalone — the architecture where the control plane and user plane no longer lean on legacy 4G core scaffolding. That is when IoT stops being a pilot project and starts looking like a peak.&lt;/p&gt;
+&lt;p&gt;I keep coming back to a simple distinction: Non-Standalone 5G was a radio upgrade glued to an old core; Standalone is a new contract between devices, network slices, and the applications that rent capacity on them. For sensors, meters, trackers, and factory arms, the contract matters more than the peak megabits.&lt;/p&gt;
+&lt;h2 id=&#34;what-changes-when-the-core-is-actually-5g&#34;&gt;What changes when the core is actually 5G&lt;/h2&gt;
+&lt;p&gt;In NSA, the network still inherits 4G assumptions about session handling and policy. In SA, operators can use a 5G core end to end: finer network slicing, lower and more predictable latency, massive device attachment without treating every endpoint like a miniature smartphone. That is the layer where private 5G for plants, dense sensor grids, and remote actuation stop requiring heroics.&lt;/p&gt;
+&lt;p&gt;The device economics matter just as much. Once module prices and power profiles align with multi-year battery expectations, IoT stops needing a special story for every deployment. The interesting question becomes placement and stewardship, not whether the radio can carry the payload.&lt;/p&gt;
+&lt;h2 id=&#34;the-peak-is-operational-not-cinematic&#34;&gt;The peak is operational, not cinematic&lt;/h2&gt;
+&lt;p&gt;I do not think the peak will announce itself as a consumer moment. No one will take a selfie with a network slice. The peak will look boring from the outside:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Utilities reading and balancing loads without truck rolls as the default.&lt;/li&gt;
+&lt;li&gt;Logistics chains where cold-chain and location events are continuous, not sampled.&lt;/li&gt;
+&lt;li&gt;Manufacturing cells where a stopped conveyor and a network policy change are in the same operational console.&lt;/li&gt;
+&lt;li&gt;Cities that treat parking, waste, and environmental sensors as utilities rather than experiments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Critics will say NB-IoT and LTE-M already cover a lot of this. Fair — coverage exists. But SA is where capacity planning, slicing, and core automation start compounding. For me, that is the difference between a connected device and a connected system: the network can reason about classes of traffic instead of treating every packet as interchangeable phone data.&lt;/p&gt;
+&lt;h2 id=&#34;why-peak-does-not-mean-finished&#34;&gt;Why &amp;ldquo;peak&amp;rdquo; does not mean &amp;ldquo;finished&amp;rdquo;&lt;/h2&gt;
+&lt;p&gt;Saying IoT will be in its peak with 5G SA is not the same as saying the hard problems disappear. Security models for fleets of dumb-ish devices remain ugly. Spectrum and regulation still move slower than product decks. Interoperability is still where pilots go to die. And operators will monetize slices unevenly, so some industries get real isolation while others get a branding exercise.&lt;/p&gt;
+&lt;p&gt;That is why I am careful with the word peak. I do not mean saturation. I mean the period when the architecture finally matches the use cases people have been pitching since before the last spectrum auction. Once that match is real, the interesting work shifts from &amp;ldquo;can we connect it?&amp;rdquo; to &amp;ldquo;who is accountable when it fails?&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;For me, the real lesson of Standalone is institutional, not technical: networks that can slice, meter, and automate policy become part of how factories and cities are governed. Infrastructure always was. 5G SA just makes the invoice — and the responsibility — harder to hide.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Turkcell and Huawei&#39;s Integration on 5G</title>
+      <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/turkcell-huawei-5g-integration/</link>
+      <guid>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/turkcell-huawei-5g-integration/</guid>
+      <pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;When people talk about 5G, they often talk as if it were just a faster version of 4G. I think that misses the point. 5G is not only a consumer internet upgrade. It is a strategic infrastructure layer. Once I look at it that way, the Turkcell-Huawei relationship becomes much more interesting than a normal vendor deal.&lt;/p&gt;
+&lt;h2 id=&#34;this-is-not-a-new-relationship&#34;&gt;This is not a new relationship&lt;/h2&gt;
+&lt;p&gt;Turkcell and Huawei did not suddenly discover each other because 5G became fashionable. They have been building together for years. Back in 2019, Turkcell announced that its network had become the first in the world to run fully on Huawei&amp;rsquo;s cloud-native core architecture. Since then, the two companies have kept deepening the relationship around 5G, artificial intelligence, energy efficiency, and what Huawei now brands as 5.5G.&lt;/p&gt;
+&lt;p&gt;At Mobile World Congress, Turkcell and Huawei have repeatedly used the partnership to present Turkey as a serious next-generation connectivity market rather than a peripheral adopter. I think that matters because telecom infrastructure is path dependent. Once a carrier builds operational familiarity, integration layers, and vendor-specific optimization into its network, switching becomes expensive, technical, and political all at once.&lt;/p&gt;
+&lt;h2 id=&#34;the-technical-issue-is-integration-not-just-equipment&#34;&gt;The technical issue is integration, not just equipment&lt;/h2&gt;
+&lt;p&gt;This is why the Huawei debate is always misunderstood when it is reduced to antennas. A 5G network is not just radio equipment on towers. It includes the core network, orchestration software, edge computing potential, enterprise use cases, energy management, and long-term maintenance.&lt;/p&gt;
+&lt;p&gt;If Huawei is deeply present in those layers, then Turkcell is not simply buying hardware. It is building an ecosystem logic. That logic can be efficient. Huawei has scale, engineering depth, and a strong record in rapid telecom deployment. For an operator trying to control costs while keeping performance high, that is attractive.&lt;/p&gt;
+&lt;p&gt;From a purely technical perspective, I understand the appeal. Turkey wants higher-capacity networks, industrial connectivity, smart logistics, low-latency enterprise services, and stronger digital infrastructure. Those ambitions require partners that can actually build.&lt;/p&gt;
+&lt;h2 id=&#34;the-geopolitical-issue-is-harder&#34;&gt;The geopolitical issue is harder&lt;/h2&gt;
+&lt;p&gt;But the moment Huawei enters the story, technology becomes geopolitics.&lt;/p&gt;
+&lt;p&gt;The United States has spent years framing Huawei as a security risk and pushing allies to reduce dependency on Chinese telecom equipment. Europe has been more uneven, but the pressure is real there too. Turkey, meanwhile, is in a familiar position: a NATO member that still wants room to maneuver, buy, trade, and negotiate across multiple power centers instead of fully inheriting Washington&amp;rsquo;s technology map.&lt;/p&gt;
+&lt;p&gt;That is why I think the Turkcell-Huawei relationship says something broader about Turkey&amp;rsquo;s strategic posture. It reflects a country that still wants Western capital, Western market access, and Western security ties, but does not want to surrender every infrastructure decision to Western strategic preferences. In practice, that means balancing.&lt;/p&gt;
+&lt;h2 id=&#34;what-does-this-mean-for-turkey&#34;&gt;What does this mean for Turkey?&lt;/h2&gt;
+&lt;p&gt;For me, the biggest question is not whether Huawei is good or bad in the abstract. The real question is whether Turkey can use external vendors without becoming structurally dependent on them.&lt;/p&gt;
+&lt;p&gt;That means Turkey needs more than a purchase strategy. It needs a capability strategy. Domestic software layers, domestic cybersecurity competence, stronger local telecom suppliers, and real institutional oversight matter more than slogans about sovereignty. If those are weak, then any imported 5G stack, Chinese, European, or otherwise, creates dependency. If those are strong, the country has more room to bargain.&lt;/p&gt;
+&lt;p&gt;This is where the Turkcell-Huawei integration becomes a revealing test. It shows that Turkey is serious about building next-generation infrastructure, but it also exposes how difficult strategic autonomy really is. You cannot claim technological independence while importing everything that makes the system function. At the same time, you cannot build a national network by pretending large foreign vendors are optional.&lt;/p&gt;
+&lt;p&gt;I think Turkey&amp;rsquo;s real path lies somewhere in between. Work with whoever can deliver. But build domestic competence aggressively enough that partnership does not turn into submission. That is the line that matters.&lt;/p&gt;
+&lt;p&gt;So when I look at Turkcell and Huawei on 5G, I do not just see telecom engineering. I see a live example of how middle powers try to modernize under great-power competition. And honestly, that is where the story becomes much more important than download speed.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

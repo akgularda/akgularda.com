@@ -20,7 +20,7 @@ else:
     bold = Path('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf')
 pdfmetrics.registerFont(TTFont('CV', str(regular)))
 pdfmetrics.registerFont(TTFont('CV-Bold', str(bold)))
-out = ROOT / 'static/downloads/arda-akgul-cv.pdf'
+out = ROOT / 'downloads/arda-akgul-cv.pdf'
 out.parent.mkdir(parents=True, exist_ok=True)
 c = canvas.Canvas(str(out), pagesize=(595.28, 841.89))
 c.setTitle('Arda Akgül - Curriculum Vitae')

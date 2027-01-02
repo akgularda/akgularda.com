@@ -1,0 +1,41 @@
+name: Deploy Static HTML to GitHub Pages
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/configure-pages@v5
+      - run: python3 scripts/verify-search-seo.py
+      - run: python3 scripts/verify-machine-content.py
+      - run: python3 scripts/verify-geo.py
+      - run: node scripts/verify-edge.mjs
+      - name: Stage public site files
+        run: |
+          mkdir -p _site
+          cp -a . _site/
+          rm -rf _site/.git _site/.github _site/.claude _site/Planner-docs _site/docs _site/scripts _site/infra _site/data _site/README.md _site/memory.md _site/.gitignore _site/_site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

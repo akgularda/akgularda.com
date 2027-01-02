@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Enterprise Software on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/enterprise-software/</link>
+    <description>Recent content in Enterprise Software on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 22 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/enterprise-software/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>What Palantir Actually Builds</title>
+      <link>https://arda-akgul.com/publications/what-palantir-actually-builds/</link>
+      <guid>https://arda-akgul.com/publications/what-palantir-actually-builds/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think most people meet Palantir second-hand: documentary tone, courtroom tone, or the tone of a keynote slide. None of those are good substitutes for reading what the company publishes about its own systems. So I read the engineering material the way I would read a paper on distributed databases — slowly, with a highlighter, without performing a verdict for an audience that had already made up its mind.&lt;/p&gt;
+&lt;h2 id=&#34;the-product-is-integration-with-opinions&#34;&gt;The product is integration, with opinions&lt;/h2&gt;
+&lt;p&gt;Strip the branding and the core problem is familiar to anyone who has tried to run analysis across ten departments: data lives in incompatible stores, definitions disagree, and &amp;ldquo;one source of truth&amp;rdquo; is a slide rather than an artifact. Foundry-style platforms push on the same seam — ingest, normalize into shared types, expose datasets and interfaces that other tools can consume. The engineering posts talk about ontology modeling, lineage, and operational deployment the way infrastructure teams talk about anything else: constraints, failure modes, versioning.&lt;/p&gt;
+&lt;p&gt;Gotham sits on similar technical bones with a different deployment context. I care less about the acronym than about the pattern: put messy real-world entities into a model that software can query, then let workflows read from that model instead of from a folder of exports.&lt;/p&gt;
+&lt;p&gt;That is why I think the interesting debate is not &amp;ldquo;Palantir good or bad&amp;rdquo; as a personality test. The real question is whether the entity layer holds under disputed definitions — because that is where most large data projects quietly fail.&lt;/p&gt;
+&lt;h2 id=&#34;density-of-attention-is-the-honest-review&#34;&gt;Density of attention is the honest review&lt;/h2&gt;
+&lt;p&gt;Critics worry that firms in this niche sell magic. Some vendors do. The useful test is boring: can you find primary documentation, postmortems, or engineering write-ups that specify what the system does under load and under dispute over definitions? Palantir&amp;rsquo;s public engineering blog clears that bar often enough to reward reading.&lt;/p&gt;
+&lt;p&gt;I do not need to defend every client deployment to find the architecture worth studying. Infrastructure earns attention by being inspectable. Once I look at it that way, the firm becomes much more interesting as a case study than as a symbol. I inspected it. The inspection holds.&lt;/p&gt;
+&lt;p&gt;For me, that is the critical friend&amp;rsquo;s position I keep coming back to: study the stack before you outsource judgment to the headline.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;Palantir. (n.d.). &lt;em&gt;Engineering Blog&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://blog.palantir.com/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://blog.palantir.com/&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;Palantir. (n.d.). &lt;em&gt;Foundry Documentation&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://docs.palantir.com/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://docs.palantir.com/&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;Palantir. (n.d.). &lt;em&gt;Artificial Intelligence Platform (AIP)&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.palantir.com/platforms/aip/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.palantir.com/platforms/aip/&lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

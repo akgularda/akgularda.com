@@ -3,39 +3,39 @@ param(
 )
 
 $expectedFiles = @(
-    "content/blogs/business-industry/corporate-strategy/_index.md",
-    "content/blogs/business-industry/corporate-strategy/corporate-aesthetic-urban-space.md",
-    "content/blogs/business-industry/corporate-strategy/philips-paradox-healthcare-strategy.md",
-    "content/blogs/business-industry/corporate-strategy/values-companies-provide-chevron-mcdonalds-apple.md",
-    "content/blogs/economics/game-theory/thinking-in-game-theory.md",
-    "content/blogs/economics/renaissance-economics.md",
-    "content/blogs/economics/trade-industrial-policy/blackrock-erdogan-dolmabahce.md",
-    "content/blogs/economics/trade-industrial-policy/future-of-investment-companies.md",
-    "content/blogs/economics/trade-industrial-policy/japan-inc.md",
-    "content/blogs/economics/trade-industrial-policy/turkiye-varlik-fonu-finansal-gelecek.md",
-    "content/blogs/tech-computing/digital-infrastructure/_index.md",
-    "content/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping.md",
-    "content/blogs/tech-computing/digital-infrastructure/blockchain-problem-of-bitcoin.md",
-    "content/blogs/tech-computing/digital-infrastructure/turkcell-huawei-5g-integration.md",
-    "content/guides/everyday-sustainability-guides-turkey-2026.md",
-    "content/guides/real-time-tools-traders-analysts.md"
+    "blogs/business-industry/corporate-strategy/index.html",
+    "blogs/business-industry/corporate-strategy/corporate-aesthetic-urban-space/index.html",
+    "blogs/business-industry/corporate-strategy/philips-paradox-healthcare-strategy/index.html",
+    "blogs/business-industry/corporate-strategy/values-companies-provide-chevron-mcdonalds-apple/index.html",
+    "blogs/economics/game-theory/thinking-in-game-theory/index.html",
+    "blogs/economics/renaissance-economics/index.html",
+    "blogs/economics/trade-industrial-policy/blackrock-erdogan-dolmabahce/index.html",
+    "blogs/economics/trade-industrial-policy/future-of-investment-companies/index.html",
+    "blogs/economics/trade-industrial-policy/japan-inc/index.html",
+    "blogs/economics/trade-industrial-policy/turkiye-varlik-fonu-finansal-gelecek/index.html",
+    "blogs/tech-computing/digital-infrastructure/index.html",
+    "blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/index.html",
+    "blogs/tech-computing/digital-infrastructure/blockchain-problem-of-bitcoin/index.html",
+    "blogs/tech-computing/digital-infrastructure/turkcell-huawei-5g-integration/index.html",
+    "guides/everyday-sustainability-guides-turkey-2026/index.html",
+    "guides/real-time-tools-traders-analysts/index.html"
 )
 
 $contentFiles = @(
-    "content/blogs/business-industry/corporate-strategy/corporate-aesthetic-urban-space.md",
-    "content/blogs/business-industry/corporate-strategy/philips-paradox-healthcare-strategy.md",
-    "content/blogs/business-industry/corporate-strategy/values-companies-provide-chevron-mcdonalds-apple.md",
-    "content/blogs/economics/game-theory/thinking-in-game-theory.md",
-    "content/blogs/economics/renaissance-economics.md",
-    "content/blogs/economics/trade-industrial-policy/blackrock-erdogan-dolmabahce.md",
-    "content/blogs/economics/trade-industrial-policy/future-of-investment-companies.md",
-    "content/blogs/economics/trade-industrial-policy/japan-inc.md",
-    "content/blogs/economics/trade-industrial-policy/turkiye-varlik-fonu-finansal-gelecek.md",
-    "content/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping.md",
-    "content/blogs/tech-computing/digital-infrastructure/blockchain-problem-of-bitcoin.md",
-    "content/blogs/tech-computing/digital-infrastructure/turkcell-huawei-5g-integration.md",
-    "content/guides/everyday-sustainability-guides-turkey-2026.md",
-    "content/guides/real-time-tools-traders-analysts.md"
+    "blogs/business-industry/corporate-strategy/corporate-aesthetic-urban-space/index.html",
+    "blogs/business-industry/corporate-strategy/philips-paradox-healthcare-strategy/index.html",
+    "blogs/business-industry/corporate-strategy/values-companies-provide-chevron-mcdonalds-apple/index.html",
+    "blogs/economics/game-theory/thinking-in-game-theory/index.html",
+    "blogs/economics/renaissance-economics/index.html",
+    "blogs/economics/trade-industrial-policy/blackrock-erdogan-dolmabahce/index.html",
+    "blogs/economics/trade-industrial-policy/future-of-investment-companies/index.html",
+    "blogs/economics/trade-industrial-policy/japan-inc/index.html",
+    "blogs/economics/trade-industrial-policy/turkiye-varlik-fonu-finansal-gelecek/index.html",
+    "blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/index.html",
+    "blogs/tech-computing/digital-infrastructure/blockchain-problem-of-bitcoin/index.html",
+    "blogs/tech-computing/digital-infrastructure/turkcell-huawei-5g-integration/index.html",
+    "guides/everyday-sustainability-guides-turkey-2026/index.html",
+    "guides/real-time-tools-traders-analysts/index.html"
 )
 
 $missingFiles = @()
@@ -58,12 +58,10 @@ foreach ($relativePath in $contentFiles) {
     if ($content -match 'https://akgularda\.com') {
         $brokenImageRefs += "$relativePath (old domain)"
     }
-    # Imported articles now have valid local OG images. Check each actual file,
-    # instead of rejecting every /images/blogs/ reference indiscriminately.
     $imageRefs = [regex]::Matches($content, '/images/blogs/[^\s"''<>\)]+')
     foreach ($imageRef in $imageRefs) {
         $imagePath = ($imageRef.Value -split '[?#]')[0]
-        $localPath = Join-Path (Join-Path $SiteRoot 'static') $imagePath.TrimStart('/')
+        $localPath = Join-Path $SiteRoot $imagePath.TrimStart('/')
         if (-not (Test-Path -LiteralPath $localPath)) {
             $brokenImageRefs += "$relativePath -> $imagePath"
         }

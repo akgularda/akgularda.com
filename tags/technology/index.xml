@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Technology on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/technology/</link>
+    <description>Recent content in Technology on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 11 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/technology/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>The Blockchain Problem of Bitcoin</title>
+      <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/blockchain-problem-of-bitcoin/</link>
+      <guid>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/blockchain-problem-of-bitcoin/</guid>
+      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I already invest in Bitcoin, so this is not a hit piece. If anything, it is the opposite. I think the strongest way to stay bullish on Bitcoin is to be honest about what it does badly. And for me, the biggest weakness is still the same one it has had for years: the blockchain itself is not a very efficient place to scale global money.&lt;/p&gt;
+&lt;h2 id=&#34;bitcoin-solved-one-problem-brilliantly&#34;&gt;Bitcoin solved one problem brilliantly&lt;/h2&gt;
+&lt;p&gt;The original achievement still matters. In the 
+
+
+&lt;a
+  href=&#34;https://bitcoin.org/en/bitcoin-paper&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;white paper&lt;/a&gt;
+, Satoshi solved the double-spending problem without relying on a central authority. That is not a small thing. Bitcoin created digital scarcity and a settlement system that can survive without a state or a corporation sitting in the middle.&lt;/p&gt;
+&lt;p&gt;That is why I still take it seriously. Bitcoin is not just another fintech app. It is a monetary system with a different trust model.&lt;/p&gt;
+&lt;h2 id=&#34;but-the-base-layer-is-cramped-by-design&#34;&gt;But the base layer is cramped by design&lt;/h2&gt;
+&lt;p&gt;The problem begins the moment people try to confuse monetary importance with raw transaction efficiency.&lt;/p&gt;
+&lt;p&gt;Bitcoin&amp;rsquo;s base layer was never built to process the entire world&amp;rsquo;s daily retail activity directly. The 
+
+
+&lt;a
+  href=&#34;https://developer.bitcoin.org/reference/block_chain.html&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Bitcoin developer documentation&lt;/a&gt;
+ still reflects the basic constraint: block space is scarce, blocks arrive roughly every ten minutes, and under classic consensus rules a serialized block was limited to 1 MB. Even with later efficiency improvements like SegWit, the underlying design still forces competition for a finite settlement surface.&lt;/p&gt;
+&lt;p&gt;I actually think this scarcity is part of Bitcoin&amp;rsquo;s strength. It makes the chain expensive to attack and hard to bloat irresponsibly. But it also means the network becomes awkward the moment too many people want to use the base layer at once.&lt;/p&gt;
+&lt;h2 id=&#34;fees-are-not-a-bug-they-are-also-a-problem&#34;&gt;Fees are not a bug. They are also a problem&lt;/h2&gt;
+&lt;p&gt;Bitcoiners often say high fees are healthy because block space is valuable. I understand that argument. In a narrow security sense, it is true.&lt;/p&gt;
+&lt;p&gt;But if ordinary users cannot move funds cheaply during periods of congestion, then Bitcoin&amp;rsquo;s social usability weakens. In bull markets, mempools fill, fees spike, and small transactions become irrational. At exactly the moment interest rises, the user experience often gets worse. That is not fatal for Bitcoin as a settlement asset, but it is a real problem for Bitcoin as everyday money.&lt;/p&gt;
+&lt;h2 id=&#34;layer-2-helps-but-it-also-proves-the-point&#34;&gt;Layer 2 helps, but it also proves the point&lt;/h2&gt;
+&lt;p&gt;This is why the 
+
+
+&lt;a
+  href=&#34;https://lightning.network/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Lightning Network&lt;/a&gt;
+ matters so much. Lightning promises instant, low-cost payments by moving activity off-chain and using the base layer as a security anchor. I am not dismissing that. In fact, I think Lightning is one of the most important reasons to stay constructive on Bitcoin&amp;rsquo;s future.&lt;/p&gt;
+&lt;p&gt;But Lightning also proves the core point: the blockchain by itself is not enough.&lt;/p&gt;
+&lt;p&gt;Once a system needs payment channels, liquidity routing, wallet abstraction, and extra coordination layers to feel consumer-friendly, you are no longer defending the base chain as a universal transaction rail. You are defending it as a settlement layer beneath a stack. That is a much more realistic framing, and I think Bitcoin would benefit if more people admitted it openly.&lt;/p&gt;
+&lt;h2 id=&#34;there-is-also-an-efficiency-tradeoff&#34;&gt;There is also an efficiency tradeoff&lt;/h2&gt;
+&lt;p&gt;Bitcoin&amp;rsquo;s proof-of-work design gives it seriousness, neutrality, and costliness. I do not think those things are fake. But proof of work is still resource-intensive by nature. Even if you believe the energy criticism is often exaggerated or politically selective, the system undeniably converts real-world energy into monetary security.&lt;/p&gt;
+&lt;p&gt;I am not morally scandalized by that. Modern finance also has hidden physical costs everywhere. Still, if we are comparing architectures, Bitcoin is not an elegant high-throughput database. It is a deliberately expensive machine for producing irreversible monetary settlement. That is powerful, but it is not efficient in the everyday engineering sense.&lt;/p&gt;
+&lt;h2 id=&#34;why-am-i-still-bullish&#34;&gt;Why am I still bullish?&lt;/h2&gt;
+&lt;p&gt;Because I do not think Bitcoin needs to win every argument to remain important.&lt;/p&gt;
+&lt;p&gt;For me, Bitcoin&amp;rsquo;s strongest use case is not &amp;ldquo;Visa on-chain.&amp;rdquo; It is being the hardest, most credible, non-state monetary asset in the digital world. If that thesis holds, then the base layer only needs to do one thing exceptionally well: secure final settlement for a scarce asset people trust.&lt;/p&gt;
+&lt;p&gt;Everything else can be built around it, though not effortlessly. That is where I stay constructive. I do think Bitcoin can scale socially through layers, better wallet design, and more mature infrastructure. I just do not think the blockchain itself should be romanticized as if it has no tradeoffs.&lt;/p&gt;
+&lt;p&gt;That is the critical friend&amp;rsquo;s view I keep coming back to. Bitcoin is brilliant. Bitcoin is also clunky. The same design that makes it credible makes it hard to scale smoothly. I am still bullish because I think the monetary breakthrough is bigger than the engineering frustration. But the frustration is real, and pretending otherwise only makes the case weaker.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tesla Diner and Vision of Elon Musk</title>
+      <link>https://arda-akgul.com/blogs/business-industry/mobility-urban-systems/tesla-diner/</link>
+      <guid>https://arda-akgul.com/blogs/business-industry/mobility-urban-systems/tesla-diner/</guid>
+      <pubDate>Sat, 09 Aug 2025 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;You know, Tesla is known for electric cars, rocket launches, and ambitious projects that sound like they’re taken from a sci-fi novel. But one of Elon Musk’s latest ideas brings that futuristic vision to something much more about human life. It is food. It’s not just a place to eat; it’s how Elon Musk and Tesla think about lifestyle, technology, and the customer experience. And yes, it might just change how we think about grabbing a meal.&lt;/p&gt;
+&lt;h2 id=&#34;what-is-tesla-diner&#34;&gt;What is Tesla Diner?&lt;/h2&gt;
+&lt;p&gt;The Tesla Diner is part restaurant, part charging station, and part entertainment hub. The idea is simple: while your Tesla charges, you can enjoy a meal, watch a movie, and hang out in a space designed with Tesla’s signature sleekness. It’s the kind of place where your fries might be delivered by a robot and your coffee order could be confirmed by an AI system that already knows your caffeine habits. Think “drive-in cinema meets Apple Store meets 1950s diner.”&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://arda-akgul.com/images/blogs/tesla-diner/ardaakgultesla.jpg&#34; alt=&#34;Tesla Diner official website rendering and preview image&#34;&gt;
+&lt;em&gt;Tesla Diner website.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;it-has-opportunities-for-local-farming&#34;&gt;It Has Opportunities for Local Farming&lt;/h2&gt;
+&lt;p&gt;One thing that excites me is the potential opportunity held between Tesla Diners and local agriculture. Imagine if the food wasn’t just futuristic in service, but also fresh and locally sourced. Tesla already emphasizes sustainability in its products, so integrating local farming partnerships could be a logical next step. Local farmers could benefit from a steady supply contract, and customers get quality ingredients with a low environmental footprint. It’s the kind of eco-efficiency Elon Musk often talks about. It makes something better for the planet while making it more enjoyable for the user.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://arda-akgul.com/images/blogs/tesla-diner/ardaakgulteslatweet.png&#34; alt=&#34;X (Twitter) post revealing Tesla Diner architectural layout plans&#34;&gt;
+Source: 
+
+
+&lt;a
+  href=&#34;https://x.com/niccruzpatane/status/1947458657488175615&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://x.com/niccruzpatane/status/1947458657488175615&lt;/a&gt;
+&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Farm-to-table supply chain could make Tesla Diners sustainable and support local economies.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&#34;innovation&#34;&gt;Innovation&lt;/h2&gt;
+&lt;p&gt;Like everything Tesla does, the diner is likely to push the boundaries of what is normal. Ordering systems could be voice-activated, your car might recommend menu items based on your previous visits, and payments would be seamless. It means no card, no cash, just your Tesla account. The kitchen could be partially automated for consistency too. The Tesla app might even show live kitchen status updates: &amp;ldquo;Your burger is being grilled by RoboChef 3.0.&amp;rdquo; It’s more than food service; it’s a technology experience wrapped around a meal.&lt;/p&gt;
+&lt;h2 id=&#34;giving-orders-from-car&#34;&gt;Giving Orders from Car&lt;/h2&gt;
+&lt;p&gt;What would be the one of the most Tesla style features? I’d say, it is ordering while driving. You roll into the charging spot, tap a few buttons on your car’s screen, and your order is received. By the time you’ve plugged in, your food is already on its way. For anyone who values efficiency, or just hates the awkward “where do I stand?” moment in a busy restaurant, this is a dream. It’s also perfect for road trips when you want to stretch your legs while your food arrives instead of waiting in line.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Ordering directly from your Tesla screen could be the ultimate time-saver.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&#34;retrofuturistic-aesthetic&#34;&gt;Retrofuturistic Aesthetic&lt;/h2&gt;
+&lt;p&gt;Tesla isn’t going for a common “modern” look here. The diner’s design reportedly leans into a retrofuturistic style. Neon lights, chrome finishes, and design from the golden age of drive-in restaurants, but with a futuristic Tesla style. That blend of nostalgia and futurism isn’t accidental, it connects emotionally while still wowing you with innovation.&lt;/p&gt;
+&lt;h2 id=&#34;conclusion&#34;&gt;Conclusion&lt;/h2&gt;
+&lt;p&gt;The Tesla Diner is more than a place to eat. It’s a statement about how everyday activities, like having lunch, can be reimagined through design, tech, and sustainability. Just like how Tesla redefined cars, this could redefine the roadside stop. Whether it becomes the next big thing or just a cool novelty, one thing’s for sure: only Elon Musk could make a charging station feel like a trip to the future.&lt;/p&gt;
+&lt;h2 id=&#34;references&#34;&gt;References&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Lambert, F. (2024, May 3). Tesla to build a retro diner with charging stations and drive-in theater in Los Angeles. Electrek. 
+
+
+&lt;a
+  href=&#34;https://electrek.co/tesla-diner&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://electrek.co/tesla-diner&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Tesla Inc. (2025). Sustainability Report. 
+
+
+&lt;a
+  href=&#34;https://www.tesla.com/sustainability&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.tesla.com/sustainability&lt;/a&gt;
+&lt;/li&gt;
+&lt;li&gt;Lutz, A. (2024). The retrofuturism of Tesla Diner. Architectural Digest. 
+
+
+&lt;a
+  href=&#34;https://www.architecturaldigest.com/tesla-diner&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.architecturaldigest.com/tesla-diner&lt;/a&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

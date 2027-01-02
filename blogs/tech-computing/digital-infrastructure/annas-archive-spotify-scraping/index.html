@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <script>
+(function(){try{var s=localStorage.getItem('aa_theme');document.documentElement.setAttribute('data-theme',s||'light');}catch(e){}})();
+</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RY2DML1TZX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'wait_for_update': 500
+  });
+  gtag('js', new Date());
+  gtag('config', 'G-RY2DML1TZX');
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Did Anna&#39;s Archive Scrape Spotify&#39;s Library? | Arda Akgül</title>
+<meta name="description" content="I look at the likely technical logic behind Anna&#39;s Archive&#39;s Spotify dataset and what it says about scraping and open access culture.">
+<meta name="author" content="Arda Akgül">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:500, max-video-preview:-1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#FAF9F5">
+
+
+
+<link rel="canonical" href="https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/">
+<link rel="sitemap" type="application/xml" href="https://arda-akgul.com/sitemap.xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+
+
+  
+
+
+
+
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/downloads/*"}},{"not":{"href_matches":"/papers/*"}},{"not":{"href_matches":"/econ/api/*"}}]},"eagerness":"moderate"}],"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/downloads/*"}},{"not":{"href_matches":"/papers/*"}},{"not":{"href_matches":"/econ/*"}},{"not":{"href_matches":"/app/*"}},{"not":{"href_matches":"/summit/*"}}]},"eagerness":"conservative"}]}</script>
+
+<link rel="alternate" type="text/plain" href="https://arda-akgul.com/ai.txt" title="AI Context">
+<link rel="alternate" type="text/plain" href="https://arda-akgul.com/llms.txt" title="LLM Context">
+<link rel="alternate" type="text/plain" href="https://arda-akgul.com/llms-full.txt" title="Full LLM Context">
+<link rel="describedby" type="text/plain" href="https://arda-akgul.com/llms.txt" title="LLM Context">
+<link rel="ard" type="application/json" href="https://arda-akgul.com/.well-known/ard.json" title="ARD manifest">
+<link rel="ai-catalog" type="application/json" href="https://arda-akgul.com/.well-known/ai-catalog.json" title="AI catalog">
+<link rel="api-catalog" type="application/json" href="https://arda-akgul.com/.well-known/api-catalog" title="API catalog">
+<script>
+(function () {
+  try {
+    if (navigator.modelContext && navigator.modelContext.provideContext) {
+      navigator.modelContext.provideContext({
+        tools: [
+          {
+            name: "open_site_page",
+            description: "Open a canonical page of arda-akgul.com by short name: about, publications, experience, blogs, faq, contact, llms.",
+            inputSchema: {
+              type: "object",
+              properties: { page: { type: "string", enum: ["about", "publications", "experience", "blogs", "faq", "contact", "llms"] } },
+              required: ["page"]
+            },
+            execute: function (input) {
+              var map = { about: "/about/", publications: "/publications/", experience: "/experience/", blogs: "/blogs/", faq: "/faq/", contact: "/contact/", llms: "/llms.txt" };
+              var path = map[input.page] || "/about/";
+              window.location.href = path;
+              return { opened: path };
+            }
+          }
+        ]
+      });
+    }
+  } catch (e) {}
+})();
+</script>
+
+<link rel="alternate" type="text/markdown" href="https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/index.md" title="Markdown version">
+
+
+<meta property="og:title" content="How Did Anna&#39;s Archive Scrape Spotify&#39;s Library? | Arda Akgül">
+<meta property="og:description" content="I look at the likely technical logic behind Anna&#39;s Archive&#39;s Spotify dataset and what it says about scraping and open access culture.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/">
+<meta property="og:image" content="https://arda-akgul.com/images/blogs/og/annas-archive-spotify-scraping.png">
+<meta property="og:image:secure_url" content="https://arda-akgul.com/images/blogs/og/annas-archive-spotify-scraping.png">
+<meta property="og:image:alt" content="How Did Anna&#39;s Archive Scrape Spotify&#39;s Library?">
+<meta property="og:site_name" content="Arda Akgül">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Did Anna&#39;s Archive Scrape Spotify&#39;s Library? | Arda Akgül">
+<meta name="twitter:description" content="I look at the likely technical logic behind Anna&#39;s Archive&#39;s Spotify dataset and what it says about scraping and open access culture.">
+<meta name="twitter:image" content="https://arda-akgul.com/images/blogs/og/annas-archive-spotify-scraping.png">
+<meta name="twitter:url" content="https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/">
+<meta property="article:published_time" content="2026-01-31T00:00:00Z">
+<meta property="article:modified_time" content="2026-01-31T00:00:00Z">
+<meta property="article:section" content="Technology &amp; Public Life">
+<meta property="article:author" content="Arda Akgül">
+
+  
+
+  
+<link rel="me" href="https://www.linkedin.com/in/ardakgul">
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+
+
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+    
+  
+
+  
+
+
+
+
+
+  
+  
+    
+  
+
+
+
+
+  
+  
+  
+  
+
+  
+  
+    
+  
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+  
+  
+
+
+
+
+  
+  
+  
+  
+
+  
+  
+  
+  
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@id":"https://arda-akgul.com/#website","@type":"WebSite","about":{"@id":"https://arda-akgul.com/about/#person","@type":"Person","name":"Arda Akgül","url":"https://arda-akgul.com/about/"},"alternateName":["Arda Akgul","arda-akgul.com"],"description":"Economics and business student at TED University. Research and writing on trade, sustainability, energy policy, and technology.","inLanguage":["en","tr"],"name":"Arda Akgül","publisher":{"@id":"https://arda-akgul.com/#publisher"},"url":"https://arda-akgul.com/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@id":"https://arda-akgul.com/#publisher","@type":"Organization","logo":{"@type":"ImageObject","url":"https://arda-akgul.com/images/og-default.jpg"},"name":"Arda Akgül","url":"https://arda-akgul.com/"}</script>
+
+
+
+  
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  
+
+
+  
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@id":"https://arda-akgul.com/about/#person","@type":"Person","affiliation":[{"@type":"CollegeOrUniversity","name":"TED University"},{"@type":"ResearchOrganization","alternateName":"TEDUsTRC","name":"TED University Sustainable Trade Research Center"},{"@type":"ResearchOrganization","name":"DASAM (Diplomasi ve Stratejik Araştırmalar Merkezi)"},{"@type":"Organization","name":"SDCofA (Strategic Data Company of Ankara)"},{"@type":"Organization","name":"TEDU Economics Research Union"},{"@type":"Organization","name":"RadioTEDU"}],"alternateName":"Arda Akgul","contactPoint":[{"@type":"ContactPoint","availableLanguage":["English","Turkish"],"contactType":"professional contact","email":"mailto:ardakgul4@gmail.com","url":"https://arda-akgul.com/contact/"}],"description":"Economics and business student at TED University. Research and writing on trade, sustainability, energy policy, and technology.","email":"mailto:ardakgul4@gmail.com","familyName":"Akgül","givenName":"Arda","hasCredential":[{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"McKinsey Forward Program"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Economics of Money and Banking"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Introduction to Data Science"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Microsoft Excel Temelleri"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Basic Concepts and Major Advantages of Web Conferences"},{"@type":"EducationalOccupationalCredential","credentialCategory":"certification","name":"Birey ve Aileler için Afet Bilinci Eğitimi Programı"}],"hasOccupation":{"@type":"Occupation","name":"Economics and Business Administration Student"},"homeLocation":{"@type":"Place","name":"TED University | Ankara"},"image":"https://arda-akgul.com/images/ardaakgul.jpg","jobTitle":"Economics and Business Administration Student","knowsAbout":["Economics","Trade","Sustainability","Energy policy","Institutions","Technology in public life","Student media","Game theory","Mathematics","Battery technology","Electric vehicles","Blockchain","Cryptography","ESG","Sustainable finance","Financial analysis","Portfolio management","Geopolitical risk","Python"],"knowsLanguage":["English","Turkish"],"mainEntityOfPage":"https://arda-akgul.com/about/","memberOf":[{"@type":"Organization","name":"TEDU Economics Research Union"},{"@type":"Organization","name":"RadioTEDU"}],"name":"Arda Akgül","sameAs":["https://www.linkedin.com/in/ardakgul","https://github.com/akgularda","https://medium.com/@ardakgul","https://x.com/ardakgul","https://orcid.org/0009-0007-9376-9933"],"url":"https://arda-akgul.com/about/","worksFor":{"@type":"ResearchOrganization","alternateName":"TEDUsTRC","name":"TED University Sustainable Trade Research Center"}}</script>
+
+
+
+  
+  
+    
+  
+  
+  
+    
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    
+    
+    
+  
+<script type="application/ld+json">{"@context":"https://schema.org","@id":"https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/","@type":"BlogPosting","articleSection":"Technology \u0026 Public Life","author":{"@id":"https://arda-akgul.com/about/#person","@type":"Person","name":"Arda Akgül","url":"https://arda-akgul.com/about/"},"dateModified":"2026-01-31T00:00:00Z","datePublished":"2026-01-31T00:00:00Z","description":"I look at the likely technical logic behind Anna's Archive's Spotify dataset and what it says about scraping and open access culture.","genre":"Spotify","headline":"How Did Anna's Archive Scrape Spotify's Library?","image":"https://arda-akgul.com/images/blogs/og/annas-archive-spotify-scraping.png","inLanguage":"en-us","isPartOf":{"@id":"https://arda-akgul.com/#website"},"mainEntityOfPage":{"@id":"https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/","@type":"WebPage"},"name":"How Did Anna's Archive Scrape Spotify's Library?","primaryImageOfPage":{"@type":"ImageObject","url":"https://arda-akgul.com/images/blogs/og/annas-archive-spotify-scraping.png"},"publisher":{"@id":"https://arda-akgul.com/#publisher"},"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".prose"]},"timeRequired":"PT3M","url":"https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/","wordCount":723}</script>
+  
+
+
+
+
+
+
+
+  
+  
+  
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+  
+  
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://arda-akgul.com/","name":"Home","position":1},{"@type":"ListItem","item":"https://arda-akgul.com/blogs/","name":"Writing","position":2},{"@type":"ListItem","item":"https://arda-akgul.com/blogs/tech-computing/","name":"Technology \u0026 Public Life","position":3},{"@type":"ListItem","item":"https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/","name":"Digital Infrastructure","position":4},{"@type":"ListItem","item":"https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/annas-archive-spotify-scraping/","name":"How Did Anna's Archive Scrape Spotify's Library?","position":5}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script defer src="/assets/js/main.js"></script>
+</head>
+<body class="page-inner">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="/" aria-label="Arda Akgül — Home">
+      <span class="brand__mark"><img src="/images/ardaakgul.jpg" alt="" width="40" height="40" decoding="async"></span>
+      <span class="brand__text">
+        <span class="brand__title">Arda Akgül</span>
+        <span class="brand__subtitle">Economics, research and public life.</span>
+      </span>
+    </a>
+    <div class="header-right">
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <a href="/blogs/" class="is-active" aria-current="page">Writing</a><a href="/projects/">Projects</a><a href="/publications/">Publications</a><a href="/music/">Music</a><a href="/about/">About</a><a href="/cv/">CV</a><a href="/contact/">Contact</a>
+      </nav>
+      <button class="cmd-trigger" type="button" data-cmd-open aria-label="Open quick search (Ctrl+K or Command+K)" title="Search (⌘K / Ctrl+K)">
+        <span>⌘K</span>
+      </button>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark Ink theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><span data-theme-label>Paper</span>
+      </button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg><span data-menu-label>Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+<div id="mobile-nav" class="mobile-nav" hidden>
+  <ul class="mobile-nav__list">
+    <li><a href="/">Home</a></li>
+    <li><a href="/blogs/" class="is-active" aria-current="page">Writing</a></li><li><a href="/projects/">Projects</a></li><li><a href="/publications/">Publications</a></li><li><a href="/music/">Music</a></li><li><a href="/about/">About</a></li><li><a href="/cv/">CV</a></li><li><a href="/contact/">Contact</a></li>
+  </ul>
+  <div class="mobile-nav__secondary">
+    <a class="tag" href="/aesthetic/">Aesthetic</a>
+    <a class="tag" href="/guides/">Guides</a>
+    <a class="tag" href="/experience/">Experience</a>
+    <a class="tag" href="/faq/">FAQ</a>
+    <a class="tag tag--accent" href="/econ/">Ekonomi Laboratuvarı</a>
+  </div>
+  <div class="mobile-nav__meta">
+    <span>Ankara, Türkiye</span>
+    <span><a href="mailto:ardakgul4@gmail.com">Email</a> · <a href="https://github.com/akgularda">GitHub</a> · <a href="/index.xml">RSS</a></span>
+  </div>
+</div>
+  <main id="main" tabindex="-1">
+<section class="page-hero page-hero--wide">
+  <div class="container">
+    <nav aria-label="Breadcrumb">
+  <ol class="breadcrumbs">
+    <li><a href="/">Home</a></li>
+    
+      
+    
+      
+      <li><a href="/blogs/">Writing</a></li>
+      
+    
+      
+      <li><a href="/blogs/tech-computing/">Technology &amp; Public Life</a></li>
+      
+    
+      
+      <li><a href="/blogs/tech-computing/digital-infrastructure/">Digital Infrastructure</a></li>
+      
+    
+    <li aria-current="page">How Did Anna&#39;s Archive Scrape Spotify&#39;s Library?</li>
+  </ol>
+</nav>
+    <h1>How Did Anna&#39;s Archive Scrape Spotify&#39;s Library?</h1><p class="page-hero__lead">I look at the likely technical logic behind Anna&#39;s Archive&#39;s Spotify dataset and what it says about scraping and open access culture.</p><div class="meta-row"><span>By Arda Akgül</span><time datetime="2026-01-31">31 January 2026</time><span>4 min read</span><span>English</span></div>
+    
+    <div class="reader-tools"><button type="button" class="reader-btn" data-speak-essay aria-pressed="false" hidden>Listen</button><button type="button" class="reader-btn" data-copy-md="index.md">Copy Markdown</button><span class="label" data-reader-status aria-live="polite"></span></div>
+  </div>
+</section>
+<section class="page-body">
+  <div class="container">
+    <div class="reading-grid">
+      <aside class="reading-toc-rail" aria-label="On this page">
+        <p class="reading-toc-rail__title">On this page</p>
+        <nav id="TableOfContents">
+  <ul>
+    <li><a href="#the-metadata-layer-was-the-easy-part">The metadata layer was the easy part</a></li>
+    <li><a href="#the-harder-part-was-the-audio">The harder part was the audio</a></li>
+    <li><a href="#why-does-this-matter-technically">Why does this matter technically?</a></li>
+    <li><a href="#the-ethics-are-not-simple">The ethics are not simple</a></li>
+    <li><a href="#what-does-this-reveal-about-open-access-culture">What does this reveal about open access culture?</a></li>
+  </ul>
+</nav>
+      </aside>
+      <div>
+        <details class="article-toc">
+          <summary>On this page</summary>
+          <nav id="TableOfContents">
+  <ul>
+    <li><a href="#the-metadata-layer-was-the-easy-part">The metadata layer was the easy part</a></li>
+    <li><a href="#the-harder-part-was-the-audio">The harder part was the audio</a></li>
+    <li><a href="#why-does-this-matter-technically">Why does this matter technically?</a></li>
+    <li><a href="#the-ethics-are-not-simple">The ethics are not simple</a></li>
+    <li><a href="#what-does-this-reveal-about-open-access-culture">What does this reveal about open access culture?</a></li>
+  </ul>
+</nav>
+        </details>
+        <article class="content-pane"><div class="prose"><p>When I first saw the claim that Anna&rsquo;s Archive had effectively mirrored Spotify&rsquo;s library, my reaction was not only amazement. It was recognition. This felt like one more episode in a very internet-native pattern: if a platform centralizes cultural access at global scale, somebody will eventually try to extract that access back out into an archive.</p>
+<h2 id="the-metadata-layer-was-the-easy-part">The metadata layer was the easy part</h2>
+<p>The least mysterious part of this story is the metadata. Spotify has long exposed huge amounts of track, album, artist, playlist, and identifier data through its developer ecosystem and platform structure. Even without downloading actual audio files, a determined scraper can map an enormous portion of the catalog by enumerating IDs, following artist-to-album links, tracking playlist relationships, and normalizing releases across regions and editions.</p>
+<p>That is why I do not think the real technical trick was &ldquo;finding the songs.&rdquo; The real trick was scaling the crawl, cleaning the metadata, and linking it into a usable archive structure. Anyone who has worked with public web data knows this is less glamorous than hacking, but often more important. Classification is power.</p>
+<h2 id="the-harder-part-was-the-audio">The harder part was the audio</h2>
+<p>This is where the public evidence gets thinner, and I need to be careful. Spotify&rsquo;s licensed audio is not openly downloadable through the normal developer API. So any claim that a full Spotify library was captured implies an additional acquisition layer beyond ordinary metadata crawling.</p>
+<p>My reading of the available reporting is that the pipeline was probably hybrid. Public or semi-public Spotify metadata would have been used to build the map, while the underlying audio appears to have been obtained through other channels, likely a mix of capture, pre-existing scene sources, user-contributed files, or other unauthorized collection methods. The exact extraction workflow is not fully documented publicly, so that part is an inference, not a confirmed line-by-line description.</p>
+<h2 id="why-does-this-matter-technically">Why does this matter technically?</h2>
+<p>Because it shows the difference between access and ownership on the modern internet.</p>
+<p>Spotify feels like an all-encompassing music library. But it is not a library in the archival sense. It is a licensed access platform. Songs appear, disappear, get region-locked, get reissued, or change in subtle ways users rarely notice. From an archivist&rsquo;s perspective, that is unstable. From a platform perspective, it is normal business.</p>
+<p>Anna&rsquo;s Archive sits on the opposite side of that logic. Its whole worldview is that cultural material should be indexable, preservable, and portable even when commercial platforms prefer controlled access. I do not think you can understand the Spotify episode without understanding that philosophical clash. This was not just scraping for convenience. It was also a statement about who gets to preserve culture.</p>
+<h2 id="the-ethics-are-not-simple">The ethics are not simple</h2>
+<p>I am sympathetic to preservation arguments. I also think people become too lazy when they assume &ldquo;open access&rdquo; automatically settles every ethical question.</p>
+<p>There is still a difference between preserving metadata, preserving access to out-of-print material, and redistributing a live commercial catalog that is built on ongoing licensing agreements. Musicians, labels, publishers, and platforms all sit somewhere inside that economic chain. Once a shadow archive appears, the moral story stops being clean.</p>
+<p>That is why I see the Spotify scrape as both technically fascinating and politically messy. On one side, it exposes how much of the modern cultural record sits inside private platforms that are not designed for long-term public memory. On the other, it raises obvious questions about consent, compensation, and the limits of archive activism.</p>
+<h2 id="what-does-this-reveal-about-open-access-culture">What does this reveal about open access culture?</h2>
+<p>For me, it reveals that open access culture has matured beyond books and papers. It is now moving into subscription media ecosystems that were built on the assumption of permanent platform control.</p>
+<p>Once that happens, scraping stops being only a technical act. It becomes an argument about whether the internet should preserve culture as a commons or rent it back to us through interfaces. I do not think this debate is going away. If anything, Spotify is exactly the kind of platform that makes it inevitable.</p>
+<p>So how did Anna&rsquo;s Archive probably do it? Not through one magic exploit. More likely through layered infrastructure: large-scale metadata crawling, aggressive normalization, cross-referencing, and some separate path to unauthorized file acquisition. The engineering story is real. But the bigger story, at least to me, is ideological. Archives are starting to challenge platforms on their own terrain.</p>
+</div></article>
+        <section class="home-section" aria-labelledby="related-title"><div class="section-top"><h2 id="related-title">Keep reading</h2><a class="text-link" href="/blogs/">Writing archive ↗</a></div><div class="writing-list">
+
+<article class="writing-entry">
+  <div class="entry-meta"><time datetime="2026-09-22">22 Sep 2026</time><span lang="en">English</span><span>3 min read</span></div>
+  <h3><a href="/publications/how-i-pay-for-everything/">How I Pay for Everything</a></h3>
+  <p>I think cashless daily life is less about ideology than visibility. Here is how a student budget runs on cards and instant transfers.</p>
+</article>
+
+
+<article class="writing-entry">
+  <div class="entry-meta"><time datetime="2026-09-22">22 Sep 2026</time><span lang="en">English</span><span>3 min read</span></div>
+  <h3><a href="/publications/why-i-stopped-fighting-the-cameras/">I Have Always Been Interested in Surveillance</a></h3>
+  <p>I have always found urban sensors interesting. I do not think surveillance is bad; I judge cameras by what they produce, not by the drama around them.</p>
+</article>
+</div></section>
+<div class="reading-footer"><p>Follow new essays and notes.</p><a class="button" href="/index.xml">Follow via RSS ↗</a><a class="text-link" href="/contact/">Contact the author ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer class="site-footer" data-nosnippet>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand__title"><span class="brand__dot" aria-hidden="true"></span>Arda Akgül</p>
+        <p class="footer-brand__text">Economics, forecasting, communications, and complex systems. TED University, Ankara.</p>
+      </div>
+      <nav class="footer-col" aria-label="Primary pages">
+        <p class="footer-col__title">Index</p>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blogs/">Writing</a></li>
+          <li><a href="/projects/">Projects</a></li>
+          <li><a href="/publications/">Publications</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/cv/">CV &amp; biography</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Additional pages">
+        <p class="footer-col__title">More</p>
+        <ul>
+          <li><a href="/aesthetic/">Aesthetic</a></li>
+          <li><a href="/experience/">Experience</a></li>
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/music/">Music</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/econ/">Ekonomi Laboratuvarı</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <p class="footer-col__title">Connect</p>
+        <ul>
+          <li><a href="mailto:ardakgul4@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/ardakgul" target="_blank" rel="external noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/akgularda" target="_blank" rel="external noopener noreferrer">GitHub</a></li>
+          <li><a href="https://medium.com/@ardakgul" target="_blank" rel="external noopener noreferrer">Medium</a></li>
+          <li><a href="https://x.com/ardakgul" target="_blank" rel="external noopener noreferrer">X</a></li>
+          <li><a href="https://scholar.google.com/scholar?q=author%3A%22Arda+Akg%C3%BCl%22" target="_blank" rel="external noopener noreferrer">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0009-0007-9376-9933" target="_blank" rel="external noopener noreferrer">ORCID</a></li>
+          <li><a href="/index.xml">RSS</a></li>
+          <li><a href="https://google.com/preferences/source?q=arda-akgul.com" target="_blank" rel="external noopener noreferrer">Follow on Google Search</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>
+        <a rel="license" href="http://creativecommons.org/publicdomain/zero/1.0/">CC0</a> —
+        To the extent possible under law, Arda Akgül has waived all copyright and related or neighboring rights to this work.
+      </p>
+      <ul class="footer-legal" aria-label="Legal and machine-readable links">
+        <li><a href="/privacy/">Privacy</a></li>
+        <li><a href="/cookies/">Cookies</a></li>
+        <li><a href="/terms/">Terms</a></li>
+        <li><a href="#" id="cookie-settings-btn">Cookie settings</a></li>
+        <li><a href="/llms.txt">llms.txt</a></li>
+        <li><a href="/llms-full.txt">llms-full.txt</a></li>
+        <li><a href="/ai.txt">ai.txt</a></li>
+        <li><a href="/humans.txt">humans.txt</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+  <dialog id="cmd-palette" class="cmd-palette" closedby="any" aria-label="Quick search and commands">
+  <div class="cmd-palette__head">
+    <input type="search" autocomplete="off" spellcheck="false" placeholder="Jump to essay, project, or action…" aria-label="Search site" data-cmd-input>
+    <kbd>ESC</kbd>
+  </div>
+  <ul class="cmd-palette__list" role="listbox" data-cmd-list></ul>
+  <div class="cmd-palette__foot">
+    <span>↑↓ navigate · ↵ open</span>
+    <span data-cmd-status aria-live="polite"></span>
+  </div>
+</dialog>
+  <div id="consent-banner" class="consent-banner" data-nosnippet role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+  <div class="consent-banner__inner">
+    <div class="consent-banner__text">
+      <p class="consent-banner__title">Privacy &amp; cookies</p>
+      <p class="consent-banner__body">
+        This site uses cookies and Google Analytics to understand readership.
+        You can accept or reject non-essential cookies at any time.
+        See <a href="/privacy/">Privacy Policy</a> and <a href="/cookies/">Cookie Policy</a>.
+      </p>
+    </div>
+    <div class="consent-banner__actions">
+      <button type="button" class="consent-btn" id="consent-reject">Reject all</button>
+      <button type="button" class="consent-btn" id="consent-customize" aria-expanded="false" aria-controls="consent-prefs">Customize</button>
+      <button type="button" class="consent-btn consent-btn--primary" id="consent-accept">Accept all</button>
+    </div>
+    <div class="consent-banner__prefs" id="consent-prefs" hidden>
+      <label class="consent-pref">
+        <input type="checkbox" id="consent-pref-analytics">
+        <span><strong>Analytics storage</strong> — Google Analytics usage statistics (G-RY2DML1TZX).</span>
+      </label>
+      <label class="consent-pref">
+        <input type="checkbox" id="consent-pref-ads">
+        <span><strong>Advertising storage &amp; personalization</strong> — reserved for Google signals. No ads are shown.</span>
+      </label>
+      <button type="button" class="consent-btn consent-btn--primary" id="consent-save">Save preferences</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

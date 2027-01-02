@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Scalability on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/scalability/</link>
+    <description>Recent content in Scalability on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 11 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/scalability/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>The Blockchain Problem of Bitcoin</title>
+      <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/blockchain-problem-of-bitcoin/</link>
+      <guid>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/blockchain-problem-of-bitcoin/</guid>
+      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I already invest in Bitcoin, so this is not a hit piece. If anything, it is the opposite. I think the strongest way to stay bullish on Bitcoin is to be honest about what it does badly. And for me, the biggest weakness is still the same one it has had for years: the blockchain itself is not a very efficient place to scale global money.&lt;/p&gt;
+&lt;h2 id=&#34;bitcoin-solved-one-problem-brilliantly&#34;&gt;Bitcoin solved one problem brilliantly&lt;/h2&gt;
+&lt;p&gt;The original achievement still matters. In the 
+
+
+&lt;a
+  href=&#34;https://bitcoin.org/en/bitcoin-paper&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;white paper&lt;/a&gt;
+, Satoshi solved the double-spending problem without relying on a central authority. That is not a small thing. Bitcoin created digital scarcity and a settlement system that can survive without a state or a corporation sitting in the middle.&lt;/p&gt;
+&lt;p&gt;That is why I still take it seriously. Bitcoin is not just another fintech app. It is a monetary system with a different trust model.&lt;/p&gt;
+&lt;h2 id=&#34;but-the-base-layer-is-cramped-by-design&#34;&gt;But the base layer is cramped by design&lt;/h2&gt;
+&lt;p&gt;The problem begins the moment people try to confuse monetary importance with raw transaction efficiency.&lt;/p&gt;
+&lt;p&gt;Bitcoin&amp;rsquo;s base layer was never built to process the entire world&amp;rsquo;s daily retail activity directly. The 
+
+
+&lt;a
+  href=&#34;https://developer.bitcoin.org/reference/block_chain.html&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Bitcoin developer documentation&lt;/a&gt;
+ still reflects the basic constraint: block space is scarce, blocks arrive roughly every ten minutes, and under classic consensus rules a serialized block was limited to 1 MB. Even with later efficiency improvements like SegWit, the underlying design still forces competition for a finite settlement surface.&lt;/p&gt;
+&lt;p&gt;I actually think this scarcity is part of Bitcoin&amp;rsquo;s strength. It makes the chain expensive to attack and hard to bloat irresponsibly. But it also means the network becomes awkward the moment too many people want to use the base layer at once.&lt;/p&gt;
+&lt;h2 id=&#34;fees-are-not-a-bug-they-are-also-a-problem&#34;&gt;Fees are not a bug. They are also a problem&lt;/h2&gt;
+&lt;p&gt;Bitcoiners often say high fees are healthy because block space is valuable. I understand that argument. In a narrow security sense, it is true.&lt;/p&gt;
+&lt;p&gt;But if ordinary users cannot move funds cheaply during periods of congestion, then Bitcoin&amp;rsquo;s social usability weakens. In bull markets, mempools fill, fees spike, and small transactions become irrational. At exactly the moment interest rises, the user experience often gets worse. That is not fatal for Bitcoin as a settlement asset, but it is a real problem for Bitcoin as everyday money.&lt;/p&gt;
+&lt;h2 id=&#34;layer-2-helps-but-it-also-proves-the-point&#34;&gt;Layer 2 helps, but it also proves the point&lt;/h2&gt;
+&lt;p&gt;This is why the 
+
+
+&lt;a
+  href=&#34;https://lightning.network/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Lightning Network&lt;/a&gt;
+ matters so much. Lightning promises instant, low-cost payments by moving activity off-chain and using the base layer as a security anchor. I am not dismissing that. In fact, I think Lightning is one of the most important reasons to stay constructive on Bitcoin&amp;rsquo;s future.&lt;/p&gt;
+&lt;p&gt;But Lightning also proves the core point: the blockchain by itself is not enough.&lt;/p&gt;
+&lt;p&gt;Once a system needs payment channels, liquidity routing, wallet abstraction, and extra coordination layers to feel consumer-friendly, you are no longer defending the base chain as a universal transaction rail. You are defending it as a settlement layer beneath a stack. That is a much more realistic framing, and I think Bitcoin would benefit if more people admitted it openly.&lt;/p&gt;
+&lt;h2 id=&#34;there-is-also-an-efficiency-tradeoff&#34;&gt;There is also an efficiency tradeoff&lt;/h2&gt;
+&lt;p&gt;Bitcoin&amp;rsquo;s proof-of-work design gives it seriousness, neutrality, and costliness. I do not think those things are fake. But proof of work is still resource-intensive by nature. Even if you believe the energy criticism is often exaggerated or politically selective, the system undeniably converts real-world energy into monetary security.&lt;/p&gt;
+&lt;p&gt;I am not morally scandalized by that. Modern finance also has hidden physical costs everywhere. Still, if we are comparing architectures, Bitcoin is not an elegant high-throughput database. It is a deliberately expensive machine for producing irreversible monetary settlement. That is powerful, but it is not efficient in the everyday engineering sense.&lt;/p&gt;
+&lt;h2 id=&#34;why-am-i-still-bullish&#34;&gt;Why am I still bullish?&lt;/h2&gt;
+&lt;p&gt;Because I do not think Bitcoin needs to win every argument to remain important.&lt;/p&gt;
+&lt;p&gt;For me, Bitcoin&amp;rsquo;s strongest use case is not &amp;ldquo;Visa on-chain.&amp;rdquo; It is being the hardest, most credible, non-state monetary asset in the digital world. If that thesis holds, then the base layer only needs to do one thing exceptionally well: secure final settlement for a scarce asset people trust.&lt;/p&gt;
+&lt;p&gt;Everything else can be built around it, though not effortlessly. That is where I stay constructive. I do think Bitcoin can scale socially through layers, better wallet design, and more mature infrastructure. I just do not think the blockchain itself should be romanticized as if it has no tradeoffs.&lt;/p&gt;
+&lt;p&gt;That is the critical friend&amp;rsquo;s view I keep coming back to. Bitcoin is brilliant. Bitcoin is also clunky. The same design that makes it credible makes it hard to scale smoothly. I am still bullish because I think the monetary breakthrough is bigger than the engineering frustration. But the frustration is real, and pretending otherwise only makes the case weaker.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

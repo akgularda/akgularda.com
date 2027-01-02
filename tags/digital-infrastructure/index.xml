@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Digital Infrastructure on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/digital-infrastructure/</link>
+    <description>Recent content in Digital Infrastructure on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 23 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/digital-infrastructure/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>I Have Always Been Interested in Surveillance</title>
+      <link>https://arda-akgul.com/publications/why-i-stopped-fighting-the-cameras/</link>
+      <guid>https://arda-akgul.com/publications/why-i-stopped-fighting-the-cameras/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;A lot of people still treat urban sensors the way earlier generations treated speed cameras: as small insults that must be noticed, resented, and sometimes dodged. I have never really been in that camp. I have always been interested in surveillance. I counted cameras the way other people count exit signs — not out of resentment, but curiosity. A new dome above a metro entrance, a lens on a bus, a body cam on a patrol: I logged them and wanted to know what the system was for.&lt;/p&gt;
+&lt;p&gt;That interest never turned into a personal crusade against lenses. I did not go through a phase of fighting the cameras and then decide they were fine. For me the question was never &amp;ldquo;how do I avoid being seen?&amp;rdquo; It was &amp;ldquo;what does this coverage actually buy the city, and who is it supposed to help?&amp;rdquo;&lt;/p&gt;
+&lt;h2 id=&#34;visibility-is-becoming-infrastructure-not-drama&#34;&gt;Visibility is becoming infrastructure, not drama&lt;/h2&gt;
+&lt;p&gt;Critics worry that constant visibility quietly rearranges autonomy. I understand that reaction. But treating every new lens as a personal duel misses the point. The cameras do not ask me for opinions. They photograph the same junction whether I walk past scowling or smiling.&lt;/p&gt;
+&lt;p&gt;What keeps my interest is situational awareness — in the city and in the data. Cities that instrument intersections, transit lines, and public spaces can measure congestion, dispatch maintenance earlier, and recover from incidents without waiting for a citizen complaint to arrive by phone. The 
+
+
+&lt;a
+  href=&#34;https://www.itu.int/en/ITU-T/focusgroups/ssc/Pages/default.aspx&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;International Telecommunication Union&amp;rsquo;s smart sustainable cities work&lt;/a&gt;
+ treats sensor coverage as utility infrastructure — closer to street lighting than to a political speech. The 
+
+
+&lt;a
+  href=&#34;https://transport.ec.europa.eu/transport-modes/urban-and-sustainable-mobility/urban-mobility-framework_en&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;EU Urban Mobility Framework&lt;/a&gt;
+ assumes data visibility as a normal input for moving people and freight. Neither document asks me to feel excited about it. I am interested anyway.&lt;/p&gt;
+&lt;p&gt;That matters because the real question is not whether the city can see. The city can see. The real question is whether the visibility produces better schedules, cleaner maintenance, and streets that actually work.&lt;/p&gt;
+&lt;h2 id=&#34;what-my-interest-looks-like-in-practice&#34;&gt;What my interest looks like in practice&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;I optimize for arrival time and reliability, not for minimum lens count.&lt;/li&gt;
+&lt;li&gt;I keep attention on the systems I can actually steer — schedules, maintenance requests, service feedback forms.&lt;/li&gt;
+&lt;li&gt;I treat new sensors as part of the city&amp;rsquo;s operating system, then judge outcomes: did traffic smooth, did buses hold headway, did the square feel usable at night.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I do not think surveillance is bad. I think it is a tool with a job description. When the job is traffic flow, lost-property recovery, safer transit, or earlier repair, coverage is useful. When the job is vague, or when retention and access are sloppy, that is a design and accountability problem — not proof that every camera is an enemy.&lt;/p&gt;
+&lt;p&gt;For me, that is the practical position. Weather is not my friend and not my enemy; it is a constraint I dress for. Cameras in dense cities are less like weather I merely tolerate and more like a system I have always paid attention to. That is not a dramatic conversion story. It is just where my interest has been for years.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;International Telecommunication Union. (n.d.). &lt;em&gt;Focus Group on Smart Sustainable Cities&lt;/em&gt;. ITU-T. 
+
+
+&lt;a
+  href=&#34;https://www.itu.int/en/ITU-T/focusgroups/ssc/Pages/default.aspx&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.itu.int/en/ITU-T/focusgroups/ssc/Pages/default.aspx&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;European Commission. (2021). &lt;em&gt;Urban Mobility Framework&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://transport.ec.europa.eu/transport-modes/urban-and-sustainable-mobility/urban-mobility-framework_en&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://transport.ec.europa.eu/transport-modes/urban-and-sustainable-mobility/urban-mobility-framework_en&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;World Economic Forum. (2023). &lt;em&gt;Global Mobility Report&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.weforum.org/publications/global-mobility-report-2023/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.weforum.org/publications/global-mobility-report-2023/&lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>With 5G Standalone, IoT Will Be in Its Peak</title>
+      <link>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/with-5g-standalone-iot-will-be-in-its-peak/</link>
+      <guid>https://arda-akgul.com/blogs/tech-computing/digital-infrastructure/with-5g-standalone-iot-will-be-in-its-peak/</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;When people hear 5G, they still hear download speed. I think that framing is already stale. The interesting branch of 5G is not the marketing brochure for phones; it is 5G Standalone — the architecture where the control plane and user plane no longer lean on legacy 4G core scaffolding. That is when IoT stops being a pilot project and starts looking like a peak.&lt;/p&gt;
+&lt;p&gt;I keep coming back to a simple distinction: Non-Standalone 5G was a radio upgrade glued to an old core; Standalone is a new contract between devices, network slices, and the applications that rent capacity on them. For sensors, meters, trackers, and factory arms, the contract matters more than the peak megabits.&lt;/p&gt;
+&lt;h2 id=&#34;what-changes-when-the-core-is-actually-5g&#34;&gt;What changes when the core is actually 5G&lt;/h2&gt;
+&lt;p&gt;In NSA, the network still inherits 4G assumptions about session handling and policy. In SA, operators can use a 5G core end to end: finer network slicing, lower and more predictable latency, massive device attachment without treating every endpoint like a miniature smartphone. That is the layer where private 5G for plants, dense sensor grids, and remote actuation stop requiring heroics.&lt;/p&gt;
+&lt;p&gt;The device economics matter just as much. Once module prices and power profiles align with multi-year battery expectations, IoT stops needing a special story for every deployment. The interesting question becomes placement and stewardship, not whether the radio can carry the payload.&lt;/p&gt;
+&lt;h2 id=&#34;the-peak-is-operational-not-cinematic&#34;&gt;The peak is operational, not cinematic&lt;/h2&gt;
+&lt;p&gt;I do not think the peak will announce itself as a consumer moment. No one will take a selfie with a network slice. The peak will look boring from the outside:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Utilities reading and balancing loads without truck rolls as the default.&lt;/li&gt;
+&lt;li&gt;Logistics chains where cold-chain and location events are continuous, not sampled.&lt;/li&gt;
+&lt;li&gt;Manufacturing cells where a stopped conveyor and a network policy change are in the same operational console.&lt;/li&gt;
+&lt;li&gt;Cities that treat parking, waste, and environmental sensors as utilities rather than experiments.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Critics will say NB-IoT and LTE-M already cover a lot of this. Fair — coverage exists. But SA is where capacity planning, slicing, and core automation start compounding. For me, that is the difference between a connected device and a connected system: the network can reason about classes of traffic instead of treating every packet as interchangeable phone data.&lt;/p&gt;
+&lt;h2 id=&#34;why-peak-does-not-mean-finished&#34;&gt;Why &amp;ldquo;peak&amp;rdquo; does not mean &amp;ldquo;finished&amp;rdquo;&lt;/h2&gt;
+&lt;p&gt;Saying IoT will be in its peak with 5G SA is not the same as saying the hard problems disappear. Security models for fleets of dumb-ish devices remain ugly. Spectrum and regulation still move slower than product decks. Interoperability is still where pilots go to die. And operators will monetize slices unevenly, so some industries get real isolation while others get a branding exercise.&lt;/p&gt;
+&lt;p&gt;That is why I am careful with the word peak. I do not mean saturation. I mean the period when the architecture finally matches the use cases people have been pitching since before the last spectrum auction. Once that match is real, the interesting work shifts from &amp;ldquo;can we connect it?&amp;rdquo; to &amp;ldquo;who is accountable when it fails?&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;For me, the real lesson of Standalone is institutional, not technical: networks that can slice, meter, and automate policy become part of how factories and cities are governed. Infrastructure always was. 5G SA just makes the invoice — and the responsibility — harder to hide.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Projects on Arda Akgül</title>
+    <link>https://arda-akgul.com/projects/</link>
+    <description>Recent content in Projects on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 07 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/projects/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>Ekonomi Laboratuvarı</title>
+      <link>https://arda-akgul.com/projects/economics-lab/</link>
+      <guid>https://arda-akgul.com/projects/economics-lab/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;the-question&#34;&gt;The question&lt;/h2&gt;
+&lt;p&gt;How can economic decisions become easier to explore and discuss? Ekonomi Laboratuvarı provides an interactive setting for examining choices and their consequences.&lt;/p&gt;
+&lt;h2 id=&#34;what-you-can-explore&#34;&gt;What you can explore&lt;/h2&gt;
+&lt;p&gt;The simulation supports individual play and classroom use. Its web interface is available directly on this site; classroom services use a separate server. Individual play remains available when that server is offline.&lt;/p&gt;
+&lt;h2 id=&#34;my-contribution&#34;&gt;My contribution&lt;/h2&gt;
+&lt;p&gt;I develop the simulation and maintain its integration with this site. The game has its own source repository, while the published interface lives alongside my writing and research.&lt;/p&gt;
+&lt;h2 id=&#34;try-it&#34;&gt;Try it&lt;/h2&gt;
+&lt;p&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/econ/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;Open Ekonomi Laboratuvarı&lt;/a&gt;
+ to explore the simulation, or 
+
+
+&lt;a
+  href=&#34;https://github.com/akgularda/ekonomi-laboratuvari&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;browse the source code&lt;/a&gt;
+. The simulation interface is in Turkish.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Trade and the green transition</title>
+      <link>https://arda-akgul.com/projects/sustainable-trade/</link>
+      <guid>https://arda-akgul.com/projects/sustainable-trade/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;the-question&#34;&gt;The question&lt;/h2&gt;
+&lt;p&gt;How do firms and institutions respond to the green transition? My research interests connect sustainable trade, energy policy, corporate ESG information, and the quality of sustainability reporting.&lt;/p&gt;
+&lt;h2 id=&#34;my-contribution&#34;&gt;My contribution&lt;/h2&gt;
+&lt;p&gt;As an Undergraduate Research Assistant at TEDUsTRC since October 2024, I analyze corporate ESG information and synthesize literature and findings for research reports. I also supported sustainability research during a June–July 2026 internship.&lt;/p&gt;
+&lt;p&gt;My economics thesis examines EU exposure, the Carbon Border Adjustment Mechanism (CBAM), and sustainability reporting in the aluminum sector.&lt;/p&gt;
+&lt;h2 id=&#34;published-work&#34;&gt;Published work&lt;/h2&gt;
+&lt;p&gt;I co-prepared the sTAM Monthly Sustainability Agenda, Issue 01, and the Q2 2026 Sustainability Agenda with Ezgi Eylem Erdoğan. These include interviews with Prof. Dr. Ayça Tekin-Koru and Prof. Dr. Erdem Başçı.&lt;/p&gt;
+&lt;p&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/publications/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;Explore the publication record&lt;/a&gt;
+ for original bulletin and PDF links.&lt;/p&gt;
+&lt;h2 id=&#34;research-and-editorial-projects&#34;&gt;Research and editorial projects&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/beyond-epicenters/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;Beyond Epicenters&lt;/a&gt;
+: research assistant on the project examining vulnerability through economic and social networks.&lt;/li&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/sustainability-agenda/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;sTAM Sustainability Agenda&lt;/a&gt;
+: co-editor of the sustainability bulletin with Ezgi Eylem Erdoğan.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>RadioTEDU: media and systems</title>
+      <link>https://arda-akgul.com/projects/radiotedu/</link>
+      <guid>https://arda-akgul.com/projects/radiotedu/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;the-question&#34;&gt;The question&lt;/h2&gt;
+&lt;p&gt;What does it take to keep student radio useful and accessible, from producing a conversation to delivering a continuous stream?&lt;/p&gt;
+&lt;h2 id=&#34;editorial-work&#34;&gt;Editorial work&lt;/h2&gt;
+&lt;p&gt;I coordinate editorial processes, production schedules, hosts, and technical teams at RadioTEDU. My work includes university podcasts and discussions about economics, literature, and public questions.&lt;/p&gt;
+&lt;p&gt;I co-host segments in the FieldTalks x TEDU ERU podcast and support programs including GreenTalks, Geçmişin Güncesi, and Voice of Culture.&lt;/p&gt;
+&lt;h2 id=&#34;systems-i-created-and-developed&#34;&gt;Systems I created and developed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/radiotedu-onair/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;RadioTEDU OnAir&lt;/a&gt;
+: broadcast scheduling and playout.&lt;/li&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/radiotedu-ai-radio/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;AI Radio&lt;/a&gt;
+: an experimental AI-assisted station.&lt;/li&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/rtai/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;RTAI&lt;/a&gt;
+: applied media intelligence.&lt;/li&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/situation-room/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;Situation Room&lt;/a&gt;
+: geographic news and briefings.&lt;/li&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/agentic-web/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;Agentic Web &amp;amp; MCP&lt;/a&gt;
+: assistant-based media discovery.&lt;/li&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/radiotedu-social/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;Social / Study World&lt;/a&gt;
+: shared rooms and community experiences.&lt;/li&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/radiotedu-terminal/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;RadioTEDU Terminal&lt;/a&gt;
+: a command-line radio client.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;collaborative-development&#34;&gt;Collaborative development&lt;/h2&gt;
+&lt;p&gt;I also contribute to 
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/radiotedu-mobile/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;Mobile &amp;amp; Connected Devices&lt;/a&gt;
+, the collaborative project extending listening across mobile and connected-device surfaces.&lt;/p&gt;
+&lt;p&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/?area=radiotedu&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;Browse all RadioTEDU projects&lt;/a&gt;
+, or 
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/experience/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;read the experience overview&lt;/a&gt;
+ for editorial roles and dates.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI Radio</title>
+      <link>https://arda-akgul.com/projects/radiotedu-ai-radio/</link>
+      <guid>https://arda-akgul.com/projects/radiotedu-ai-radio/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;a-radio-experiment&#34;&gt;A radio experiment&lt;/h2&gt;
+&lt;p&gt;AI Radio explores how generated hosting and spoken links can fit the rhythm of a radio programme. Music, programme context, and narration form the material for the experiment.&lt;/p&gt;
+&lt;h2 id=&#34;my-role&#34;&gt;My role&lt;/h2&gt;
+&lt;p&gt;I created and developed AI Radio within RadioTEDU. The project is a practical setting for exploring machine-assisted presentation and how it can support a listening experience.&lt;/p&gt;
+&lt;h2 id=&#34;project-context&#34;&gt;Project context&lt;/h2&gt;
+&lt;p&gt;AI Radio is presented as an experiment in the 
+
+
+&lt;a
+  href=&#34;https://radiotedu.com/technology/projects/ai-radio/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;RadioTEDU project overview&lt;/a&gt;
+.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Beyond Epicenters</title>
+      <link>https://arda-akgul.com/projects/beyond-epicenters/</link>
+      <guid>https://arda-akgul.com/projects/beyond-epicenters/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;understanding-cascading-disaster-effects&#34;&gt;Understanding cascading disaster effects&lt;/h2&gt;
+&lt;p&gt;Beyond Epicenters: Assessing Earthquake Vulnerability Through Economic and Social Networks examines how earthquake and tsunami impacts propagate through economic, social, and infrastructure networks.&lt;/p&gt;
+&lt;p&gt;The TED University-coordinated project is supported through Horizon Europe’s Marie Skłodowska-Curie Actions programme. Its research includes cases in Türkiye, Morocco, and Portugal.&lt;/p&gt;
+&lt;h2 id=&#34;my-role&#34;&gt;My role&lt;/h2&gt;
+&lt;p&gt;I am a research assistant on Beyond Epicenters at TED University’s Sustainable Trade Research Center (sTRC).&lt;/p&gt;
+&lt;h2 id=&#34;project-context&#34;&gt;Project context&lt;/h2&gt;
+&lt;p&gt;The 
+
+
+&lt;a
+  href=&#34;https://strc.tedu.edu.tr/beyond-epicenters-projesi&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;university announcement&lt;/a&gt;
+ introduces the project, its international consortium, and its research objectives.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Monarch Castle &amp; SDCofA</title>
+      <link>https://arda-akgul.com/projects/monarch-castle/</link>
+      <guid>https://arda-akgul.com/projects/monarch-castle/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;a-connected-portfolio&#34;&gt;A connected portfolio&lt;/h2&gt;
+&lt;p&gt;I created and develop these projects through Monarch Castle Technologies and SDCofA, its analytical unit. The work spans economic data, sustainability, energy, maritime monitoring, geopolitical news, and public intelligence interfaces.&lt;/p&gt;
+&lt;p&gt;Each project below links to its own application. The public catalogue and individual project pages provide the current coverage, methods, and publication state.&lt;/p&gt;
+
+
+
+
+  
+  
+
+&lt;section class=&#34;project-catalog archive&#34; data-archive data-unit=&#34;projects&#34; aria-label=&#34;Project catalogue&#34;&gt;
+  &lt;form class=&#34;archive-controls archive-controls--projects&#34; data-controls hidden role=&#34;search&#34; aria-label=&#34;Filter projects&#34;&gt;
+    &lt;div class=&#34;search-field&#34;&gt;&lt;label for=&#34;projects-monarch-search&#34;&gt;Search projects&lt;/label&gt;&lt;input id=&#34;projects-monarch-search&#34; type=&#34;search&#34; name=&#34;q&#34; placeholder=&#34;Title, subject, or keyword…&#34; autocomplete=&#34;off&#34; data-search-input&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;label for=&#34;projects-monarch-area&#34;&gt;Area&lt;/label&gt;&lt;select id=&#34;projects-monarch-area&#34; name=&#34;area&#34; data-filter=&#34;group&#34;&gt;&lt;option value=&#34;&#34;&gt;All areas&lt;/option&gt;&lt;option value=&#34;monarch&#34;&gt;Monarch Castle Technologies&lt;/option&gt;&lt;option value=&#34;sdcofa&#34;&gt;SDCofA&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+    &lt;div&gt;&lt;label for=&#34;projects-monarch-role&#34;&gt;My role&lt;/label&gt;&lt;select id=&#34;projects-monarch-role&#34; name=&#34;role&#34; data-filter=&#34;role&#34;&gt;&lt;option value=&#34;&#34;&gt;All roles&lt;/option&gt;&lt;option value=&#34;Creator &amp;amp; developer&#34;&gt;Creator &amp;amp; developer&lt;/option&gt;&lt;/select&gt;&lt;/div&gt;
+    &lt;button class=&#34;reset-button&#34; type=&#34;button&#34; data-reset&gt;Clear filters&lt;/button&gt;
+  &lt;/form&gt;
+  &lt;div class=&#34;project-catalog__index&#34;&gt;&lt;p class=&#34;archive-count&#34; data-count role=&#34;status&#34; aria-live=&#34;polite&#34; aria-atomic=&#34;true&#34;&gt;26 projects&lt;/p&gt;&lt;nav aria-label=&#34;Project areas&#34; data-project-jumps&gt;&lt;a href=&#34;#monarch-monarch&#34;&gt;Monarch Castle Technologies &lt;span&gt;16&lt;/span&gt;&lt;/a&gt;&lt;a href=&#34;#monarch-sdcofa&#34;&gt;SDCofA &lt;span&gt;10&lt;/span&gt;&lt;/a&gt;&lt;/nav&gt;&lt;/div&gt;
+  
+    
+    &lt;section class=&#34;project-group&#34; id=&#34;monarch-monarch&#34; data-project-group aria-labelledby=&#34;monarch-monarch-title&#34;&gt;
+      &lt;header class=&#34;project-group__header&#34;&gt;&lt;div&gt;&lt;p class=&#34;eyebrow&#34;&gt;16 projects&lt;/p&gt;&lt;h2 id=&#34;monarch-monarch-title&#34;&gt;Monarch Castle Technologies&lt;/h2&gt;&lt;/div&gt;&lt;p&gt;Economic, energy, and decision-intelligence tools I created and developed.&lt;/p&gt;&lt;/header&gt;
+      &lt;div class=&#34;project-catalog__grid&#34;&gt;
+        
+          &lt;article id=&#34;mc-caspian-black-sea-monitor&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;Caspian &amp;amp; Black Sea Monitor A maritime early-warning dashboard combining regional port activity, official publications, weather, and market signals. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/caspian-black-sea-monitor/&#34;&gt;Caspian &amp;amp; Black Sea Monitor &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A maritime early-warning dashboard combining regional port activity, official publications, weather, and market signals.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-cloudy-shiny&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;Cloudy&amp;amp;Shiny Index A market sentiment dashboard combining equity, crypto, and volatility indicators with a published weighting model. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/Cloudy-Shiny/&#34;&gt;Cloudy&amp;amp;Shiny Index &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A market sentiment dashboard combining equity, crypto, and volatility indicators with a published weighting model.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-defense-procurement&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;Defense Procurement Intelligence A defense-industrial monitoring dashboard drawing on procurement notices, awards, policy activity, and public sources. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/defense-procurement/&#34;&gt;Defense Procurement Intelligence &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A defense-industrial monitoring dashboard drawing on procurement notices, awards, policy activity, and public sources.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-econmap&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;EconMap An interactive economic and city intelligence workspace for exploring countries, infrastructure, datasets, and source-linked briefs. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/econmap/&#34;&gt;EconMap &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;An interactive economic and city intelligence workspace for exploring countries, infrastructure, datasets, and source-linked briefs.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-esgmap&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;ESGMap A global sustainability atlas for exploring environmental, social, and governance indicators. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/esgmap/&#34;&gt;ESGMap &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A global sustainability atlas for exploring environmental, social, and governance indicators.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-macrointel&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;MacroIntel An interactive view of country GDP, bilateral trade flows, sectors, and economic blocs. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/macrointel/&#34;&gt;MacroIntel &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;An interactive view of country GDP, bilateral trade flows, sectors, and economic blocs.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-mena-energy-flow&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;MENA Energy Flow Tracker A regional energy-corridor monitoring tool connecting chokepoint activity, market signals, and source evidence. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/mena-energy-flow/&#34;&gt;MENA Energy Flow Tracker &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A regional energy-corridor monitoring tool connecting chokepoint activity, market signals, and source evidence.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-milcodec-receiver&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;MILCODEC Receiver A browser-based acoustic packet receiver with a local decoding demonstration and message diagnostics. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/milcodec-receiver/&#34;&gt;MILCODEC Receiver &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A browser-based acoustic packet receiver with a local decoding demonstration and message diagnostics.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-nuclear-energy-intelligence&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;Nuclear Energy Intelligence A source-linked exploration of nuclear electricity shares and country-level energy records. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/NuclearEnergyIntelligence/&#34;&gt;Nuclear Energy Intelligence &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A source-linked exploration of nuclear electricity shares and country-level energy records.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-port-congestion-pulse&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;Port Congestion Pulse A port-disruption monitoring dashboard using maritime activity, weather, and nearby hazard data. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/port-congestion-pulse/&#34;&gt;Port Congestion Pulse &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A port-disruption monitoring dashboard using maritime activity, weather, and nearby hazard data.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-prepturk&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;PrepTurk An emergency-preparedness resource with official-source guides, household checklists, and local browser storage. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/prepturk/&#34;&gt;PrepTurk &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;An emergency-preparedness resource with official-source guides, household checklists, and local browser storage.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-superlig-forecast&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;Süper Lig Forecast A football forecasting and model-evaluation project focused on the Turkish Süper Lig. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/superlig-forecast/&#34;&gt;Süper Lig Forecast &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A football forecasting and model-evaluation project focused on the Turkish Süper Lig.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-supplychain&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;Supply Chain Intelligence An interactive company and supply-chain research workspace with source-linked profiles and scenario exploration. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/supplychain/&#34;&gt;Supply Chain Intelligence &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;An interactive company and supply-chain research workspace with source-linked profiles and scenario exploration.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-tr-economic-sentiment&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;Türkiye Economic Sentiment Radar An economic-strain monitoring tool combining public data channels into a reproducible screening indicator. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/tr-economic-sentiment/&#34;&gt;Türkiye Economic Sentiment Radar &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;An economic-strain monitoring tool combining public data channels into a reproducible screening indicator.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-monarch-signal&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;Monarch Signal A source-linked economic outlook connecting current events, recent observations, and evolving economic themes. Data &amp;amp; intelligence Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Data &amp;amp; intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/monarch-signal/&#34;&gt;Monarch Signal &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A source-linked economic outlook connecting current events, recent observations, and evolving economic themes.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;the-keep&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;monarch&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;The Keep A public intelligence workspace for country records, source-linked readings, watchlists, and data exports. Public intelligence workspace Creator &amp;amp; developer Monarch Castle Technologies &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Public intelligence workspace&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/platform/&#34;&gt;The Keep &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A public intelligence workspace for country records, source-linked readings, watchlists, and data exports.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+      &lt;/div&gt;
+    &lt;/section&gt;
+  
+    
+    &lt;section class=&#34;project-group&#34; id=&#34;monarch-sdcofa&#34; data-project-group aria-labelledby=&#34;monarch-sdcofa-title&#34;&gt;
+      &lt;header class=&#34;project-group__header&#34;&gt;&lt;div&gt;&lt;p class=&#34;eyebrow&#34;&gt;10 projects&lt;/p&gt;&lt;h2 id=&#34;monarch-sdcofa-title&#34;&gt;SDCofA&lt;/h2&gt;&lt;/div&gt;&lt;p&gt;Geopolitical monitoring projects within the Monarch Castle portfolio.&lt;/p&gt;&lt;/header&gt;
+      &lt;div class=&#34;project-catalog__grid&#34;&gt;
+        
+          &lt;article id=&#34;mc-climate-security-index&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;sdcofa&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;Climate Security News Monitor A source-linked news monitor for exploring climate and security coverage. Geopolitical intelligence Creator &amp;amp; developer SDCofA &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Geopolitical intelligence&lt;/p&gt;&lt;span class=&#34;project-role&#34;&gt;Creator &amp;amp; developer&lt;/span&gt;&lt;/div&gt;
+            &lt;h3&gt;&lt;a href=&#34;https://monarchcastle.com/sdcofa/climate-security-index/&#34;&gt;Climate Security News Monitor &lt;span aria-hidden=&#34;true&#34;&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+            &lt;p class=&#34;portfolio-project__description&#34;&gt;A source-linked news monitor for exploring climate and security coverage.&lt;/p&gt;
+            
+          &lt;/article&gt;
+        
+          &lt;article id=&#34;mc-conflict-early-warning&#34; class=&#34;portfolio-project&#34; data-entry data-group=&#34;sdcofa&#34; data-role=&#34;Creator &amp;amp; developer&#34; data-search=&#34;Conflict News Monitor A news-reading interface collecting source-linked reports on conflict and regional developments. Geopolitical intelligence Creator &amp;amp; developer SDCofA &#34;&gt;
+            &lt;div class=&#34;portfolio-project__meta&#34;&gt;&lt;p class=&#34;eyebrow&#34;&gt;Geopolitical intelligence&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RadioTEDU Agentic Web &amp; MCP</title>
+      <link>https://arda-akgul.com/projects/agentic-web/</link>
+      <guid>https://arda-akgul.com/projects/agentic-web/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;a-media-interface-for-assistants&#34;&gt;A media interface for assistants&lt;/h2&gt;
+&lt;p&gt;RadioTEDU&amp;rsquo;s Agentic Web connects compatible assistants to public station information, now-playing context, programme schedules, podcasts, content search, and studio availability. MCP over Streamable HTTP provides the tool connection; a separate SSE interface carries live broadcast context.&lt;/p&gt;
+&lt;h2 id=&#34;my-role&#34;&gt;My role&lt;/h2&gt;
+&lt;p&gt;I created and developed this project, including RadioTEDU&amp;rsquo;s MCP interface. Agentic Web and the MCP connection guide describe parts of the same system.&lt;/p&gt;
+&lt;h2 id=&#34;public-context-and-member-actions&#34;&gt;Public context and member actions&lt;/h2&gt;
+&lt;p&gt;Public discovery tools can be used without an account. Studio booking is a separate authenticated action with an explicit confirmation workflow. The interface keeps public media discovery separate from broadcast administration.&lt;/p&gt;
+&lt;p&gt;
+
+
+&lt;a
+  href=&#34;https://radiotedu.com/mcp&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Read the MCP connection guide&lt;/a&gt;
+ for the endpoint and supported clients. This service belongs to RadioTEDU.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RadioTEDU Mobile &amp; Connected Devices</title>
+      <link>https://arda-akgul.com/projects/radiotedu-mobile/</link>
+      <guid>https://arda-akgul.com/projects/radiotedu-mobile/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;listening-across-devices&#34;&gt;Listening across devices&lt;/h2&gt;
+&lt;p&gt;RadioTEDU&amp;rsquo;s mobile project connects stations, podcasts, and community features with background playback and system media controls. Development also covers car, television, casting, and wearable listening contexts.&lt;/p&gt;
+&lt;h2 id=&#34;my-contribution&#34;&gt;My contribution&lt;/h2&gt;
+&lt;p&gt;I contribute to this collaborative project within the RadioTEDU software ecosystem.&lt;/p&gt;
+&lt;h2 id=&#34;development-status&#34;&gt;Development status&lt;/h2&gt;
+&lt;p&gt;The public project page describes ongoing development, including Android Auto, Android TV, Google Cast, and Wear OS work. The public mobile release is still listed as coming soon.&lt;/p&gt;
+&lt;p&gt;
+
+
+&lt;a
+  href=&#34;https://radiotedu.com/technology/projects/mobile/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Read the project overview&lt;/a&gt;
+ for the current scope and release information.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RadioTEDU OnAir</title>
+      <link>https://arda-akgul.com/projects/radiotedu-onair/</link>
+      <guid>https://arda-akgul.com/projects/radiotedu-onair/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;from-programme-to-broadcast&#34;&gt;From programme to broadcast&lt;/h2&gt;
+&lt;p&gt;OnAir brings scheduling, playout, and broadcast automation into a supervised workflow. It prepares music, spoken links, and scheduled output while keeping the operator in control of the programme.&lt;/p&gt;
+&lt;h2 id=&#34;my-role&#34;&gt;My role&lt;/h2&gt;
+&lt;p&gt;I created and developed RadioTEDU OnAir. My work focuses on the system that prepares and plays the programme, with a clear hand-off to the separate streaming service that delivers it to listeners.&lt;/p&gt;
+&lt;h2 id=&#34;explore-the-system&#34;&gt;Explore the system&lt;/h2&gt;
+&lt;p&gt;The 
+
+
+&lt;a
+  href=&#34;https://radiotedu.com/technology/projects/onair/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;RadioTEDU project overview&lt;/a&gt;
+ explains the programme, playout, and audio-output workflow.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RadioTEDU Situation Room</title>
+      <link>https://arda-akgul.com/projects/situation-room/</link>
+      <guid>https://arda-akgul.com/projects/situation-room/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;reading-the-world-in-context&#34;&gt;Reading the world in context&lt;/h2&gt;
+&lt;p&gt;Situation Room connects reports to a three-dimensional globe and an information timeline. Text and spoken summaries offer different ways to enter a briefing, with source links available for further reading.&lt;/p&gt;
+&lt;h2 id=&#34;my-role&#34;&gt;My role&lt;/h2&gt;
+&lt;p&gt;I created and developed Situation Room. The project brings geographic navigation, a readable news interface, and source visibility into one experience.&lt;/p&gt;
+&lt;h2 id=&#34;explore-the-project&#34;&gt;Explore the project&lt;/h2&gt;
+&lt;p&gt;The 
+
+
+&lt;a
+  href=&#34;https://radiotedu.com/technology/projects/situation-room/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;RadioTEDU project page&lt;/a&gt;
+ links to the live experience and its source repository.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RadioTEDU Social / Study World</title>
+      <link>https://arda-akgul.com/projects/radiotedu-social/</link>
+      <guid>https://arda-akgul.com/projects/radiotedu-social/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;a-place-to-listen-and-participate&#34;&gt;A place to listen and participate&lt;/h2&gt;
+&lt;p&gt;Social / Study World brings shared presence to RadioTEDU through avatars, live rooms, study sessions, chat, and reactions. Games and customization connect to account-based inventory and reward systems.&lt;/p&gt;
+&lt;h2 id=&#34;my-role&#34;&gt;My role&lt;/h2&gt;
+&lt;p&gt;I created and developed this project. It connects listening with a shared campus environment and community activities, with account and inventory actions managed by the server.&lt;/p&gt;
+&lt;h2 id=&#34;explore-the-experience&#34;&gt;Explore the experience&lt;/h2&gt;
+&lt;p&gt;The 
+
+
+&lt;a
+  href=&#34;https://radiotedu.com/technology/projects/social/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;RadioTEDU project overview&lt;/a&gt;
+ introduces the rooms, community features, and related participation projects.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RadioTEDU Terminal</title>
+      <link>https://arda-akgul.com/projects/radiotedu-terminal/</link>
+      <guid>https://arda-akgul.com/projects/radiotedu-terminal/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;radio-in-the-terminal&#34;&gt;Radio in the terminal&lt;/h2&gt;
+&lt;p&gt;RadioTEDU Terminal brings listening into the command line on Windows, macOS, and Linux. It combines station selection, search, favourites, playback controls, a sleep timer, and focus sessions.&lt;/p&gt;
+&lt;h2 id=&#34;my-role&#34;&gt;My role&lt;/h2&gt;
+&lt;p&gt;I created and developed the terminal application. Its keyboard-driven interface connects radio listening with a working environment people already use.&lt;/p&gt;
+&lt;h2 id=&#34;availability&#34;&gt;Availability&lt;/h2&gt;
+&lt;p&gt;The 
+
+
+&lt;a
+  href=&#34;https://radiotedu.com/tui&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;terminal application page&lt;/a&gt;
+ provides installation instructions, platform requirements, and links to the public source code.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>RTAI · Applied Media Intelligence</title>
+      <link>https://arda-akgul.com/projects/rtai/</link>
+      <guid>https://arda-akgul.com/projects/rtai/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;intelligence-in-a-media-workflow&#34;&gt;Intelligence in a media workflow&lt;/h2&gt;
+&lt;p&gt;RTAI is RadioTEDU&amp;rsquo;s applied media intelligence practice. It connects work on AI Radio, local audio production, geographic news interfaces, and assistant-based discovery.&lt;/p&gt;
+&lt;h2 id=&#34;my-role&#34;&gt;My role&lt;/h2&gt;
+&lt;p&gt;I created and developed RTAI as a framework for this work. The focus is on useful media tools and experiments that people can evaluate and incorporate into editorial and production workflows.&lt;/p&gt;
+&lt;h2 id=&#34;connected-projects&#34;&gt;Connected projects&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/radiotedu-ai-radio/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;AI Radio&lt;/a&gt;
+: machine-assisted selection and presentation.&lt;/li&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/situation-room/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;Situation Room&lt;/a&gt;
+: geographic news and source-linked briefings.&lt;/li&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://arda-akgul.com/projects/agentic-web/&#34;
+  
+  
+  data-link-type=&#34;internal&#34;&gt;Agentic Web &amp;amp; MCP&lt;/a&gt;
+: public media context for compatible assistants.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The 
+
+
+&lt;a
+  href=&#34;https://radiotedu.com/technology/intelligence/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;RTAI overview&lt;/a&gt;
+ also documents audio-production work and areas of investigation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sTAM Sustainability Agenda</title>
+      <link>https://arda-akgul.com/projects/sustainability-agenda/</link>
+      <guid>https://arda-akgul.com/projects/sustainability-agenda/</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;h2 id=&#34;research-in-an-editorial-format&#34;&gt;Research in an editorial format&lt;/h2&gt;
+&lt;p&gt;The sTAM Sustainability Agenda brings together developments in sustainable trade, climate policy, finance, corporate reporting, and research. Its issues combine editorial discussion, data, policy updates, and interviews.&lt;/p&gt;
+&lt;h2 id=&#34;my-role&#34;&gt;My role&lt;/h2&gt;
+&lt;p&gt;I co-edit the bulletin with Ezgi Eylem Erdoğan at TED University’s Sustainable Trade Research Center. This work connects research and writing with an ongoing editorial publication.&lt;/p&gt;
+&lt;h2 id=&#34;published-issues&#34;&gt;Published issues&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://strc.tedu.edu.tr/sites/default/files/inline-files/sTRC-Monthly-Sustainability-Agenda.pdf&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;February 2026 · Issue 01&lt;/a&gt;
+, including an interview with Prof. Dr. Ayça Tekin-Koru.&lt;/li&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://strc.tedu.edu.tr/sites/default/files/inline-files/sTRC-Sustainability-Agenda--2026-Q2.pdf&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Q2 2026&lt;/a&gt;
+, including an interview with Prof. Dr. Erdem Başçı.&lt;/li&gt;
+&lt;li&gt;
+
+
+&lt;a
+  href=&#34;https://strc.tedu.edu.tr/sites/default/files/inline-files/2026-Q3---sTRC-Sustainability-Agenda.pdf&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Q3 2026&lt;/a&gt;
+, including an interview with Canan Derinöz Gencel on the cement sector’s green transition.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The 
+
+
+&lt;a
+  href=&#34;https://strc.tedu.edu.tr/stam-bulten&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;sTRC bulletin archive&lt;/a&gt;
+ is the source for the published issues and interview archive.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Public Services on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/public-services/</link>
+    <description>Recent content in Public Services on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 22 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/public-services/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>Data Partnerships in Turkish Public Services</title>
+      <link>https://arda-akgul.com/publications/data-partnerships-turkish-public-services/</link>
+      <guid>https://arda-akgul.com/publications/data-partnerships-turkish-public-services/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think the bottleneck in Turkish public services is rarely a shortage of statistics. It is a shortage of join keys. While working through trade and sustainability datasets for student research, the same friction keeps appearing: series exist, but joins do not. Customs figures sit apart from firm-level energy data. Transport statistics update on a different clock from municipal reporting. Each agency can defend its own warehouse. Nobody owns the seam.&lt;/p&gt;
+&lt;p&gt;That seam is where better services are stuck — not for lack of numbers, but for lack of partnerships that treat data as shared infrastructure.&lt;/p&gt;
+&lt;h2 id=&#34;what-a-partnership-would-actually-mean&#34;&gt;What a partnership would actually mean&lt;/h2&gt;
+&lt;p&gt;In practice: stable identifiers, published schemas, versioned endpoints, and rules for who may query what under which mandate. The European Union&amp;rsquo;s 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Data Act&lt;/a&gt;
+ and 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2022/868/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;Data Governance Act&lt;/a&gt;
+ package those ideas into law — portability, sharing obligations, trusted intermediaries. Turkey does not need to import Brussels paperwork wholesale to steal the engineering discipline underneath it.&lt;/p&gt;
+&lt;p&gt;Critics warn about vendor lock-in and capture by whichever firm integrates first. I understand that reaction; it is not naive. But I think the answer is procurement that demands exportable schemas and open interfaces, not a retreat into disconnected folders. Once that becomes normal, the old image of inter-agency cooperation as informal spreadsheet favors starts to look exactly as fragile as it is.&lt;/p&gt;
+&lt;h2 id=&#34;stakeholder-value-said-plainly&#34;&gt;Stakeholder value, said plainly&lt;/h2&gt;
+&lt;p&gt;The World Economic Forum&amp;rsquo;s data-policy work and the sustainability-reporting language already common in Turkish finance circles both assume a similar stance: datasets create value when multiple parties can use them under clear rules, and governance is the product, not the preamble. ESG-style reporting has trained a generation of analysts to ask who is accountable for a number. For me, that question is the interesting import — more useful than any single portal redesign.&lt;/p&gt;
+&lt;p&gt;What changes on the ground:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;TÜİK, TCMB, and sector regulators publishing machine-readable series with changelogs firms can pin against.&lt;/li&gt;
+&lt;li&gt;Line-of-business systems (transit, energy, customs) exposing read APIs with documented stewardship instead of ad hoc spreadsheet favors.&lt;/li&gt;
+&lt;li&gt;University research centers acting as neutral consumers who stress-test definitions before they harden into policy claims.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;None of this is a dramatic new surveillance program. It is boring plumbing: schemas, stewardship, stakeholder value. The countries that treat it as plumbing get faster iteration on services people can feel — fewer forms, shorter queues, energy programs that target the households they claim to target.&lt;/p&gt;
+&lt;p&gt;That is why I keep coming back to data partnerships rather than another dashboard launch. Dashboards are visible. Joins are where the leverage is. For me, the real lesson of the last year of research is simple: argue about join keys before you argue about whether statistics should exist.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;European Union. (2023). &lt;em&gt;Regulation (EU) 2023/2854 (Data Act)&lt;/em&gt;. EUR-Lex. 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://eur-lex.europa.eu/eli/reg/2023/2854/oj&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;European Union. (2022). &lt;em&gt;Regulation (EU) 2022/868 (Data Governance Act)&lt;/em&gt;. EUR-Lex. 
+
+
+&lt;a
+  href=&#34;https://eur-lex.europa.eu/eli/reg/2022/868/oj&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://eur-lex.europa.eu/eli/reg/2022/868/oj&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;Türkiye İstatistik Kurumu. (n.d.). &lt;em&gt;Data Portal&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://data.tuik.gov.tr/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://data.tuik.gov.tr/&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;World Economic Forum. (n.d.). &lt;em&gt;Data Policy&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.weforum.org/topics/data-policy/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.weforum.org/topics/data-policy/&lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

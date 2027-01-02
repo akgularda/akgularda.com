@@ -1,5 +1,32 @@
 [
   {
+    "title": "Türkiye's Economic and Monetary Policies: EU Reports Analysis (2018-2024)",
+    "publisher": "Hitit Journal of Economics and Politics (Hitit Ekonomi ve Politika Dergisi), Vol. 6, Issue 1, pp. 41-60",
+    "date": "30.06.2026",
+    "year": "2026",
+    "type": "Peer-reviewed",
+    "notes": "Evaluates Türkiye's monetary and economic policy alignment with the Maastricht Criteria across EU Progress Reports (2018–2024), examining inflation, exchange rate volatility, fiscal discipline, and central bank independence.",
+    "translation": "With Dr. Aziz Armutlu (first author) · ISSN 2791-7142",
+    "links": [
+      {
+        "label": "DergiPark",
+        "url": "https://dergipark.org.tr/tr/pub/hepdergi/article/1625084"
+      },
+      {
+        "label": "PDF",
+        "url": "https://dergipark.org.tr/tr/download/article-file/4543786"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/scholar?q=%22T%C3%BCrkiye%27s+economic+and+monetary+policies%3A+EU+reports+analysis%22+Armutlu+Akg%C3%BCl"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0009-0007-9376-9933"
+      }
+    ]
+  },
+  {
     "title": "The Rise of OpenAI Skydive and the Impact of Decision Models on the Workforce",
     "publisher": "Working paper (arda-akgul.com)",
     "date": "December 2026",
@@ -75,13 +102,166 @@
     ]
   },
   {
+    "title": "Initial Economic Policies of Newly Founded and Reconstituted States",
+    "publisher": "ERUMAG, 6th Issue (The Architecture of Sovereignty)",
+    "date": "06.12.2026",
+    "year": "2026",
+    "type": "Student publication",
+    "notes": "Examines how newly founded and reconstituted states—Türkiye (1923), West and reunified Germany, Yugoslavia, Russia, Ukraine, and post-Assad Syria—rebuilt money, taxation, enterprise, and trade.",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-initial-economic-policies.html"
+      },
+      {
+        "label": "Issue 6",
+        "url": "https://tedueru.github.io/erumag-6.html"
+      }
+    ]
+  },
+  {
+    "title": "Women and Equality in Economics: Representation, Opportunities & Barriers",
+    "publisher": "ERUMAG, 6th Issue (The Architecture of Sovereignty)",
+    "date": "06.12.2026",
+    "year": "2026",
+    "type": "Student publication",
+    "notes": "Analysis of female labor participation gaps, academic barriers, and institutional reform from the TEDU ERU, İBKİ, and TEDU Gender Studies panel.",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-women-equality-economics.html"
+      },
+      {
+        "label": "Issue 6",
+        "url": "https://tedueru.github.io/erumag-6.html"
+      }
+    ]
+  },
+  {
+    "title": "The New Democracy: Sample the People and Let Them Choose",
+    "publisher": "TEDU Economics Research Union (TEDU ERU Blog)",
+    "date": "25.10.2026",
+    "year": "2026",
+    "type": "Student publication",
+    "notes": "Testing policy alternatives on synthetic populations, MatrAIx, and the proxy-consent fallacy.",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-the-new-democracy.html"
+      }
+    ]
+  },
+  {
+    "title": "Layered Audio Delivery for Efficient and Resilient Multi-Station Internet Radio: A Case Study of RadioTEDU",
+    "publisher": "RadioTEDU",
+    "date": "29.08.2026",
+    "year": "2026",
+    "type": "Technical article",
+    "notes": "Architecture and streaming engineering case study on resilient, bandwidth-efficient multi-station internet radio delivery at RadioTEDU.",
+    "links": [
+      {
+        "label": "Read on RadioTEDU",
+        "url": "https://radiotedu.com/layered-audio-delivery-for-efficient-and-resilient-multi-station-internet-radio-a-case-study-of-radiotedu/"
+      }
+    ]
+  },
+  {
+    "title": "Impact of AI Agents on the Workforce According to Anthropic Reports",
+    "publisher": "ERUMAG, 5th Issue (AI Agent Economics)",
+    "date": "15.06.2026",
+    "year": "2026",
+    "type": "Student publication",
+    "notes": "",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-ai-agents-anthropic.html"
+      },
+      {
+        "label": "Issue 5",
+        "url": "https://tedueru.github.io/erumag-5.html"
+      }
+    ]
+  },
+  {
+    "title": "AI-Employment Puzzle: An Exclusive Interview with Prof. Dr. Cilasun",
+    "publisher": "ERUMAG, 5th Issue (AI Agent Economics)",
+    "date": "15.06.2026",
+    "year": "2026",
+    "type": "Student publication",
+    "notes": "",
+    "translation": "With Ezgi Eylem Erdoğan",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-cilasun.html"
+      },
+      {
+        "label": "Issue 5",
+        "url": "https://tedueru.github.io/erumag-5.html"
+      }
+    ]
+  },
+  {
+    "title": "Political Economy, Institutions and Technology: FieldTalks with Asst. Prof. Arda Gitmez",
+    "publisher": "ERUMAG, 5th Issue (AI Agent Economics)",
+    "date": "15.06.2026",
+    "year": "2026",
+    "type": "Student publication",
+    "notes": "",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-gitmez.html"
+      },
+      {
+        "label": "Issue 5",
+        "url": "https://tedueru.github.io/erumag-5.html"
+      }
+    ]
+  },
+  {
+    "title": "Determining Optimal Audio Encoders for Internet Radio Broadcasting",
+    "publisher": "RadioTEDU",
+    "date": "01.02.2026",
+    "year": "2026",
+    "type": "Technical article",
+    "notes": "Comparative technical evaluation of audio codecs, bitrates, and listener compatibility for campus internet radio broadcasting.",
+    "links": [
+      {
+        "label": "Read on RadioTEDU",
+        "url": "https://radiotedu.com/determining-optimal-audio-encoders-for-internet-radio-broadcasting/"
+      }
+    ]
+  },
+  {
+    "title": "Game Theory with Dr. Gunnur Ege Bilgin",
+    "publisher": "ERUMAG, 4th Issue (TEDU Economics Research Union Magazine)",
+    "date": "14.01.2026",
+    "year": "2026",
+    "type": "Student publication",
+    "notes": "",
+    "translation": "With Ezgi Eylem Erdoğan (FieldTalks)",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-game-theory-bilgin.html"
+      }
+    ]
+  },
+  {
     "title": "Global Seasonal Consumption Peak",
     "publisher": "ERUMAG, 4th Issue (TEDU Economics Research Union Magazine)",
     "date": "04.01.2026",
     "year": "2026",
     "type": "Student publication",
     "notes": "",
-    "links": []
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-seasonal-peaks.html"
+      }
+    ]
   },
   {
     "title": "An Early Trial of Euro: Central Bank of West African States",
@@ -91,7 +271,96 @@
     "type": "Student publication",
     "notes": "",
     "translation": "With Mustafa Boydaş",
-    "links": []
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-bceao.html"
+      }
+    ]
+  },
+  {
+    "title": "Economics of AI with Prof. Dr. Altug Yalcintas",
+    "publisher": "ERUMAG, 3rd Issue (TEDU Economics Research Union Magazine)",
+    "date": "28.11.2025",
+    "year": "2025",
+    "type": "Student publication",
+    "notes": "",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-yalcintas.html"
+      }
+    ]
+  },
+  {
+    "title": "Energy Investments in Syria Under the New Government",
+    "publisher": "TEDU Economics Research Union (TEDU ERU Blog)",
+    "date": "12.10.2025",
+    "year": "2025",
+    "type": "Student publication",
+    "notes": "Analysis of post-conflict energy reconstruction, natural gas baseline, and solar/wind investment potential in Syria.",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-syria.html"
+      }
+    ]
+  },
+  {
+    "title": "Matching Theory and Market Design with Dr. Günnur Ege Bilgin",
+    "publisher": "ERUMAG, 2nd Issue (TEDU Economics Research Union Magazine)",
+    "date": "15.04.2025",
+    "year": "2025",
+    "type": "Student publication",
+    "notes": "",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-matching-theory-bilgin.html"
+      }
+    ]
+  },
+  {
+    "title": "Gazi Mustafa Kemal's Program of Populism with Dr. Serdar Sahinkaya",
+    "publisher": "ERUMAG, 2nd Issue (TEDU Economics Research Union Magazine)",
+    "date": "15.04.2025",
+    "year": "2025",
+    "type": "Student publication",
+    "notes": "",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-populism-sahinkaya.html"
+      }
+    ]
+  },
+  {
+    "title": "Behavioral Economics with Dr. Cavit Gorkem Destan",
+    "publisher": "ERUMAG, 1st Issue (TEDU Economics Research Union Magazine)",
+    "date": "15.01.2025",
+    "year": "2025",
+    "type": "Student publication",
+    "notes": "",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-behavioral-econ-destan.html"
+      }
+    ]
+  },
+  {
+    "title": "Climate Change and Sustainability with Sultan Tepe",
+    "publisher": "ERUMAG, 1st Issue (TEDU Economics Research Union Magazine)",
+    "date": "15.01.2025",
+    "year": "2025",
+    "type": "Student publication",
+    "notes": "",
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-climate-sultan-tepe.html"
+      }
+    ]
   },
   {
     "title": "The AI Money Machine and Inflation",
@@ -101,7 +370,12 @@
     "type": "Student publication",
     "notes": "",
     "translation": "With Mustafa Boydaş",
-    "links": []
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-ai-money-machine.html"
+      }
+    ]
   },
   {
     "title": "Uncertainty and AI: Interview with Prof. Dr. Erdem Başçı",
@@ -111,7 +385,12 @@
     "type": "Student publication",
     "notes": "",
     "translation": "With Mustafa Boydaş",
-    "links": []
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-basci.html"
+      }
+    ]
   },
   {
     "title": "Türkiye Varlık Fonu ve Varlık Fonlarının Kalkınma Noktasında Önemi",
@@ -135,7 +414,12 @@
     "year": "2025",
     "type": "Student publication",
     "notes": "",
-    "links": []
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-breakups-economy.html"
+      }
+    ]
   },
   {
     "title": "Ahmed Şara Yönetimindeki Suriye'ye Yapılan Yatırımlar",
@@ -159,7 +443,12 @@
     "year": "2025",
     "type": "Student publication",
     "notes": "",
-    "links": []
+    "links": [
+      {
+        "label": "Read on TEDU ERU",
+        "url": "https://tedueru.github.io/article-sustainability.html"
+      }
+    ]
   },
   {
     "title": "Avrupa'da Elektrik Kesintisi: Enerji Arz Güvenliği ve Çözümler",

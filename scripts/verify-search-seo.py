@@ -1,4 +1,4 @@
-"""Validate canonical, indexability, and structured-data consistency in a Hugo build."""
+"""Validate canonical, indexability, and structured-data consistency in the static HTML site."""
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 import json
@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 import xml.etree.ElementTree as ET
 
-ROOT = Path(__file__).resolve().parents[1] / 'public'
+ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://arda-akgul.com'
 class Page(HTMLParser):
     def __init__(self, file):

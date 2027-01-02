@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Personal Workflow on Arda Akgül</title>
+    <link>https://arda-akgul.com/tags/personal-workflow/</link>
+    <description>Recent content in Personal Workflow on Arda Akgül</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 22 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://arda-akgul.com/tags/personal-workflow/index.xml" rel="self" type="application/rss+xml" />
+    
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <atom:link href="https://websub.superfeedr.com/" rel="hub" />
+    <item>
+      <title>Why I Turned Adblock Off</title>
+      <link>https://arda-akgul.com/publications/why-i-turned-adblock-off/</link>
+      <guid>https://arda-akgul.com/publications/why-i-turned-adblock-off/</guid>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;I think ad blockers started as a performance tweak and hardened into identity. Of course I block ads, everyone I respect blocks ads — that was the default sentence in my head for the better part of a decade. Then I spent a week testing how my own writing looked on phones and on a fresh profile, left the extension off &amp;ldquo;temporarily,&amp;rdquo; and the week ended with the toolbar still empty of activity.&lt;/p&gt;
+&lt;p&gt;What surprised me was not the ads I got back. It was the sites that stopped looking broken.&lt;/p&gt;
+&lt;h2 id=&#34;half-pages-are-worse-than-banners&#34;&gt;Half-pages are worse than banners&lt;/h2&gt;
+&lt;p&gt;Consent dialogs finished their logic. Layout slots filled instead of collapsing. Embedded players and read-later tools no longer depended on a whitelist I had forgotten I curated.&lt;/p&gt;
+&lt;p&gt;The 
+
+
+&lt;a
+  href=&#34;https://iabeurope.eu/transparency-consent-framework/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;IAB Europe Transparency and Consent Framework&lt;/a&gt;
+ describes how publishers, vendors, and browsers are supposed to coordinate these requests. In theory that is plumbing. In practice, blocking the plumbing left me debugging other people&amp;rsquo;s sites during ordinary reading sessions.&lt;/p&gt;
+&lt;p&gt;Some people prefer a quieter canvas and will trade breakage for it. I understand that reaction. But I also think there is something intellectually interesting here: the exception list had become a second hobby, and the hobby was costing me complete pages. Frictionless loading of a full layout beats a pristine page that needs three reloads and a guessed rule.&lt;/p&gt;
+&lt;h2 id=&#34;relevance-needs-a-feedback-loop&#34;&gt;Relevance needs a feedback loop&lt;/h2&gt;
+&lt;p&gt;Publishers can see which pieces get finished when measurement runs. That feedback loop is how headlines settle down and how topic pages improve. With the blocker on, I was a visitor who left no usable signal — correct in my own eyes, invisible in the stats that shape what gets published next.&lt;/p&gt;
+&lt;p&gt;I do not argue that every ad unit is a public good. I think the real point is simpler: once you remove the loop, you also remove your own small vote on what gets better. Whether that trade is worth it is a different question. For me, after a week of cleaner layouts and recommendations that matched what I actually read, it was not.&lt;/p&gt;
+&lt;p&gt;The blocker is still installed. It is simply off. That turned out to be the most low-maintenance position available — and honestly, the least interesting as an identity, which suits me better.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;p&gt;IAB Europe. (n.d.). &lt;em&gt;Transparency &amp;amp; Consent Framework&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://iabeurope.eu/transparency-consent-framework/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://iabeurope.eu/transparency-consent-framework/&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;International World Wide Web Consortium. (n.d.). &lt;em&gt;Tracking Preference Expression (DNT)&lt;/em&gt;. 
+
+
+&lt;a
+  href=&#34;https://www.w3.org/TR/tracking-dnt/&#34;
+  
+  target=&#34;_blank&#34; rel=&#34;external noopener noreferrer&#34;
+  data-link-type=&#34;external&#34;&gt;https://www.w3.org/TR/tracking-dnt/&lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
